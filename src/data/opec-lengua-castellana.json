@@ -1,0 +1,721 @@
+{
+  "consultado_en": "2026-11-20",
+  "fuente": "simo-opec-2026",
+  "cargo": "DOCENTE DE AULA HUMANIDADES Y LENGUA CASTELLANA",
+  "modalidad": "Concurso Abierto",
+  "total_vacantes": 1375,
+  "entidades": [
+    {
+      "slug": "amazonas",
+      "entidad": "Secretaría de Educación de Amazonas",
+      "departamento": "Amazonas",
+      "tipo_etc": "departamento",
+      "vacantes": 0,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_amazonas_acuerdo-no.242.pdf"
+    },
+    {
+      "slug": "antioquia",
+      "entidad": "Secretaría de Educación de Antioquia",
+      "departamento": "Antioquia",
+      "tipo_etc": "departamento",
+      "vacantes": 129,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_antioquia_acuerdo-no.259.pdf"
+    },
+    {
+      "slug": "apartado",
+      "entidad": "Secretaría de Educación de Apartadó",
+      "departamento": "Antioquia",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-no.234-del-21-de-octubre-del-2026-apartado.pdf"
+    },
+    {
+      "slug": "arauca",
+      "entidad": "Secretaría de Educación de Arauca",
+      "departamento": "Arauca",
+      "tipo_etc": "departamento",
+      "vacantes": 19,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_arauca_acuerdo-no-233.pdf"
+    },
+    {
+      "slug": "armenia",
+      "entidad": "Secretaría de Educación de Armenia",
+      "departamento": "Quindío",
+      "tipo_etc": "municipio",
+      "vacantes": 12,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_armenia_acuerdo-no.279.pdf"
+    },
+    {
+      "slug": "atlantico",
+      "entidad": "Secretaría de Educación de Atlántico",
+      "departamento": "Atlántico",
+      "tipo_etc": "departamento",
+      "vacantes": 9,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_atlantico_acuerdo-no-243.pdf"
+    },
+    {
+      "slug": "barrancabermeja",
+      "entidad": "Secretaría de Educación de Barrancabermeja",
+      "departamento": "Santander",
+      "tipo_etc": "distrito",
+      "vacantes": 2,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-no-264-del-21-de-octubre-2026-barrancabermeja.pdf"
+    },
+    {
+      "slug": "barranquilla",
+      "entidad": "Secretaría de Educación de Barranquilla",
+      "departamento": "Atlántico",
+      "tipo_etc": "distrito",
+      "vacantes": 13,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_barranquilla_acuerdo-no.239.pdf"
+    },
+    {
+      "slug": "bello",
+      "entidad": "Secretaría de Educación de Bello",
+      "departamento": "Antioquia",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_bello_acuerdono235.pdf"
+    },
+    {
+      "slug": "bogota",
+      "entidad": "Secretaría de Educación de Bogotá",
+      "departamento": "Bogotá D.C.",
+      "tipo_etc": "distrito",
+      "vacantes": 119,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_bogota_acuerdo-no.270.pdf"
+    },
+    {
+      "slug": "bolivar",
+      "entidad": "Secretaría de Educación de Bolívar",
+      "departamento": "Bolívar",
+      "tipo_etc": "departamento",
+      "vacantes": 56,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_bolivar_acuerdo-no-262.pdf"
+    },
+    {
+      "slug": "boyaca",
+      "entidad": "Secretaría de Educación de Boyacá",
+      "departamento": "Boyacá",
+      "tipo_etc": "departamento",
+      "vacantes": 11,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_boyaca_acuerdo-no.266.pdf"
+    },
+    {
+      "slug": "bucaramanga",
+      "entidad": "Secretaría de Educación de Bucaramanga",
+      "departamento": "Santander",
+      "tipo_etc": "municipio",
+      "vacantes": 13,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-248-del-21-de-octubre-del-2026-bucaramanga.pdf"
+    },
+    {
+      "slug": "caldas",
+      "entidad": "Secretaría de Educación de Caldas",
+      "departamento": "Caldas",
+      "tipo_etc": "departamento",
+      "vacantes": 13,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-315-del-21-de-octubre-del-2026-caldas.pdf"
+    },
+    {
+      "slug": "caqueta",
+      "entidad": "Secretaría de Educación de Caquetá",
+      "departamento": "Caquetá",
+      "tipo_etc": "departamento",
+      "vacantes": 32,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-246-del-21-de-octubre-del-2026-caqueta.pdf"
+    },
+    {
+      "slug": "cartagena",
+      "entidad": "Secretaría de Educación de Cartagena",
+      "departamento": "Bolívar",
+      "tipo_etc": "distrito",
+      "vacantes": 9,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cartagena_acuerdo-no.273.pdf"
+    },
+    {
+      "slug": "cartago",
+      "entidad": "Secretaría de Educación de Cartago",
+      "departamento": "Valle del Cauca",
+      "tipo_etc": "municipio",
+      "vacantes": 6,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cartago_acuerdono245.pdf"
+    },
+    {
+      "slug": "casanare",
+      "entidad": "Secretaría de Educación de Casanare",
+      "departamento": "Casanare",
+      "tipo_etc": "departamento",
+      "vacantes": 20,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_casanare_acuerdono306.pdf"
+    },
+    {
+      "slug": "cauca",
+      "entidad": "Secretaría de Educación de Cauca",
+      "departamento": "Cauca",
+      "tipo_etc": "departamento",
+      "vacantes": 49,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20211011_cauca_acuerdo-no.281.pdf"
+    },
+    {
+      "slug": "cesar",
+      "entidad": "Secretaría de Educación de Cesar",
+      "departamento": "Cesar",
+      "tipo_etc": "departamento",
+      "vacantes": 15,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cesar_acuerdo-no.257.pdf"
+    },
+    {
+      "slug": "chia",
+      "entidad": "Secretaría de Educación de Chía",
+      "departamento": "Cundinamarca",
+      "tipo_etc": "municipio",
+      "vacantes": 3,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_chia_acuerdono252.pdf"
+    },
+    {
+      "slug": "cienaga",
+      "entidad": "Secretaría de Educación de Ciénaga",
+      "departamento": "Magdalena",
+      "tipo_etc": "municipio",
+      "vacantes": 13,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cienaga_acuerdo-no-250.pdf"
+    },
+    {
+      "slug": "cordoba",
+      "entidad": "Secretaría de Educación de Córdoba",
+      "departamento": "Córdoba",
+      "tipo_etc": "departamento",
+      "vacantes": 49,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cordoba_acuerdo-no.319.pdf"
+    },
+    {
+      "slug": "cucuta",
+      "entidad": "Secretaría de Educación de Cúcuta",
+      "departamento": "Norte de Santander",
+      "tipo_etc": "municipio",
+      "vacantes": 7,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_san-jose-de-cucuta_acuerdo-no244.pdf"
+    },
+    {
+      "slug": "cundinamarca",
+      "entidad": "Secretaría de Educación de Cundinamarca",
+      "departamento": "Cundinamarca",
+      "tipo_etc": "departamento",
+      "vacantes": 34,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cundinamarca_acuerdo-no-253.pdf"
+    },
+    {
+      "slug": "dosquebradas",
+      "entidad": "Secretaría de Educación de Dosquebradas",
+      "departamento": "Risaralda",
+      "tipo_etc": "municipio",
+      "vacantes": 2,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_dosquebradas_acuerdo-no-312.pdf"
+    },
+    {
+      "slug": "duitama",
+      "entidad": "Secretaría de Educación de Duitama",
+      "departamento": "Boyacá",
+      "tipo_etc": "municipio",
+      "vacantes": 2,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_duitama_acuerdo-no.258.pdf"
+    },
+    {
+      "slug": "envigado",
+      "entidad": "Secretaría de Educación de Envigado",
+      "departamento": "Antioquia",
+      "tipo_etc": "municipio",
+      "vacantes": 0,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-254-del-21-de-octubre-del-2026-envigado.pdf"
+    },
+    {
+      "slug": "facatativa",
+      "entidad": "Secretaría de Educación de Facatativá",
+      "departamento": "Cundinamarca",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_facatativa_acuerdo-no-277.pdf"
+    },
+    {
+      "slug": "florencia",
+      "entidad": "Secretaría de Educación de Florencia",
+      "departamento": "Caquetá",
+      "tipo_etc": "municipio",
+      "vacantes": 4,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-269-del-21-de-octubre-del-2026-florencia.pdf"
+    },
+    {
+      "slug": "floridablanca",
+      "entidad": "Secretaría de Educación de Floridablanca",
+      "departamento": "Santander",
+      "tipo_etc": "municipio",
+      "vacantes": 4,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-289-del-21-de-octubre-2026-floridablanca.pdf"
+    },
+    {
+      "slug": "funza",
+      "entidad": "Secretaría de Educación de Funza",
+      "departamento": "Cundinamarca",
+      "tipo_etc": "municipio",
+      "vacantes": 3,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_funza_acuerdo-no.260.pdf"
+    },
+    {
+      "slug": "fusagasuga",
+      "entidad": "Secretaría de Educación de Fusagasugá",
+      "departamento": "Cundinamarca",
+      "tipo_etc": "municipio",
+      "vacantes": 11,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-291-del-21-de-octubre-del-2026-fusagasuga.pdf"
+    },
+    {
+      "slug": "girardot",
+      "entidad": "Secretaría de Educación de Girardot",
+      "departamento": "Cundinamarca",
+      "tipo_etc": "municipio",
+      "vacantes": 3,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-283-del-21-de-octubre-del-2026-girardot.pdf"
+    },
+    {
+      "slug": "giron",
+      "entidad": "Secretaría de Educación de Girón",
+      "departamento": "Santander",
+      "tipo_etc": "municipio",
+      "vacantes": 2,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-274-del-21-de-octubre-del-2026-giron.pdf"
+    },
+    {
+      "slug": "guadalajara-de-buga",
+      "entidad": "Secretaría de Educación de Guadalajara de Buga",
+      "departamento": "Valle del Cauca",
+      "tipo_etc": "municipio",
+      "vacantes": 0,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_guadalajara-de-buga_acuerdo-no-286.pdf"
+    },
+    {
+      "slug": "guainia",
+      "entidad": "Secretaría de Educación de Guainía",
+      "departamento": "Guainía",
+      "tipo_etc": "departamento",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_guainia_acuerdo-no.298.pdf"
+    },
+    {
+      "slug": "guaviare",
+      "entidad": "Secretaría de Educación de Guaviare",
+      "departamento": "Guaviare",
+      "tipo_etc": "departamento",
+      "vacantes": 10,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-302-del-21-de-octubre-del-2026-guaviare.pdf"
+    },
+    {
+      "slug": "huila",
+      "entidad": "Secretaría de Educación de Huila",
+      "departamento": "Huila",
+      "tipo_etc": "departamento",
+      "vacantes": 14,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_huila_acuerdo-no-236.pdf"
+    },
+    {
+      "slug": "ibague",
+      "entidad": "Secretaría de Educación de Ibagué",
+      "departamento": "Tolima",
+      "tipo_etc": "municipio",
+      "vacantes": 37,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_ibague_acuerdo-no.280.pdf"
+    },
+    {
+      "slug": "ipiales",
+      "entidad": "Secretaría de Educación de Ipiales",
+      "departamento": "Nariño",
+      "tipo_etc": "municipio",
+      "vacantes": 9,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_ipiales_acuerdo-no-307.pdf"
+    },
+    {
+      "slug": "itagui",
+      "entidad": "Secretaría de Educación de Itagüí",
+      "departamento": "Antioquia",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_itagui_acuerdo-no.267.pdf"
+    },
+    {
+      "slug": "la-estrella",
+      "entidad": "Secretaría de Educación de La Estrella",
+      "departamento": "Antioquia",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-237-del-21-de-octubre-2026-la-estrella.pdf"
+    },
+    {
+      "slug": "la-guajira",
+      "entidad": "Secretaría de Educación de La Guajira",
+      "departamento": "La Guajira",
+      "tipo_etc": "departamento",
+      "vacantes": 7,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-301-del-21-de-octubre-del-2026-la-guajira.pdf"
+    },
+    {
+      "slug": "lorica",
+      "entidad": "Secretaría de Educación de Lorica",
+      "departamento": "Córdoba",
+      "tipo_etc": "municipio",
+      "vacantes": 6,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_santa-cruz-de-lorica_acuerdo-no.265.pdf"
+    },
+    {
+      "slug": "magangue",
+      "entidad": "Secretaría de Educación de Magangué",
+      "departamento": "Bolívar",
+      "tipo_etc": "municipio",
+      "vacantes": 6,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_magangue_acuerdo-no263.pdf"
+    },
+    {
+      "slug": "magdalena",
+      "entidad": "Secretaría de Educación de Magdalena",
+      "departamento": "Magdalena",
+      "tipo_etc": "departamento",
+      "vacantes": 64,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_magdalena_acuerdo-no-271.pdf"
+    },
+    {
+      "slug": "maicao",
+      "entidad": "Secretaría de Educación de Maicao",
+      "departamento": "La Guajira",
+      "tipo_etc": "municipio",
+      "vacantes": 4,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_maicao_acuerdo-no-308.pdf"
+    },
+    {
+      "slug": "malambo",
+      "entidad": "Secretaría de Educación de Malambo",
+      "departamento": "Atlántico",
+      "tipo_etc": "municipio",
+      "vacantes": 0,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20211021_malambo_acuerdono299.pdf"
+    },
+    {
+      "slug": "manizales",
+      "entidad": "Secretaría de Educación de Manizales",
+      "departamento": "Caldas",
+      "tipo_etc": "municipio",
+      "vacantes": 3,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_manizales_acuerdo-no-321.pdf"
+    },
+    {
+      "slug": "medellin",
+      "entidad": "Secretaría de Educación de Medellín",
+      "departamento": "Antioquia",
+      "tipo_etc": "distrito",
+      "vacantes": 22,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_medellin_acuerdo-no-294.pdf"
+    },
+    {
+      "slug": "meta",
+      "entidad": "Secretaría de Educación de Meta",
+      "departamento": "Meta",
+      "tipo_etc": "departamento",
+      "vacantes": 35,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_meta_acuerdo-no-287.pdf"
+    },
+    {
+      "slug": "monteria",
+      "entidad": "Secretaría de Educación de Montería",
+      "departamento": "Córdoba",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_monteria_acuerdo-no-313.pdf"
+    },
+    {
+      "slug": "mosquera",
+      "entidad": "Secretaría de Educación de Mosquera",
+      "departamento": "Cundinamarca",
+      "tipo_etc": "municipio",
+      "vacantes": 7,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_mosquera_acuerdo-no-318.pdf"
+    },
+    {
+      "slug": "narino",
+      "entidad": "Secretaría de Educación de Nariño",
+      "departamento": "Nariño",
+      "tipo_etc": "departamento",
+      "vacantes": 20,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_narino_acuerdo-no-290.pdf"
+    },
+    {
+      "slug": "neiva",
+      "entidad": "Secretaría de Educación de Neiva",
+      "departamento": "Huila",
+      "tipo_etc": "municipio",
+      "vacantes": 19,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_neiva_acuerdo-no-304.pdf"
+    },
+    {
+      "slug": "norte-de-santander",
+      "entidad": "Secretaría de Educación de Norte de Santander",
+      "departamento": "Norte de Santander",
+      "tipo_etc": "departamento",
+      "vacantes": 82,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-293-del-21-de-octubre-del-2026-norte-de-santander.pdf"
+    },
+    {
+      "slug": "palmira",
+      "entidad": "Secretaría de Educación de Palmira",
+      "departamento": "Valle del Cauca",
+      "tipo_etc": "municipio",
+      "vacantes": 4,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_palmira_acuerdo-no.240.pdf"
+    },
+    {
+      "slug": "pereira",
+      "entidad": "Secretaría de Educación de Pereira",
+      "departamento": "Risaralda",
+      "tipo_etc": "municipio",
+      "vacantes": 6,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-282-del-21-de-octubre-del-2026-pereira.pdf"
+    },
+    {
+      "slug": "piedecuesta",
+      "entidad": "Secretaría de Educación de Piedecuesta",
+      "departamento": "Santander",
+      "tipo_etc": "municipio",
+      "vacantes": 0,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_piedecuesta_acuerdo-no.249.pdf"
+    },
+    {
+      "slug": "pitalito",
+      "entidad": "Secretaría de Educación de Pitalito",
+      "departamento": "Huila",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-272-del-21-de-octubre-pitalito.pdf"
+    },
+    {
+      "slug": "popayan",
+      "entidad": "Secretaría de Educación de Popayán",
+      "departamento": "Cauca",
+      "tipo_etc": "municipio",
+      "vacantes": 10,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_popayan_acuerdo-no.305.pdf"
+    },
+    {
+      "slug": "putumayo",
+      "entidad": "Secretaría de Educación de Putumayo",
+      "departamento": "Putumayo",
+      "tipo_etc": "departamento",
+      "vacantes": 28,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261022_putumayo_acuerdo-no-322.pdf"
+    },
+    {
+      "slug": "quindio",
+      "entidad": "Secretaría de Educación de Quindío",
+      "departamento": "Quindío",
+      "tipo_etc": "departamento",
+      "vacantes": 3,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-284-21-del-de-octubre-de-2026-quindio.pdf"
+    },
+    {
+      "slug": "riohacha",
+      "entidad": "Secretaría de Educación de Riohacha",
+      "departamento": "La Guajira",
+      "tipo_etc": "distrito",
+      "vacantes": 0,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_riohacha_acuerdo-no-303.pdf"
+    },
+    {
+      "slug": "rionegro",
+      "entidad": "Secretaría de Educación de Rionegro",
+      "departamento": "Antioquia",
+      "tipo_etc": "municipio",
+      "vacantes": 0,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_rionegro_acuerdo-no.251.pdf"
+    },
+    {
+      "slug": "risaralda",
+      "entidad": "Secretaría de Educación de Risaralda",
+      "departamento": "Risaralda",
+      "tipo_etc": "departamento",
+      "vacantes": 4,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_risaralda_no-295.pdf"
+    },
+    {
+      "slug": "sabaneta",
+      "entidad": "Secretaría de Educación de Sabaneta",
+      "departamento": "Antioquia",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_sabaneta_acuerdo-no.238.pdf"
+    },
+    {
+      "slug": "sahagun",
+      "entidad": "Secretaría de Educación de Sahagún",
+      "departamento": "Córdoba",
+      "tipo_etc": "municipio",
+      "vacantes": 0,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-297-del-21-de-octubre-del-2026-sahagun.pdf"
+    },
+    {
+      "slug": "san-juan-de-pasto",
+      "entidad": "Secretaría de Educación de San Juan de Pasto",
+      "departamento": "Nariño",
+      "tipo_etc": "municipio",
+      "vacantes": 5,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_pasto_acuerdo-no.316.pdf"
+    },
+    {
+      "slug": "santa-marta",
+      "entidad": "Secretaría de Educación de Santa Marta",
+      "departamento": "Magdalena",
+      "tipo_etc": "distrito",
+      "vacantes": 57,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_santa-marta_acuerdo-no-311.pdf"
+    },
+    {
+      "slug": "santander",
+      "entidad": "Secretaría de Educación de Santander",
+      "departamento": "Santander",
+      "tipo_etc": "departamento",
+      "vacantes": 67,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_santander_acuerdo-no.261.pdf"
+    },
+    {
+      "slug": "cali",
+      "entidad": "Secretaría de Educación de Santiago de Cali",
+      "departamento": "Valle del Cauca",
+      "tipo_etc": "distrito",
+      "vacantes": 10,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cali_acuerdo-no-300.pdf"
+    },
+    {
+      "slug": "sincelejo",
+      "entidad": "Secretaría de Educación de Sincelejo",
+      "departamento": "Sucre",
+      "tipo_etc": "municipio",
+      "vacantes": 2,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-288-del-21-de-octubre-sincelejo.pdf"
+    },
+    {
+      "slug": "soacha",
+      "entidad": "Secretaría de Educación de Soacha",
+      "departamento": "Cundinamarca",
+      "tipo_etc": "municipio",
+      "vacantes": 5,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_soacha_acuerdono320.pdf"
+    },
+    {
+      "slug": "sogamoso",
+      "entidad": "Secretaría de Educación de Sogamoso",
+      "departamento": "Boyacá",
+      "tipo_etc": "municipio",
+      "vacantes": 2,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_sogamoso_acuerdo-no.317.pdf"
+    },
+    {
+      "slug": "soledad",
+      "entidad": "Secretaría de Educación de Soledad",
+      "departamento": "Atlántico",
+      "tipo_etc": "municipio",
+      "vacantes": 22,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_soledad_acuerdo-no.256.pdf"
+    },
+    {
+      "slug": "sucre",
+      "entidad": "Secretaría de Educación de Sucre",
+      "departamento": "Sucre",
+      "tipo_etc": "departamento",
+      "vacantes": 16,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_sucre_acuerdo-no.274.pdf"
+    },
+    {
+      "slug": "tolima",
+      "entidad": "Secretaría de Educación de Tolima",
+      "departamento": "Tolima",
+      "tipo_etc": "departamento",
+      "vacantes": 32,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_tolima_acuerdo-no-285.pdf"
+    },
+    {
+      "slug": "tulua",
+      "entidad": "Secretaría de Educación de Tuluá",
+      "departamento": "Valle del Cauca",
+      "tipo_etc": "municipio",
+      "vacantes": 3,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_tulua_no.268.pdf"
+    },
+    {
+      "slug": "tunja",
+      "entidad": "Secretaría de Educación de Tunja",
+      "departamento": "Boyacá",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_tunja_acuerdono309.pdf"
+    },
+    {
+      "slug": "turbo",
+      "entidad": "Secretaría de Educación de Turbo",
+      "departamento": "Antioquia",
+      "tipo_etc": "distrito",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_turbo_acuerdo-no-292.pdf"
+    },
+    {
+      "slug": "valle-del-cauca",
+      "entidad": "Secretaría de Educación de Valle del Cauca",
+      "departamento": "Valle del Cauca",
+      "tipo_etc": "departamento",
+      "vacantes": 43,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_valle-del-cauca_acuerdo-no-296.pdf"
+    },
+    {
+      "slug": "valledupar",
+      "entidad": "Secretaría de Educación de Valledupar",
+      "departamento": "Cesar",
+      "tipo_etc": "municipio",
+      "vacantes": 13,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-255-del-21-de-octubre-del-2026-valledupar.pdf"
+    },
+    {
+      "slug": "vichada",
+      "entidad": "Secretaría de Educación de Vichada",
+      "departamento": "Vichada",
+      "tipo_etc": "departamento",
+      "vacantes": 12,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-310-del-21-de-octubre-2026-vichada.pdf"
+    },
+    {
+      "slug": "villavicencio",
+      "entidad": "Secretaría de Educación de Villavicencio",
+      "departamento": "Meta",
+      "tipo_etc": "municipio",
+      "vacantes": 6,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_villavicencio_acuerdo-no-275.pdf"
+    },
+    {
+      "slug": "yopal",
+      "entidad": "Secretaría de Educación de Yopal",
+      "departamento": "Casanare",
+      "tipo_etc": "municipio",
+      "vacantes": 2,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_yopal_acuerdono314.pdf"
+    },
+    {
+      "slug": "yumbo",
+      "entidad": "Secretaría de Educación de Yumbo",
+      "departamento": "Valle del Cauca",
+      "tipo_etc": "municipio",
+      "vacantes": 2,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_yumbo_acuerdo-no.278.pdf"
+    },
+    {
+      "slug": "zipaquira",
+      "entidad": "Secretaría de Educación de Zipaquirá",
+      "departamento": "Cundinamarca",
+      "tipo_etc": "municipio",
+      "vacantes": 1,
+      "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_zipaquira_acuerdono.276.pdf"
+    }
+  ]
+}

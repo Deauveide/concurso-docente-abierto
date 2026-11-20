@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import ComparadorEntidades from '../../islands/ComparadorEntidades';
+import opec from '../../data/opec-lengua-castellana.json';
+import type { DatosOpec } from '../../lib/entidades';
+
+const datos = opec as DatosOpec;
+---
+<Base
+  titulo="Comparador de entidades"
+  descripcion="Compara las vacantes de Lengua Castellana que ofrece cada entidad territorial en el concurso docente 2026."
+>
+  <h1>Comparador de entidades</h1>
+  <p>
+    Esta tabla reúne las entidades territoriales certificadas que convocan el empleo Docente de Aula de Humanidades y
+    Lengua Castellana en los Procesos de Selección 2918 a 3006 de 2026, para que compares antes de elegir la OPEC en la
+    que te inscribirás.
+  </p>
+  <p>
+    La tabla cuenta las vacantes de la modalidad abierta (“{datos.modalidad}” en SIMO). Las vacantes reservadas para
+    personas con discapacidad están en OPEC aparte y no se suman aquí. Tampoco aparece el Colegio de Boyacá, que
+    convoca en el Proceso 2917 pero no es una entidad territorial.
+  </p>
+  <ComparadorEntidades client:load datos={datos} slugsConFicha={[]} />
+</Base>

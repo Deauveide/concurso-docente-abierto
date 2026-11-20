@@ -223,3 +223,20 @@ th {
 .ayuda { margin: 0.25rem 0; font-size: 0.9rem; color: #4a4a4a; }
 .error { margin: 0.25rem 0 0; color: #9b1c1c; font-weight: 600; }
 .resultado-frase { font-size: 1.15rem; font-weight: 700; }
+
+.comparador .campo input[type="search"] { width: 100%; min-height: 44px; padding: 0.5rem; font: inherit; border: 2px solid var(--texto); border-radius: 0.25rem; background: var(--fondo); color: var(--texto); }
+.conteo { font-weight: 700; margin-bottom: 0; }
+/* position: relative contiene los textos .solo-lectores (absolutos) dentro del desplazamiento horizontal. */
+.tabla-desplazable { position: relative; overflow-x: auto; margin: 1rem 0; }
+.tabla-desplazable table { overflow-wrap: normal; }
+.tabla-desplazable th[scope="row"] { background: var(--fondo); font-weight: 600; }
+.boton-orden { min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-weight: 700; color: var(--enlace); text-align: left; text-decoration: underline; cursor: pointer; }
+.boton-orden:disabled { color: var(--texto); text-decoration: none; cursor: default; }
+td.numero { text-align: right; font-variant-numeric: tabular-nums; }
+@media (min-width: 40rem) {
+  .filtros { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 0 1rem; align-items: end; }
+}
+/* En pantallas anchas la tabla toma parte del margen lateral para no desplazarse dentro de las 70ch del texto. */
+@media (min-width: 48rem) {
+  .tabla-desplazable { margin-inline: -2.5rem; }
+}

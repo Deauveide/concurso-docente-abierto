@@ -335,6 +335,54 @@
     "ast_hash": "4ed3c7cacb958614b029b685a768aaf8",
     "semantic_hash": ""
   },
+  "src/content/fuentes/simo-opec-2026.yaml": {
+    "mtime": 1795217191.8578787,
+    "seen": 1795217838.7272222,
+    "ast_hash": "6d4e6ff7c6c1f19b3f11eb22600eb797",
+    "semantic_hash": ""
+  },
+  "src/data/opec-lengua-castellana.json": {
+    "mtime": 1795217178.151981,
+    "seen": 1795217838.7272282,
+    "ast_hash": "180b3a100e12cf798eaeca0d3868db60",
+    "semantic_hash": ""
+  },
+  "src/islands/ComparadorEntidades.tsx": {
+    "mtime": 1795217297.733895,
+    "seen": 1795217838.7272484,
+    "ast_hash": "a4866c9f6c15798f111f7153dca0d033",
+    "semantic_hash": ""
+  },
+  "src/lib/entidades.ts": {
+    "mtime": 1795216056.9003606,
+    "seen": 1795217838.7272863,
+    "ast_hash": "0e0da9e53457bddd486a3c9556e7a650",
+    "semantic_hash": ""
+  },
+  "src/pages/entidades/index.astro": {
+    "mtime": 1795217782.0349443,
+    "seen": 1795217838.7273269,
+    "ast_hash": "3377ea08e98c18f878c407ed885d79f1",
+    "semantic_hash": ""
+  },
+  "tests/contenido/opec.test.ts": {
+    "mtime": 1795217145.8309705,
+    "seen": 1795217838.7273738,
+    "ast_hash": "934df02a3833d24f412edaa2b8c2787c",
+    "semantic_hash": ""
+  },
+  "tests/e2e/entidades.spec.ts": {
+    "mtime": 1795217230.7656534,
+    "seen": 1795217838.7273881,
+    "ast_hash": "bb952cfa6ffbc877ac7de92400cae1a2",
+    "semantic_hash": ""
+  },
+  "tests/unit/entidades.test.ts": {
+    "mtime": 1795201861.0615625,
+    "seen": 1795217838.7274344,
+    "ast_hash": "a0831fd96100499ac08fb1b6f5943966",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
     "mtime": 1795198685.633881,
     "seen": 1795198766.7847633,
