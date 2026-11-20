@@ -211,3 +211,15 @@ th {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.calculadora fieldset { border: 1px solid var(--borde); margin: 0 0 1rem; padding: 0.5rem 1rem 1rem; }
+.calculadora legend { font-weight: 700; padding: 0 0.25rem; }
+.casilla { display: flex; align-items: center; gap: 0.75rem; min-height: 44px; }
+.casilla input { width: 1.5rem; height: 1.5rem; flex: none; }
+.campo { margin: 0.5rem 0 1rem; }
+.campo label { display: block; font-weight: 600; }
+.campo input[type="text"], .campo select { width: 100%; min-height: 44px; padding: 0.5rem; font: inherit; border: 2px solid var(--texto); border-radius: 0.25rem; background: var(--fondo); color: var(--texto); }
+.campo input[aria-invalid="true"] { border-color: #9b1c1c; }
+.ayuda { margin: 0.25rem 0; font-size: 0.9rem; color: #4a4a4a; }
+.error { margin: 0.25rem 0 0; color: #9b1c1c; font-weight: 600; }
+.resultado-frase { font-size: 1.15rem; font-weight: 700; }

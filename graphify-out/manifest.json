@@ -317,6 +317,24 @@
     "ast_hash": "5e558c8decf06d6c8737f782d57b5ceb",
     "semantic_hash": ""
   },
+  "src/islands/CalculadoraAntecedentes.tsx": {
+    "mtime": 1795201119.116064,
+    "seen": 1795201275.6853845,
+    "ast_hash": "9b3bf1490a4d5c4cc58a03042b5b0189",
+    "semantic_hash": ""
+  },
+  "src/pages/herramientas/antecedentes.astro": {
+    "mtime": 1795201061.5476859,
+    "seen": 1795201275.6855104,
+    "ast_hash": "f2a981cdbd71ea444e57b9896625ca4e",
+    "semantic_hash": ""
+  },
+  "tests/e2e/antecedentes.spec.ts": {
+    "mtime": 1795201119.1180675,
+    "seen": 1795201275.6855507,
+    "ast_hash": "8c08f03fa7d236c59e72f8e74c02fc29",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
     "mtime": 1795198685.633881,
     "seen": 1795198766.7847633,

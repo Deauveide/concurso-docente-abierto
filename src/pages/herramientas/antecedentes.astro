@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import CalculadoraAntecedentes from '../../islands/CalculadoraAntecedentes';
+import { enlace } from '../../lib/rutas';
+---
+<Base
+  titulo="Calculadora de antecedentes"
+  descripcion="Estima tu puntaje de valoración de antecedentes como un rango entre dos escenarios."
+>
+  <h1>Calculadora de antecedentes</h1>
+  <p>
+    Estima tu puntaje de antecedentes con tus títulos, tu resultado en Saber Pro, tus cursos y tu experiencia. Tus datos
+    se guardan solo en este navegador. La lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a>
+    explica cómo se calcula cada factor.
+  </p>
+  <CalculadoraAntecedentes client:load />
+</Base>
