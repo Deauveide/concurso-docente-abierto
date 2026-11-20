@@ -1,0 +1,15 @@
+{
+  "0": "dependencies",
+  "1": "tsconfig.json",
+  "2": "scripts",
+  "3": "package.json",
+  "4": "vitest",
+  "5": "devDependencies",
+  "6": "Concurso Docente Abierto",
+  "7": "@playwright/test",
+  "8": "sitio.ts",
+  "9": "LICENSE-CONTENIDO.md",
+  "10": "typescript@^6.0.3",
+  "11": "yaml@^2.9.1",
+  "12": "engines"
+}
