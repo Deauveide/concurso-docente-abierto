@@ -30,9 +30,9 @@
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1795199456.7367399,
-    "seen": 1795199565.6962817,
-    "ast_hash": "b76c1cd0b7c1658084536979fd14e3e0",
+    "mtime": 1795199943.9768674,
+    "seen": 1795200055.07464,
+    "ast_hash": "fa3c502c80aa4e5424f393b50bdf30b1",
     "semantic_hash": ""
   },
   "tests/e2e/humo.spec.ts": {
@@ -204,9 +204,9 @@
     "semantic_hash": ""
   },
   "src/lib/fechas.ts": {
-    "mtime": 1795199350.707558,
-    "seen": 1795199565.6962776,
-    "ast_hash": "a72a77d6b546e307801a79d9012ae7c9",
+    "mtime": 1795199915.7275844,
+    "seen": 1795200055.0746362,
+    "ast_hash": "89c8b02876cabe21a0b74d16fab2c288",
     "semantic_hash": ""
   },
   "src/pages/ruta/[...slug].astro": {
@@ -234,9 +234,9 @@
     "semantic_hash": ""
   },
   "tests/unit/fechas.test.ts": {
-    "mtime": 1795199325.4426436,
-    "seen": 1795199565.696299,
-    "ast_hash": "d1e6d45583da78dd85848c9bd097c040",
+    "mtime": 1795199891.0836532,
+    "seen": 1795200055.0746827,
+    "ast_hash": "9f825e564aff1b471dca7478ccf37ed7",
     "semantic_hash": ""
   },
   "tests/unit/procedencia.test.ts": {
@@ -249,6 +249,36 @@
     "mtime": 1795199472.8985846,
     "seen": 1795199565.6963131,
     "ast_hash": "38d35c97880c5f0f8754bf4f110cf534",
+    "semantic_hash": ""
+  },
+  "src/config/concurso.ts": {
+    "mtime": 1795199915.8002052,
+    "seen": 1795200055.0745618,
+    "ast_hash": "d50c8b95258fff393a91952540ef072a",
+    "semantic_hash": ""
+  },
+  "src/islands/AlertaFormacion.tsx": {
+    "mtime": 1795199915.9273765,
+    "seen": 1795200055.0746107,
+    "ast_hash": "067030bd35fcb4be93a4125686284e07",
+    "semantic_hash": ""
+  },
+  "src/lib/alerta.ts": {
+    "mtime": 1795199915.8627098,
+    "seen": 1795200055.0746236,
+    "ast_hash": "3ea87863ec788b4e64d3e9cb0458992c",
+    "semantic_hash": ""
+  },
+  "tests/e2e/portada.spec.ts": {
+    "mtime": 1795199891.2862399,
+    "seen": 1795200055.074666,
+    "ast_hash": "f42a5993348dc2d9a732711bbbaf5d10",
+    "semantic_hash": ""
+  },
+  "tests/unit/alerta.test.ts": {
+    "mtime": 1795199891.1915298,
+    "seen": 1795200055.0746765,
+    "ast_hash": "9cac74087ea72f678b93e1cdf88175e9",
     "semantic_hash": ""
   },
   "package-lock.json": {

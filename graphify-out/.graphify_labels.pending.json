@@ -3,12 +3,12 @@
   "1": "tsconfig.json",
   "2": "scripts",
   "3": "package.json",
-  "4": "rutas.ts",
+  "4": "Leccion.astro",
   "5": "esquemas.ts",
   "6": "Concurso Docente Abierto",
   "7": "leer-contenido.ts",
-  "8": "Base.astro",
+  "8": "vitest",
   "9": "LICENSE-CONTENIDO.md",
-  "10": "Leccion.astro",
+  "10": "fechas.ts",
   "11": "etapas.mdx"
 }

@@ -1,7 +1,57 @@
 ---
 import Base from '../layouts/Base.astro';
+import AlertaFormacion from '../islands/AlertaFormacion';
 import { SITIO } from '../config/sitio';
+import { CONCURSO } from '../config/concurso';
+import { enlace } from '../lib/rutas';
+
+const porcentaje = (peso: number) => `${Math.round(peso * 100)} %`;
+const pesos = CONCURSO.ponderacionDocente;
+const ponderacion = [
+  { prueba: 'Aptitudes y competencias básicas', peso: pesos.aptitudes },
+  { prueba: 'Valoración de antecedentes', peso: pesos.antecedentes },
+  { prueba: 'Entrevista', peso: pesos.entrevista },
+  { prueba: 'Psicotécnica', peso: pesos.psicotecnica },
+];
+const tarjetas = [
+  { texto: 'Ruta del concurso', ruta: '/ruta/', detalle: 'Trámites y pasos, con su fuente oficial.' },
+  { texto: 'Calculadora de antecedentes', ruta: '/herramientas/antecedentes/', detalle: 'Estima tus puntos de antecedentes.' },
+  { texto: 'Comparador de entidades', ruta: '/entidades/', detalle: 'Entidades con vacantes y sus fichas.' },
+];
 ---
 <Base titulo={SITIO.nombre}>
   <h1>{SITIO.nombre}</h1>
+  <p>Preparación gratuita y abierta: cada dato, con su fuente oficial.</p>
+
+  <AlertaFormacion client:load cierreISO={CONCURSO.inscripcion.abierta.cierre} />
+
+  <h2>Por dónde empezar</h2>
+  <ul class="tarjetas">
+    {tarjetas.map((t) => (
+      <li>
+        <a class="tarjeta" href={enlace(t.ruta)}>
+          <strong>{t.texto}</strong>
+          <span>{t.detalle}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <h2>Fechas y pruebas</h2>
+  <p>Examen estimado: {CONCURSO.examenEstimado}</p>
+  <p>
+    Ponderación del puntaje final para docentes. Mínimo {CONCURSO.minimoAprobatorioDocente}/100 en la prueba de
+    aptitudes, que es eliminatoria.
+  </p>
+  <table>
+    <caption class="solo-lectores">Ponderación de las pruebas</caption>
+    <thead>
+      <tr><th scope="col">Prueba</th><th scope="col">Peso</th></tr>
+    </thead>
+    <tbody>
+      {ponderacion.map((p) => (
+        <tr><th scope="row">{p.prueba}</th><td>{porcentaje(p.peso)}</td></tr>
+      ))}
+    </tbody>
+  </table>
 </Base>
