@@ -348,21 +348,21 @@
     "semantic_hash": ""
   },
   "src/islands/ComparadorEntidades.tsx": {
-    "mtime": 1795217297.733895,
-    "seen": 1795217838.7272484,
-    "ast_hash": "a4866c9f6c15798f111f7153dca0d033",
+    "mtime": 1795218226.084722,
+    "seen": 1795218313.9591763,
+    "ast_hash": "a074800e45abf68cacc95e86075c7bd2",
     "semantic_hash": ""
   },
   "src/lib/entidades.ts": {
-    "mtime": 1795216056.9003606,
-    "seen": 1795217838.7272863,
-    "ast_hash": "0e0da9e53457bddd486a3c9556e7a650",
+    "mtime": 1795218216.2326195,
+    "seen": 1795218313.9591904,
+    "ast_hash": "40ceacf15ce1fecd63ece4e84db0d2bc",
     "semantic_hash": ""
   },
   "src/pages/entidades/index.astro": {
-    "mtime": 1795217782.0349443,
-    "seen": 1795217838.7273269,
-    "ast_hash": "3377ea08e98c18f878c407ed885d79f1",
+    "mtime": 1795218229.5438037,
+    "seen": 1795218313.959203,
+    "ast_hash": "920328ea5ce0c7bdeba05bbbc65438ca",
     "semantic_hash": ""
   },
   "tests/contenido/opec.test.ts": {
@@ -372,9 +372,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/entidades.spec.ts": {
-    "mtime": 1795217230.7656534,
-    "seen": 1795217838.7273881,
-    "ast_hash": "bb952cfa6ffbc877ac7de92400cae1a2",
+    "mtime": 1795218159.6292,
+    "seen": 1795218313.9592216,
+    "ast_hash": "b324d499067710ea42b3f39d6b88d609",
     "semantic_hash": ""
   },
   "tests/unit/entidades.test.ts": {

@@ -1,5 +1,12 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { filtrarEntidades, ordenarEntidades, textoConteo, type DatosOpec, type Entidad } from '../lib/entidades';
+import {
+  filtrarEntidades,
+  formatearEntero,
+  ordenarEntidades,
+  textoConteo,
+  type DatosOpec,
+  type Entidad,
+} from '../lib/entidades';
 import { formatearFecha } from '../lib/fechas';
 import { enlace } from '../lib/rutas';
 
@@ -38,6 +45,8 @@ export default function ComparadorEntidades({ datos, slugsConFicha }: Props) {
     orden.dir,
   );
   const vacantes = filas.reduce((suma, e) => suma + e.vacantes, 0);
+  // Algunas entidades aparecen con 0 vacantes: el conteo dice cuántas de las filas sí tienen.
+  const conVacantes = filas.filter((e) => e.vacantes > 0).length;
 
   function ordenarPor(por: Criterio) {
     setOrden((o) =>
@@ -105,7 +114,7 @@ export default function ComparadorEntidades({ datos, slugsConFicha }: Props) {
       </form>
 
       <p role="status" class="conteo">
-        {textoConteo(filas.length, vacantes)}
+        {`${textoConteo(filas.length, vacantes)} · ${formatearEntero(conVacantes)} con vacantes`}
       </p>
       <p>
         Datos de <a href="https://simo.cnsc.gov.co/">SIMO</a> consultados el {formatearFecha(new Date(datos.consultado_en))}.

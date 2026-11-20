@@ -49,7 +49,12 @@ export function ordenarEntidades(lista: Entidad[], por: 'vacantes' | 'nombre', d
 
 const miles = new Intl.NumberFormat('es-CO', { useGrouping: 'always' });
 
+/** Entero con punto de miles (es-CO), también en números de 4 cifras: 1531 → "1.531". */
+export function formatearEntero(n: number): string {
+  return miles.format(n);
+}
+
 export function textoConteo(n: number, vacantes: number): string {
-  const entidades = `${miles.format(n)} ${n === 1 ? 'entidad' : 'entidades'}`;
-  return `${entidades} · ${miles.format(vacantes)} ${vacantes === 1 ? 'vacante' : 'vacantes'}`;
+  const entidades = `${formatearEntero(n)} ${n === 1 ? 'entidad' : 'entidades'}`;
+  return `${entidades} · ${formatearEntero(vacantes)} ${vacantes === 1 ? 'vacante' : 'vacantes'}`;
 }
