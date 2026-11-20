@@ -5,8 +5,6 @@ test.describe('calculadora de antecedentes', () => {
     await page.goto('./herramientas/antecedentes/');
     await page.evaluate(() => localStorage.clear());
     await page.reload();
-    // Espera a que la isla esté hidratada y haya cargado el perfil guardado.
-    await expect(page.locator('.calculadora[data-listo="true"]')).toBeAttached();
   });
 
   test('calcula el rango entre los dos escenarios y lo recuerda al recargar', async ({ page }) => {
@@ -21,11 +19,19 @@ test.describe('calculadora de antecedentes', () => {
     await expect(page.getByText('entre 9,3 y 11,7 puntos')).toBeVisible();
 
     await page.reload();
-    await expect(page.locator('.calculadora[data-listo="true"]')).toBeAttached();
     await expect(page.getByLabel('Años de docencia universitaria')).toHaveValue('6');
     await expect(
       page.getByRole('group', { name: 'Títulos adicionales en otras áreas' }).getByLabel('Maestría'),
     ).toBeChecked();
+  });
+
+  test('los controles están deshabilitados en el HTML estático, antes de cargar el perfil', async ({ browser }) => {
+    const ctx = await browser.newContext({ javaScriptEnabled: false, baseURL: test.info().project.use.baseURL });
+    const page = await ctx.newPage();
+    await page.goto('./herramientas/antecedentes/');
+    await expect(page.getByLabel('Años de docencia universitaria')).toBeDisabled();
+    await expect(page.getByLabel('Quintil en Saber Pro')).toBeDisabled();
+    await ctx.close();
   });
 
   test('rechaza texto que no es número y acepta la coma decimal', async ({ page }) => {

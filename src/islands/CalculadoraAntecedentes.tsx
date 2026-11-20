@@ -80,10 +80,11 @@ interface CampoProps {
   ayuda?: string;
   texto: string;
   invalido: boolean;
+  deshabilitado: boolean;
   alCambiar: (campo: CampoNumerico, texto: string) => void;
 }
 
-function CampoNumero({ campo, etiqueta, ayuda, texto, invalido, alCambiar }: CampoProps) {
+function CampoNumero({ campo, etiqueta, ayuda, texto, invalido, deshabilitado, alCambiar }: CampoProps) {
   const id = `campo-${campo}`;
   const ids = [ayuda ? `${id}-ayuda` : null, invalido ? `${id}-error` : null].filter(Boolean).join(' ');
   return (
@@ -100,6 +101,7 @@ function CampoNumero({ campo, etiqueta, ayuda, texto, invalido, alCambiar }: Cam
         inputmode="decimal"
         autocomplete="off"
         value={texto}
+        disabled={deshabilitado}
         aria-invalid={invalido ? 'true' : undefined}
         aria-describedby={ids || undefined}
         onInput={(e) => alCambiar(campo, (e.currentTarget as HTMLInputElement).value)}
@@ -144,6 +146,7 @@ export default function CalculadoraAntecedentes() {
   }, []);
 
   function actualizar(siguiente: PerfilAntecedentes) {
+    if (!listo) return;
     setPerfil(siguiente);
     const almacen = almacenLocal();
     if (almacen) guardarPerfil(almacen, siguiente);
@@ -153,7 +156,7 @@ export default function CalculadoraAntecedentes() {
     setTextos((t) => ({ ...t, [campo]: texto }));
     const n = leerNumero(texto);
     setInvalidos((i) => ({ ...i, [campo]: n === null }));
-    if (n !== null) actualizar({ ...perfil, [campo]: n });
+    if (listo && n !== null) actualizar({ ...perfil, [campo]: n });
   }
 
   const { minimo, maximo } = rangoAntecedentes(perfil);
@@ -170,6 +173,7 @@ export default function CalculadoraAntecedentes() {
       ayuda={ayuda}
       texto={textos[c]}
       invalido={invalidos[c] === true}
+      deshabilitado={!listo}
       alCambiar={cambiarNumero}
     />
   );
@@ -183,6 +187,7 @@ export default function CalculadoraAntecedentes() {
               <input
                 type="checkbox"
                 checked={perfil.titulosEducacion.includes(n.valor)}
+                disabled={!listo}
                 onChange={(e) =>
                   actualizar({
                     ...perfil,
@@ -201,6 +206,7 @@ export default function CalculadoraAntecedentes() {
               <input
                 type="checkbox"
                 checked={perfil.titulosOtrasAreas.includes(n.valor)}
+                disabled={!listo}
                 onChange={(e) =>
                   actualizar({
                     ...perfil,
@@ -218,6 +224,7 @@ export default function CalculadoraAntecedentes() {
             <label for="campo-saberpro">Quintil en Saber Pro</label>
             <select
               id="campo-saberpro"
+              disabled={!listo}
               value={perfil.saberProQuintil === 4 || perfil.saberProQuintil === 5 ? String(perfil.saberProQuintil) : '0'}
               onChange={(e) => {
                 const v = Number(e.currentTarget.value);
@@ -236,6 +243,7 @@ export default function CalculadoraAntecedentes() {
             <input
               type="checkbox"
               checked={perfil.segundaLenguaB2}
+              disabled={!listo}
               onChange={(e) => actualizar({ ...perfil, segundaLenguaB2: e.currentTarget.checked })}
             />
             Tengo certificado vigente de segunda lengua en nivel B2 o superior
@@ -257,7 +265,7 @@ export default function CalculadoraAntecedentes() {
       <section class="resultados" aria-labelledby="resultados-titulo">
         <h2 id="resultados-titulo">Resultado</h2>
         <div aria-live="polite" aria-atomic="true">
-          <p class="resultado-frase">{frase}</p>
+          <p class="resultado-frase">{listo ? frase : 'Cargando tu perfil guardado…'}</p>
         </div>
         <table>
           <caption class="solo-lectores">Puntos por factor en cada escenario</caption>

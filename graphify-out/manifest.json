@@ -318,21 +318,21 @@
     "semantic_hash": ""
   },
   "src/islands/CalculadoraAntecedentes.tsx": {
-    "mtime": 1795201119.116064,
-    "seen": 1795201275.6853845,
-    "ast_hash": "9b3bf1490a4d5c4cc58a03042b5b0189",
+    "mtime": 1795201461.74406,
+    "seen": 1795201574.6492846,
+    "ast_hash": "0cb7a34d0610ee978f725ddabd977b01",
     "semantic_hash": ""
   },
   "src/pages/herramientas/antecedentes.astro": {
-    "mtime": 1795201061.5476859,
-    "seen": 1795201275.6855104,
-    "ast_hash": "f2a981cdbd71ea444e57b9896625ca4e",
+    "mtime": 1795201461.7450583,
+    "seen": 1795201574.6495156,
+    "ast_hash": "a8e3fc0b3c1e9db4a9251ed37b7f4515",
     "semantic_hash": ""
   },
   "tests/e2e/antecedentes.spec.ts": {
-    "mtime": 1795201119.1180675,
-    "seen": 1795201275.6855507,
-    "ast_hash": "8c08f03fa7d236c59e72f8e74c02fc29",
+    "mtime": 1795201461.7475786,
+    "seen": 1795201574.6496184,
+    "ast_hash": "4ed3c7cacb958614b029b685a768aaf8",
     "semantic_hash": ""
   },
   "package-lock.json": {
