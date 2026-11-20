@@ -281,6 +281,42 @@
     "ast_hash": "9cac74087ea72f678b93e1cdf88175e9",
     "semantic_hash": ""
   },
+  "src/lib/antecedentes.ts": {
+    "mtime": 1795200478.0603664,
+    "seen": 1795200576.1370773,
+    "ast_hash": "ab7a762afa7d7fe57a661620bd7b7cbf",
+    "semantic_hash": ""
+  },
+  "src/lib/numeros.ts": {
+    "mtime": 1795200482.0899172,
+    "seen": 1795200576.1370866,
+    "ast_hash": "40591db9f033ea8444226ac40e1fbc8d",
+    "semantic_hash": ""
+  },
+  "src/lib/perfil-almacen.ts": {
+    "mtime": 1795200536.7744746,
+    "seen": 1795200576.137089,
+    "ast_hash": "45fbf7328f235afac0e00da2967e8dee",
+    "semantic_hash": ""
+  },
+  "tests/unit/antecedentes.test.ts": {
+    "mtime": 1795200425.079059,
+    "seen": 1795200576.137112,
+    "ast_hash": "74ad00a0d0d0fe2c35c2e922b509e5cb",
+    "semantic_hash": ""
+  },
+  "tests/unit/numeros.test.ts": {
+    "mtime": 1795200428.6996133,
+    "seen": 1795200576.1371198,
+    "ast_hash": "96e821843c0cf2fb556d942b1e87d5d3",
+    "semantic_hash": ""
+  },
+  "tests/unit/perfil-almacen.test.ts": {
+    "mtime": 1795200432.8489902,
+    "seen": 1795200576.1371214,
+    "ast_hash": "5e558c8decf06d6c8737f782d57b5ceb",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
     "mtime": 1795198685.633881,
     "seen": 1795198766.7847633,
