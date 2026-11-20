@@ -1,0 +1,25 @@
+---
+import type { Leccion } from '../lib/esquemas';
+import { formatearFecha } from '../lib/fechas';
+import AvisoBorrador from './AvisoBorrador.astro';
+
+interface Props {
+  estado: Leccion['estado'];
+  elaborado_con: Leccion['elaborado_con'];
+  verificado_en?: Date;
+}
+
+const { estado, elaborado_con, verificado_en } = Astro.props;
+const quien = {
+  ia: 'IA',
+  humano: 'una persona',
+  mixto: 'IA y una persona',
+}[elaborado_con];
+---
+{estado === 'borrador' && <AvisoBorrador />}
+<p class="procedencia">
+  Elaborado con: {quien}
+  {verificado_en
+    ? ` · Verificado contra la fuente el ${formatearFecha(verificado_en)}`
+    : ' · Sin verificar'}
+</p>

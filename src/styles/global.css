@@ -1,0 +1,171 @@
+:root {
+  --texto: #1a1a1a;
+  --fondo: #ffffff;
+  --fondo-suave: #f3f4f6;
+  --borde: #c9ccd1;
+  --enlace: #0b4ea2;
+  --enlace-visitado: #5b2a86;
+  --acento: #0b4ea2;
+  --aviso-fondo: #fff4cc;
+  --aviso-borde: #8a5a00;
+  --aviso-texto: #3d2800;
+  --foco: #b45309;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 100%;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 70ch;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+a {
+  color: var(--enlace);
+}
+
+a:visited {
+  color: var(--enlace-visitado);
+}
+
+:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 2px;
+}
+
+.saltar {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  padding: 0.5rem 1rem;
+  background: var(--fondo);
+  color: var(--enlace);
+  border: 2px solid var(--enlace);
+  z-index: 10;
+}
+
+.saltar:focus {
+  top: 0.5rem;
+}
+
+.cabecera {
+  background: var(--fondo-suave);
+  border-bottom: 1px solid var(--borde);
+}
+
+.cabecera-interior {
+  max-width: 70ch;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+}
+
+.nombre-sitio {
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+}
+
+.navegacion ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.navegacion a {
+  display: inline-block;
+  padding: 0.5rem 0;
+  min-height: 44px;
+  line-height: 28px;
+}
+
+.pie {
+  background: var(--fondo-suave);
+  border-top: 1px solid var(--borde);
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.pie p {
+  max-width: 70ch;
+  margin: 0 auto;
+}
+
+.aviso-borrador {
+  background: var(--aviso-fondo);
+  color: var(--aviso-texto);
+  border-left: 6px solid var(--aviso-borde);
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+}
+
+.procedencia {
+  color: #4a4a4a;
+  font-size: 0.9rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.fuentes ul {
+  padding-left: 1.25rem;
+}
+
+.boton-aporte {
+  display: inline-block;
+  padding: 0.75rem 1rem;
+  min-height: 44px;
+  border: 2px solid var(--acento);
+  border-radius: 0.25rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+
+th,
+td {
+  border: 1px solid var(--borde);
+  padding: 0.5rem;
+  text-align: left;
+}
+
+th {
+  background: var(--fondo-suave);
+}
+
+@media (min-width: 40rem) {
+  main {
+    padding: 2rem 1rem;
+  }
+}

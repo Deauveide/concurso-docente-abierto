@@ -1,0 +1,14 @@
+---
+import { SITIO } from '../config/sitio';
+import { urlAporte } from '../lib/aportes';
+
+interface Props {
+  id: string;
+  titulo: string;
+  url: string;
+}
+
+const { id, titulo, url } = Astro.props;
+const href = urlAporte(SITIO.repo, { id, titulo, url });
+---
+<a class="boton-aporte" href={href} target="_blank" rel="noopener">Sugerir corrección o aporte</a>

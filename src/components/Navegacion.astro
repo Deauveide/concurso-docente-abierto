@@ -1,0 +1,18 @@
+---
+import { enlace } from '../lib/rutas';
+
+const enlaces = [
+  { texto: 'Inicio', ruta: '/' },
+  { texto: 'Ruta del concurso', ruta: '/ruta/' },
+  { texto: 'Antecedentes', ruta: '/herramientas/antecedentes/' },
+  { texto: 'Entidades', ruta: '/entidades/' },
+  { texto: 'Acerca', ruta: '/acerca/' },
+];
+---
+<nav class="navegacion" aria-label="Principal">
+  <ul>
+    {enlaces.map((e) => (
+      <li><a href={enlace(e.ruta)}>{e.texto}</a></li>
+    ))}
+  </ul>
+</nav>

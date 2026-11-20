@@ -1,14 +1,7 @@
 ---
+import Base from '../layouts/Base.astro';
 import { SITIO } from '../config/sitio';
 ---
-<html lang="es-CO">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={SITIO.descripcion} />
-    <title>{SITIO.nombre}</title>
-  </head>
-  <body>
-    <h1>{SITIO.nombre}</h1>
-  </body>
-</html>
+<Base titulo={SITIO.nombre}>
+  <h1>{SITIO.nombre}</h1>
+</Base>

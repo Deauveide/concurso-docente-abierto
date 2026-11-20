@@ -1,0 +1,26 @@
+---
+import { getCollection, render } from 'astro:content';
+import Leccion from '../../layouts/Leccion.astro';
+
+export async function getStaticPaths() {
+  const lecciones = (await getCollection('lecciones')).filter((l) => l.id.startsWith('ruta/'));
+  const todasLasFuentes = await getCollection('fuentes');
+  return lecciones.map((leccion) => ({
+    params: { slug: leccion.id.replace(/^ruta\//, '') },
+    props: {
+      leccion,
+      fuentes: leccion.data.fuentes.map((id) => {
+        const f = todasLasFuentes.find((x) => x.id === id);
+        if (!f) throw new Error(`La lección ${leccion.id} cita la fuente inexistente "${id}"`);
+        return { id: f.id, ...f.data };
+      }),
+    },
+  }));
+}
+
+const { leccion, fuentes } = Astro.props;
+const { Content } = await render(leccion);
+---
+<Leccion id={leccion.id} datos={leccion.data} fuentes={fuentes}>
+  <Content />
+</Leccion>

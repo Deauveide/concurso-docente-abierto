@@ -1,0 +1,21 @@
+---
+import type { Fuente } from '../lib/esquemas';
+import { formatearFecha } from '../lib/fechas';
+
+interface Props {
+  fuentes: (Fuente & { id: string })[];
+}
+
+const { fuentes } = Astro.props;
+---
+<section class="fuentes" aria-labelledby="titulo-fuentes">
+  <h2 id="titulo-fuentes">Fuentes</h2>
+  <ul>
+    {fuentes.map((f) => (
+      <li>
+        <a href={f.url} rel="noopener">{f.titulo}</a>
+        {` (consultada el ${formatearFecha(f.consultado_en)})`}
+      </li>
+    ))}
+  </ul>
+</section>

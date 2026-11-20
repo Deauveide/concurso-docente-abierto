@@ -1,0 +1,37 @@
+---
+import '../styles/global.css';
+import { SITIO } from '../config/sitio';
+import Navegacion from '../components/Navegacion.astro';
+
+interface Props {
+  titulo: string;
+  descripcion?: string;
+}
+
+const { titulo, descripcion = SITIO.descripcion } = Astro.props;
+const tituloCompleto = titulo === SITIO.nombre ? titulo : `${titulo} · ${SITIO.nombre}`;
+---
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={descripcion} />
+    <title>{tituloCompleto}</title>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+      <div class="cabecera-interior">
+        <p class="nombre-sitio">{SITIO.nombre}</p>
+        <Navegacion />
+      </div>
+    </header>
+    <main id="contenido" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="pie">
+      <p>Contenido bajo licencia CC BY-SA 4.0 · Código bajo licencia MIT</p>
+    </footer>
+  </body>
+</html>

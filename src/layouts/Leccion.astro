@@ -1,0 +1,31 @@
+---
+import Base from './Base.astro';
+import Procedencia from '../components/Procedencia.astro';
+import ListaFuentes from '../components/ListaFuentes.astro';
+import BotonAporte from '../components/BotonAporte.astro';
+import { SITIO } from '../config/sitio';
+import { unirRuta } from '../lib/rutas';
+import type { Leccion, Fuente } from '../lib/esquemas';
+
+interface Props {
+  id: string;
+  datos: Leccion;
+  fuentes: (Fuente & { id: string })[];
+}
+
+const { id, datos, fuentes } = Astro.props;
+const urlPublica = `${SITIO.urlBase}${unirRuta('/', id)}`;
+---
+<Base titulo={datos.titulo} descripcion={datos.resumen}>
+  <article>
+    <h1>{datos.titulo}</h1>
+    <Procedencia
+      estado={datos.estado}
+      elaborado_con={datos.elaborado_con}
+      verificado_en={datos.verificado_en}
+    />
+    <slot />
+    <ListaFuentes fuentes={fuentes} />
+    <p><BotonAporte id={id} titulo={datos.titulo} url={urlPublica} /></p>
+  </article>
+</Base>
