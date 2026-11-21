@@ -21,7 +21,7 @@ const tituloCompleto = titulo === SITIO.nombre ? titulo : `${titulo} · ${SITIO.
     <link rel="icon" href={enlace('/icono.svg')} type="image/svg+xml" />
     <link rel="manifest" href={enlace('/manifest.webmanifest')} />
     <meta name="theme-color" content="#1d4e89" />
-    <script is:inline src={enlace('/registerSW.js')}></script>
+    <script is:inline defer src={enlace('/registerSW.js')}></script>
     <title>{tituloCompleto}</title>
   </head>
   <body>
@@ -36,7 +36,10 @@ const tituloCompleto = titulo === SITIO.nombre ? titulo : `${titulo} · ${SITIO.
       <slot />
     </main>
     <footer class="pie">
-      <p>Contenido bajo licencia CC BY-SA 4.0 · Código bajo licencia MIT</p>
+      <p>
+        Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode.es">CC BY-SA 4.0</a>,
+        con atribución a «Colaboradores de Concurso Docente Abierto» · Código bajo licencia MIT
+      </p>
     </footer>
   </body>
 </html>

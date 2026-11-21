@@ -31,6 +31,10 @@ test('la ruta lista la lección y la lección muestra su procedencia', async ({ 
     'href',
     /^https:\/\/github\.com\/Deauveide\/concurso-docente-abierto\/issues\/new\?/,
   );
+  // El nombre accesible avisa que el enlace abre una pestaña nueva.
+  await expect(page.getByRole('link', { name: 'Sugerir corrección o aporte' })).toHaveAccessibleName(
+    /se abre en una pestaña nueva/,
+  );
   await expect(page.locator('.fuentes').getByText('Anexo').first()).toBeVisible();
   // La lección ya está verificada: no muestra el aviso de borrador (la prueba de componente lo cubre).
   await expect(page.getByRole('note', { name: 'Aviso de borrador' })).toHaveCount(0);

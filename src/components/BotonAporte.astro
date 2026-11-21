@@ -11,4 +11,4 @@ interface Props {
 const { id, titulo, url } = Astro.props;
 const href = urlAporte(SITIO.repo, { id, titulo, url });
 ---
-<a class="boton-aporte" href={href} target="_blank" rel="noopener">Sugerir corrección o aporte</a>
+<a class="boton-aporte" href={href} target="_blank" rel="noopener">Sugerir corrección o aporte<span class="solo-lectores"> (se abre en una pestaña nueva)</span></a>

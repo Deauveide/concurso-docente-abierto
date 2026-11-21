@@ -6,4 +6,6 @@ Texto legal completo: <https://creativecommons.org/licenses/by-sa/4.0/legalcode.
 
 Puedes copiar, redistribuir y adaptar el contenido, incluso con fines comerciales, siempre que reconozcas la autoría y compartas tus adaptaciones bajo la misma licencia.
 
+Para atribuir, usa: «Colaboradores de Concurso Docente Abierto», con un enlace al sitio o al repositorio del proyecto.
+
 El código del proyecto está bajo licencia MIT (ver `LICENSE`).
