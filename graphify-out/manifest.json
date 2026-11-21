@@ -492,9 +492,9 @@
     "semantic_hash": ""
   },
   "src/content/fuentes/santander-provincias-2019.yaml": {
-    "mtime": 1795234666.6989756,
-    "seen": 1795235008.1304166,
-    "ast_hash": "31b6c5712ce7dd0e835937ef4c1ae8e2",
+    "mtime": 1795235073.9346278,
+    "seen": 1795235132.879509,
+    "ast_hash": "d411df3ce1dab757e566ab67ca84ec0e",
     "semantic_hash": ""
   },
   "src/content/fuentes/terridata-cali-poblacion-etnica.yaml": {
@@ -534,9 +534,9 @@
     "semantic_hash": ""
   },
   "src/content/fichas/cali.mdx": {
-    "mtime": 1795234875.5575686,
-    "seen": 1795235008.1305184,
-    "ast_hash": "010624d4966bb167ff470f983b7769ae",
+    "mtime": 1795235078.9476573,
+    "seen": 1795235132.8797364,
+    "ast_hash": "78c78fbf5d9eaf45bc3721f48adafb06",
     "semantic_hash": ""
   },
   "src/content/fichas/cartago.mdx": {
@@ -552,15 +552,15 @@
     "semantic_hash": ""
   },
   "src/content/fichas/santander.mdx": {
-    "mtime": 1795234887.8461115,
-    "seen": 1795235008.1305234,
-    "ast_hash": "c4241dbd6d691a9469c6b342bfcbb7be",
+    "mtime": 1795235071.5187955,
+    "seen": 1795235132.8797493,
+    "ast_hash": "0aff68c4f4a7d8bd22b0fea1c5cc371b",
     "semantic_hash": ""
   },
   "src/content/fichas/tulua.mdx": {
-    "mtime": 1795234869.4176161,
-    "seen": 1795235008.1305249,
-    "ast_hash": "936b9fd95dcf8f8e97815d9d4401a20f",
+    "mtime": 1795235076.3413017,
+    "seen": 1795235132.879753,
+    "ast_hash": "d4869b112262ee9fa9f4cfa94d54f4ac",
     "semantic_hash": ""
   },
   "src/content/fichas/valle-del-cauca.mdx": {
