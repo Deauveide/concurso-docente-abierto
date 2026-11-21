@@ -222,9 +222,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/ruta.spec.ts": {
-    "mtime": 1795199477.6674395,
-    "seen": 1795199565.696293,
-    "ast_hash": "ea85bd0948108c76ba5e30cd3295c039",
+    "mtime": 1795218667.4307058,
+    "seen": 1795220719.5321462,
+    "ast_hash": "2e814fe4bc21227b522f10b9cb76fbdc",
     "semantic_hash": ""
   },
   "tests/unit/aportes.test.ts": {
@@ -246,9 +246,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/ruta/etapas.mdx": {
-    "mtime": 1795199472.8985846,
-    "seen": 1795199565.6963131,
-    "ast_hash": "38d35c97880c5f0f8754bf4f110cf534",
+    "mtime": 1795219956.3834653,
+    "seen": 1795220719.5321805,
+    "ast_hash": "d22df99f30a6f5ddb25ef88f4f4137ff",
     "semantic_hash": ""
   },
   "src/config/concurso.ts": {
@@ -381,6 +381,30 @@
     "mtime": 1795201861.0615625,
     "seen": 1795217838.7274344,
     "ast_hash": "a0831fd96100499ac08fb1b6f5943966",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/cnsc-avisos-docentes-2026.yaml": {
+    "mtime": 1795220084.0297973,
+    "seen": 1795220719.5320783,
+    "ast_hash": "811ae3410ded01e9525bc825eabde05e",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/ruta/elegir-opec.mdx": {
+    "mtime": 1795220607.444754,
+    "seen": 1795220719.5321784,
+    "ast_hash": "8b377ac23da82b8c5ebeaabedc7c6fb5",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/ruta/inscripcion-simo.mdx": {
+    "mtime": 1795220587.4481103,
+    "seen": 1795220719.5321822,
+    "ast_hash": "4dec2c56d74607f644dacead89fbc65b",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/ruta/requisitos-minimos.mdx": {
+    "mtime": 1795220622.8630135,
+    "seen": 1795220719.5321841,
+    "ast_hash": "e2ca0d0502b1f56bd05379713c1f741b",
     "semantic_hash": ""
   },
   "package-lock.json": {

@@ -1,17 +1,25 @@
 ---
 titulo: "Las etapas del concurso"
-resumen: "Las doce etapas del proceso de selección 2026 y cuánto pesa cada prueba."
+resumen: "Las doce etapas del proceso de selección 2026, qué evalúa cada prueba escrita, cuánto pesa cada prueba y quién sigue después de la prueba eliminatoria."
 orden: 1
 componente: tramite
-ejes: [etapas, ponderacion]
-fuentes: [acuerdo-270-2026-bogota, anexo-tecnico-2026]
-estado: borrador
+ejes: [etapas, ponderacion, pruebas-escritas]
+fuentes: [acuerdo-270-2026-bogota, anexo-tecnico-2026, res-cnsc-11673-2026]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-20
 elaborado_con: ia
 ---
+import { enlace } from '../../../lib/rutas';
+
+## Qué normas rigen el concurso
+
+El concurso reúne los Procesos de Selección 2917 a 3006 de 2026, convocados mediante los Acuerdos Nos. 233 a 322 (Res. CNSC 11673 de 2026, art. 1). Abarca 89 entidades territoriales certificadas en educación y el Colegio de Boyacá (Res. 11673, art. 5). Cada Acuerdo convoca un proceso: por ejemplo, el Acuerdo 270 convoca el Proceso 2949, de Bogotá. Todos comparten un mismo Anexo, que "hace parte integral de los Acuerdos del Proceso de Selección" (Anexo, preámbulo).
+
+En esta ruta, los artículos se citan por el Acuerdo 270 de 2026. El Anexo remite a esos mismos números de artículo cuando habla de "los Acuerdos del Proceso de Selección". Por su parte, la Res. 11673 cita el numeral 2.1 del artículo 3 de todos esos Acuerdos. Entre lo que cambia de una entidad a otra está la oferta de empleos y vacantes (art. 8).
 
 ## Las doce etapas
 
-Según el artículo 3 del Acuerdo 270 de 2026 (Bogotá), el proceso de selección tiene estas etapas:
+El artículo 3 del Acuerdo enumera estas etapas:
 
 1. Convocatoria y divulgación.
 2. Adquisición de derechos de participación e inscripciones.
@@ -26,17 +34,46 @@ Según el artículo 3 del Acuerdo 270 de 2026 (Bogotá), el proceso de selecció
 11. Audiencia pública de escogencia de vacante definitiva en establecimiento educativo, una vez en firme la respectiva Lista de Elegibles.
 12. Nombramiento en período de prueba y posesión, a cargo del nominador.
 
-La etapa 2 se subdivide en cinco pasos: inscripciones para la modalidad de abierto con reserva para personas con discapacidad, declaratoria de vacantes desiertas de esa modalidad, ajuste de la OPEC, inscripciones para la modalidad de abierto sin reserva y declaratoria de vacantes desiertas de esta última.
+La etapa 2 se divide en cinco pasos (art. 3, numerales 2.1 a 2.5). Primero van las inscripciones de la modalidad Abierto con reserva para personas con discapacidad. Luego se declaran desiertas las vacantes reservadas que no tengan inscripciones válidas suficientes (Anexo, numeral 1.3), y se ajusta la OPEC de la modalidad Abierto para sumarlas. Después vienen las inscripciones de la modalidad Abierto sin reserva y, al final, la declaratoria de vacantes desiertas de esa modalidad.
+
+Los detalles de cada paso de la inscripción están en la lección <a href={enlace('/ruta/inscripcion-simo/')}>Inscripción en SIMO</a>.
+
+## Qué evalúan las pruebas escritas
+
+El Acuerdo llama "pruebas escritas" a dos pruebas: la de aptitudes y competencias básicas y la psicotécnica (art. 13). Las dos se presentan en una misma sesión y en un único día, en la ciudad de presentación que se selecciona al inscribirse (Anexo, numeral 2, nota 1).
+
+### Prueba de Aptitudes y Competencias Básicas
+
+Valora los conocimientos de la disciplina, las habilidades, las destrezas y las aptitudes, aplicados al ejercicio del empleo de docente o directivo docente (Anexo, numeral 2.1). Tiene cuatro componentes:
+
+1. Lectura crítica.
+2. Razonamiento cuantitativo.
+3. Valoración de competencias blandas como liderazgo, ética, trabajo en equipo y ciudadanía.
+4. Conocimientos disciplinares de la formación requerida para el empleo, y las competencias pedagógicas para evaluar, formar y enseñar.
+
+### Prueba Psicotécnica
+
+"Valora las actitudes, habilidades, motivaciones e intereses profesionales de los aspirantes en la realización directa de los procesos pedagógicos o de gestión institucional y frente a las funciones del empleo" (Anexo, numeral 2.2). Se apoya en los artículos 4, 5 y 6 del Decreto Ley 1278 de 2002 y en el Manual de Funciones, Requisitos y Competencias de la Res. MEN 3842 de 2022.
 
 ## Cuánto pesa cada prueba
 
-Para docentes de aula, el artículo 13 del Acuerdo establece:
+La Tabla No. 4 del artículo 13 del Acuerdo fija el carácter, el puntaje mínimo y el peso de cada prueba. Para los docentes es así:
 
 | Prueba | Carácter | Puntaje mínimo aprobatorio | Peso |
 | --- | --- | --- | --- |
 | Aptitudes y Competencias Básicas | Eliminatoria | 60/100 | 55 % |
+| Psicotécnica | Clasificatoria | No aplica | 5 % |
 | Valoración de Antecedentes | Clasificatoria | No aplica | 30 % |
 | Entrevista | Clasificatoria | No aplica | 10 % |
-| Psicotécnica | Clasificatoria | No aplica | 5 % |
 
-Quien no alcance 60/100 en la prueba de Aptitudes y Competencias Básicas queda fuera del concurso.
+Para los directivos docentes el mínimo de la prueba eliminatoria es 70/100. Además, la psicotécnica pesa 10 % y la valoración de antecedentes, 25 % (art. 13, Tabla No. 4).
+
+Las pruebas clasificatorias se califican de 0 a 100 puntos, con dos decimales truncados (Anexo, numeral 2, nota 1).
+
+## Quién sigue después de la prueba eliminatoria
+
+La de Aptitudes y Competencias Básicas es la única prueba eliminatoria del concurso. Para los docentes, el mínimo es 60/100, y quienes no lo alcancen "no podrán continuar participando en el proceso de selección" (art. 13, parágrafo segundo). No superar una prueba eliminatoria es también causal de exclusión (art. 7, causal 6).
+
+Solo quienes superan esa prueba pasan a la Verificación de Requisitos Mínimos (art. 3, etapa 5, y art. 16). Las pruebas de valoración de antecedentes y de entrevista se aplican únicamente a quienes superaron la prueba eliminatoria y cumplen los requisitos mínimos (arts. 19 y 20).
+
+La lección <a href={enlace('/ruta/requisitos-minimos/')}>Requisitos mínimos</a> explica esa verificación.
