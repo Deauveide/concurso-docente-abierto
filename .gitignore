@@ -4,3 +4,6 @@ dist/
 test-results/
 playwright-report/
 .claude/
+# graphify: cachés locales con rutas absolutas del equipo y marcas de consulta; graph.json y GRAPH_REPORT.md sí se versionan
+graphify-out/cache/
+graphify-out/.graphify_build_state.json
