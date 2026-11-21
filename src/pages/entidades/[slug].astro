@@ -1,0 +1,68 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Procedencia from '../../components/Procedencia.astro';
+import ListaFuentes from '../../components/ListaFuentes.astro';
+import BotonAporte from '../../components/BotonAporte.astro';
+import { SITIO } from '../../config/sitio';
+import opec from '../../data/opec-lengua-castellana.json';
+import { formatearEntero, type DatosOpec } from '../../lib/entidades';
+import { formatearFecha } from '../../lib/fechas';
+import { enlace, unirRuta } from '../../lib/rutas';
+
+const TEXTO_TIPO = { departamento: 'Departamento', municipio: 'Municipio', distrito: 'Distrito' } as const;
+
+export async function getStaticPaths() {
+  const datos = opec as DatosOpec;
+  const fichas = await getCollection('fichas');
+  const todasLasFuentes = await getCollection('fuentes');
+  return fichas.map((ficha) => {
+    const entidad = datos.entidades.find((e) => e.slug === ficha.data.slug);
+    if (!entidad) throw new Error(`La ficha ${ficha.id} usa el slug "${ficha.data.slug}", que no está en la OPEC`);
+    // El acuerdo va primero en la lista de fuentes; no se repite si la ficha también lo cita.
+    const ids = [ficha.data.acuerdo, ...ficha.data.fuentes.filter((id) => id !== ficha.data.acuerdo)];
+    return {
+      params: { slug: ficha.data.slug },
+      props: {
+        ficha,
+        entidad,
+        consultadoEn: datos.consultado_en,
+        fuentes: ids.map((id) => {
+          const f = todasLasFuentes.find((x) => x.id === id);
+          if (!f) throw new Error(`La ficha ${ficha.id} cita la fuente inexistente "${id}"`);
+          return { id: f.id, ...f.data };
+        }),
+      },
+    };
+  });
+}
+
+const { ficha, entidad, consultadoEn, fuentes } = Astro.props;
+const { Content } = await render(ficha);
+const datos = ficha.data;
+const urlPublica = `${SITIO.urlBase}${unirRuta('/', `entidades/${datos.slug}`)}`;
+---
+<Base titulo={datos.titulo} descripcion={datos.resumen}>
+  <article>
+    <h1>{datos.titulo}</h1>
+    <Procedencia estado={datos.estado} elaborado_con={datos.elaborado_con} verificado_en={datos.verificado_en} />
+    <p>{datos.resumen}</p>
+    <dl class="datos-ficha">
+      <dt>Entidad territorial certificada</dt>
+      <dd>{datos.entidad}</dd>
+      <dt>Departamento</dt>
+      <dd>{datos.departamento}</dd>
+      <dt>Tipo de entidad</dt>
+      <dd>{TEXTO_TIPO[datos.tipo_etc]}</dd>
+      <dt>Vacantes de Docente de Aula de Humanidades y Lengua Castellana, modalidad abierta</dt>
+      <dd>
+        <span data-testid="vacantes-ficha">{formatearEntero(entidad.vacantes)}</span>
+        {` (SIMO, consulta del ${formatearFecha(new Date(consultadoEn))}). `}
+        <a href={enlace('/entidades/')}>Compara con otras entidades</a>
+      </dd>
+    </dl>
+    <Content />
+    <ListaFuentes fuentes={fuentes} />
+    <p><BotonAporte id={`fichas/${ficha.id}`} titulo={datos.titulo} url={urlPublica} /></p>
+  </article>
+</Base>

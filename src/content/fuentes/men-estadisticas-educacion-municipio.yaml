@@ -1,0 +1,12 @@
+titulo: "MEN, Estadísticas en educación en preescolar, básica y media por municipio (datos abiertos)"
+tipo: datos-abiertos
+emisor: Ministerio de Educación Nacional
+anio: 2024
+url: https://www.datos.gov.co/Educaci-n/MEN_ESTADISTICAS_EN_EDUCACION_EN_PREESCOLAR-B-SICA/nudc-7mev
+consultado_en: 2026-11-20
+notas: >-
+  Conjunto "MEN_ESTADISTICAS_EN_EDUCACION_EN_PREESCOLAR, BÁSICA Y MEDIA_POR_MUNICIPIO" (nudc-7mev), leído con la API
+  de datos.gov.co el 2026-11-20. El año más reciente es 2024. Las fichas usan dos columnas de ese año. La columna
+  "etc" dice qué entidad territorial certificada atiende cada municipio. Con ella se cuentan los municipios de cada
+  secretaría departamental: Valle del Cauca, 34 de 42; Antioquia, 116 de 125; Norte de Santander, 39 de 40;
+  Santander, 82 de 87. La columna "población 5-16" da 42.751 en Tuluá, 24.386 en Cartago y 379.094 en Cali.

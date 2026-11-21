@@ -1,0 +1,12 @@
+titulo: "DANE, Proyecciones de población municipal por área geográfica, 2018-2042 (actualizadas el 30 de julio de 2025)"
+tipo: datos-abiertos
+emisor: DANE
+anio: 2025
+url: https://www.dane.gov.co/files/censo2018/proyecciones-de-poblacion/Municipal/PPED-AreaMun-2018-2042_VP.xlsx
+consultado_en: 2026-11-20
+notas: >-
+  Hoja "PobMunicipalxÁrea", año 2026, áreas "Cabecera Municipal", "Centros Poblados y Rural Disperso" y "Total".
+  Tuluá: 38.785 de 225.868 en centros poblados y rural disperso. Cartago: 4.592 de 144.206. Cali: 52.630 de
+  2.269.983. Para cada secretaría departamental, las fichas suman los municipios que el MEN le asigna en 2024
+  (cálculo del proyecto, por código DIVIPOLA): Valle del Cauca, 374.814 de 912.218; Antioquia, 1.184.765 de
+  2.647.451; Norte de Santander, 342.301 de 925.612; Santander, 448.814 de 875.988.

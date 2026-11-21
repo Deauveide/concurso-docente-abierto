@@ -1,6 +1,6 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
-import { esquemaFuente, esquemaLeccion } from './lib/esquemas';
+import { esquemaFicha, esquemaFuente, esquemaLeccion } from './lib/esquemas';
 
 const fuentes = defineCollection({
   loader: glob({ pattern: '**/*.yaml', base: './src/content/fuentes' }),
@@ -12,4 +12,9 @@ const lecciones = defineCollection({
   schema: esquemaLeccion,
 });
 
-export const collections = { fuentes, lecciones };
+const fichas = defineCollection({
+  loader: glob({ pattern: '*.mdx', base: './src/content/fichas' }),
+  schema: esquemaFicha,
+});
+
+export const collections = { fuentes, lecciones, fichas };

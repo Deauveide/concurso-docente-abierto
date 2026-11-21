@@ -1,0 +1,10 @@
+titulo: "TerriData (DNP), perfil de Cali: porcentaje de población negra, mulata, afrocolombiana, raizal o palenquera"
+tipo: datos-abiertos
+emisor: DNP
+anio: 2026
+url: https://terridata.dnp.gov.co/index-app.html#/perfiles/76001
+consultado_en: 2026-11-20
+notas: >-
+  Indicador 020050014, dimensión "Demografía y población", subcategoría "Población étnica". Fuente que cita
+  TerriData: "DANE - Proyecciones de población con base en el Censo 2018. Elaboración DNP". Valor para 2026: 14,66.
+  Se leyó mediante una API que replica el panel de TerriData (corte del 16 de noviembre de 2026).

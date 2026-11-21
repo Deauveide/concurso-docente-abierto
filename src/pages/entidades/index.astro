@@ -1,10 +1,12 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ComparadorEntidades from '../../islands/ComparadorEntidades';
 import opec from '../../data/opec-lengua-castellana.json';
 import type { DatosOpec } from '../../lib/entidades';
 
 const datos = opec as DatosOpec;
+const slugsConFicha = (await getCollection('fichas')).map((f) => f.data.slug);
 ---
 <Base
   titulo="Comparador de entidades"
@@ -22,5 +24,5 @@ const datos = opec as DatosOpec;
     personas con discapacidad están en OPEC aparte y no se suman aquí. Tampoco aparece el Colegio de Boyacá, que
     convoca en el Proceso 2917 pero no es una entidad territorial.
   </p>
-  <ComparadorEntidades client:load datos={datos} slugsConFicha={[]} />
+  <ComparadorEntidades client:load datos={datos} slugsConFicha={slugsConFicha} />
 </Base>

@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "src/content.config.ts": {
-    "mtime": 1795199460.777344,
-    "seen": 1795199565.6962483,
-    "ast_hash": "5070c787cede1027632d218230beaaa0",
+    "mtime": 1795233898.3049169,
+    "seen": 1795235008.130369,
+    "ast_hash": "e1917539caf87d8a9ee322289fdbce35",
     "semantic_hash": ""
   },
   "src/content/fuentes/acuerdo-245-2026-cartago.yaml": {
@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1795198341.560499,
-    "seen": 1795198766.784708,
-    "ast_hash": "2fc9fc9f5bb2a1be84b3f9cac7e42974",
+    "mtime": 1795233788.9592702,
+    "seen": 1795235008.13047,
+    "ast_hash": "50b68cd9bf3da6a0fa036abfa2fd46e1",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -360,9 +360,9 @@
     "semantic_hash": ""
   },
   "src/pages/entidades/index.astro": {
-    "mtime": 1795218229.5438037,
-    "seen": 1795218313.959203,
-    "ast_hash": "920328ea5ce0c7bdeba05bbbc65438ca",
+    "mtime": 1795233898.305921,
+    "seen": 1795235008.1304603,
+    "ast_hash": "7c8163110aba959dc5b6c09c7cb4169e",
     "semantic_hash": ""
   },
   "tests/contenido/opec.test.ts": {
@@ -441,6 +441,132 @@
     "mtime": 1795232459.339278,
     "seen": 1795232970.8584561,
     "ast_hash": "f6fcb8d5ad9cd2a6ba0b52e457018831",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/acuerdo-259-2026-antioquia.yaml": {
+    "mtime": 1795234666.6868782,
+    "seen": 1795235008.1303747,
+    "ast_hash": "cad1f354440e13b69dd0b60cb1630089",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/acuerdo-261-2026-santander.yaml": {
+    "mtime": 1795234666.688895,
+    "seen": 1795235008.130377,
+    "ast_hash": "0d4258911e6ddc8208441d4b10dbe9c8",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/acuerdo-293-2026-norte-de-santander.yaml": {
+    "mtime": 1795234666.6868782,
+    "seen": 1795235008.1303859,
+    "ast_hash": "f292e25a866cfd2e4c1249ca3074c7d4",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/antioquia-mapa-regiones.yaml": {
+    "mtime": 1795234666.6989756,
+    "seen": 1795235008.1303945,
+    "ast_hash": "23fe44483cb7a782da7a9f39ffb1bf45",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/dane-proyecciones-area-departamental.yaml": {
+    "mtime": 1795234666.6909137,
+    "seen": 1795235008.1303988,
+    "ast_hash": "d79e816f5fb95fdb237d3f13b290f147",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/dane-proyecciones-area-municipal.yaml": {
+    "mtime": 1795234666.6909137,
+    "seen": 1795235008.1304004,
+    "ast_hash": "9db07b02ca8f59b982ae32307a0cf9a0",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/men-estadisticas-educacion-municipio.yaml": {
+    "mtime": 1795234666.688895,
+    "seen": 1795235008.1304085,
+    "ast_hash": "5e38e9cc7e1089f534fb09db1e86aac2",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/nds-plan-desarrollo-2024-2027.yaml": {
+    "mtime": 1795234666.6969602,
+    "seen": 1795235008.1304104,
+    "ast_hash": "91bfc8756b77390e1d47f060eb7490d9",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/santander-provincias-2019.yaml": {
+    "mtime": 1795234666.6989756,
+    "seen": 1795235008.1304166,
+    "ast_hash": "31b6c5712ce7dd0e835937ef4c1ae8e2",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/terridata-cali-poblacion-etnica.yaml": {
+    "mtime": 1795234666.6909137,
+    "seen": 1795235008.1304204,
+    "ast_hash": "52eb159535ff8f22340e965d01c449b0",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/valle-ordenamiento-subregiones-2023.yaml": {
+    "mtime": 1795234666.6929324,
+    "seen": 1795235008.130422,
+    "ast_hash": "78e3c0d1b042e4bcc766855efd3a7e7b",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/valle-subregion-norte.yaml": {
+    "mtime": 1795234666.6929324,
+    "seen": 1795235008.1304238,
+    "ast_hash": "a70ae624c0d30252d6a750e9f35e4945",
+    "semantic_hash": ""
+  },
+  "src/pages/entidades/[slug].astro": {
+    "mtime": 1795233917.7428093,
+    "seen": 1795235008.130458,
+    "ast_hash": "f0d9a8c5226a60d01b2ad715485d103c",
+    "semantic_hash": ""
+  },
+  "tests/e2e/fichas.spec.ts": {
+    "mtime": 1795234965.7844272,
+    "seen": 1795235008.1304798,
+    "ast_hash": "aebe9fe4614c8ec9ee7e5914f6a7990f",
+    "semantic_hash": ""
+  },
+  "src/content/fichas/antioquia.mdx": {
+    "mtime": 1795234881.7034495,
+    "seen": 1795235008.1305165,
+    "ast_hash": "5ae842e93798a8e6cf89e8a1dc52a0f5",
+    "semantic_hash": ""
+  },
+  "src/content/fichas/cali.mdx": {
+    "mtime": 1795234875.5575686,
+    "seen": 1795235008.1305184,
+    "ast_hash": "010624d4966bb167ff470f983b7769ae",
+    "semantic_hash": ""
+  },
+  "src/content/fichas/cartago.mdx": {
+    "mtime": 1795234878.6465962,
+    "seen": 1795235008.1305203,
+    "ast_hash": "902a7a06e33231449cd510bcb0a84ee5",
+    "semantic_hash": ""
+  },
+  "src/content/fichas/norte-de-santander.mdx": {
+    "mtime": 1795234884.7719202,
+    "seen": 1795235008.1305218,
+    "ast_hash": "6c68ac03ec38996f4828198caef3374c",
+    "semantic_hash": ""
+  },
+  "src/content/fichas/santander.mdx": {
+    "mtime": 1795234887.8461115,
+    "seen": 1795235008.1305234,
+    "ast_hash": "c4241dbd6d691a9469c6b342bfcbb7be",
+    "semantic_hash": ""
+  },
+  "src/content/fichas/tulua.mdx": {
+    "mtime": 1795234869.4176161,
+    "seen": 1795235008.1305249,
+    "ast_hash": "936b9fd95dcf8f8e97815d9d4401a20f",
+    "semantic_hash": ""
+  },
+  "src/content/fichas/valle-del-cauca.mdx": {
+    "mtime": 1795234872.395854,
+    "seen": 1795235008.1305268,
+    "ast_hash": "7b3b290b8c46031ecbc5672b71e816a2",
     "semantic_hash": ""
   },
   "package-lock.json": {
