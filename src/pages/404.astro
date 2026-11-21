@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import { enlace } from '../lib/rutas';
+---
+<Base titulo="Página no encontrada" descripcion="La página que buscas no existe o cambió de dirección.">
+  <h1>Página no encontrada</h1>
+  <p>La página que buscas no existe o cambió de dirección. Revisa la dirección o vuelve a empezar desde la portada.</p>
+  <p><a href={enlace('/')}>Volver a la portada</a></p>
+</Base>

@@ -29,6 +29,9 @@ export default defineConfig({
       includeManifestIcons: false,
       generateSW: {
         globPatterns: ['**/*.{html,css,js,svg,png,json}'],
+        // Sin respaldo de navegación: si no, el worker sirve la portada en cualquier URL fuera del precaché
+        // (una dirección sin barra final, con parámetros o inexistente). Esas navegaciones van a la red.
+        navigateFallback: null,
       },
     }),
   ],
