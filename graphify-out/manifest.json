@@ -1,8 +1,8 @@
 {
   "astro.config.mjs": {
-    "mtime": 1795236005.865635,
-    "seen": 1795236179.9598994,
-    "ast_hash": "b526f0b37e4a91f6f1f131512dfa4c78",
+    "mtime": 1795277861.3260992,
+    "seen": 1795278485.3060458,
+    "ast_hash": "48b4467cde8e2111546a643a7db4a675",
     "semantic_hash": ""
   },
   "package.json": {
@@ -30,9 +30,9 @@
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1795199943.9768674,
-    "seen": 1795200055.07464,
-    "ast_hash": "fa3c502c80aa4e5424f393b50bdf30b1",
+    "mtime": 1795278292.773782,
+    "seen": 1795278485.3062043,
+    "ast_hash": "311b006479f85719fecbb4db8bb0b47d",
     "semantic_hash": ""
   },
   "tests/e2e/humo.spec.ts": {
@@ -60,15 +60,15 @@
     "semantic_hash": ""
   },
   "LICENSE-CONTENIDO.md": {
-    "mtime": 1795197433.7804425,
-    "seen": 1795197761.0276012,
-    "ast_hash": "ff8506b5796e5c11bd64f8fd31ebb60c",
+    "mtime": 1795278069.1279612,
+    "seen": 1795278485.3062668,
+    "ast_hash": "cc1f913bbe6c85b3a5daf2c07040993b",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795197433.8851204,
-    "seen": 1795197761.0276084,
-    "ast_hash": "b25d021ad389b3b13316272c90bfbfb6",
+    "mtime": 1795278069.126952,
+    "seen": 1795278485.3062692,
+    "ast_hash": "e7957bda656ab9667cb6664f21dc0e3d",
     "semantic_hash": ""
   },
   "src/content.config.ts": {
@@ -162,9 +162,9 @@
     "semantic_hash": ""
   },
   "src/components/BotonAporte.astro": {
-    "mtime": 1795199444.9162679,
-    "seen": 1795199565.6962373,
-    "ast_hash": "50183271398032eb561eb9f8e3a382e5",
+    "mtime": 1795278021.36184,
+    "seen": 1795278485.306064,
+    "ast_hash": "65fdab0c224396d5a23af4f504e4a462",
     "semantic_hash": ""
   },
   "src/components/ListaFuentes.astro": {
@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "src/layouts/Base.astro": {
-    "mtime": 1795235985.81838,
-    "seen": 1795236179.9600985,
-    "ast_hash": "e7edca763741f472c4cd5e0ca3c6d527",
+    "mtime": 1795278292.9333289,
+    "seen": 1795278485.3061655,
+    "ast_hash": "d5c341f350d71f2b998e023e5719bed8",
     "semantic_hash": ""
   },
   "src/layouts/Leccion.astro": {
@@ -222,9 +222,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/ruta.spec.ts": {
-    "mtime": 1795231899.32891,
-    "seen": 1795232970.858414,
-    "ast_hash": "6e1f7da6f52f40b3cc512f41584d82e4",
+    "mtime": 1795278021.363847,
+    "seen": 1795278485.3062317,
+    "ast_hash": "71786a7d4390a54a8d78b075a818e591",
     "semantic_hash": ""
   },
   "tests/unit/aportes.test.ts": {
@@ -258,27 +258,27 @@
     "semantic_hash": ""
   },
   "src/islands/AlertaFormacion.tsx": {
-    "mtime": 1795199915.9273765,
-    "seen": 1795200055.0746107,
-    "ast_hash": "067030bd35fcb4be93a4125686284e07",
+    "mtime": 1795277916.4803975,
+    "seen": 1795278485.3061588,
+    "ast_hash": "5eaa9e8aec2cd838d592ddf8341989eb",
     "semantic_hash": ""
   },
   "src/lib/alerta.ts": {
-    "mtime": 1795199915.8627098,
-    "seen": 1795200055.0746236,
-    "ast_hash": "3ea87863ec788b4e64d3e9cb0458992c",
+    "mtime": 1795277891.2173636,
+    "seen": 1795278485.3061702,
+    "ast_hash": "70865af7b656832cf797dd462803ae6d",
     "semantic_hash": ""
   },
   "tests/e2e/portada.spec.ts": {
-    "mtime": 1795199891.2862399,
-    "seen": 1795200055.074666,
-    "ast_hash": "f42a5993348dc2d9a732711bbbaf5d10",
+    "mtime": 1795278021.3678627,
+    "seen": 1795278485.3062298,
+    "ast_hash": "45779fc8df83d64a62ebebc29f4eb766",
     "semantic_hash": ""
   },
   "tests/unit/alerta.test.ts": {
-    "mtime": 1795199891.1915298,
-    "seen": 1795200055.0746765,
-    "ast_hash": "9cac74087ea72f678b93e1cdf88175e9",
+    "mtime": 1795277891.3065212,
+    "seen": 1795278485.3062365,
+    "ast_hash": "c5d456ac1e9bf62c1ee295302cdf2605",
     "semantic_hash": ""
   },
   "src/lib/antecedentes.ts": {
@@ -318,21 +318,21 @@
     "semantic_hash": ""
   },
   "src/islands/CalculadoraAntecedentes.tsx": {
-    "mtime": 1795201461.74406,
-    "seen": 1795201574.6492846,
-    "ast_hash": "0cb7a34d0610ee978f725ddabd977b01",
+    "mtime": 1795277916.4824054,
+    "seen": 1795278485.306161,
+    "ast_hash": "e63fad03cf90b06725adc118859ce394",
     "semantic_hash": ""
   },
   "src/pages/herramientas/antecedentes.astro": {
-    "mtime": 1795201461.7450583,
-    "seen": 1795201574.6495156,
-    "ast_hash": "a8e3fc0b3c1e9db4a9251ed37b7f4515",
+    "mtime": 1795278292.8029976,
+    "seen": 1795278485.3062022,
+    "ast_hash": "271848f411ad4f56cad671fd597d34eb",
     "semantic_hash": ""
   },
   "tests/e2e/antecedentes.spec.ts": {
-    "mtime": 1795201461.7475786,
-    "seen": 1795201574.6496184,
-    "ast_hash": "4ed3c7cacb958614b029b685a768aaf8",
+    "mtime": 1795278413.2849596,
+    "seen": 1795278485.3062205,
+    "ast_hash": "afe61682476881562066effb6f6b8ed5",
     "semantic_hash": ""
   },
   "src/content/fuentes/simo-opec-2026.yaml": {
@@ -390,9 +390,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/ruta/elegir-opec.mdx": {
-    "mtime": 1795220607.444754,
-    "seen": 1795220719.5321784,
-    "ast_hash": "8b377ac23da82b8c5ebeaabedc7c6fb5",
+    "mtime": 1795278069.1249433,
+    "seen": 1795278485.306292,
+    "ast_hash": "d5c2bfcd88b442dc960489eb60827a49",
     "semantic_hash": ""
   },
   "src/content/lecciones/ruta/inscripcion-simo.mdx": {
@@ -426,9 +426,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/ruta/antecedentes.mdx": {
-    "mtime": 1795232901.4084558,
-    "seen": 1795232970.858446,
-    "ast_hash": "523ec38f41738e99dfdc4d04a9b47592",
+    "mtime": 1795278069.1249433,
+    "seen": 1795278485.3062897,
+    "ast_hash": "d98d47abb33e605cad197f977b20ebbe",
     "semantic_hash": ""
   },
   "src/content/lecciones/ruta/entrevista-y-despues.mdx": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/ruta/no-licenciados.mdx": {
-    "mtime": 1795232459.339278,
-    "seen": 1795232970.8584561,
-    "ast_hash": "f6fcb8d5ad9cd2a6ba0b52e457018831",
+    "mtime": 1795278069.126952,
+    "seen": 1795278485.3063016,
+    "ast_hash": "913094635780cbaeeac71b57c4191b22",
     "semantic_hash": ""
   },
   "src/content/fuentes/acuerdo-259-2026-antioquia.yaml": {
@@ -570,21 +570,21 @@
     "semantic_hash": ""
   },
   "src/pages/acerca.astro": {
-    "mtime": 1795236078.5791476,
-    "seen": 1795236179.960142,
-    "ast_hash": "08c9f6a8ba94d0004045c21de3af7ec9",
+    "mtime": 1795278021.3698697,
+    "seen": 1795278485.3061953,
+    "ast_hash": "1436520f1d537a5dcf84ce62f34f6301",
     "semantic_hash": ""
   },
   "tests/e2e/accesibilidad.spec.ts": {
-    "mtime": 1795235878.5210059,
-    "seen": 1795236179.9601762,
-    "ast_hash": "6d09974b7ab8c0982f00a334679725bd",
+    "mtime": 1795278021.3658552,
+    "seen": 1795278485.3062184,
+    "ast_hash": "a6f9a3bc0924c85c638d444bb292faf1",
     "semantic_hash": ""
   },
   "tests/e2e/sin-conexion.spec.ts": {
-    "mtime": 1795235823.7388103,
-    "seen": 1795236179.96021,
-    "ast_hash": "147b17e63deed806bc53ba46536166cf",
+    "mtime": 1795277797.2219949,
+    "seen": 1795278485.3062344,
+    "ast_hash": "85a5a8383f74ac27e76333a90a914648",
     "semantic_hash": ""
   },
   "public/icono.svg": {
@@ -606,9 +606,15 @@
     "semantic_hash": ""
   },
   ".github/workflows/desplegar.yml": {
-    "mtime": 1795236497.1033943,
-    "seen": 1795236504.1189146,
-    "ast_hash": "d222ac6918bbe3bf7f5dc58f4991d143",
+    "mtime": 1795278021.3678627,
+    "seen": 1795278485.3060365,
+    "ast_hash": "79d82337419b7935ac3d84b353ffb679",
+    "semantic_hash": ""
+  },
+  "src/pages/404.astro": {
+    "mtime": 1795277865.2495706,
+    "seen": 1795278485.3061926,
+    "ast_hash": "2f5c378c61100dd804c37e07123555c5",
     "semantic_hash": ""
   },
   "package-lock.json": {

@@ -2,7 +2,7 @@
   "0": "antecedentes.ts",
   "1": "tsconfig.json",
   "2": "ComparadorEntidades.tsx",
-  "3": "package.json",
+  "3": "dependencies",
   "4": "Leccion.astro",
   "5": "esquemas.ts",
   "6": "Concurso Docente Abierto",
@@ -23,5 +23,10 @@
   "21": "cartago.mdx",
   "22": "tulua.mdx",
   "23": "desplegar.yml",
-  "24": "@playwright/test"
+  "24": "@playwright/test",
+  "25": "devDependencies",
+  "26": "package.json",
+  "27": "scripts",
+  "28": "leer-contenido.ts",
+  "29": "@axe-core/playwright"
 }
