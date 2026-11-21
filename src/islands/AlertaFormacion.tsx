@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { fechaColombia, estadoCierre } from '../lib/fechas';
-import { textoCierre, TEXTO_REGLA_FORMACION } from '../lib/alerta';
+import { textoCierre, TEXTO_FECHA_CORTE, TEXTO_REGLA_FORMACION } from '../lib/alerta';
 
 interface Props {
   cierreISO: string | null;
@@ -21,6 +21,7 @@ export default function AlertaFormacion({ cierreISO }: Props) {
       <h2 id="alerta-formacion-titulo">Formación continua e inscripciones</h2>
       <p role="status">{linea}</p>
       <p>{TEXTO_REGLA_FORMACION}</p>
+      <p>{TEXTO_FECHA_CORTE}</p>
     </section>
   );
 }

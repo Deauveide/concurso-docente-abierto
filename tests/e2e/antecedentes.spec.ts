@@ -31,6 +31,8 @@ test.describe('calculadora de antecedentes', () => {
     await page.goto('./herramientas/antecedentes/');
     await expect(page.getByLabel('Años de docencia universitaria')).toBeDisabled();
     await expect(page.getByLabel('Quintil en Saber Pro')).toBeDisabled();
+    // Chromium con JavaScript desactivado por CDP no pinta <noscript>; se comprueba que el aviso viene en el HTML.
+    expect(await page.content()).toMatch(/<noscript>.*La calculadora necesita JavaScript/s);
     await ctx.close();
   });
 

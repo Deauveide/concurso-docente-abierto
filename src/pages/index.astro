@@ -4,8 +4,11 @@ import AlertaFormacion from '../islands/AlertaFormacion';
 import { SITIO } from '../config/sitio';
 import { CONCURSO } from '../config/concurso';
 import { enlace } from '../lib/rutas';
+import { formatearFecha } from '../lib/fechas';
 
 const porcentaje = (peso: number) => `${Math.round(peso * 100)} %`;
+const fecha = (iso: string) => formatearFecha(new Date(iso));
+const reserva = CONCURSO.inscripcion.reservaDiscapacidad;
 const pesos = CONCURSO.ponderacionDocente;
 const ponderacion = [
   { prueba: 'Aptitudes y competencias básicas', peso: pesos.aptitudes },
@@ -24,13 +27,19 @@ const tarjetas = [
   <p>Preparación gratuita y abierta: cada dato, con su fuente oficial.</p>
 
   <AlertaFormacion client:load cierreISO={CONCURSO.inscripcion.abierta.cierre} />
+  <p class="fuente-bloque">
+    Fuentes: Anexo Técnico, numerales 4.1.1 (literal a, ii), 4.3 y 5.1.4; Acuerdo 270 de 2026, art. 7, parágrafo sexto, y
+    art. 13, Tabla No. 4; Res. CNSC 11673 de 2026, art. 2, parágrafo segundo. Verificado el 20 de noviembre de 2026 (la
+    cita de la Res. 11673, el 21 de noviembre de 2026).
+    Lo explica la lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a>.
+  </p>
 
   <h2>Por dónde empezar</h2>
   <ul class="tarjetas">
     {tarjetas.map((t) => (
       <li>
         <a class="tarjeta" href={enlace(t.ruta)}>
-          <strong>{t.texto}</strong>
+          <strong>{t.texto}</strong>{' '}
           <span>{t.detalle}</span>
         </a>
       </li>
@@ -38,6 +47,11 @@ const tarjetas = [
   </ul>
 
   <h2>Fechas y pruebas</h2>
+  <p>
+    Inscripciones para las vacantes reservadas a personas con discapacidad:
+    del {fecha(reserva.inicio)} al {fecha(reserva.cierre)}, en SIMO, hasta las 23:59 del último día, hora legal colombiana (Res. CNSC 11673 de 2026,
+    art. 1). La lección <a href={enlace('/ruta/inscripcion-simo/')}>Inscripción en SIMO</a> explica el trámite.
+  </p>
   <p>Examen estimado: {CONCURSO.examenEstimado}</p>
   <p>
     Ponderación del puntaje final para docentes. Mínimo {CONCURSO.minimoAprobatorioDocente}/100 en la prueba de
@@ -54,4 +68,8 @@ const tarjetas = [
       ))}
     </tbody>
   </table>
+  <p class="fuente-bloque">
+    Fuente de la ponderación y del mínimo: Acuerdo 270 de 2026, art. 13, Tabla No. 4 y parágrafo segundo. Verificado el
+    20 de noviembre de 2026. Lo explica la lección <a href={enlace('/ruta/etapas/')}>Las etapas del concurso</a>.
+  </p>
 </Base>

@@ -1,7 +1,17 @@
 ---
+import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import CalculadoraAntecedentes from '../../islands/CalculadoraAntecedentes';
+import ListaFuentes from '../../components/ListaFuentes.astro';
 import { enlace } from '../../lib/rutas';
+
+const fuentes = await Promise.all(
+  ['anexo-tecnico-2026', 'acuerdo-270-2026-bogota'].map(async (id) => {
+    const entrada = await getEntry('fuentes', id);
+    if (!entrada) throw new Error(`Fuente inexistente: ${id}`);
+    return { id: entrada.id, ...entrada.data };
+  }),
+);
 ---
 <Base
   titulo="Calculadora de antecedentes"
@@ -10,8 +20,21 @@ import { enlace } from '../../lib/rutas';
   <h1>Calculadora de antecedentes</h1>
   <p>
     Estima tu puntaje de antecedentes con tus títulos, tu resultado en Saber Pro, tus cursos y tu experiencia, y tus
-    datos se guardan solo en este navegador. La lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a>
-    explica cómo se calcula cada factor.
+    datos se guardan solo en este navegador.
+    La lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a> explica cómo se calcula cada factor.
   </p>
+  <noscript>
+    <p class="aviso-sin-js">
+      La calculadora necesita JavaScript. Actívalo en tu navegador para usarla.
+      Mientras tanto, la lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a> explica la tabla de puntajes.
+    </p>
+  </noscript>
   <CalculadoraAntecedentes client:load />
+  <p class="fuente-bloque">
+    Reglas que aplica la calculadora: Anexo Técnico, numerales 4.1.1 (literal a, ii), 4.1.2.1 (literal c), 4.3, 5.1, 5.1.4,
+    5.1.9 y 5.1.10; Acuerdo 270 de 2026, art. 7, parágrafo sexto, y art. 13, Tabla No. 4 (peso de 30 % en el puntaje
+    final). Verificado el 20 de noviembre de 2026.
+    Las explica la lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a>.
+  </p>
+  <ListaFuentes fuentes={fuentes} />
 </Base>

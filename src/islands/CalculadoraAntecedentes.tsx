@@ -6,6 +6,7 @@ import {
   type NivelOtraArea,
   type PerfilAntecedentes,
 } from '../lib/antecedentes';
+import { CONDICIONES_FORMACION, NOTA_INTENSIDAD_FORMACION } from '../lib/alerta';
 import { formatearNumero, leerNumero } from '../lib/numeros';
 import { cargarPerfil, guardarPerfil, PERFIL_VACIO } from '../lib/perfil-almacen';
 
@@ -36,10 +37,11 @@ const TEXTOS_VACIOS: Textos = {
 
 const MENSAJE_ERROR = 'Escribe un número mayor o igual a 0 (puedes usar coma decimal).';
 
-const AYUDA_CURSOS =
-  'Solo cursos de pedagogía, didáctica o gestión educativa, de más de 100 horas o 4 créditos y de los últimos 5 años.';
+// Mismo texto que la alerta de la portada (src/lib/alerta.ts): las cinco condiciones del Anexo y del Acuerdo.
+const AYUDA_CURSOS = `Los cursos solo suman si ${CONDICIONES_FORMACION}. ${NOTA_INTENSIDAD_FORMACION}`;
+// Anexo, numeral 4.1.2.1, literal c; el Anexo no fija la unidad del resultado ni su conversión a años.
 const AYUDA_UNIVERSITARIA =
-  'Si fuiste profesor de hora cátedra, cuenta solo los semestres que tu certificado indica con fechas. Si no las indica, suma las horas certificadas y divídelas entre 8: el resultado son días de experiencia.';
+  'Si fuiste profesor de hora cátedra, cuenta solo el tiempo de los semestres que tu certificado señale de manera expresa. Si no señala sus fechas, el Anexo dice que «se sumarán las horas certificadas y se dividirá el resultado por ocho (8) para establecer el tiempo de experiencia» (numeral 4.1.2.1, literal c). El Anexo no fija en qué unidad queda ese resultado ni cómo pasarlo a años, y la calculadora no hace esa conversión: los años que escribas aquí son un supuesto tuyo.';
 
 const NIVELES_EDUCACION: { valor: NivelEducacion; texto: string }[] = [
   { valor: 'licenciatura', texto: 'Licenciatura' },
