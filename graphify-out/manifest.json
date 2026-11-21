@@ -486,15 +486,15 @@
     "semantic_hash": ""
   },
   "src/content/fuentes/nds-plan-desarrollo-2024-2027.yaml": {
-    "mtime": 1795234666.6969602,
-    "seen": 1795235008.1304104,
-    "ast_hash": "91bfc8756b77390e1d47f060eb7490d9",
+    "mtime": 1795235531.2559547,
+    "seen": 1795235595.6085012,
+    "ast_hash": "7fd7622f8bf12580bc20e30cdd2fb8ff",
     "semantic_hash": ""
   },
   "src/content/fuentes/santander-provincias-2019.yaml": {
-    "mtime": 1795235073.9346278,
-    "seen": 1795235132.879509,
-    "ast_hash": "d411df3ce1dab757e566ab67ca84ec0e",
+    "mtime": 1795235533.96506,
+    "seen": 1795235595.6085083,
+    "ast_hash": "61b6ab3255c526f0cd79c11f0238fdf8",
     "semantic_hash": ""
   },
   "src/content/fuentes/terridata-cali-poblacion-etnica.yaml": {
@@ -546,15 +546,15 @@
     "semantic_hash": ""
   },
   "src/content/fichas/norte-de-santander.mdx": {
-    "mtime": 1795234884.7719202,
-    "seen": 1795235008.1305218,
-    "ast_hash": "6c68ac03ec38996f4828198caef3374c",
+    "mtime": 1795235536.698769,
+    "seen": 1795235595.6086178,
+    "ast_hash": "c7bcffe3b33fc7533f6e6121b4c0bb56",
     "semantic_hash": ""
   },
   "src/content/fichas/santander.mdx": {
-    "mtime": 1795235071.5187955,
-    "seen": 1795235132.8797493,
-    "ast_hash": "0aff68c4f4a7d8bd22b0fea1c5cc371b",
+    "mtime": 1795235539.1439881,
+    "seen": 1795235595.6086197,
+    "ast_hash": "23912f1fbd9adba4984260aa09afc3f4",
     "semantic_hash": ""
   },
   "src/content/fichas/tulua.mdx": {
