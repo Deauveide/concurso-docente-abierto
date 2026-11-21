@@ -21,5 +21,7 @@
   "19": "norte-de-santander.mdx",
   "20": "cali.mdx",
   "21": "cartago.mdx",
-  "22": "tulua.mdx"
+  "22": "tulua.mdx",
+  "23": "desplegar.yml",
+  "24": "@playwright/test"
 }
