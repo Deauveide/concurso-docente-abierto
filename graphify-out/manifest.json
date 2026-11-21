@@ -222,9 +222,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/ruta.spec.ts": {
-    "mtime": 1795218667.4307058,
-    "seen": 1795220719.5321462,
-    "ast_hash": "2e814fe4bc21227b522f10b9cb76fbdc",
+    "mtime": 1795231899.32891,
+    "seen": 1795232970.858414,
+    "ast_hash": "6e1f7da6f52f40b3cc512f41584d82e4",
     "semantic_hash": ""
   },
   "tests/unit/aportes.test.ts": {
@@ -405,6 +405,42 @@
     "mtime": 1795220622.8630135,
     "seen": 1795220719.5321841,
     "ast_hash": "e2ca0d0502b1f56bd05379713c1f741b",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/decreto-1075-2015.yaml": {
+    "mtime": 1795231981.4372997,
+    "seen": 1795232970.8583431,
+    "ast_hash": "f0ca0431c7a106f143609c9d826201c0",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/decreto-2035-2005.yaml": {
+    "mtime": 1795231978.4122279,
+    "seen": 1795232970.858346,
+    "ast_hash": "184b9c9fe1f81f7d89b5e534a59bd840",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/decreto-ley-1278-2002.yaml": {
+    "mtime": 1795231975.5529363,
+    "seen": 1795232970.8583481,
+    "ast_hash": "3a99c16ea549b835180f5220b6f4cf79",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/ruta/antecedentes.mdx": {
+    "mtime": 1795232901.4084558,
+    "seen": 1795232970.858446,
+    "ast_hash": "523ec38f41738e99dfdc4d04a9b47592",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/ruta/entrevista-y-despues.mdx": {
+    "mtime": 1795232869.7464542,
+    "seen": 1795232970.8584502,
+    "ast_hash": "de7f8dfc3e098056ba23f0c26e10fb08",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/ruta/no-licenciados.mdx": {
+    "mtime": 1795232459.339278,
+    "seen": 1795232970.8584561,
+    "ast_hash": "f6fcb8d5ad9cd2a6ba0b52e457018831",
     "semantic_hash": ""
   },
   "package-lock.json": {

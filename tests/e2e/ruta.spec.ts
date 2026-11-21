@@ -7,7 +7,18 @@ test('la ruta lista las lecciones en orden', async ({ page }) => {
     'Inscripción en SIMO',
     'Cómo elegir la entidad',
     'Requisitos mínimos',
+    'Valoración de antecedentes',
+    'Si no eres licenciado',
+    'Entrevista y lo que sigue',
   ]);
+});
+
+test('la lección de antecedentes enlaza con la calculadora', async ({ page }) => {
+  await page.goto('./ruta/antecedentes/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Valoración de antecedentes');
+  await expect(
+    page.getByRole('main').locator('a[href="/concurso-docente-abierto/herramientas/antecedentes/"]').first(),
+  ).toBeVisible();
 });
 
 test('la ruta lista la lección y la lección muestra su procedencia', async ({ page }) => {
