@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITIO } from '../config/sitio';
+
+const urlRepo = `https://github.com/${SITIO.repo.owner}/${SITIO.repo.nombre}`;
+---
+<Base
+  titulo="Acerca de este sitio"
+  descripcion="Licencias, transparencia sobre el uso de IA, cómo aportar y qué datos guarda el sitio."
+>
+  <h1>Acerca de este sitio</h1>
+  <p>
+    {SITIO.nombre} es una plataforma gratuita y abierta para preparar el concurso de méritos docente de la CNSC. No
+    cobra, no pide cuentas y funciona también sin conexión.
+  </p>
+
+  <h2 id="licencias">Licencias</h2>
+  <ul>
+    <li>
+      <strong>Contenido</strong> (lecciones, fichas y datos): licencia Creative Commons Atribución-CompartirIgual 4.0
+      (CC BY-SA 4.0). Puedes copiarlo, compartirlo y adaptarlo, incluso con fines comerciales, si reconoces la autoría y
+      compartes tus adaptaciones con la misma licencia. Texto legal:
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode.es">legalcode de CC BY-SA 4.0</a>.
+    </li>
+    <li>
+      <strong>Código</strong>: licencia MIT. Puedes leer el
+      <a href={`${urlRepo}/blob/main/LICENSE`}>texto de la licencia MIT en el repositorio</a>.
+    </li>
+    <li>
+      El material de terceros solo se incorpora si su licencia es compatible con CC BY-SA. Si no lo es, se enlaza y se
+      cita, pero no se copia.
+    </li>
+  </ul>
+
+  <h2 id="transparencia">Transparencia</h2>
+  <p>
+    Buena parte del contenido lo redacta una inteligencia artificial (IA) y luego se contrasta con las fuentes
+    primarias: los acuerdos y el Anexo Técnico de la CNSC, las resoluciones del Ministerio de Educación y los decretos.
+    Por eso cada pieza dice cómo se hizo y en qué estado está.
+  </p>
+  <h3>Elaborado con</h3>
+  <ul>
+    <li><strong>IA</strong>: el texto lo redactó una IA.</li>
+    <li><strong>Una persona</strong>: el texto lo redactó una persona, sin IA.</li>
+    <li><strong>IA y una persona</strong>: la IA redactó y una persona escribió o corrigió parte del texto.</li>
+  </ul>
+  <h3>Estado de la pieza</h3>
+  <ul>
+    <li>
+      <strong>Borrador</strong>: aún no se ha contrastado con sus fuentes. Muestra una franja visible, «Borrador sin
+      verificar», y debes usarla con cautela.
+    </li>
+    <li>
+      <strong>Verificado contra la fuente</strong>: alguien comprobó los datos normativos y de procedimiento en la fuente
+      primaria. La pieza indica la fecha de esa verificación.
+    </li>
+    <li>
+      <strong>Revisado por un docente</strong>: además de la verificación, una persona docente revisó la pieza.
+    </li>
+  </ul>
+  <p>
+    Aun así, puede haber errores o cambios posteriores en las normas. Antes de decidir algo importante, confirma el dato
+    en la fuente oficial que cita cada pieza.
+  </p>
+
+  <h2 id="aportar">Cómo aportar</h2>
+  <p>
+    Las correcciones y los aportes se reciben como <em>issues</em> en el
+    <a href={`${urlRepo}/issues`}>repositorio del proyecto en GitHub</a>. Al final de cada lección y de cada ficha de entidad encontrarás el botón «Sugerir
+    corrección o aporte», que abre un <em>issue</em> con la pieza ya indicada. Necesitas una cuenta de GitHub para
+    enviarlo.
+  </p>
+
+  <h2 id="privacidad">Privacidad</h2>
+  <p>
+    En esta fase no hay cuentas ni servidor. Los datos que escribes en las herramientas, como la calculadora de
+    antecedentes, se guardan solo en tu dispositivo, en el almacenamiento local del navegador (<code>localStorage</code>),
+    y no se envían a ninguna parte. Si borras los datos del navegador, se pierden.
+  </p>
+</Base>

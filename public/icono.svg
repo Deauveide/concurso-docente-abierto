@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Libro abierto">
+  <rect width="512" height="512" rx="96" fill="#1d4e89"/>
+  <path d="M256 150c-40-28-95-38-150-30v236c55-8 110 2 150 30 40-28 95-38 150-30V120c-55-8-110 2-150 30z" fill="#ffffff"/>
+  <path d="M256 150v236" stroke="#1d4e89" stroke-width="14" fill="none"/>
+  <path d="M138 190c34-2 70 4 98 20M138 240c34-2 70 4 98 20M138 290c34-2 70 4 98 20" stroke="#1d4e89" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M374 190c-34-2-70 4-98 20M374 240c-34-2-70 4-98 20M374 290c-34-2-70 4-98 20" stroke="#1d4e89" stroke-width="12" stroke-linecap="round" fill="none"/>
+</svg>

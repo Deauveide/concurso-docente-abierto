@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { SITIO } from '../config/sitio';
 import Navegacion from '../components/Navegacion.astro';
+import { enlace } from '../lib/rutas';
 
 interface Props {
   titulo: string;
@@ -17,6 +18,10 @@ const tituloCompleto = titulo === SITIO.nombre ? titulo : `${titulo} · ${SITIO.
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={descripcion} />
+    <link rel="icon" href={enlace('/icono.svg')} type="image/svg+xml" />
+    <link rel="manifest" href={enlace('/manifest.webmanifest')} />
+    <meta name="theme-color" content="#1d4e89" />
+    <script is:inline src={enlace('/registerSW.js')}></script>
     <title>{tituloCompleto}</title>
   </head>
   <body>

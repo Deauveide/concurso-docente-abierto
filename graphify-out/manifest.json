@@ -1,14 +1,14 @@
 {
   "astro.config.mjs": {
-    "mtime": 1795197393.1564639,
-    "seen": 1795197761.0275397,
-    "ast_hash": "0c6580a8df2f704f1e4677dc1cf34240",
+    "mtime": 1795236005.865635,
+    "seen": 1795236179.9598994,
+    "ast_hash": "b526f0b37e4a91f6f1f131512dfa4c78",
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1795198685.2482836,
-    "seen": 1795198766.784612,
-    "ast_hash": "876656750dc09dc70e560ba7d2469701",
+    "mtime": 1795235918.733964,
+    "seen": 1795236179.9599164,
+    "ast_hash": "2693f27e8e1569c0572c458b30559845",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "src/layouts/Base.astro": {
-    "mtime": 1795199448.7672105,
-    "seen": 1795199565.69627,
-    "ast_hash": "85242c21d6e89b15aa51498a007370a9",
+    "mtime": 1795235985.81838,
+    "seen": 1795236179.9600985,
+    "ast_hash": "e7edca763741f472c4cd5e0ca3c6d527",
     "semantic_hash": ""
   },
   "src/layouts/Leccion.astro": {
@@ -569,10 +569,46 @@
     "ast_hash": "7b3b290b8c46031ecbc5672b71e816a2",
     "semantic_hash": ""
   },
+  "src/pages/acerca.astro": {
+    "mtime": 1795236078.5791476,
+    "seen": 1795236179.960142,
+    "ast_hash": "08c9f6a8ba94d0004045c21de3af7ec9",
+    "semantic_hash": ""
+  },
+  "tests/e2e/accesibilidad.spec.ts": {
+    "mtime": 1795235878.5210059,
+    "seen": 1795236179.9601762,
+    "ast_hash": "6d09974b7ab8c0982f00a334679725bd",
+    "semantic_hash": ""
+  },
+  "tests/e2e/sin-conexion.spec.ts": {
+    "mtime": 1795235823.7388103,
+    "seen": 1795236179.96021,
+    "ast_hash": "147b17e63deed806bc53ba46536166cf",
+    "semantic_hash": ""
+  },
+  "public/icono.svg": {
+    "mtime": 1795235928.518674,
+    "seen": 1795236179.9603236,
+    "ast_hash": "bb2b0e0f60301d27ed60e1173bfd1ef7",
+    "semantic_hash": ""
+  },
+  "public/pwa-192x192.png": {
+    "mtime": 1795235931.4650407,
+    "seen": 1795236179.9603257,
+    "ast_hash": "2e98e8949c76f803e27b3237f849336c",
+    "semantic_hash": ""
+  },
+  "public/pwa-512x512.png": {
+    "mtime": 1795235931.49408,
+    "seen": 1795236179.9603274,
+    "ast_hash": "b480cec6e6ce42399f449ebba6096918",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
-    "mtime": 1795198685.633881,
-    "seen": 1795198766.7847633,
-    "ast_hash": "78382ba289f8cc9940b0f8d70d896c72",
+    "mtime": 1795235918.9153981,
+    "seen": 1795236179.9603293,
+    "ast_hash": "bfb4d1bccde6d6c2c7353d866890dcb4",
     "semantic_hash": ""
   }
 }

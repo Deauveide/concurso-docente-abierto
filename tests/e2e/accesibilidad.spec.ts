@@ -1,0 +1,29 @@
+import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+
+const paginas = [
+  './',
+  './ruta/',
+  './ruta/etapas/',
+  './herramientas/antecedentes/',
+  './entidades/',
+  './entidades/tulua/',
+  './acerca/',
+];
+
+for (const ruta of paginas) {
+  test(`sin violaciones WCAG 2.2 AA en ${ruta}`, async ({ page }) => {
+    const respuesta = await page.goto(ruta);
+    expect(respuesta?.status()).toBe(200);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    const resultado = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
+      .analyze();
+    const resumen = resultado.violations.map((v) => ({
+      regla: v.id,
+      impacto: v.impact,
+      nodos: v.nodes.map((n) => n.target.join(' ') + ' :: ' + (n.failureSummary ?? '').split('\n').slice(0, 3).join(' | ')),
+    }));
+    expect(resumen).toEqual([]);
+  });
+}
