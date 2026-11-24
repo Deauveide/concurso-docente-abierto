@@ -1,23 +1,23 @@
 import { test, expect, type Page } from '@playwright/test';
 
 /** Abre la portada y espera a que el service worker controle la página y termine el precaché. */
-async function activarServiceWorker(page: Page) {
+async function activarServiceWorker(page: Page, sufijo = '/ruta/etapas/') {
   await page.goto('./');
   await page.evaluate(async () => {
     await navigator.serviceWorker.ready;
   });
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null, null, { timeout: 30_000 });
   await page.waitForFunction(
-    async () => {
+    async (sufijo) => {
       const nombres = await caches.keys();
       for (const nombre of nombres) {
         const cache = await caches.open(nombre);
         const claves = await cache.keys();
-        if (claves.some((c) => c.url.endsWith('/ruta/etapas/'))) return true;
+        if (claves.some((c) => c.url.endsWith(sufijo))) return true;
       }
       return false;
     },
-    null,
+    sufijo,
     { timeout: 30_000 },
   );
 }
@@ -53,3 +53,21 @@ test('con el service worker activo, una página que no existe muestra la página
     '/concurso-docente-abierto/',
   );
 });
+
+// Mientras el banco real esté vacío, la práctica termina su carga en «sin preguntas» y no en data-listo:
+// ambos estados prueban que el banco salió de la caché; el fallo de carga es otro elemento (.error-carga).
+for (const [ruta, listo] of [
+  ['./entrenar/practica/lectura-critica/', '.practica-contenedor[data-listo="true"], .sin-preguntas'],
+  ['./entrenar/', '.mi-ruta[data-listo="true"]'],
+] as const) {
+  test(`la práctica abre sin conexión con su banco: ${ruta}`, async ({ page, context }) => {
+    await activarServiceWorker(page, '/entrenar/banco/lectura-critica.json');
+
+    await context.setOffline(true);
+    await page.goto(ruta);
+    await expect(page.locator(listo).first()).toBeVisible();
+    await expect(page.locator('.error-carga')).toHaveCount(0);
+    await expect(page.getByText('No se pudieron cargar')).toHaveCount(0);
+    await context.setOffline(false);
+  });
+}

@@ -9,7 +9,7 @@
   "7": "La prueba de entrevista",
   "8": "El programa de pedagogía",
   "9": "LICENSE-CONTENIDO.md",
-  "10": "fechas.ts",
+  "10": "MiRuta.tsx",
   "11": "etapas.mdx",
   "12": "elegir-opec.mdx",
   "13": "inscripcion-simo.mdx",
@@ -23,15 +23,10 @@
   "21": "cartago.mdx",
   "22": "tulua.mdx",
   "23": "desplegar.yml",
-  "24": "MiRuta.tsx",
   "25": "package.json",
   "26": "Cuestionario.tsx",
-  "27": "Repaso.tsx",
   "28": "Cuestionario.tsx",
   "29": "ComponentePractica",
   "30": "progreso.ts",
-  "31": "ComponentePractica",
-  "32": "dominio.ts",
-  "33": "prueba-escrita.mdx",
-  "34": "AlmacenProgreso"
+  "33": "prueba-escrita.mdx"
 }

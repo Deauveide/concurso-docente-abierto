@@ -1,0 +1,81 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { ESTADOS } from '../lib/esquemas';
+
+const NOMBRES = {
+  lecciones: 'Lecciones',
+  fichas: 'Fichas de entidades',
+  preguntas: 'Preguntas',
+  casos: 'Casos',
+  tarjetas: 'Tarjetas de repaso',
+} as const;
+
+const colecciones = {
+  lecciones: await getCollection('lecciones'),
+  fichas: await getCollection('fichas'),
+  preguntas: await getCollection('preguntas'),
+  casos: await getCollection('casos'),
+  tarjetas: await getCollection('tarjetas'),
+};
+
+const filas = (Object.keys(NOMBRES) as (keyof typeof NOMBRES)[]).map((clave) => {
+  const piezas = colecciones[clave] as { id: string; data: { estado: (typeof ESTADOS)[number] } }[];
+  const cuenta = (estado: (typeof ESTADOS)[number]) => piezas.filter((p) => p.data.estado === estado).length;
+  return {
+    clave,
+    nombre: NOMBRES[clave],
+    borrador: cuenta('borrador'),
+    verificado: cuenta('verificado-contra-fuente'),
+    revisado: cuenta('revisado-por-docente'),
+    idsBorrador: piezas.filter((p) => p.data.estado === 'borrador').map((p) => p.id).sort(),
+  };
+});
+---
+<Base
+  titulo="Cola de revisión"
+  descripcion="Cuántas piezas del sitio están en borrador, verificadas contra la fuente o revisadas por un docente."
+>
+  <h1>Cola de revisión</h1>
+  <p>
+    Estado de cada pieza de contenido. Una pieza en borrador aún no se ha contrastado con sus fuentes. Aquí se ve qué
+    falta verificar y revisar.
+  </p>
+  <table>
+    <caption>Piezas por estado</caption>
+    <thead>
+      <tr>
+        <th scope="col">Colección</th>
+        <th scope="col">Borrador</th>
+        <th scope="col">Verificado contra la fuente</th>
+        <th scope="col">Revisado por docente</th>
+      </tr>
+    </thead>
+    <tbody>
+      {filas.map((f) => (
+        <tr>
+          <th scope="row">{f.nombre}</th>
+          <td>{f.borrador}</td>
+          <td>{f.verificado}</td>
+          <td>{f.revisado}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <h2>Piezas en borrador</h2>
+  {filas.map((f) => (
+    <section aria-labelledby={`borrador-${f.clave}`}>
+      <h3 id={`borrador-${f.clave}`}>{f.nombre}</h3>
+      {f.idsBorrador.length === 0 ? (
+        <p>Ninguna pieza en borrador.</p>
+      ) : (
+        <ul>
+          {f.idsBorrador.map((id) => (
+            <li><code>{id}</code></li>
+          ))}
+        </ul>
+      )}
+    </section>
+  ))}
+</Base>

@@ -9,6 +9,16 @@ const paginas = [
   './entidades/',
   './entidades/tulua/',
   './acerca/',
+  './entrenar/',
+  './entrenar/practica/',
+  './entrenar/practica/lectura-critica/',
+  './entrenar/repaso/',
+  './entrenar/diagnostico/',
+  './entrenar/simulacro/',
+  './entrenar/cuestionario/',
+  './aprende/',
+  './aprende/prueba-escrita/',
+  './revision/',
   './esta-pagina-no-existe/',
 ];
 
@@ -16,7 +26,9 @@ for (const ruta of paginas) {
   test(`sin violaciones WCAG 2.2 AA en ${ruta}`, async ({ page }) => {
     const respuesta = await page.goto(ruta);
     expect(respuesta?.status()).toBe(ruta.includes('no-existe') ? 404 : 200);
-    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1 }).first()).toBeVisible();
+    const listo = page.locator('[data-listo]');
+    if ((await listo.count()) > 0) await expect(listo.first()).toHaveAttribute('data-listo', 'true');
     const resultado = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
       .analyze();

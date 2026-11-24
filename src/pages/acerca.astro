@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { SITIO } from '../config/sitio';
+import { enlace } from '../lib/rutas';
 
 const urlRepo = `https://github.com/${SITIO.repo.owner}/${SITIO.repo.nombre}`;
 ---
@@ -64,6 +65,10 @@ const urlRepo = `https://github.com/${SITIO.repo.owner}/${SITIO.repo.nombre}`;
     Aun así, puede haber errores o cambios posteriores en las normas. Antes de decidir algo importante, confirma el dato
     en la fuente oficial que cita cada pieza.
   </p>
+  <p>
+    La <a href={enlace('/revision/')}>cola de revisión</a> muestra cuántas piezas hay en cada estado y cuáles siguen en
+    borrador.
+  </p>
 
   <h2 id="aportar">Cómo aportar</h2>
   <p>
@@ -75,8 +80,9 @@ const urlRepo = `https://github.com/${SITIO.repo.owner}/${SITIO.repo.nombre}`;
 
   <h2 id="privacidad">Privacidad</h2>
   <p>
-    En esta fase no hay cuentas ni servidor. Los datos que escribes en las herramientas, como la calculadora de
-    antecedentes, se guardan solo en tu dispositivo, en el almacenamiento local del navegador (<code>localStorage</code>),
-    y no se envían a ninguna parte. Si borras los datos del navegador, se pierden.
+    En esta fase no hay cuentas ni servidor. Los datos que escribes en las herramientas se guardan solo en tu
+    dispositivo y no se envían a ninguna parte. La calculadora de antecedentes y el diagnóstico o simulacro en curso
+    usan el almacenamiento local del navegador (<code>localStorage</code>); tus respuestas y repasos usan
+    <code>IndexedDB</code>. Puedes borrarlos desde Mi ruta con «Borrar mi progreso» o borrando los datos del navegador.
   </p>
 </Base>

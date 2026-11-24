@@ -26,4 +26,13 @@ test.describe('portada', () => {
       '/concurso-docente-abierto/herramientas/antecedentes/',
     );
   });
+
+  test('enlaza el entrenamiento y Aprende', async ({ page }) => {
+    await page.goto('./');
+    await expect(page.getByRole('link', { name: /Entrenar para la prueba/ })).toHaveAttribute(
+      'href',
+      '/concurso-docente-abierto/entrenar/',
+    );
+    await expect(page.getByRole('link', { name: /Aprende/ }).first()).toHaveAttribute('href', '/concurso-docente-abierto/aprende/');
+  });
 });
