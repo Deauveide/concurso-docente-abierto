@@ -1,0 +1,22 @@
+titulo: "La asistencia del jueves"
+componente: razonamiento-cuantitativo
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [pensamiento-numerico]
+contextos: [urbano, frontera, migracion]
+caso: razonamiento-cuantitativo/asistencia-en-una-semana-de-lluvias
+dificultad: 1
+enunciado: "¿Qué porcentaje del grupo 7.° B asistió el jueves?"
+opciones:
+  - id: a
+    texto: "43,75 %"
+    justificacion: "Es el porcentaje de quienes faltaron: 32 − 18 = 14 estudiantes, y 14 ÷ 32 = 0,4375. La pregunta es por quienes asistieron: 18 ÷ 32 = 0,5625, es decir, 56,25 %."
+  - id: b
+    texto: "56,25 %"
+    justificacion: "Asistieron 18 de los 32 estudiantes: 18 ÷ 32 = 0,5625, es decir, 56,25 %."
+  - id: c
+    texto: "18 %"
+    justificacion: "Toma el número de estudiantes como si fuera un porcentaje. El porcentaje se obtiene dividiendo entre el total del grupo: 18 ÷ 32 = 0,5625, es decir, 56,25 %."
+clave: b

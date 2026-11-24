@@ -1,0 +1,8 @@
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+anverso: "¿Se pueden sumar los cambios porcentuales de varios grupos para obtener el cambio total?"
+reverso: "No, porque cada porcentaje se calculó sobre una base distinta. Se suman los cambios en cantidades y se divide entre el total inicial: si cuatro sedes pasan en conjunto de 700 a 710 estudiantes, el cambio total es 10 ÷ 700 ≈ 1,4 %, aunque sus porcentajes sumen 28 %."

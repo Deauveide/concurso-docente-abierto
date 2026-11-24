@@ -1,0 +1,22 @@
+titulo: "Un número que represente la semana"
+componente: razonamiento-cuantitativo
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [razonamiento-matematico]
+contextos: [urbano, frontera, migracion]
+caso: razonamiento-cuantitativo/asistencia-en-una-semana-de-lluvias
+dificultad: 3
+enunciado: "Para su informe, el comité quiere un solo número que represente la asistencia habitual del grupo esa semana, sin que lo arrastre lo ocurrido el jueves. ¿Cuál conviene usar?"
+opciones:
+  - id: a
+    texto: "La mediana, 30, porque no cambia aunque el dato del jueves sea mucho más bajo que los demás."
+    justificacion: "La media, 140 ÷ 5 = 28, baja por el 18 del jueves. La mediana de 18, 30, 30, 31, 31 es 30, y seguiría siendo 30 si el jueves hubieran asistido 10 o 29 estudiantes, porque solo depende del dato del centro."
+  - id: b
+    texto: "La media, 28, porque usa todos los datos y por eso siempre representa mejor al grupo."
+    justificacion: "Usar todos los datos no la hace siempre más representativa: un valor extremo la desplaza. Los otros cuatro días la asistencia estuvo entre 30 y 31, y la media de 28 queda por debajo de todos ellos. La mediana, 30, sí refleja lo habitual."
+  - id: c
+    texto: "La moda, 31, porque es el valor que más se repite."
+    justificacion: "En esa semana, 30 y 31 aparecen dos veces cada uno. No hay un único valor más frecuente, así que la moda no da un solo número."
+clave: a

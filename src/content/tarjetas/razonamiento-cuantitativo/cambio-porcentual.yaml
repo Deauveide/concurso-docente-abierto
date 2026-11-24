@@ -1,0 +1,8 @@
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+anverso: "¿Cómo se calcula un cambio porcentual?"
+reverso: "(valor final − valor inicial) ÷ valor inicial. La base es siempre el valor inicial: si una matrícula pasa de 80 a 92, el cambio es 12 ÷ 80 = 0,15, un aumento del 15 %. La sede que gana más estudiantes no siempre tiene el mayor aumento porcentual."

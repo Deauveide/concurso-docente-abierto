@@ -1,0 +1,22 @@
+titulo: "El peso de la sede Central"
+componente: razonamiento-cuantitativo
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [pensamiento-numerico]
+contextos: [rural, etnico-indigena]
+caso: razonamiento-cuantitativo/matricula-de-cuatro-sedes
+dificultad: 1
+enunciado: "¿Qué porcentaje de la matrícula total de 2025 correspondía a la sede Central?"
+opciones:
+  - id: a
+    texto: "60 %"
+    justificacion: "En 2025 la matrícula total fue 420 + 80 + 150 + 50 = 700. La Central tenía 420 estudiantes: 420 ÷ 700 = 0,6, es decir, 60 %."
+  - id: b
+    texto: "40 %"
+    justificacion: "Es el porcentaje de las tres sedes rurales juntas: (80 + 150 + 50) ÷ 700 = 280 ÷ 700 = 0,4. La Central tiene el resto: 420 ÷ 700 = 0,6, es decir, 60 %."
+  - id: c
+    texto: "56,2 %"
+    justificacion: "Es el porcentaje de 2026: 399 ÷ (399 + 92 + 165 + 54) = 399 ÷ 710 ≈ 0,562. La pregunta es por 2025: 420 ÷ 700 = 0,6, es decir, 60 %."
+clave: a

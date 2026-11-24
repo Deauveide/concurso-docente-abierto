@@ -1,0 +1,8 @@
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+anverso: "¿En qué se diferencian la media y la mediana?"
+reverso: "La media es la suma de los datos dividida entre su número; la mediana es el dato del centro cuando se ordenan (con un número par de datos, el promedio de los dos del centro). Un valor extremo mueve la media y poco o nada la mediana: con 18, 30, 30, 31 y 31, la media es 28 y la mediana, 30. El marco del Icfes incluye las medidas de tendencia central entre los contenidos de estadística (2.4.1)."

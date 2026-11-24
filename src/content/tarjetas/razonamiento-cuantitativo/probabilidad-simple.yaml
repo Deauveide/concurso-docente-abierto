@@ -1,0 +1,8 @@
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+anverso: "¿Cómo se calcula una probabilidad simple?"
+reverso: "Si todos los resultados son igual de posibles, se divide el número de casos favorables entre el número de casos posibles. Si se sortea un estudiante entre 30 y 8 están en el taller de huerta, la probabilidad es 8 ÷ 30 ≈ 27 %, no 1 ÷ 3 por haber tres talleres."

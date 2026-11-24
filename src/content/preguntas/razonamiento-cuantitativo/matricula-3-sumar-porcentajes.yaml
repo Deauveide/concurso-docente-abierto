@@ -1,0 +1,22 @@
+titulo: "¿Se pueden sumar los porcentajes?"
+componente: razonamiento-cuantitativo
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [razonamiento-matematico]
+contextos: [rural, etnico-indigena]
+caso: razonamiento-cuantitativo/matricula-de-cuatro-sedes
+dificultad: 3
+enunciado: "En el informe para el consejo, un docente suma los cambios porcentuales de las cuatro sedes, −5 % + 15 % + 10 % + 8 % = 28 %, y concluye que la matrícula total de la institución creció 28 %. ¿Qué se puede decir de esa conclusión?"
+opciones:
+  - id: a
+    texto: "Es correcta: el cambio total de la institución es la suma de los cambios de sus sedes."
+    justificacion: "Lo que sí se suma son los cambios en número de estudiantes: −21 + 12 + 15 + 4 = 10. Los porcentajes no se suman, porque cada uno se calculó sobre una base distinta (420, 80, 150 y 50). El aumento total es 10 ÷ 700 ≈ 0,014, cerca del 1,4 %."
+  - id: b
+    texto: "Es incorrecta: hay que promediar los porcentajes, y la matrícula creció 7 %."
+    justificacion: "El promedio simple, 28 % ÷ 4 = 7 %, trata igual a todas las sedes, aunque la Central tiene muchos más estudiantes que Río Claro. El cálculo correcto usa los totales: (710 − 700) ÷ 700 ≈ 0,014, cerca del 1,4 %."
+  - id: c
+    texto: "Es incorrecta: la matrícula total pasó de 700 a 710 estudiantes, un aumento cercano al 1,4 %."
+    justificacion: "Cada porcentaje se calculó sobre la matrícula de una sede distinta, así que no se pueden sumar. Con los totales: en 2025, 420 + 80 + 150 + 50 = 700; en 2026, 399 + 92 + 165 + 54 = 710. El aumento es de 10 estudiantes, y 10 ÷ 700 ≈ 0,014, es decir, cerca del 1,4 %."
+clave: c

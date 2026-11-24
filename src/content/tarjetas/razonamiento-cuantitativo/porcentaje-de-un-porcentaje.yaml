@@ -1,0 +1,8 @@
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+anverso: "¿Cómo se calcula el porcentaje de un porcentaje?"
+reverso: "Se multiplican. Si el 40 % de un presupuesto va a compras locales y el 25 % de esas compras es pescado, el pescado es 0,40 × 0,25 = 0,10, es decir, el 10 % del presupuesto. Sumarlos (65 %) o restarlos (15 %) es un error frecuente."

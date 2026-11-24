@@ -1,0 +1,22 @@
+titulo: "El mayor aumento porcentual"
+componente: razonamiento-cuantitativo
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [pensamiento-numerico]
+contextos: [rural, etnico-indigena]
+caso: razonamiento-cuantitativo/matricula-de-cuatro-sedes
+dificultad: 2
+enunciado: "¿Qué sede tuvo el mayor aumento porcentual de matrícula entre 2025 y 2026?"
+opciones:
+  - id: a
+    texto: "El Cabuyal."
+    justificacion: "Es la sede que más estudiantes ganó (de 150 a 165, es decir, 15), pero el aumento porcentual se calcula sobre la matrícula inicial: 15 ÷ 150 = 0,10, es decir, 10 %, menos que el 15 % de La Palma (12 ÷ 80 = 0,15)."
+  - id: b
+    texto: "La Palma."
+    justificacion: "Pasó de 80 a 92 estudiantes: ganó 12, y 12 ÷ 80 = 0,15, es decir, 15 %. El Cabuyal creció 15 ÷ 150 = 0,10 (10 %), Río Claro 4 ÷ 50 = 0,08 (8 %) y la Central disminuyó."
+  - id: c
+    texto: "La Central."
+    justificacion: "Es la sede con más estudiantes, pero su matrícula bajó de 420 a 399: perdió 21, y 21 ÷ 420 = 0,05, es decir, una disminución del 5 %."
+clave: b

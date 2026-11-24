@@ -1,0 +1,22 @@
+titulo: "La hora del tercer viaje"
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+contextos: [rural]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: razonamiento-cuantitativo/la-ruta-escolar-de-las-veredas
+dificultad: 3
+enunciado: "Con ese plan, ¿a qué hora llega a la sede el tercer viaje?"
+opciones:
+  - id: a
+    texto: "A las 7:35 a. m."
+    justificacion: "Cada ciclo de ida y regreso tarda 25 + 25 = 50 minutos. El primer viaje sale a las 5:30 y el segundo a las 6:20; el tercero sale a las 7:10 y llega 25 minutos después, a las 7:35. Esos estudiantes perderían más de media hora de clase, así que el plan necesita ajustes."
+  - id: b
+    texto: "A las 6:45 a. m."
+    justificacion: "Resulta de sumar solo los tres trayectos de ida: 5:30 + 3 × 25 minutos = 6:45. Pero entre un viaje y otro la buseta debe regresar a las veredas: el tercer viaje sale a las 7:10 y llega a las 7:35."
+  - id: c
+    texto: "A las 8:00 a. m."
+    justificacion: "Resulta de contar tres ciclos completos de 50 minutos (5:30 + 150 minutos = 8:00), incluido el regreso del último viaje, que ocurre después de dejar a los estudiantes. El tercer viaje sale a las 7:10 y llega a la sede a las 7:35."
+clave: a

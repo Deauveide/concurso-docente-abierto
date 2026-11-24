@@ -206,4 +206,5 @@ describe('integridad del contenido', () => {
 
 describe('contenido semilla', () => {
   metaSemilla('lectura-critica', { preguntas: 12, tarjetas: 5, contextos: 3 });
+  metaSemilla('razonamiento-cuantitativo', { preguntas: 12, tarjetas: 5, contextos: 4 });
 });

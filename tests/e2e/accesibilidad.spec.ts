@@ -19,6 +19,7 @@ const paginas = [
   './aprende/',
   './aprende/prueba-escrita/',
   './aprende/lectura-critica/que-evalua/',
+  './aprende/razonamiento-cuantitativo/que-evalua/',
   './revision/',
   './esta-pagina-no-existe/',
 ];

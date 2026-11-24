@@ -1,0 +1,22 @@
+titulo: "Si viajan menos estudiantes"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico, razonamiento-matematico]
+contextos: [urbano, ambiental]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: razonamiento-cuantitativo/presupuesto-de-una-salida-pedagogica
+dificultad: 3
+enunciado: "Al final solo pueden viajar 30 estudiantes y el costo de la salida se reparte por igual entre ellos. ¿Cuánto le corresponde a cada uno?"
+opciones:
+  - id: a
+    texto: "$43.000"
+    justificacion: "Es lo que le corresponde a cada uno si viajan 40: $1.720.000 ÷ 40 = $43.000. Con 30 estudiantes el costo por persona sube, porque el bus no se abarata: $1.200.000 ÷ 30 + $13.000 = $53.000."
+  - id: b
+    texto: "$57.333, aproximadamente"
+    justificacion: "Divide entre 30 el total calculado para 40 estudiantes ($1.720.000 ÷ 30 ≈ $57.333). Con 30 estudiantes ya no se pagan 40 entradas y refrigerios: el total es $1.200.000 + 30 × $13.000 = $1.590.000, y $1.590.000 ÷ 30 = $53.000."
+  - id: c
+    texto: "$53.000"
+    justificacion: "El bus cuesta lo mismo y se reparte entre menos: $1.200.000 ÷ 30 = $40.000. A eso se suman la entrada y el refrigerio de cada uno: $40.000 + $13.000 = $53.000."
+clave: c

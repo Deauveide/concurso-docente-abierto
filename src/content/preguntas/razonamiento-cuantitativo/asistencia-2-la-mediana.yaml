@@ -1,0 +1,22 @@
+titulo: "La mediana de la semana"
+componente: razonamiento-cuantitativo
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [razonamiento-matematico]
+contextos: [urbano, frontera, migracion]
+caso: razonamiento-cuantitativo/asistencia-en-una-semana-de-lluvias
+dificultad: 2
+enunciado: "¿Cuál es la mediana de la asistencia diaria del grupo en esa semana?"
+opciones:
+  - id: a
+    texto: "28 estudiantes."
+    justificacion: "Es la media, no la mediana: (31 + 30 + 31 + 18 + 30) ÷ 5 = 140 ÷ 5 = 28. La mediana se obtiene ordenando los datos (18, 30, 30, 31, 31) y tomando el del centro: 30."
+  - id: b
+    texto: "31 estudiantes."
+    justificacion: "Es el dato que queda en el centro si se dejan en el orden de los días (31, 30, 31, 18, 30). La mediana exige ordenar primero los datos: 18, 30, 30, 31, 31. El del centro es 30."
+  - id: c
+    texto: "30 estudiantes."
+    justificacion: "Al ordenar los cinco datos de menor a mayor queda 18, 30, 30, 31, 31. La mediana es el dato del centro, el tercero: 30."
+clave: c

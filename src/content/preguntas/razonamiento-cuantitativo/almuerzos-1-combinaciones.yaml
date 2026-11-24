@@ -1,0 +1,21 @@
+titulo: "Almuerzos distintos"
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+contextos: [rural]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+dificultad: 1
+enunciado: "En una sede rural de Boyacá, el restaurante escolar arma cada almuerzo con una proteína (huevo, pollo o carne de res) y un acompañante (arroz, papa, yuca o arepa). Si cada almuerzo lleva exactamente una proteína y un acompañante, ¿cuántos almuerzos distintos se pueden armar? (Datos ficticios)."
+opciones:
+  - id: a
+    texto: "7"
+    justificacion: "Resulta de sumar las opciones (3 + 4). La suma cuenta cuántas opciones hay en cada grupo; como cada almuerzo combina una de cada grupo, se multiplican: 3 × 4 = 12."
+  - id: b
+    texto: "24"
+    justificacion: "Resulta de multiplicar además por 2, como si importara el orden: 3 × 4 × 2 = 24. Pero huevo con arroz y arroz con huevo son el mismo almuerzo: hay 3 × 4 = 12."
+  - id: c
+    texto: "12"
+    justificacion: "Por cada una de las 3 proteínas hay 4 acompañantes posibles: 3 × 4 = 12 combinaciones."
+clave: c

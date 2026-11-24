@@ -1,0 +1,8 @@
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+anverso: "¿Cuántas combinaciones se forman al escoger un elemento de cada grupo?"
+reverso: "Se multiplican las opciones de cada grupo: con 3 proteínas y 4 acompañantes hay 3 × 4 = 12 almuerzos distintos. Sumar (3 + 4 = 7) cuenta las opciones, no las combinaciones. El marco del Icfes incluye los conteos con los principios de suma y multiplicación entre los contenidos de estadística (2.4.1, Tabla 1)."

@@ -1,0 +1,21 @@
+titulo: "El sorteo del taller de huerta"
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+contextos: [urbano, frontera]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+dificultad: 2
+enunciado: "En un colegio de Leticia, cada uno de los 30 estudiantes del grupo 10.° A está inscrito en un solo taller: 12 en música, 10 en danza y 8 en huerta escolar. Para la feria de la ciencia se escogerá al azar a un estudiante del grupo. ¿Cuál es la probabilidad de que sea del taller de huerta? (Datos ficticios)."
+opciones:
+  - id: a
+    texto: "1/3, porque son tres talleres."
+    justificacion: "Sería así si cada taller tuviera el mismo número de estudiantes. Lo que se sortea es un estudiante, no un taller: la probabilidad es 8 ÷ 30 ≈ 0,267, y no 1 ÷ 3 ≈ 0,333."
+  - id: b
+    texto: "8/30, cerca del 27 %."
+    justificacion: "Todos los estudiantes tienen la misma posibilidad de salir. Hay 8 casos favorables (los de huerta) entre 30 posibles: 8 ÷ 30 ≈ 0,267, cerca del 27 %."
+  - id: c
+    texto: "8/22, cerca del 36 %."
+    justificacion: "Compara a los de huerta con los que no son de huerta (30 − 8 = 22). La probabilidad compara los casos favorables con todos los casos posibles: 8 ÷ 30 ≈ 0,267, cerca del 27 %."
+clave: b

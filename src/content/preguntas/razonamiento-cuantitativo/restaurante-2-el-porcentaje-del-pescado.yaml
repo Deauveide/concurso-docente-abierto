@@ -1,0 +1,22 @@
+titulo: "El porcentaje del pescado local"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [rural, etnico-afro]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: razonamiento-cuantitativo/el-restaurante-escolar-y-la-pesca
+dificultad: 2
+enunciado: "¿Qué porcentaje del presupuesto mensual del restaurante corresponde al pescado comprado a los pescadores del consejo comunitario?"
+opciones:
+  - id: a
+    texto: "65 %"
+    justificacion: "Resulta de sumar los dos porcentajes (40 % + 25 %). Pero el 25 % no es del presupuesto total, sino de las compras locales, que son el 40 %; por eso se multiplican: 0,25 × 0,40 = 0,10, es decir, 10 %."
+  - id: b
+    texto: "10 %"
+    justificacion: "Es el 25 % del 40 %: 0,25 × 0,40 = 0,10, es decir, el 10 % del presupuesto total."
+  - id: c
+    texto: "15 %"
+    justificacion: "Resulta de restar 40 % − 25 %. El 25 % se aplica sobre el 40 %, así que el cálculo es una multiplicación: 0,25 × 0,40 = 0,10, es decir, 10 %."
+clave: b

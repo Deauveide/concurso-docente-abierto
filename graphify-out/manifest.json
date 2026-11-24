@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1795555765.1560848,
-    "seen": 1795557445.3955195,
-    "ast_hash": "6d26452d8b3b161597f7649b71db628a",
+    "mtime": 1795560342.1784945,
+    "seen": 1795561761.616173,
+    "ast_hash": "936784edc94d852a052654882ee7dc71",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -576,9 +576,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/accesibilidad.spec.ts": {
-    "mtime": 1795555765.158092,
-    "seen": 1795557445.3955429,
-    "ast_hash": "2ec7b39014e36ee02eb5899629199fa7",
+    "mtime": 1795560342.1784945,
+    "seen": 1795561761.6162007,
+    "ast_hash": "619d7b1e6228eda845166545811f2ea5",
     "semantic_hash": ""
   },
   "tests/e2e/sin-conexion.spec.ts": {
@@ -1173,6 +1173,180 @@
     "mtime": 1795560006.180379,
     "seen": 1795560158.3059933,
     "ast_hash": "61b25c8ab3c5176d36c7ae5c5f47d581",
+    "semantic_hash": ""
+  },
+  "src/content/casos/razonamiento-cuantitativo/asistencia-en-una-semana-de-lluvias.yaml": {
+    "mtime": 1795561089.9934113,
+    "seen": 1795561761.6125522,
+    "ast_hash": "a16de03c2c7c3eea0d14d48bb89214e8",
+    "semantic_hash": ""
+  },
+  "src/content/casos/razonamiento-cuantitativo/el-restaurante-escolar-y-la-pesca.yaml": {
+    "mtime": 1795561090.0634317,
+    "seen": 1795561761.6125617,
+    "ast_hash": "f2266053a42148d99bae4f18f8723f15",
+    "semantic_hash": ""
+  },
+  "src/content/casos/razonamiento-cuantitativo/la-ruta-escolar-de-las-veredas.yaml": {
+    "mtime": 1795561090.1957536,
+    "seen": 1795561761.6125672,
+    "ast_hash": "2baca4a7130f3bdc82bc9aedca21c7e9",
+    "semantic_hash": ""
+  },
+  "src/content/casos/razonamiento-cuantitativo/matricula-de-cuatro-sedes.yaml": {
+    "mtime": 1795561089.9177477,
+    "seen": 1795561761.6125736,
+    "ast_hash": "8b2c304701a59a000101b3b5081000fd",
+    "semantic_hash": ""
+  },
+  "src/content/casos/razonamiento-cuantitativo/presupuesto-de-una-salida-pedagogica.yaml": {
+    "mtime": 1795561090.133402,
+    "seen": 1795561761.6125817,
+    "ast_hash": "7c5e3c87d40dffae4205b0e962e88307",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/icfes-marco-razonamiento-cuantitativo-2023.yaml": {
+    "mtime": 1795561059.3640633,
+    "seen": 1795561761.6128883,
+    "ast_hash": "c6e37b1156543dc827a20ad05c7f208d",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/almuerzos-1-combinaciones.yaml": {
+    "mtime": 1795561251.7995315,
+    "seen": 1795561761.613289,
+    "ast_hash": "49609bf9da6a55fbaa51855fd41d6bfc",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/asistencia-1-el-jueves.yaml": {
+    "mtime": 1795561274.4832594,
+    "seen": 1795561761.6132956,
+    "ast_hash": "26d9f0a145f632b298051504126bcb56",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/asistencia-2-la-mediana.yaml": {
+    "mtime": 1795561274.6049242,
+    "seen": 1795561761.6133018,
+    "ast_hash": "eef71cbbac14aecd2b072fd4305eae50",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/asistencia-3-un-numero-representativo.yaml": {
+    "mtime": 1795561121.511578,
+    "seen": 1795561761.6133087,
+    "ast_hash": "0e093fbf2d9b3ba5397748801d986955",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/matricula-1-peso-de-la-central.yaml": {
+    "mtime": 1795561121.0723746,
+    "seen": 1795561761.6133156,
+    "ast_hash": "5d86143d76bf153e7c2c3aada609b1f8",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/matricula-2-mayor-aumento-porcentual.yaml": {
+    "mtime": 1795561274.2049725,
+    "seen": 1795561761.6133223,
+    "ast_hash": "ba22d5a4504447fd853dec47e5a8ddeb",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/matricula-3-sumar-porcentajes.yaml": {
+    "mtime": 1795561274.3312695,
+    "seen": 1795561761.613328,
+    "ast_hash": "ee8b04003bd975d94077ce05eea0992d",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/restaurante-1-pescado-para-180.yaml": {
+    "mtime": 1795561218.9618616,
+    "seen": 1795561761.6133344,
+    "ast_hash": "22dce9a4f7bbc622ff603593f38f8f4d",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/restaurante-2-el-porcentaje-del-pescado.yaml": {
+    "mtime": 1795561225.5285878,
+    "seen": 1795561761.6133406,
+    "ast_hash": "df977bb68c93d693a6041c1a49c19932",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/ruta-1-numero-de-viajes.yaml": {
+    "mtime": 1795561241.917311,
+    "seen": 1795561761.6133466,
+    "ast_hash": "b8ebfdea37125aadd964906dca652b0f",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/ruta-2-hora-del-tercer-viaje.yaml": {
+    "mtime": 1795561246.6677651,
+    "seen": 1795561761.6133516,
+    "ast_hash": "4437bdab661b81b3163c6fa007c6a3c0",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/salida-1-costo-total.yaml": {
+    "mtime": 1795561231.4462872,
+    "seen": 1795561761.6133573,
+    "ast_hash": "572b58ceb9d62dedb4e2817192f5a6c5",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/salida-2-costo-por-estudiante.yaml": {
+    "mtime": 1795561237.331914,
+    "seen": 1795561761.6133628,
+    "ast_hash": "0a41a6aa3eb41e0b6dc84d1cf1285019",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/razonamiento-cuantitativo/sorteo-1-taller-de-huerta.yaml": {
+    "mtime": 1795561257.125741,
+    "seen": 1795561761.6133683,
+    "ast_hash": "50f10389fb8eddc8d5eda876e33932ab",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/razonamiento-cuantitativo/cambio-porcentual.yaml": {
+    "mtime": 1795561299.8704138,
+    "seen": 1795561761.6134365,
+    "ast_hash": "cacd3391f241c57b0cbf8e2fd8c8c528",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/razonamiento-cuantitativo/costo-fijo-y-costo-variable.yaml": {
+    "mtime": 1795561300.5423784,
+    "seen": 1795561761.613442,
+    "ast_hash": "54e47930b4e3365728bc75301dafc80b",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/razonamiento-cuantitativo/media-y-mediana.yaml": {
+    "mtime": 1795561300.1336725,
+    "seen": 1795561761.613448,
+    "ast_hash": "10c70813f1a43b3815dd53e2a50cdfc1",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/razonamiento-cuantitativo/porcentaje-de-un-porcentaje.yaml": {
+    "mtime": 1795561299.7591991,
+    "seen": 1795561761.6134531,
+    "ast_hash": "41ed0ff10a5c8cc511910857c969bc48",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/razonamiento-cuantitativo/porcentajes-con-bases-distintas.yaml": {
+    "mtime": 1795561300.0101662,
+    "seen": 1795561761.6134598,
+    "ast_hash": "a9617b28fde447dbf34877378b7b7f0c",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/razonamiento-cuantitativo/principio-multiplicativo.yaml": {
+    "mtime": 1795561300.3169641,
+    "seen": 1795561761.6134655,
+    "ast_hash": "6d996d96f400d670c04cde1a61eb248f",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/razonamiento-cuantitativo/probabilidad-simple.yaml": {
+    "mtime": 1795561300.441784,
+    "seen": 1795561761.613471,
+    "ast_hash": "d3bffdac1fa78026b256d59f623b56ac",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/razonamiento-cuantitativo/redondear-segun-la-situacion.yaml": {
+    "mtime": 1795561300.6796293,
+    "seen": 1795561761.6134763,
+    "ast_hash": "6adcb743b7a0f1c975bb83ce2dcef72c",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/aprende/razonamiento-cuantitativo/que-evalua.mdx": {
+    "mtime": 1795561364.0235145,
+    "seen": 1795561761.6167908,
+    "ast_hash": "dc1928052a618a120082ec7c4143f128",
     "semantic_hash": ""
   },
   "package-lock.json": {

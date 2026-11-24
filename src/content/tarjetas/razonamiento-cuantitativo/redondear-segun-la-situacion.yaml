@@ -1,0 +1,8 @@
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+anverso: "¿Cómo se interpreta un cociente con decimales en un problema real?"
+reverso: "Según la situación. Si 74 estudiantes viajan en una buseta de 30 puestos, 74 ÷ 30 ≈ 2,47, pero no existen 2,47 viajes ni sirve redondear a 2: hacen falta 3. En cambio, al repartir 74 kg de alimento en 30 bolsas iguales, 2,47 kg por bolsa sí tiene sentido."

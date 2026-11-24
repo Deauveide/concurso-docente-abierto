@@ -1,0 +1,8 @@
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+anverso: "¿Por qué cambia el costo por persona cuando cambia el número de personas?"
+reverso: "Porque hay costos fijos, que no dependen de cuántos van, y costos variables, que se pagan por cada uno: total = fijo + variable × número de personas, una relación afín. Con un bus de $1.200.000 y $13.000 por estudiante, a cada uno le corresponden $43.000 si van 40 y $53.000 si van 30."

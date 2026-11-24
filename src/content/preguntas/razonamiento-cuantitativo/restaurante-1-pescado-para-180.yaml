@@ -1,0 +1,22 @@
+titulo: "Pescado para 180 raciones"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [rural, etnico-afro]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: razonamiento-cuantitativo/el-restaurante-escolar-y-la-pesca
+dificultad: 2
+enunciado: "Con la misma receta, ¿cuántos kilogramos de pescado se necesitan para preparar las 180 raciones?"
+opciones:
+  - id: a
+    texto: "24 kg"
+    justificacion: "Resulta de redondear 180 ÷ 40 a 4 tandas: 4 × 6 kg = 24 kg, que solo alcanza para 4 × 40 = 160 raciones. Como 180 ÷ 40 = 4,5, se necesitan 4,5 × 6 kg = 27 kg."
+  - id: b
+    texto: "1,3 kg"
+    justificacion: "Resulta de invertir la proporción: 6 × 40 ÷ 180 ≈ 1,3 kg. Con más raciones se necesita más pescado, no menos: 6 × 180 ÷ 40 = 27 kg."
+  - id: c
+    texto: "27 kg"
+    justificacion: "La cantidad de pescado es proporcional al número de raciones: 180 ÷ 40 = 4,5 tandas, y 4,5 × 6 kg = 27 kg."
+clave: c

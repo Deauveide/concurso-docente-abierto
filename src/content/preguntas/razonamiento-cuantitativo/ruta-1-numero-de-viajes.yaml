@@ -1,0 +1,22 @@
+titulo: "¿Cuántos viajes hacen falta?"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [rural]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: razonamiento-cuantitativo/la-ruta-escolar-de-las-veredas
+dificultad: 1
+enunciado: "¿Cuántos viajes necesita la buseta, como mínimo, para llevar a los 74 estudiantes a la sede?"
+opciones:
+  - id: a
+    texto: "2 viajes."
+    justificacion: "Resulta de quitarle los decimales a 74 ÷ 30 ≈ 2,47. En 2 viajes caben 2 × 30 = 60 estudiantes: los otros 14 se quedarían sin transporte. Se necesitan 3 viajes."
+  - id: b
+    texto: "3 viajes."
+    justificacion: "74 ÷ 30 ≈ 2,47. Con 2 viajes solo se llevan 2 × 30 = 60 estudiantes y quedan 74 − 60 = 14 por transportar, así que hace falta un tercer viaje."
+  - id: c
+    texto: "2,5 viajes."
+    justificacion: "Redondea 74 ÷ 30 ≈ 2,47 sin mirar la situación: no se puede hacer medio viaje, así que el resultado debe ser un número entero. Como 2 viajes llevan solo 60 estudiantes, se necesitan 3."
+clave: b

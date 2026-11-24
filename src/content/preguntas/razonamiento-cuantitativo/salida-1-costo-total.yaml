@@ -1,0 +1,22 @@
+titulo: "El costo total de la salida"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [urbano, ambiental]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: razonamiento-cuantitativo/presupuesto-de-una-salida-pedagogica
+dificultad: 1
+enunciado: "Si viajan los 40 estudiantes, ¿cuánto suman el bus, las entradas y los refrigerios de los estudiantes?"
+opciones:
+  - id: a
+    texto: "$1.720.000"
+    justificacion: "Cada estudiante necesita $8.000 + $5.000 = $13.000 de entrada y refrigerio; por 40 estudiantes son 40 × $13.000 = $520.000. Con el bus: $1.200.000 + $520.000 = $1.720.000."
+  - id: b
+    texto: "$520.000"
+    justificacion: "Es solo lo que suman entradas y refrigerios (40 × $13.000). Falta el bus, que cuesta $1.200.000 sin importar cuántos vayan: $1.200.000 + $520.000 = $1.720.000."
+  - id: c
+    texto: "$1.213.000"
+    justificacion: "Suma el bus con la entrada y el refrigerio de un solo estudiante ($1.200.000 + $13.000). Entradas y refrigerios se pagan por cada uno de los 40: $1.200.000 + 40 × $13.000 = $1.720.000."
+clave: a
