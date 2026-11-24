@@ -1,10 +1,16 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { Prueba } from '../../islands/Prueba';
 import { unirRuta } from '../../lib/rutas';
 import { SITIO } from '../../config/sitio';
+import { COMPONENTES_PRACTICA } from '../../lib/esquemas';
 
 const urlPagina = `${SITIO.urlBase}${unirRuta('/entrenar/', 'diagnostico/')}`;
+const lecciones = await getCollection('lecciones');
+const componentesConLeccion = COMPONENTES_PRACTICA.filter((c) =>
+  lecciones.some((l) => l.id === `aprende/${c}/que-evalua`)
+);
 ---
 <Base
   titulo="Diagnóstico"
@@ -22,5 +28,10 @@ const urlPagina = `${SITIO.urlBase}${unirRuta('/entrenar/', 'diagnostico/')}`;
       El diagnóstico necesita JavaScript. Actívalo en tu navegador para usarlo.
     </p>
   </noscript>
-  <Prueba client:load modo="diagnostico" urlPagina={urlPagina} />
+  <Prueba
+    client:load
+    modo="diagnostico"
+    urlPagina={urlPagina}
+    componentesConLeccion={componentesConLeccion}
+  />
 </Base>

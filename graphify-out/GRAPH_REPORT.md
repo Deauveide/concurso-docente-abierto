@@ -1,17 +1,17 @@
 # Graph Report - CoNCursoDocente  (2026-11-24)
 
 ## Corpus Check
-- 144 files · ~44,849 words
+- 150 files · ~49,822 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .css 1)
 
 ## Summary
-- 645 nodes · 1360 edges · 36 communities (33 shown, 3 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
+- 697 nodes · 1570 edges · 31 communities (29 shown, 2 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7c70474c`
+- Built from commit: `0f03857e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -39,47 +39,42 @@
 - cartago.mdx
 - tulua.mdx
 - desplegar.yml
-- @playwright/test
-- astro
-- Prueba.tsx
-- devDependencies
-- Practica.tsx
-- entrenamiento.ts
 - progreso.ts
-- Procedencia.tsx
 - package.json
+- Cuestionario.tsx
+- Practica.tsx
+- ComponentePractica
+- progreso.ts
 - prueba-escrita.mdx
-- @axe-core/playwright
-- scripts
 
 ## God Nodes (most connected - your core abstractions)
-1. `vitest` - 24 edges
-2. `enlace()` - 23 edges
-3. `FlujoPrueba()` - 21 edges
-4. `ComponentePractica` - 19 edges
-5. `Prueba()` - 18 edges
-6. `@playwright/test` - 17 edges
-7. `Practica()` - 17 edges
-8. `CalculadoraAntecedentes()` - 13 edges
-9. `Repaso()` - 13 edges
-10. `fechaColombia()` - 13 edges
+1. `Cuestionario()` - 34 edges
+2. `ComponentePractica` - 27 edges
+3. `vitest` - 25 edges
+4. `enlace()` - 24 edges
+5. `FlujoPrueba()` - 23 edges
+6. `@playwright/test` - 18 edges
+7. `Prueba()` - 18 edges
+8. `Practica()` - 17 edges
+9. `PreguntaPublica` - 16 edges
+10. `fechaColombia()` - 16 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `reiniciar()` --indirect_call--> `banco()`  [INFERRED]
+  src/islands/Practica.tsx → tests/unit/cuestionario.test.ts
 - `con()` --calls--> `claveSesion()`  [EXTRACTED]
   tests/unit/sesion-prueba.test.ts → src/lib/sesion-prueba.ts
+- `AlertaFormacion()` --calls--> `fechaColombia()`  [EXTRACTED]
+  src/islands/AlertaFormacion.tsx → src/lib/fechas.ts
 - `Props` --references--> `DatosOpec`  [EXTRACTED]
   src/islands/ComparadorEntidades.tsx → src/lib/entidades.ts
 - `ComparadorEntidades()` --calls--> `formatearFecha()`  [EXTRACTED]
   src/islands/ComparadorEntidades.tsx → src/lib/fechas.ts
-- `ComparadorEntidades()` --calls--> `enlace()`  [EXTRACTED]
-  src/islands/ComparadorEntidades.tsx → src/lib/rutas.ts
-- `Props` --references--> `ComponentePractica`  [EXTRACTED]
-  src/islands/Practica.tsx → src/lib/esquemas.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (36 total, 3 thin omitted)
+## Communities (31 total, 2 thin omitted)
 
 ### Community 0 - "antecedentes.ts"
 Cohesion: 0.08
@@ -95,11 +90,11 @@ Nodes (21): ComparadorEntidades(), Criterio, Props, TEXTO_TIPO, Tipo, TIPOS, Dat
 
 ### Community 4 - "Leccion.astro"
 Cohesion: 0.09
-Nodes (23): href, Props, Props, enlaces, CONCURSO, AREA_ACTIVA, Sitio, Props (+15 more)
+Nodes (26): href, Props, Props, enlaces, CONCURSO, AREA_ACTIVA, Sitio, Props (+18 more)
 
 ### Community 5 - "esquemas.ts"
-Cohesion: 0.06
-Nodes (49): vitest, casos, collections, fichas, fuentes, lecciones, preguntas, tarjetas (+41 more)
+Cohesion: 0.05
+Nodes (54): vitest, Props, casos, collections, fichas, fuentes, lecciones, preguntas (+46 more)
 
 ### Community 6 - "Concurso Docente Abierto"
 Cohesion: 0.40
@@ -114,8 +109,8 @@ Cohesion: 0.17
 Nodes (11): A quién se aplica, Cuándo termina el período de prueba, Cuánto dura, El programa de pedagogía, Puedes hacerlo antes del nombramiento, Quién puede ofrecerlo, Qué debe lograr, Qué debes acreditar al terminar el período de prueba (+3 more)
 
 ### Community 10 - "fechas.ts"
-Cohesion: 0.23
-Nodes (14): AlertaFormacion(), Props, CONDICIONES_FORMACION, NOTA_INTENSIDAD_FORMACION, TEXTO_FECHA_CORTE, TEXTO_REGLA_FORMACION, textoCierre(), aUTC() (+6 more)
+Cohesion: 0.24
+Nodes (13): AlertaFormacion(), Props, CONDICIONES_FORMACION, NOTA_INTENSIDAD_FORMACION, TEXTO_FECHA_CORTE, TEXTO_REGLA_FORMACION, textoCierre(), aUTC() (+5 more)
 
 ### Community 11 - "etapas.mdx"
 Cohesion: 0.25
@@ -169,69 +164,53 @@ Nodes (3): Contexto educativo, Enlaces oficiales, Territorio y escuela
 Cohesion: 0.06
 Nodes (34): concurrency, cancel-in-progress, group, needs, runs-on, steps, environment, needs (+26 more)
 
-### Community 25 - "astro"
-Cohesion: 0.16
-Nodes (12): dependencies, astro@^7.4.13, @astrojs/mdx@^8.1.6, @astrojs/preact@^6.1.6, preact@^11.2.0, ts-fsrs@6.0.0, @vite-pwa/astro@^2.0.4, astro (+4 more)
+### Community 24 - "progreso.ts"
+Cohesion: 0.11
+Nodes (20): idb-keyval@6.3.0, idb-keyval, abrirProgreso(), CLAVES_PROGRESO, conTimeout(), esquemaEstadoTarjeta, esquemaIntento, esquemaRegistroTarjeta (+12 more)
 
-### Community 26 - "Prueba.tsx"
-Cohesion: 0.09
-Nodes (50): EnlaceAporte(), ProcedenciaPieza(), letraDe(), LETRAS_VISIBLES, ListaFuentes(), ListaJustificaciones(), Props, TextoCaso() (+42 more)
+### Community 25 - "package.json"
+Cohesion: 0.06
+Nodes (42): dependencies, astro@^7.4.13, @astrojs/mdx@^8.1.6, @astrojs/preact@^6.1.6, preact@^11.2.0, ts-fsrs@6.0.0, devDependencies, @astrojs/check@^0.9.12 (+34 more)
 
-### Community 27 - "devDependencies"
-Cohesion: 0.15
-Nodes (13): devDependencies, @astrojs/check@^0.9.12, fake-indexeddb@^6.2.8, @playwright/test@^1.65.1, @types/node@^24.19.2, typescript@^6.0.3, vitest@^5.1.1, yaml@^2.9.1 (+5 more)
+### Community 26 - "Cuestionario.tsx"
+Cohesion: 0.07
+Nodes (58): Cuestionario(), empezar(), otro(), responder(), siguiente(), ejesEfectivos(), MODOS, SeleccionEjes (+50 more)
 
 ### Community 28 - "Practica.tsx"
-Cohesion: 0.08
-Nodes (46): Practica(), elegir(), reiniciar(), responder(), siguiente(), Props, otra(), barajar() (+38 more)
+Cohesion: 0.10
+Nodes (32): Ronda, barajar(), crearAzar(), hashTexto(), BancoComponente, construirBanco(), construirTarjetas(), EntradasBanco (+24 more)
 
-### Community 29 - "entrenamiento.ts"
-Cohesion: 0.24
-Nodes (5): FORMATO_DIAGNOSTICO, FORMATO_PRUEBA, FORMATO_SIMULACRO, FormatoPrueba, NUEVAS_POR_DIA
+### Community 29 - "ComponentePractica"
+Cohesion: 0.05
+Nodes (32): @axe-core/playwright, @playwright/test, CUESTIONARIO, EjeReferencia, EJES_REFERENCIA, FORMATO_DIAGNOSTICO, FORMATO_PRUEBA, FORMATO_SIMULACRO (+24 more)
 
 ### Community 30 - "progreso.ts"
-Cohesion: 0.06
-Nodes (39): idb-keyval@6.3.0, idb-keyval, preact, AvisoAlmacen(), Props, Repaso(), calificar(), textoPendientes() (+31 more)
-
-### Community 31 - "Procedencia.tsx"
-Cohesion: 0.19
-Nodes (11): Props, SITIO, PiezaAporte, urlAporte(), ProcedenciaPublica, ElaboradoCon, Estado, Leccion (+3 more)
-
-### Community 32 - "package.json"
-Cohesion: 0.20
-Nodes (9): @vite-pwa/assets-generator@^2.0.0, engines, node, license, name, private, type, version (+1 more)
+Cohesion: 0.07
+Nodes (44): preact, SITIO, AvisoAlmacen(), EnlaceAporte(), ProcedenciaPieza(), letraDe(), LETRAS_VISIBLES, ListaFuentes() (+36 more)
 
 ### Community 33 - "prueba-escrita.mdx"
 Cohesion: 0.50
 Nodes (3): Cómo usa este formato la plataforma, Lo que dice la convocatoria de 2026, Lo que mostró el concurso anterior (referencia)
 
-### Community 34 - "@axe-core/playwright"
-Cohesion: 0.29
-Nodes (3): @axe-core/playwright@^4.14.0, @axe-core/playwright, paginas
-
-### Community 35 - "scripts"
-Cohesion: 0.29
-Nodes (7): scripts, build, check, dev, preview, test, test:e2e
-
 ## Knowledge Gaps
 - **1 isolated node(s):** `astro/tsconfigs/strict`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 277 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 296 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `vitest` connect `esquemas.ts` to `package.json`, `antecedentes.ts`, `ComparadorEntidades.tsx`, `Leccion.astro`, `fechas.ts`, `Prueba.tsx`, `devDependencies`, `Practica.tsx`, `entrenamiento.ts`, `progreso.ts`, `Procedencia.tsx`?**
-  _High betweenness centrality (0.082) - this node is a cross-community bridge._
+- **Why does `vitest` connect `esquemas.ts` to `antecedentes.ts`, `ComparadorEntidades.tsx`, `Leccion.astro`, `fechas.ts`, `progreso.ts`, `package.json`, `Cuestionario.tsx`, `Practica.tsx`, `ComponentePractica`, `progreso.ts`?**
+  _High betweenness centrality (0.077) - this node is a cross-community bridge._
 - **What connects `astro/tsconfigs/strict` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `antecedentes.ts` be split into smaller, more focused modules?**
   _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
-- **Why does `preact` connect `progreso.ts` to `package.json`, `antecedentes.ts`, `ComparadorEntidades.tsx`, `fechas.ts`, `astro`, `Prueba.tsx`, `Practica.tsx`, `Procedencia.tsx`?**
+- **Why does `preact` connect `progreso.ts` to `antecedentes.ts`, `ComparadorEntidades.tsx`, `fechas.ts`, `package.json`, `Cuestionario.tsx`, `Practica.tsx`?**
   _High betweenness centrality (0.053) - this node is a cross-community bridge._
 - **Should `ComparadorEntidades.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.11954022988505747 - nodes in this community are weakly interconnected._
-- **Why does `astro` connect `astro` to `package.json`, `antecedentes.ts`, `esquemas.ts`, `Prueba.tsx`, `Practica.tsx`, `progreso.ts`, `Procedencia.tsx`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
+- **Why does `@playwright/test` connect `ComponentePractica` to `package.json`, `ComparadorEntidades.tsx`?**
+  _High betweenness centrality (0.030) - this node is a cross-community bridge._
 - **Should `Leccion.astro` be split into smaller, more focused modules?**
-  _Cohesion score 0.08735150244584207 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08590441621294616 - nodes in this community are weakly interconnected._

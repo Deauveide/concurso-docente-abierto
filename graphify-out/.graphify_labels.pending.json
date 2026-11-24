@@ -23,16 +23,11 @@
   "21": "cartago.mdx",
   "22": "tulua.mdx",
   "23": "desplegar.yml",
-  "24": "@playwright/test",
-  "25": "astro",
-  "26": "Prueba.tsx",
-  "27": "devDependencies",
+  "24": "progreso.ts",
+  "25": "package.json",
+  "26": "Cuestionario.tsx",
   "28": "Practica.tsx",
-  "29": "entrenamiento.ts",
+  "29": "ComponentePractica",
   "30": "progreso.ts",
-  "31": "Procedencia.tsx",
-  "32": "package.json",
-  "33": "prueba-escrita.mdx",
-  "34": "@axe-core/playwright",
-  "35": "scripts"
+  "33": "prueba-escrita.mdx"
 }

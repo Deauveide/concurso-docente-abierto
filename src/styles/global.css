@@ -295,3 +295,10 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .lista-errores > li { margin: 1.5rem 0; padding-bottom: 1rem; border-bottom: 1px solid var(--borde); }
 .lista-errores details { margin: 0.5rem 0; }
 .lista-errores summary { min-height: 44px; cursor: pointer; }
+.grupo-componente { border: 1px solid var(--borde); border-radius: 0.25rem; margin: 0.75rem 0; padding: 0.25rem 0.75rem 0.5rem; }
+.grupo-componente legend { font-weight: 700; padding: 0 0.25rem; }
+.lista-ejes { list-style: none; margin: 0; padding: 0 0 0 1.5rem; }
+.opcion-con-ayuda .ayuda { margin: 0 0 0.5rem 2.25rem; }
+.grupo-opciones .casilla input[type="checkbox"] { width: 1.5rem; height: 1.5rem; flex: none; }
+.repasar-eje { display: block; font-weight: 400; }
+.repasar-eje a { display: inline-block; min-height: 44px; padding: 0.5rem 0; }

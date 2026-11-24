@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { FORMATO_PRUEBA, FORMATO_SIMULACRO } from '../../src/config/entrenamiento';
+import { EJES_REFERENCIA, FORMATO_PRUEBA, FORMATO_SIMULACRO } from '../../src/config/entrenamiento';
 import { usarBancoDePrueba } from './ayudas';
 
 // El banco de prueba da 3 preguntas por componente: 15 en total.
@@ -72,6 +72,13 @@ test.describe('diagnóstico y simulacro', () => {
       'Porcentaje',
     ]);
     await expect(tabla.locator('tbody tr')).toHaveCount(5);
+
+    // Debajo, la tabla por eje: el banco de prueba usa 8 ejes (1 + 2 + 2 + 2 + 1).
+    await expect(page.getByRole('heading', { level: 3, name: 'Por eje' })).toBeVisible();
+    const porEje = page.getByRole('table', { name: 'Resultado por eje' });
+    await expect(porEje.getByRole('columnheader')).toHaveText(['Eje', 'Correctas', 'Total', 'Porcentaje']);
+    await expect(porEje.locator('tbody tr')).toHaveCount(8);
+    await expect(page.locator('p.formato').filter({ hasText: EJES_REFERENCIA.etiqueta })).toBeVisible();
     await expect(page.getByText('Tu plan de estudio en Mi ruta ya tiene en cuenta este diagnóstico.')).toBeVisible();
     await expect(page.getByRole('link', { name: 'Mi ruta' })).toHaveAttribute('href', /\/entrenar\/$/);
     await expect(page.getByRole('heading', { level: 2, name: 'Análisis de errores' })).toBeVisible();

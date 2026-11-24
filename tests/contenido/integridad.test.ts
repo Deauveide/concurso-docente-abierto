@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { FORMATO_PRUEBA } from '../../src/config/entrenamiento';
+import { EJES_REFERENCIA, FORMATO_PRUEBA } from '../../src/config/entrenamiento';
 import type { DatosOpec } from '../../src/lib/entidades';
 import {
   esquemaCaso,
@@ -151,6 +151,17 @@ describe('integridad del contenido', () => {
           ? `disciplinar/${p.area ?? 'lengua-castellana'}/`
           : `${p.componente}/`;
       expect(id.startsWith(esperado), `${id} no está en la carpeta esperada "${esperado}"`).toBe(true);
+    }
+  });
+
+  it('todo eje de una pregunta existe en los ejes de referencia de su componente', () => {
+    const porComponente = EJES_REFERENCIA.porComponente as Record<string, { id: string }[]>;
+    for (const { id, datos } of preguntas) {
+      const p = datos as { componente: string; ejes?: string[] };
+      const validos = new Set((porComponente[p.componente] ?? []).map((e) => e.id));
+      for (const eje of p.ejes ?? []) {
+        expect(validos.has(eje), `pregunta ${id} usa el eje "${eje}", que no está en EJES_REFERENCIA.porComponente["${p.componente}"]`).toBe(true);
+      }
     }
   });
 

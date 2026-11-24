@@ -1,5 +1,6 @@
 import type { BancoComponente, TarjetaPublica } from '../../../src/lib/banco';
 import type { ComponentePractica } from '../../../src/lib/esquemas';
+import { EJES_REFERENCIA } from '../../../src/config/entrenamiento';
 
 export const BANCO_PRUEBA: BancoComponente = {
   componente: 'lectura-critica',
@@ -49,6 +50,7 @@ export const BANCO_PRUEBA: BancoComponente = {
       ],
       clave: 'a',
       dificultad: 1,
+      ejes: ['lectura-critica'],
       contextos: ['rural'],
       fuentes: [{ titulo: 'Anexo Técnico 2026', url: 'https://cnsc.gov.co' }],
       procedencia: {
@@ -85,6 +87,7 @@ export const BANCO_PRUEBA: BancoComponente = {
       ],
       clave: 'b',
       dificultad: 2,
+      ejes: ['lectura-critica'],
       contextos: ['rural'],
       fuentes: [{ titulo: 'Anexo Técnico 2026', url: 'https://cnsc.gov.co' }],
       procedencia: {
@@ -121,6 +124,7 @@ export const BANCO_PRUEBA: BancoComponente = {
       ],
       clave: 'b',
       dificultad: 3,
+      ejes: ['lectura-critica'],
       contextos: ['urbano'],
       fuentes: [{ titulo: 'Anexo Técnico 2026', url: 'https://cnsc.gov.co' }],
       procedencia: {
@@ -171,13 +175,19 @@ export const TARJETAS_PRUEBA: TarjetaPublica[] = [
   },
 ];
 
+/**
+ * El banco de prueba copiado a otro componente. Las dos preguntas del caso llevan el primer eje de
+ * referencia del componente y la suelta el segundo (o el primero, si el componente tiene uno solo).
+ */
 export function bancoPara(componente: ComponentePractica): BancoComponente {
   const prefijo = componente;
+  const ejes = EJES_REFERENCIA.porComponente[componente];
   const preguntas = BANCO_PRUEBA.preguntas.map((p) => ({
     ...p,
     id: `${prefijo}/${p.id.split('/')[1]}`,
     componente,
     caso: p.caso ? `${prefijo}/${p.caso.split('/')[1]}` : null,
+    ejes: [p.caso ? ejes[0].id : (ejes[1] ?? ejes[0]).id],
   }));
 
   const casos: Record<string, BancoComponente['casos'][string]> = {};

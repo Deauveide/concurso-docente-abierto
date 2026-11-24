@@ -192,6 +192,17 @@ describe('construcción del banco de preguntas', () => {
     });
   });
 
+  it('publica los ejes de cada pregunta', () => {
+    const conEjes: EntradasBanco = {
+      ...entradas,
+      preguntas: entradas.preguntas.map((p) =>
+        p.id === 'lectura-critica/rio-1' ? { ...p, data: { ...p.data, ejes: ['lectura-critica'] } } : p
+      ),
+    };
+    const banco = construirBanco('lectura-critica', 'lengua-castellana', conEjes);
+    expect(banco.preguntas.map((p) => p.ejes)).toEqual([['lectura-critica'], []]);
+  });
+
   it('filtra por área en el componente disciplinar', () => {
     expect(
       construirBanco('disciplinar', 'lengua-castellana', entradas).preguntas.map((p) => p.id)

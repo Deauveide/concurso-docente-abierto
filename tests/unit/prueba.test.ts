@@ -93,3 +93,59 @@ describe('tiempo de la prueba', () => {
     expect(formatearReloj(0)).toBe('00:00');
   });
 });
+
+describe('calificarPrueba por eje', () => {
+  const pe = bancoPara('pedagogico').preguntas;
+  const conEjes = (p: (typeof pe)[number], id: string, ejes: string[]) => ({ ...p, id, ejes });
+  const evaluacion = ['evaluacion-del-aprendizaje'];
+
+  it('marca para repaso un eje con menos de 2/3 de aciertos', () => {
+    const dosDeEvaluacionUnaBien = [conEjes(pe[0], 'e1', evaluacion), conEjes(pe[0], 'e2', evaluacion)];
+    const r = { e1: pe[0].clave, e2: 'z' };
+    expect(calificarPrueba(dosDeEvaluacionUnaBien, r, null).porEje).toContainEqual(
+      expect.objectContaining({
+        componente: 'pedagogico',
+        eje: 'evaluacion-del-aprendizaje',
+        correctas: 1,
+        total: 2,
+        porcentaje: 50,
+        repasar: true,
+      })
+    );
+  });
+
+  it('2/3 no es menor que el umbral', () => {
+    const tresDeEvaluacionDosBien = [
+      conEjes(pe[0], 'e1', evaluacion),
+      conEjes(pe[0], 'e2', evaluacion),
+      conEjes(pe[0], 'e3', evaluacion),
+    ];
+    const r = { e1: pe[0].clave, e2: pe[0].clave };
+    const [eje] = calificarPrueba(tresDeEvaluacionDosBien, r, null).porEje;
+    expect(eje).toMatchObject({ correctas: 2, total: 3, porcentaje: 67 });
+    expect(eje.repasar).toBe(false);
+  });
+
+  it('una pregunta con varios ejes cuenta en cada uno y una sin ejes no aparece', () => {
+    const preguntas = [
+      conEjes(pe[0], 'e1', ['planeacion-y-organizacion', 'evaluacion-del-aprendizaje']),
+      conEjes(pe[0], 'e2', []),
+    ];
+    const r = { e1: pe[0].clave, e2: pe[0].clave };
+    const porEje = calificarPrueba(preguntas, r, null).porEje;
+    // El orden es el de EJES_REFERENCIA, no el de la pregunta.
+    expect(porEje.map((f) => f.eje)).toEqual(['evaluacion-del-aprendizaje', 'planeacion-y-organizacion']);
+    expect(porEje.every((f) => f.total === 1 && f.correctas === 1 && !f.repasar)).toBe(true);
+  });
+
+  it('separa ejes de componentes distintos y sigue el orden de los componentes de referencia', () => {
+    const lcp = { ...lc[0], id: 'l1', ejes: ['lectura-critica'] };
+    const pep = conEjes(pe[0], 'p1', evaluacion);
+    const porEje = calificarPrueba([pep, lcp], {}, null).porEje;
+    expect(porEje.map((f) => [f.componente, f.eje])).toEqual([
+      ['lectura-critica', 'lectura-critica'],
+      ['pedagogico', 'evaluacion-del-aprendizaje'],
+    ]);
+    expect(porEje.every((f) => f.repasar)).toBe(true);
+  });
+});

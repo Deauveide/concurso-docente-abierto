@@ -37,6 +37,8 @@ export interface PreguntaPublica {
   opciones: OpcionPublica[];
   clave: string;
   dificultad: 1 | 2 | 3;
+  /** Ids de `EJES_REFERENCIA.porComponente[componente]`. */
+  ejes: string[];
   contextos: Contexto[];
   fuentes: FuentePublica[];
   procedencia: ProcedenciaPublica;
@@ -161,6 +163,7 @@ export function construirBanco(
       })),
       clave: p.data.clave,
       dificultad: p.data.dificultad,
+      ejes: p.data.ejes ?? [],
       contextos: p.data.contextos ?? [],
       fuentes: resolverFuentes(p.data.fuentes, p.id),
       procedencia: resolverProcedencia(p.data),

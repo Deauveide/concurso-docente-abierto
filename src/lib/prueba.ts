@@ -1,6 +1,7 @@
 import type { PreguntaPublica } from './banco';
 import type { ComponentePractica } from './esquemas';
 import { truncar2 } from './antecedentes';
+import { EJES_REFERENCIA, UMBRAL_REPASO_EJE } from '../config/entrenamiento';
 
 export type ModoPrueba = 'diagnostico' | 'simulacro' | 'cuestionario';
 export type AjusteTiempo = 'normal' | 'adicional' | 'sin-limite';
@@ -40,8 +41,19 @@ export interface ResultadoComponente {
   porcentaje: number;
 }
 
+export interface ResultadoEje {
+  componente: ComponentePractica;
+  eje: string;
+  correctas: number;
+  total: number;
+  porcentaje: number;
+  /** Menos de `UMBRAL_REPASO_EJE` de aciertos: "Repasa este eje". */
+  repasar: boolean;
+}
+
 export interface ResultadoPrueba {
   porComponente: ResultadoComponente[];
+  porEje: ResultadoEje[];
   correctas: number;
   respondidas: number;
   total: number;
@@ -99,5 +111,52 @@ export function calificarPrueba(
     }
   }
 
-  return { porComponente: filas, correctas, respondidas, total, puntaje };
+  return {
+    porComponente: filas,
+    porEje: calificarPorEje(preguntas, respuestas),
+    correctas,
+    respondidas,
+    total,
+    puntaje,
+  };
+}
+
+/**
+ * Aciertos por eje. Una pregunta con varios ejes cuenta en cada uno; una sin ejes no aparece.
+ * Van primero los ejes en el orden de `EJES_REFERENCIA` y después, si los hay, los que no están allí.
+ */
+function calificarPorEje(
+  preguntas: readonly PreguntaPublica[],
+  respuestas: Readonly<Record<string, string>>
+): ResultadoEje[] {
+  const cuentas = new Map<string, ResultadoEje>();
+  for (const p of preguntas) {
+    for (const eje of new Set(p.ejes)) {
+      const clave = `${p.componente}|${eje}`;
+      const fila =
+        cuentas.get(clave) ??
+        { componente: p.componente, eje, correctas: 0, total: 0, porcentaje: 0, repasar: false };
+      cuentas.set(clave, fila);
+      fila.total++;
+      if (respuestas[p.id] === p.clave) fila.correctas++;
+    }
+  }
+
+  const orden: string[] = [];
+  for (const [componente, ejes] of Object.entries(EJES_REFERENCIA.porComponente)) {
+    for (const e of ejes) orden.push(`${componente}|${e.id}`);
+  }
+  const posicion = (clave: string) => {
+    const i = orden.indexOf(clave);
+    return i === -1 ? orden.length : i;
+  };
+
+  const filas = [...cuentas.entries()]
+    .sort(([a], [b]) => posicion(a) - posicion(b))
+    .map(([, f]) => f);
+  for (const f of filas) {
+    f.porcentaje = Math.round((f.correctas / f.total) * 100);
+    f.repasar = f.correctas / f.total < UMBRAL_REPASO_EJE;
+  }
+  return filas;
 }

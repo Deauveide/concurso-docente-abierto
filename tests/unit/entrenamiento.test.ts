@@ -2,9 +2,13 @@ import { describe, expect, it } from 'vitest';
 import { existsSync } from 'node:fs';
 import { COMPONENTES_PRACTICA } from '../../src/lib/esquemas';
 import {
+  CUESTIONARIO,
+  EJES_REFERENCIA,
   FORMATO_PRUEBA,
   FORMATO_SIMULACRO,
   FORMATO_DIAGNOSTICO,
+  MINUTOS_POR_PREGUNTA,
+  UMBRAL_REPASO_EJE,
 } from '../../src/config/entrenamiento';
 
 describe('formato de la prueba y entrenamiento', () => {
@@ -30,5 +34,29 @@ describe('formato de la prueba y entrenamiento', () => {
     }
     expect(FORMATO_SIMULACRO.minutos).toBeGreaterThan(0);
     expect(FORMATO_DIAGNOSTICO.preguntasPorComponente).toBeGreaterThanOrEqual(3);
+  });
+
+  it('los ejes de referencia están rotulados y no se repiten', () => {
+    if (!EJES_REFERENCIA.oficial) expect(EJES_REFERENCIA.etiqueta).toMatch(/^Ejes provisionales/);
+    expect(EJES_REFERENCIA.fuentes.length).toBeGreaterThan(0);
+    for (const id of EJES_REFERENCIA.fuentes) {
+      expect(existsSync(`src/content/fuentes/${id}.yaml`), id).toBe(true);
+    }
+    expect(Object.keys(EJES_REFERENCIA.porComponente).sort()).toEqual([...COMPONENTES_PRACTICA].sort());
+    for (const ejes of Object.values(EJES_REFERENCIA.porComponente)) {
+      expect(ejes.length).toBeGreaterThan(0);
+      expect(new Set(ejes.map((e) => e.id)).size).toBe(ejes.length);
+      for (const e of ejes) {
+        expect(e.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+        expect(e.nombre.length).toBeGreaterThan(2);
+      }
+    }
+  });
+
+  it('el umbral, los minutos y los tamaños del cuestionario son coherentes', () => {
+    expect(UMBRAL_REPASO_EJE).toBeCloseTo(2 / 3);
+    expect(MINUTOS_POR_PREGUNTA).toBeGreaterThan(0);
+    expect([...CUESTIONARIO.tamanos]).toEqual([10, 20, 40]);
+    expect(CUESTIONARIO.tamanos).toContain(CUESTIONARIO.tamanoInicial);
   });
 });

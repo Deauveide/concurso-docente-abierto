@@ -1,0 +1,241 @@
+import { test, expect, type Page } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+import { EJES_REFERENCIA } from '../../src/config/entrenamiento';
+import { usarBancoDePrueba } from './ayudas';
+import { BANCO_PRUEBA } from './datos/banco-prueba';
+
+// El banco de prueba da 3 preguntas por componente (15 en total). En cada componente, las dos del
+// caso llevan su primer eje de referencia y la suelta el segundo (o el primero si solo hay uno).
+
+const NOMBRES = [
+  'Lectura crítica',
+  'Razonamiento cuantitativo',
+  'Competencias blandas',
+  'Pedagogía y normativa',
+  'Disciplinar: Lengua Castellana',
+];
+
+async function abrir(page: Page) {
+  await page.goto('./entrenar/cuestionario/');
+  await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+}
+
+function grupoComponente(page: Page, nombre: string) {
+  return page.getByRole('group', { name: nombre, exact: true });
+}
+
+/** Deja marcado solo el componente indicado (por su nombre visible). */
+async function soloComponente(page: Page, nombre: string) {
+  for (const otro of NOMBRES) {
+    const casilla = grupoComponente(page, otro).getByRole('checkbox', { name: `Incluir ${otro}` });
+    if (otro === nombre) await casilla.check();
+    else await casilla.uncheck();
+  }
+}
+
+/** La pregunta en pantalla, buscada en el banco de prueba por su sufijo (rio-1, rio-2, suelta-1). */
+async function preguntaEnPantalla(page: Page) {
+  const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+  const sufijo = id.split('/')[1];
+  return { sufijo, datos: BANCO_PRUEBA.preguntas.find((p) => p.id.split('/')[1] === sufijo)! };
+}
+
+async function sinViolaciones(page: Page) {
+  const resultado = await new AxeBuilder({ page })
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+    .analyze();
+  expect(resultado.violations).toEqual([]);
+}
+
+async function intentosGuardados(page: Page): Promise<{ modo: string }[]> {
+  return page.evaluate(
+    () =>
+      new Promise((resolve, reject) => {
+        const pedido = indexedDB.open('cd-progreso');
+        pedido.onerror = () => reject(pedido.error);
+        pedido.onsuccess = () => {
+          const lectura = pedido.result.transaction('datos').objectStore('datos').get('intentos:v1');
+          lectura.onsuccess = () => resolve(lectura.result ?? []);
+          lectura.onerror = () => reject(lectura.error);
+        };
+      })
+  );
+}
+
+test.describe('cuestionario a medida', () => {
+  test.use({ serviceWorkers: 'block' });
+
+  test.beforeEach(async ({ page }) => {
+    await usarBancoDePrueba(page);
+  });
+
+  test('la configuración tiene modo, componentes y ejes, y número de preguntas', async ({ page }) => {
+    await abrir(page);
+    await expect(page.getByRole('heading', { level: 1, name: 'Cuestionario a medida' })).toBeVisible();
+
+    const modo = page.getByRole('radiogroup', { name: 'Modo' });
+    await expect(modo.getByRole('radio', { name: 'Retroalimentación' })).toBeChecked();
+    await expect(modo.getByRole('radio', { name: 'Retroalimentación' })).toHaveAccessibleDescription(/justificación/);
+    await expect(modo.getByRole('radio', { name: 'Prueba escrita' })).toHaveAccessibleDescription(/tiempo/);
+
+    const componentes = page.getByRole('group', { name: 'Componentes y ejes' });
+    await expect(componentes.getByRole('group')).toHaveCount(5);
+    await expect(grupoComponente(page, 'Pedagogía y normativa').getByRole('checkbox')).toHaveCount(
+      1 + EJES_REFERENCIA.porComponente.pedagogico.length
+    );
+    await expect(componentes.getByRole('button', { name: 'Seleccionar todo' })).toBeVisible();
+
+    const numero = page.getByRole('radiogroup', { name: 'Número de preguntas' });
+    await expect(numero.getByRole('radio')).toHaveCount(3);
+    await expect(numero.getByRole('radio', { name: '20 preguntas' })).toBeChecked();
+
+    await expect(page.getByText('Hay 15 preguntas disponibles con esta selección.')).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Empezar' })).toBeEnabled();
+  });
+
+  test('filtrar por un eje limita las preguntas disponibles', async ({ page }) => {
+    await abrir(page);
+    await soloComponente(page, 'Pedagogía y normativa');
+    await expect(page.getByText('Hay 3 preguntas disponibles con esta selección.')).toBeVisible();
+
+    await grupoComponente(page, 'Pedagogía y normativa')
+      .getByRole('checkbox', { name: 'Evaluación del aprendizaje' })
+      .check();
+    await expect(page.getByText('Hay 2 preguntas disponibles con esta selección.')).toBeVisible();
+
+    await grupoComponente(page, 'Pedagogía y normativa')
+      .getByRole('checkbox', { name: 'Incluir Pedagogía y normativa' })
+      .uncheck();
+    await expect(page.getByText('No hay preguntas con esta selección.')).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Empezar' })).toBeDisabled();
+
+    // Marcar un eje incluye su componente.
+    await grupoComponente(page, 'Razonamiento cuantitativo')
+      .getByRole('checkbox', { name: 'Razonamiento matemático' })
+      .check();
+    await expect(
+      grupoComponente(page, 'Razonamiento cuantitativo').getByRole('checkbox', {
+        name: 'Incluir Razonamiento cuantitativo',
+      })
+    ).toBeChecked();
+    await expect(page.getByText('Hay 1 pregunta disponible con esta selección.')).toBeVisible();
+
+    await page.getByRole('button', { name: 'Seleccionar todo' }).click();
+    await expect(page.getByText('Hay 15 preguntas disponibles con esta selección.')).toBeVisible();
+  });
+
+  test('retroalimentación muestra la justificación al responder', async ({ page }) => {
+    await abrir(page);
+    await soloComponente(page, 'Lectura crítica');
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'Pregunta 1 de 3' })).toBeVisible();
+    await expect(page.getByRole('timer')).toHaveCount(0);
+
+    for (let i = 1; i <= 3; i++) {
+      await page.locator('article[data-pregunta] input[type="radio"]').first().check();
+      await page.getByRole('button', { name: 'Responder' }).click();
+      await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+      await page.getByRole('button', { name: i < 3 ? 'Siguiente pregunta' : 'Ver resultado' }).click();
+    }
+
+    await expect(page.getByRole('heading', { level: 2, name: 'Resultado' })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 3, name: 'Por eje' })).toBeVisible();
+    await expect(page.getByRole('table', { name: 'Resultado por eje' }).locator('tbody tr')).toHaveCount(1);
+
+    const intentos = await intentosGuardados(page);
+    expect(intentos).toHaveLength(3);
+    expect(intentos.every((i) => i.modo === 'cuestionario')).toBe(true);
+    await expect(page.getByRole('button', { name: 'Hacer otro cuestionario' })).toBeVisible();
+  });
+
+  test('prueba escrita muestra el temporizador y califica al final, con la tabla por eje', async ({ page }) => {
+    await abrir(page);
+    await page.getByRole('radio', { name: 'Prueba escrita' }).check();
+    await page.getByRole('radio', { name: '10 preguntas' }).check();
+    const tiempo = page.getByRole('radiogroup', { name: 'Tiempo' });
+    await expect(tiempo.getByRole('radio', { name: /^\d+ minutos$/ })).toBeChecked();
+    await expect(tiempo.getByRole('radio', { name: 'Sin límite de tiempo' })).toBeVisible();
+
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    await expect(page.getByRole('timer')).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: /^Pregunta 1 de (9|10)$/ })).toBeVisible();
+    await page.locator('article[data-pregunta] input[type="radio"]').first().check();
+    await expect(page.getByRole('button', { name: 'Pregunta 1, respondida' })).toBeVisible();
+
+    // La sesión del cuestionario sobrevive a una recarga.
+    await page.reload();
+    await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+    await expect(page.getByRole('timer')).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Pregunta 1, respondida' })).toBeVisible();
+
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'Resultado' })).toBeVisible();
+    await expect(page.getByRole('table', { name: 'Resultado por componente' })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 3, name: 'Por eje' })).toBeVisible();
+    await expect(page.getByRole('table', { name: 'Resultado por eje' }).getByRole('columnheader')).toHaveText([
+      'Eje',
+      'Correctas',
+      'Total',
+      'Porcentaje',
+    ]);
+    await expect(page.getByRole('heading', { level: 2, name: 'Análisis de errores' })).toBeVisible();
+
+    const intentos = await intentosGuardados(page);
+    expect(intentos).toHaveLength(1);
+    expect(intentos[0].modo).toBe('cuestionario');
+  });
+
+  test('un eje con menos de 2/3 de aciertos dice Repasa este eje', async ({ page }) => {
+    await abrir(page);
+    await soloComponente(page, 'Pedagogía y normativa');
+    await page.getByRole('radio', { name: 'Prueba escrita' }).check();
+    await page.getByRole('button', { name: 'Empezar' }).click();
+
+    // Las dos del caso (Evaluación del aprendizaje) bien; la suelta (Pedagogía y didáctica) mal.
+    for (let i = 1; i <= 3; i++) {
+      await expect(page.getByRole('heading', { level: 2, name: `Pregunta ${i} de 3` })).toBeVisible();
+      const { sufijo, datos } = await preguntaEnPantalla(page);
+      const opcion =
+        sufijo === 'suelta-1'
+          ? datos.opciones.find((o) => o.id !== datos.clave)!
+          : datos.opciones.find((o) => o.id === datos.clave)!;
+      await page.getByRole('radio', { name: opcion.texto }).check();
+      if (i < 3) await page.getByRole('button', { name: 'Siguiente' }).click();
+    }
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+
+    const tabla = page.getByRole('table', { name: 'Resultado por eje' });
+    const bien = tabla.getByRole('row').filter({ hasText: 'Evaluación del aprendizaje' });
+    const mal = tabla.getByRole('row').filter({ hasText: 'Pedagogía y didáctica' });
+    await expect(bien.getByRole('cell')).toHaveText(['2', '2', '100 %']);
+    await expect(bien.getByRole('link', { name: /Repasa este eje/ })).toHaveCount(0);
+    await expect(mal.getByRole('cell')).toHaveText(['0', '1', '0 %']);
+    await expect(mal.getByRole('link', { name: /Repasa este eje/ })).toHaveAttribute(
+      'href',
+      /\/entrenar\/practica\/pedagogico\/$/
+    );
+  });
+
+  test('sin violaciones WCAG en la configuración y en el resultado', async ({ page }) => {
+    await abrir(page);
+    await page.getByRole('radio', { name: 'Prueba escrita' }).check();
+    await sinViolaciones(page);
+
+    await soloComponente(page, 'Lectura crítica');
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+    await expect(page.getByRole('link', { name: /Repasa este eje/ })).toHaveCount(1);
+    await sinViolaciones(page);
+  });
+});
+
+test.describe('cuestionario sin javascript', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('sin JavaScript avisa', async ({ page }) => {
+    await page.goto('./entrenar/cuestionario/');
+    expect(await page.content()).toContain('El cuestionario necesita JavaScript');
+  });
+});

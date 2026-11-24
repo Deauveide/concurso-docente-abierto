@@ -26,6 +26,7 @@ function crearPregunta(
     ],
     clave: 'a',
     dificultad: 1,
+    ejes: [],
     contextos,
     fuentes: [],
     procedencia: { estado: 'borrador', elaborado_con: 'ia', verificado_en: null },

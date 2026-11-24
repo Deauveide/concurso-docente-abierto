@@ -29,6 +29,7 @@ import {
 } from '../lib/sesion-prueba';
 import {
   AREA_ACTIVA,
+  EJES_REFERENCIA,
   FORMATO_DIAGNOSTICO,
   FORMATO_PRUEBA,
   FORMATO_SIMULACRO,
@@ -134,32 +135,99 @@ function casoDe(bancos: readonly BancoComponente[], p: PreguntaPublica): CasoPub
   return bancos.find((b) => b.componente === p.componente)?.casos[p.caso] ?? null;
 }
 
-/** Tabla por componente del resultado de una prueba. */
-export function TablasResultado(props: { resultado: ResultadoPrueba }): JSX.Element {
+function nombreEje(componente: ComponentePractica, eje: string): string {
+  return EJES_REFERENCIA.porComponente[componente]?.find((e) => e.id === eje)?.nombre ?? eje;
+}
+
+/** Lección "qué evalúa" del componente si existe; si no, su práctica. */
+function enlaceRepaso(
+  componente: ComponentePractica,
+  componentesConLeccion: readonly ComponentePractica[]
+): string {
+  return componentesConLeccion.includes(componente)
+    ? enlace(`/aprende/${componente}/que-evalua/`)
+    : enlace(`/entrenar/practica/${componente}/`);
+}
+
+/** Tabla por componente y, debajo, el autodiagnóstico por eje (Decisión 17). */
+export function TablasResultado(props: {
+  resultado: ResultadoPrueba;
+  componentesConLeccion: readonly ComponentePractica[];
+}): JSX.Element {
+  const { resultado } = props;
   return (
-    <div class="tabla-desplazable" role="region" aria-labelledby="titulo-por-componente" tabIndex={0}>
-      <table>
-        <caption id="titulo-por-componente">Resultado por componente</caption>
-        <thead>
-          <tr>
-            <th scope="col">Componente</th>
-            <th scope="col">Correctas</th>
-            <th scope="col">Sin responder</th>
-            <th scope="col">Porcentaje</th>
-          </tr>
-        </thead>
-        <tbody>
-          {props.resultado.porComponente.map((f) => (
-            <tr key={f.componente}>
-              <th scope="row">{nombreComponente(f.componente, AREA_ACTIVA)}</th>
-              <td class="numero">{f.correctas}</td>
-              <td class="numero">{f.total - f.respondidas}</td>
-              <td class="numero">{formatearNumero(f.porcentaje)} %</td>
+    <>
+      <div
+        class="tabla-desplazable"
+        role="region"
+        aria-labelledby="titulo-por-componente"
+        tabIndex={0}
+      >
+        <table>
+          <caption id="titulo-por-componente">Resultado por componente</caption>
+          <thead>
+            <tr>
+              <th scope="col">Componente</th>
+              <th scope="col">Correctas</th>
+              <th scope="col">Sin responder</th>
+              <th scope="col">Porcentaje</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+          </thead>
+          <tbody>
+            {resultado.porComponente.map((f) => (
+              <tr key={f.componente}>
+                <th scope="row">{nombreComponente(f.componente, AREA_ACTIVA)}</th>
+                <td class="numero">{f.correctas}</td>
+                <td class="numero">{f.total - f.respondidas}</td>
+                <td class="numero">{formatearNumero(f.porcentaje)} %</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Por eje</h3>
+      <p class="formato">{EJES_REFERENCIA.etiqueta}</p>
+      {resultado.porEje.length === 0 ? (
+        <p>Las preguntas de esta prueba todavía no tienen ejes asignados.</p>
+      ) : (
+        <div class="tabla-desplazable" role="region" aria-labelledby="titulo-por-eje" tabIndex={0}>
+          <table>
+            <caption id="titulo-por-eje">Resultado por eje</caption>
+            <thead>
+              <tr>
+                <th scope="col">Eje</th>
+                <th scope="col">Correctas</th>
+                <th scope="col">Total</th>
+                <th scope="col">Porcentaje</th>
+              </tr>
+            </thead>
+            <tbody>
+              {resultado.porEje.map((f) => {
+                const nombre = nombreEje(f.componente, f.eje);
+                return (
+                  <tr key={`${f.componente}|${f.eje}`}>
+                    <th scope="row">
+                      {nombre}
+                      {f.repasar && (
+                        <span class="repasar-eje">
+                          <a href={enlaceRepaso(f.componente, props.componentesConLeccion)}>
+                            Repasa este eje<span class="solo-lectores">: {nombre}</span>
+                          </a>
+                        </span>
+                      )}
+                    </th>
+                    <td class="numero">{f.correctas}</td>
+                    <td class="numero">{f.total}</td>
+                    <td class="numero">{formatearNumero(f.porcentaje)} %</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </>
   );
 }
 
@@ -227,6 +295,9 @@ interface PropsFlujo {
   almacen: AlmacenProgreso | null;
   sesionInicial: SesionPrueba;
   urlPagina: string;
+  componentesConLeccion: readonly ComponentePractica[];
+  /** Lleva el foco a la primera pregunta (al empezar, no al reanudar tras una recarga). */
+  enfocarAlEmpezar?: boolean;
   onPersistencia: (persistente: boolean) => void;
   onOtra: () => void;
 }
@@ -302,6 +373,10 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
   useEffect(() => {
     if (confirmando) confirmacionRef.current?.focus();
   }, [confirmando]);
+
+  useEffect(() => {
+    if (props.enfocarAlEmpezar) encabezadoRef.current?.focus();
+  }, []);
 
   useEffect(() => {
     if (final) resultadoRef.current?.focus();
@@ -400,7 +475,10 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
           Acertaste {resultado.correctas} de {resultado.total} preguntas.
         </p>
 
-        <TablasResultado resultado={resultado} />
+        <TablasResultado
+          resultado={resultado}
+          componentesConLeccion={props.componentesConLeccion}
+        />
 
         {modo === 'diagnostico' && (
           <p>
@@ -524,10 +602,12 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
 interface Props {
   modo: Exclude<ModoPrueba, 'cuestionario'>;
   urlPagina: string;
+  /** Componentes con lección "qué evalúa", para el enlace "Repasa este eje". */
+  componentesConLeccion: readonly ComponentePractica[];
 }
 
 /** Isla del diagnóstico y del simulacro cronometrado. */
-export function Prueba({ modo, urlPagina }: Props): JSX.Element {
+export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.Element {
   const [bancos, setBancos] = useState<BancoComponente[]>([]);
   const [almacen, setAlmacen] = useState<AlmacenProgreso | null>(null);
   const [persistente, setPersistente] = useState(true);
@@ -536,6 +616,7 @@ export function Prueba({ modo, urlPagina }: Props): JSX.Element {
   const [semilla, setSemilla] = useState(() => semillaNueva());
   const [ajuste, setAjuste] = useState<AjusteTiempo>('normal');
   const [sesion, setSesion] = useState<SesionPrueba | null>(null);
+  const [recienEmpezada, setRecienEmpezada] = useState(false);
 
   useEffect(() => {
     let cancelado = false;
@@ -577,6 +658,7 @@ export function Prueba({ modo, urlPagina }: Props): JSX.Element {
     const nueva = nuevaSesion(modo, semilla, seleccion, minutos);
     const ls = almacenLocal();
     if (ls) guardarSesion(ls, nueva);
+    setRecienEmpezada(true);
     setSesion(nueva);
   }
 
@@ -607,6 +689,8 @@ export function Prueba({ modo, urlPagina }: Props): JSX.Element {
           almacen={almacen}
           sesionInicial={sesion}
           urlPagina={urlPagina}
+          componentesConLeccion={componentesConLeccion}
+          enfocarAlEmpezar={recienEmpezada}
           onPersistencia={setPersistente}
           onOtra={otra}
         />
