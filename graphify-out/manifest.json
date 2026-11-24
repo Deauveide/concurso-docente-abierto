@@ -618,9 +618,9 @@
     "semantic_hash": ""
   },
   "src/config/entrenamiento.ts": {
-    "mtime": 1795545334.3924024,
-    "seen": 1795545987.6806524,
-    "ast_hash": "7254b636966f32bc7bd0a708c53a54ae",
+    "mtime": 1795560006.1739724,
+    "seen": 1795560158.305565,
+    "ast_hash": "e6ecb8fdeb6b61d72e7a1ebf0762e10f",
     "semantic_hash": ""
   },
   "src/islands/Practica.tsx": {
@@ -762,9 +762,9 @@
     "semantic_hash": ""
   },
   "tests/unit/entrenamiento.test.ts": {
-    "mtime": 1795543357.6607864,
-    "seen": 1795544529.0552495,
-    "ast_hash": "5929ca77059c154a97451de1d8239cc1",
+    "mtime": 1795559967.7401407,
+    "seen": 1795560158.3059347,
+    "ast_hash": "b0b1e11c13514241e9c4dfa4f0701201",
     "semantic_hash": ""
   },
   "tests/unit/nombres.test.ts": {
@@ -792,9 +792,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/prueba-escrita.mdx": {
-    "mtime": 1795481862.1837325,
-    "seen": 1795540406.0552523,
-    "ast_hash": "2d1442ec184d451996d221ea043c2690",
+    "mtime": 1795560006.1749713,
+    "seen": 1795560158.305995,
+    "ast_hash": "67bc504669e6e6eb9c45a2a882dd7f59",
     "semantic_hash": ""
   },
   "src/islands/Repaso.tsx": {
@@ -996,9 +996,9 @@
     "semantic_hash": ""
   },
   "src/content/casos/lectura-critica/leer-en-dos-lenguas-en-la-guajira.yaml": {
-    "mtime": 1795556411.7323134,
-    "seen": 1795557445.3936331,
-    "ast_hash": "6c794da5d4f413a4a48a2cbab9950264",
+    "mtime": 1795560006.1791553,
+    "seen": 1795560158.3055804,
+    "ast_hash": "59afa208654878d7a21fec7a853f487f",
     "semantic_hash": ""
   },
   "src/content/fuentes/icfes-cuadernillo-lectura-critica-saber-pro-2026.yaml": {
@@ -1050,9 +1050,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/cosecha-1-lo-que-hacen-hoy.yaml": {
-    "mtime": 1795557233.0361476,
-    "seen": 1795557445.3937814,
-    "ast_hash": "0d6a135e9c1da9e70bc1506a635e29e8",
+    "mtime": 1795560006.1769743,
+    "seen": 1795560158.3056614,
+    "ast_hash": "a215a34d249a9829dc7b26dcc585d18b",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/cosecha-2-tesis.yaml": {
@@ -1068,9 +1068,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/cosecha-4-vacio-del-argumento.yaml": {
-    "mtime": 1795557233.0399103,
-    "seen": 1795557445.3937922,
-    "ast_hash": "48682c2d0e9a1f30413f819395a6bf6b",
+    "mtime": 1795560006.1759737,
+    "seen": 1795560158.3056676,
+    "ast_hash": "f1a282ba98a51d21f7344236fbddb45c",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/guajira-1-quien-decide.yaml": {
@@ -1170,9 +1170,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/lectura-critica/que-evalua.mdx": {
-    "mtime": 1795557233.1920457,
-    "seen": 1795557445.3959634,
-    "ast_hash": "074ac75ff44a0bd3474d807add7cd90b",
+    "mtime": 1795560006.180379,
+    "seen": 1795560158.3059933,
+    "ast_hash": "61b25c8ab3c5176d36c7ae5c5f47d581",
     "semantic_hash": ""
   },
   "package-lock.json": {

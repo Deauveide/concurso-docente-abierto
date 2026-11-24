@@ -67,8 +67,8 @@ export const EJES_REFERENCIA: {
 } = {
   oficial: false,
   etiqueta:
-    'Ejes provisionales: reconstruidos por fuentes secundarias a partir de la prueba de 2022. En competencias blandas, los ejes son los valores y las conductas que, según esas fuentes, evaluaron las preguntas de tipo psicotécnico de esa prueba.',
-  fuentes: ['conmerito-simulacros-2026'],
+    'Ejes provisionales: los de competencias blandas vienen del Anexo Técnico de 2026 (numeral 2.1); los demás están reconstruidos por fuentes secundarias a partir de la prueba de 2022.',
+  fuentes: ['conmerito-simulacros-2026', 'anexo-tecnico-2026'],
   porComponente: {
     'lectura-critica': [{ id: 'lectura-critica', nombre: 'Lectura crítica' }],
     'razonamiento-cuantitativo': [
@@ -76,13 +76,10 @@ export const EJES_REFERENCIA: {
       { id: 'razonamiento-matematico', nombre: 'Razonamiento matemático' },
     ],
     'competencias-blandas': [
-      { id: 'compromiso', nombre: 'Compromiso' },
-      { id: 'compromiso-con-la-organizacion', nombre: 'Compromiso con la organización' },
-      { id: 'diligencia', nombre: 'Diligencia' },
-      { id: 'honestidad', nombre: 'Honestidad' },
-      { id: 'iniciativa', nombre: 'Iniciativa' },
-      { id: 'justicia', nombre: 'Justicia' },
-      { id: 'respeto', nombre: 'Respeto' },
+      { id: 'liderazgo', nombre: 'Liderazgo' },
+      { id: 'etica', nombre: 'Ética' },
+      { id: 'trabajo-en-equipo', nombre: 'Trabajo en equipo' },
+      { id: 'ciudadania', nombre: 'Ciudadanía' },
     ],
     pedagogico: [
       { id: 'evaluacion-del-aprendizaje', nombre: 'Evaluación del aprendizaje' },

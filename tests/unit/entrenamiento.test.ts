@@ -36,6 +36,17 @@ describe('formato de la prueba y entrenamiento', () => {
     expect(FORMATO_DIAGNOSTICO.preguntasPorComponente).toBeGreaterThanOrEqual(3);
   });
 
+  it('los ejes de competencias blandas son los cuatro del Anexo Técnico 2.1', () => {
+    expect(EJES_REFERENCIA.porComponente['competencias-blandas'].map((e) => e.id)).toEqual([
+      'liderazgo',
+      'etica',
+      'trabajo-en-equipo',
+      'ciudadania',
+    ]);
+    expect(EJES_REFERENCIA.fuentes).toContain('anexo-tecnico-2026');
+    expect(EJES_REFERENCIA.etiqueta).not.toMatch(/integridad|valores/i);
+  });
+
   it('los ejes de referencia están rotulados y no se repiten', () => {
     if (!EJES_REFERENCIA.oficial) expect(EJES_REFERENCIA.etiqueta).toMatch(/^Ejes provisionales/);
     expect(EJES_REFERENCIA.fuentes.length).toBeGreaterThan(0);
