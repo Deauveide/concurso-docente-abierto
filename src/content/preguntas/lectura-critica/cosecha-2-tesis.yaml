@@ -1,0 +1,22 @@
+titulo: "La tesis de la columna"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [rural]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/columna-la-cosecha-tambien-ensena
+dificultad: 2
+enunciado: "¿Cuál es la tesis que defiende la autora de la columna?"
+opciones:
+  - id: a
+    texto: "Las sanciones por inasistencia hacen que los estudiantes de la vereda abandonen la escuela."
+    justificacion: "Es parte del primer motivo, un argumento que apoya la tesis. Además, la autora lo plantea con cautela («suele»), no como una regla que se cumpla siempre."
+  - id: b
+    texto: "La cosecha de café ofrece saberes de matemáticas, ciencias y escritura para el aula."
+    justificacion: "Es el segundo motivo, de carácter pedagógico. Sirve para sostener la tesis, pero no es la postura central que la columna busca hacer aceptable."
+  - id: c
+    texto: "La escuela rural debería adaptar calendario y currículo a la cosecha en lugar de castigar."
+    justificacion: "La autora lo anuncia con «Sostengo que…» al final del primer párrafo, y los dos motivos, la respuesta a la objeción y la propuesta final están al servicio de esa idea."
+clave: c

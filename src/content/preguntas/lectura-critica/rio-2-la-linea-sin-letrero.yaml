@@ -1,0 +1,22 @@
+titulo: "La línea sin letrero"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [conflicto-posconflicto, rural]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/cuento-los-nombres-del-rio
+dificultad: 2
+enunciado: "En el primer párrafo, la frase «la línea azul de mi hoja se quedó sin letrero» significa que"
+opciones:
+  - id: a
+    texto: "la narradora no alcanzó a terminar a tiempo el mapa que le había pedido la profesora."
+    justificacion: "El problema no es de tiempo. La frase cierra un párrafo dedicado al desacuerdo sobre el nombre del río, y por eso la línea queda sin nombre, no sin terminar."
+  - id: b
+    texto: "el río se había secado y ya no se reconocía en el paisaje de la vereda."
+    justificacion: "La línea azul representa el río en el dibujo; lo que le falta es el letrero, es decir, el nombre. Nada en el cuento indica que el río se haya secado."
+  - id: c
+    texto: "la narradora no sabía cómo llamar al río, porque su familia no estaba de acuerdo."
+    justificacion: "La frase se entiende con lo que viene antes: la abuela lo llama el Arenoso y el papá, La Quebrada. Unir esa información para interpretar la frase es una inferencia puente."
+clave: c

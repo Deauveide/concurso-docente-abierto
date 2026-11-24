@@ -1,0 +1,22 @@
+titulo: "La tarea de la grabadora"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [conflicto-posconflicto, rural]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/cuento-los-nombres-del-rio
+dificultad: 1
+enunciado: "En el cuento, ¿qué tarea propuso la profesora Maryuris con la grabadora?"
+opciones:
+  - id: a
+    texto: "Preguntar a los mayores cómo se llamaban antes los lugares de la vereda."
+    justificacion: "Lo dice el segundo párrafo: la tarea «no era para nosotros sino para los mayores» y consistía en preguntarles cómo se llamaban las cosas antes."
+  - id: b
+    texto: "Grabar a los estudiantes mientras leían en voz alta los nombres del mapa."
+    justificacion: "En el cuento no se graba a los estudiantes leyendo; se graba a los mayores contando. El mapa con los nombres se hace después, al final del año."
+  - id: c
+    texto: "Pedir a los mayores que contaran lo que pasó cuando las familias se fueron."
+    justificacion: "El cuento dice justo lo contrario: de lo que pasó cuando se fueron, la abuela no habló «y la profesora no le preguntó». La tarea era sobre los nombres de los lugares."
+clave: a

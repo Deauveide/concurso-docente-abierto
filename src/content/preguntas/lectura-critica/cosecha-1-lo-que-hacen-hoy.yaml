@@ -1,0 +1,22 @@
+titulo: "Lo que hacen hoy algunos docentes"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [rural]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/columna-la-cosecha-tambien-ensena
+dificultad: 1
+enunciado: "Según la columna, ¿cómo responden hoy algunos docentes de la sede a las ausencias durante la cosecha?"
+opciones:
+  - id: a
+    texto: "Preparan guías de trabajo para que los estudiantes avancen desde la finca."
+    justificacion: "Las guías de trabajo son una de las medidas que la autora propone al consejo académico en el último párrafo; no describen lo que se hace hoy."
+  - id: b
+    texto: "Anotan la inasistencia, citan a los acudientes y dejan que las notas bajen."
+    justificacion: "Es lo que dice de manera explícita el primer párrafo: algunos docentes responden a la ausencia «como si se tratara de una falta» y enumeran esas tres acciones."
+  - id: c
+    texto: "Acompañan a las familias en la recolección para conocer los saberes del campo."
+    justificacion: "Acompañar a las familias es lo que la autora quiere que haga la escuela, no lo que hacen hoy algunos docentes. Confundir la propuesta con la situación actual es un error de lectura literal."
+clave: b

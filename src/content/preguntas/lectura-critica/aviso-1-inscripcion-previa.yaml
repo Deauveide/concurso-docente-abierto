@@ -1,0 +1,22 @@
+titulo: "La actividad con inscripción"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [urbano, discapacidad-inclusion]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/aviso-semana-de-la-lectura-accesible
+dificultad: 1
+enunciado: "Según el aviso, ¿qué actividad exige inscribirse antes?"
+opciones:
+  - id: a
+    texto: "Los cuentos para la primera infancia del sábado."
+    justificacion: "Para esa actividad el aviso dice que no se requiere inscripción; lo que pide es que los niños asistan con una persona adulta."
+  - id: b
+    texto: "El taller de escritura de cartas del martes."
+    justificacion: "Es la única fila con cupo limitado: 12 personas, con inscripción en el mostrador hasta el lunes 8."
+  - id: c
+    texto: "El club de lectura en voz alta del lunes."
+    justificacion: "La fila del club dice expresamente que no requiere inscripción. Su apoyo es la interpretación en Lengua de Señas Colombiana."
+clave: b

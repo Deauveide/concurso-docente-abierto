@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1795543357.6617863,
-    "seen": 1795544529.0551374,
-    "ast_hash": "8a887a5006318f24699b00208564655f",
+    "mtime": 1795555765.1560848,
+    "seen": 1795557445.3955195,
+    "ast_hash": "6d26452d8b3b161597f7649b71db628a",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -576,15 +576,15 @@
     "semantic_hash": ""
   },
   "tests/e2e/accesibilidad.spec.ts": {
-    "mtime": 1795554837.205798,
-    "seen": 1795555427.3543136,
-    "ast_hash": "70dd349ee7bc413c5a26d997077c5775",
+    "mtime": 1795555765.158092,
+    "seen": 1795557445.3955429,
+    "ast_hash": "2ec7b39014e36ee02eb5899629199fa7",
     "semantic_hash": ""
   },
   "tests/e2e/sin-conexion.spec.ts": {
-    "mtime": 1795555021.2480214,
-    "seen": 1795555427.3543859,
-    "ast_hash": "08471c1b7e3e34d540dc75e09be0bc92",
+    "mtime": 1795556790.4206822,
+    "seen": 1795557445.3956852,
+    "ast_hash": "f2ac20d64456272fdb754ce39cb51238",
     "semantic_hash": ""
   },
   "public/icono.svg": {
@@ -975,6 +975,204 @@
     "mtime": 1795554837.0074615,
     "seen": 1795555427.3543804,
     "ast_hash": "67700731c139d25b32f2f74e62c037e8",
+    "semantic_hash": ""
+  },
+  "src/content/casos/lectura-critica/aviso-semana-de-la-lectura-accesible.yaml": {
+    "mtime": 1795556420.2225637,
+    "seen": 1795557445.3936229,
+    "ast_hash": "e310f8862d216a69a1b5da131826fe15",
+    "semantic_hash": ""
+  },
+  "src/content/casos/lectura-critica/columna-la-cosecha-tambien-ensena.yaml": {
+    "mtime": 1795556407.1935394,
+    "seen": 1795557445.393627,
+    "ast_hash": "56438498df06f8594b67df2ce6a5945d",
+    "semantic_hash": ""
+  },
+  "src/content/casos/lectura-critica/cuento-los-nombres-del-rio.yaml": {
+    "mtime": 1795556416.0172563,
+    "seen": 1795557445.3936307,
+    "ast_hash": "901cbab1216bac16c40ece48e20aac7c",
+    "semantic_hash": ""
+  },
+  "src/content/casos/lectura-critica/leer-en-dos-lenguas-en-la-guajira.yaml": {
+    "mtime": 1795556411.7323134,
+    "seen": 1795557445.3936331,
+    "ast_hash": "6c794da5d4f413a4a48a2cbab9950264",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/icfes-cuadernillo-lectura-critica-saber-pro-2026.yaml": {
+    "mtime": 1795556317.3457887,
+    "seen": 1795557445.393704,
+    "ast_hash": "01e540095e280a8e600cd8a6baf3ef3b",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/icfes-marco-lectura-critica-2021.yaml": {
+    "mtime": 1795556365.188897,
+    "seen": 1795557445.3937066,
+    "ast_hash": "369cddf2137ac956ff1959dcb147e268",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/ley-1381-2010.yaml": {
+    "mtime": 1795556317.4149106,
+    "seen": 1795557445.3937106,
+    "ast_hash": "40aeb7254b9535e2bde5827ed9ef9912",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/mincultura-caracterizacion-wayuu.yaml": {
+    "mtime": 1795556317.4766946,
+    "seen": 1795557445.3937168,
+    "ast_hash": "d85ec08f7c4c426be987fe0ceada5b08",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/aviso-1-inscripcion-previa.yaml": {
+    "mtime": 1795557233.0494595,
+    "seen": 1795557445.3937619,
+    "ast_hash": "0f9162884e11719e3f6fd973c832c005",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/aviso-2-interpretacion-en-lengua-de-senas.yaml": {
+    "mtime": 1795557233.0494595,
+    "seen": 1795557445.393767,
+    "ast_hash": "9841058451343260559e578f64848c40",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/aviso-3-la-nota-al-pie.yaml": {
+    "mtime": 1795557233.0494595,
+    "seen": 1795557445.3937726,
+    "ast_hash": "2abeb6bcab60f62235b2f9922a12f7e5",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/aviso-4-acceso-al-taller.yaml": {
+    "mtime": 1795557233.0494595,
+    "seen": 1795557445.3937762,
+    "ast_hash": "3acb76e8db7766ec40848ae676791f95",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/cosecha-1-lo-que-hacen-hoy.yaml": {
+    "mtime": 1795557233.0361476,
+    "seen": 1795557445.3937814,
+    "ast_hash": "0d6a135e9c1da9e70bc1506a635e29e8",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/cosecha-2-tesis.yaml": {
+    "mtime": 1795557233.0381577,
+    "seen": 1795557445.393786,
+    "ast_hash": "c8778997c32a2dc9a12cfb69742410b0",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/cosecha-3-funcion-de-la-objecion.yaml": {
+    "mtime": 1795557233.0381577,
+    "seen": 1795557445.3937888,
+    "ast_hash": "561f84808264ccfadc4e28854c5cb276",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/cosecha-4-vacio-del-argumento.yaml": {
+    "mtime": 1795557233.0399103,
+    "seen": 1795557445.3937922,
+    "ast_hash": "48682c2d0e9a1f30413f819395a6bf6b",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/guajira-1-quien-decide.yaml": {
+    "mtime": 1795557233.0399103,
+    "seen": 1795557445.393797,
+    "ast_hash": "d7b0faa87a82c0dcd71020c1af4a935c",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/guajira-2-organizacion-del-texto.yaml": {
+    "mtime": 1795557233.0419211,
+    "seen": 1795557445.3938024,
+    "ast_hash": "6b037a59c51aaf3ee4a7e90d17dddb6c",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/guajira-3-respuesta-a-una-objecion.yaml": {
+    "mtime": 1795557233.0434315,
+    "seen": 1795557445.393808,
+    "ast_hash": "361ed0c7819030f0cbd11a34aee1d081",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/rio-1-la-tarea-de-la-grabadora.yaml": {
+    "mtime": 1795557233.0434315,
+    "seen": 1795557445.3938127,
+    "ast_hash": "f69ec40338c7eb24c191a5e766d15428",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/rio-2-la-linea-sin-letrero.yaml": {
+    "mtime": 1795557233.045441,
+    "seen": 1795557445.39382,
+    "ast_hash": "10478aa70e0a7d297ac8ec5ab39cffb3",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/rio-3-el-silencio-de-la-abuela.yaml": {
+    "mtime": 1795557233.045441,
+    "seen": 1795557445.3938255,
+    "ast_hash": "7acd567b1c2d069183364615d10d15a9",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/rio-4-el-gesto-del-padre.yaml": {
+    "mtime": 1795557233.0474505,
+    "seen": 1795557445.393831,
+    "ast_hash": "724d3e921d9c263c4dbb0038e6b9bc01",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/lectura-critica/rio-5-la-memoria-del-lugar.yaml": {
+    "mtime": 1795557233.0474505,
+    "seen": 1795557445.3938363,
+    "ast_hash": "6f722ed9119bf20d27bd0054ffec0799",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/lectura-critica/argumento.yaml": {
+    "mtime": 1795556657.458091,
+    "seen": 1795557445.393842,
+    "ast_hash": "af192503beaa2e1f4d29c858ce23a4e6",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/lectura-critica/inferencia.yaml": {
+    "mtime": 1795556637.4564703,
+    "seen": 1795557445.3938465,
+    "ast_hash": "db5e6716f7b15546df9225c01d68b279",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/lectura-critica/intencion-comunicativa.yaml": {
+    "mtime": 1795556637.4564703,
+    "seen": 1795557445.3938506,
+    "ast_hash": "9e46752eadcdc5629b18a58d7094e3e6",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/lectura-critica/secuencia-explicativa.yaml": {
+    "mtime": 1795556657.459848,
+    "seen": 1795557445.3938553,
+    "ast_hash": "a5ffcab9ee65451ad7c9429c5e4256cf",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/lectura-critica/tesis.yaml": {
+    "mtime": 1795556637.4486814,
+    "seen": 1795557445.3938582,
+    "ast_hash": "4ab62d54f04643d116ccc1701ab2000d",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/lectura-critica/textos-continuos-y-discontinuos.yaml": {
+    "mtime": 1795556637.4584825,
+    "seen": 1795557445.3938637,
+    "ast_hash": "6c588cbf31bbf2d3a59fb779d380be37",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/lectura-critica/tipologia-textual.yaml": {
+    "mtime": 1795556637.4604921,
+    "seen": 1795557445.3938687,
+    "ast_hash": "18df0bee7f4a269a9ef84628518bdb79",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/lectura-critica/tres-afirmaciones.yaml": {
+    "mtime": 1795556657.4618604,
+    "seen": 1795557445.3938744,
+    "ast_hash": "f499140fad995769994dabddc5d1bd3a",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/aprende/lectura-critica/que-evalua.mdx": {
+    "mtime": 1795557233.1920457,
+    "seen": 1795557445.3959634,
+    "ast_hash": "074ac75ff44a0bd3474d807add7cd90b",
     "semantic_hash": ""
   },
   "package-lock.json": {

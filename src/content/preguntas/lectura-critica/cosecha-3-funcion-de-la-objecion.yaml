@@ -1,0 +1,22 @@
+titulo: "La función del párrafo de la objeción"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [rural]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/columna-la-cosecha-tambien-ensena
+dificultad: 2
+enunciado: "En la columna, el párrafo que empieza «Se dirá que flexibilizar el calendario…» cumple la función de"
+opciones:
+  - id: a
+    texto: "anticipar una objeción posible y responderla para sostener la tesis."
+    justificacion: "La autora formula lo que diría alguien en contra, reconoce que merece respeto y distingue proteger de acompañar para mostrar que la objeción no derriba su propuesta."
+  - id: b
+    texto: "presentar una segunda tesis que corrige la planteada en el primer párrafo."
+    justificacion: "El párrafo no cambia la postura de la autora: la defiende frente a una crítica. Al cerrarlo insiste en que la escuela debe estar presente durante la cosecha, en la línea de la tesis del primer párrafo."
+  - id: c
+    texto: "admitir que la propuesta de flexibilizar el calendario favorece el trabajo infantil."
+    justificacion: "La autora reconoce que la objeción merece respeto, pero no la acepta: dice que confunde dos cosas. Leer esa concesión como si fuera una aceptación es un error frecuente."
+clave: a

@@ -54,10 +54,9 @@ test('con el service worker activo, una página que no existe muestra la página
   );
 });
 
-// Mientras el banco real esté vacío, la práctica termina su carga en «sin preguntas» y no en data-listo:
-// ambos estados prueban que el banco salió de la caché; el fallo de carga es otro elemento (.error-carga).
+// El banco de lectura crítica ya tiene preguntas: la práctica debe quedar lista con el banco de la caché.
 for (const [ruta, listo] of [
-  ['./entrenar/practica/lectura-critica/', '.practica-contenedor[data-listo="true"], .sin-preguntas'],
+  ['./entrenar/practica/lectura-critica/', '.practica-contenedor[data-listo="true"]'],
   ['./entrenar/', '.mi-ruta[data-listo="true"]'],
 ] as const) {
   test(`la práctica abre sin conexión con su banco: ${ruta}`, async ({ page, context }) => {

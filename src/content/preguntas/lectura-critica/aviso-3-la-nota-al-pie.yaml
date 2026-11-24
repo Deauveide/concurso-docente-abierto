@@ -1,0 +1,22 @@
+titulo: "La nota al pie y la tabla"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [urbano, discapacidad-inclusion]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/aviso-semana-de-la-lectura-accesible
+dificultad: 2
+enunciado: "¿Qué relación tiene la nota al pie con la columna «Apoyos disponibles»?"
+opciones:
+  - id: a
+    texto: "La complementa: dice cómo pedir los apoyos que no están en la lista."
+    justificacion: "La nota parte de lo que «no aparece en esta tabla» y ofrece un canal y un plazo para pedirlo. Identificar cómo se relacionan los elementos de un texto discontinuo es una tarea del nivel inferencial."
+  - id: b
+    texto: "La contradice: advierte que los apoyos listados en la tabla no están garantizados."
+    justificacion: "La nota no pone en duda los apoyos de la tabla. Su «haremos lo posible» se refiere solo a los apoyos nuevos que alguien pida."
+  - id: c
+    texto: "La resume: repite en una frase los apoyos que ofrece cada actividad de la semana."
+    justificacion: "La nota no repite ningún apoyo de la tabla; habla de los que faltan. Un resumen recogería lo ya dicho, y esta nota agrega información nueva."
+clave: a

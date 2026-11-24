@@ -1,0 +1,22 @@
+titulo: "Un vacío del argumento"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [rural]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/columna-la-cosecha-tambien-ensena
+dificultad: 3
+enunciado: "Una integrante del consejo académico quiere evaluar la solidez de la columna antes de votar la propuesta. ¿Qué observación señala un vacío real del argumento?"
+opciones:
+  - id: a
+    texto: "La autora no da cifras del precio del café, de modo que su segundo motivo queda sin fundamento."
+    justificacion: "El precio del grano aparece solo como ejemplo de algo que puede estudiarse en el aula; el segundo motivo no depende de esa cifra, así que su ausencia no lo debilita."
+  - id: b
+    texto: "La autora no dice qué edades ni qué tareas serían compatibles con proteger a los estudiantes."
+    justificacion: "Toda la respuesta a la objeción descansa en distinguir «proteger» de «acompañar», pero la columna no dice dónde está el límite. Ese criterio es el que el consejo necesitaría para decidir sin desproteger a nadie."
+  - id: c
+    texto: "La autora trabaja en la sede, así que su opinión sobre la escuela no puede tomarse como válida."
+    justificacion: "Descartar un argumento por quien lo dice, y no por lo que dice, ataca a la persona y deja intactas sus razones. Que la autora sea docente de la sede no vuelve falsos sus motivos: hay que examinarlos."
+clave: b

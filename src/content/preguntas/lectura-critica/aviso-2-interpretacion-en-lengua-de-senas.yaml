@@ -1,0 +1,22 @@
+titulo: "La actividad con intérprete"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [urbano, discapacidad-inclusion]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/aviso-semana-de-la-lectura-accesible
+dificultad: 1
+enunciado: "Una persona sorda que se comunica en Lengua de Señas Colombiana quiere ir a una actividad con interpretación. Según el aviso, ¿cuándo puede hacerlo?"
+opciones:
+  - id: a
+    texto: "El jueves a las 6:00 p. m., en el cine foro con subtítulos."
+    justificacion: "El cine foro ofrece subtítulos descriptivos y audiodescripción, que son apoyos valiosos, pero la pregunta es por la interpretación, y el aviso no menciona intérprete de lengua de señas para esa actividad."
+  - id: b
+    texto: "El martes a las 10:00 a. m., en el taller de cartas."
+    justificacion: "El taller ofrece materiales en braille y el acompañamiento de una tiflóloga; el aviso no menciona intérprete de lengua de señas para esa actividad."
+  - id: c
+    texto: "El lunes o el miércoles a las 4:00 p. m., en el club."
+    justificacion: "La fila del club de lectura en voz alta es la única que menciona un intérprete de Lengua de Señas Colombiana, y ese club se reúne lunes y miércoles a las 4:00 p. m."
+clave: c

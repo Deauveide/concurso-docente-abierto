@@ -1,8 +1,9 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { EJES_REFERENCIA, FORMATO_PRUEBA } from '../../src/config/entrenamiento';
 import type { DatosOpec } from '../../src/lib/entidades';
 import {
+  type ComponentePractica,
   esquemaCaso,
   esquemaFicha,
   esquemaFuente,
@@ -26,6 +27,36 @@ const idsFuentes = new Set(fuentes.map((f) => f.id));
 const casosMap = new Map(casos.map((c) => [c.id, c.datos as Record<string, unknown>]));
 const opec = JSON.parse(readFileSync('src/data/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
 const slugsOpec = new Set(opec.entidades.map((e) => e.slug));
+
+type PiezaSemilla = { componente?: string; dificultad?: number; contextos?: string[]; ejes?: string[] };
+
+/** Mínimos del contenido semilla de un componente (proceso común de las Tasks 10 a 14). */
+function metaSemilla(
+  componente: ComponentePractica,
+  meta: { preguntas: number; tarjetas: number; contextos: number }
+): void {
+  it(`semilla de ${componente}`, () => {
+    const delComponente = (registros: { datos: unknown }[]) =>
+      registros.map((r) => r.datos as PiezaSemilla).filter((d) => d.componente === componente);
+    const propias = delComponente(preguntas);
+    expect(propias.length, `${componente}: preguntas`).toBeGreaterThanOrEqual(meta.preguntas);
+    for (const nivel of [1, 2, 3]) {
+      const n = propias.filter((p) => p.dificultad === nivel).length;
+      expect(n, `${componente}: preguntas de dificultad ${nivel}`).toBeGreaterThanOrEqual(3);
+    }
+    expect(delComponente(tarjetas).length, `${componente}: tarjetas`).toBeGreaterThanOrEqual(meta.tarjetas);
+    const contextos = new Set([...propias, ...delComponente(casos)].flatMap((p) => p.contextos ?? []));
+    expect(contextos.size, `${componente}: contextos distintos`).toBeGreaterThanOrEqual(meta.contextos);
+    const ejesCubiertos = new Set(propias.flatMap((p) => p.ejes ?? []));
+    for (const eje of EJES_REFERENCIA.porComponente[componente]) {
+      expect(ejesCubiertos.has(eje.id), `${componente}: ninguna pregunta cubre el eje "${eje.id}"`).toBe(true);
+    }
+    expect(
+      existsSync(`${BASE}/lecciones/aprende/${componente}/que-evalua.mdx`),
+      `${componente}: falta la lección aprende/${componente}/que-evalua.mdx`
+    ).toBe(true);
+  });
+}
 
 describe('integridad del contenido', () => {
   it('toda fuente cumple el esquema', () => {
@@ -171,4 +202,8 @@ describe('integridad del contenido', () => {
       expect(slugsOpec.has(slug ?? ''), `ficha ${id}: el slug "${slug}" no está en opec-lengua-castellana.json`).toBe(true);
     }
   });
+});
+
+describe('contenido semilla', () => {
+  metaSemilla('lectura-critica', { preguntas: 12, tarjetas: 5, contextos: 3 });
 });

@@ -1,0 +1,22 @@
+titulo: "El silencio de la abuela"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [conflicto-posconflicto, rural]
+fuentes: [icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/cuento-los-nombres-del-rio
+dificultad: 2
+enunciado: "¿Qué sugiere el cuento con la frase «De lo que pasó cuando nos fuimos no habló, y la profesora no le preguntó»?"
+opciones:
+  - id: a
+    texto: "Que la abuela no recordaba bien los años en que la familia vivió fuera de la vereda."
+    justificacion: "La abuela recuerda con detalle muchos lugares durante tres tardes. Su silencio es selectivo, no un olvido: calla un tema concreto."
+  - id: b
+    texto: "Que algo doloroso rodeó la salida de la familia y que la profesora respetó ese silencio."
+    justificacion: "El cuento no nombra lo que pasó, pero el contraste entre lo mucho que la abuela cuenta y lo único que calla lo sugiere. Que la profesora no pregunte muestra cuidado, no desinterés."
+  - id: c
+    texto: "Que a la profesora no le interesaba la historia de las familias que habían regresado."
+    justificacion: "La profesora dedica la tarea a escuchar a los mayores y, con lo que cuentan, el curso arma un mapa de cuarenta y dos nombres. No preguntar por lo doloroso es una forma de respeto, no de desinterés."
+clave: b

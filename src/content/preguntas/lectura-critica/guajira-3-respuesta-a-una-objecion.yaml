@@ -1,0 +1,22 @@
+titulo: "Responder a una objeción con el texto"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [etnico-indigena, frontera]
+fuentes: [ley-1381-2010, icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/leer-en-dos-lenguas-en-la-guajira
+dificultad: 3
+enunciado: "Un funcionario afirma: «Si los niños aprenden a leer primero en wayuunaiki, aprenderán peor el castellano». De acuerdo con el texto, ¿cómo le responderían las docentes de la escuela?"
+opciones:
+  - id: a
+    texto: "Que el castellano no hace falta en esa escuela, porque la ley obliga a enseñar solo la lengua nativa."
+    justificacion: "La ley hace obligatoria la enseñanza de la lengua nativa, pero no excluye el castellano: manda acordar la intensidad de cada una (Ley 1381 de 2010, art. 20). Además, las docentes enseñan castellano desde el primer grado."
+  - id: b
+    texto: "Que leer primero en la lengua que se domina permite comprender y luego llevar eso al castellano."
+    justificacion: "Es el razonamiento del último párrafo: la lengua propia no es un obstáculo, sino el camino hacia las dos lenguas. Relacionar un enunciado externo con el texto es una tarea del nivel crítico."
+  - id: c
+    texto: "Que el castellano debe enseñarse solo por escrito, para no interferir con la lengua de las familias."
+    justificacion: "El texto dice lo contrario: el castellano entra primero por la conversación y la canción, y después por la escritura. Esta respuesta invierte el orden que describen las docentes."
+clave: b

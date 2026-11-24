@@ -18,6 +18,7 @@ const paginas = [
   './entrenar/cuestionario/',
   './aprende/',
   './aprende/prueba-escrita/',
+  './aprende/lectura-critica/que-evalua/',
   './revision/',
   './esta-pagina-no-existe/',
 ];

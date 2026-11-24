@@ -1,0 +1,22 @@
+titulo: "Quién decide el tiempo de cada lengua"
+componente: lectura-critica
+ejes: [lectura-critica]
+contextos: [etnico-indigena, frontera]
+fuentes: [ley-1381-2010, icfes-marco-lectura-critica-2021]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+caso: lectura-critica/leer-en-dos-lenguas-en-la-guajira
+dificultad: 1
+enunciado: "Según el texto, ¿cómo se define cuánto tiempo se dedica a la lengua nativa y cuánto al castellano en las escuelas de las comunidades?"
+opciones:
+  - id: a
+    texto: "Lo decide cada docente según el dominio de la lengua que tengan sus estudiantes."
+    justificacion: "El texto atribuye la decisión a un acuerdo entre autoridades, no a cada docente. Las docentes de la escuela descrita deciden cómo alfabetizar, pero dentro de ese marco."
+  - id: b
+    texto: "Lo fija el Ministerio de Cultura, porque las lenguas nativas son patrimonio inmaterial."
+    justificacion: "El texto dice que estas lenguas son patrimonio cultural inmaterial y cita al Ministerio de Cultura sobre el wayuunaiki, pero no le atribuye esa decisión. Mezclar dos datos cercanos es un error de lectura literal."
+  - id: c
+    texto: "Se acuerda entre las autoridades educativas del Estado y las de las comunidades."
+    justificacion: "Lo dice de manera explícita el primer párrafo, y coincide con la norma: la intensidad de la enseñanza se determina por acuerdo entre esas autoridades, en el marco de los procesos etnoeducativos (Ley 1381 de 2010, art. 20)."
+clave: c
