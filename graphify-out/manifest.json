@@ -1176,9 +1176,9 @@
     "semantic_hash": ""
   },
   "src/content/casos/razonamiento-cuantitativo/asistencia-en-una-semana-de-lluvias.yaml": {
-    "mtime": 1795561089.9934113,
-    "seen": 1795561761.6125522,
-    "ast_hash": "a16de03c2c7c3eea0d14d48bb89214e8",
+    "mtime": 1795562754.7844744,
+    "seen": 1795562774.0731633,
+    "ast_hash": "3c4e955d269a866239c29f99f87bda5d",
     "semantic_hash": ""
   },
   "src/content/casos/razonamiento-cuantitativo/el-restaurante-escolar-y-la-pesca.yaml": {
@@ -1230,9 +1230,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/asistencia-3-un-numero-representativo.yaml": {
-    "mtime": 1795561121.511578,
-    "seen": 1795561761.6133087,
-    "ast_hash": "0e093fbf2d9b3ba5397748801d986955",
+    "mtime": 1795562674.3030574,
+    "seen": 1795562774.0735023,
+    "ast_hash": "c41e1478d65ed5a5ef3db1ac24016f3e",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/matricula-1-peso-de-la-central.yaml": {
@@ -1344,9 +1344,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/razonamiento-cuantitativo/que-evalua.mdx": {
-    "mtime": 1795562411.3138702,
-    "seen": 1795562615.1635346,
-    "ast_hash": "66ec1d09d4fbecf598ce140cf5abfa37",
+    "mtime": 1795562674.3050587,
+    "seen": 1795562774.0743654,
+    "ast_hash": "fb783b559b809db399a2ab9f1656effa",
     "semantic_hash": ""
   },
   "package-lock.json": {

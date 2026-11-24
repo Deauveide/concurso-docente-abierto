@@ -8,7 +8,7 @@ ejes: [razonamiento-matematico]
 contextos: [urbano, frontera, migracion]
 caso: razonamiento-cuantitativo/asistencia-en-una-semana-de-lluvias
 dificultad: 3
-enunciado: "Para su informe, el comité quiere un solo número que represente la asistencia habitual del grupo esa semana, sin que lo arrastre lo ocurrido el jueves. ¿Cuál conviene usar?"
+enunciado: "Para su informe, la coordinación quiere un solo número que represente la asistencia habitual del grupo esa semana, sin que lo arrastre lo ocurrido el jueves. ¿Cuál conviene usar?"
 opciones:
   - id: a
     texto: "La mediana, 30, porque no cambia aunque el dato del jueves sea mucho más bajo que los demás."
