@@ -1,0 +1,61 @@
+import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+import { usarBancoDePrueba } from './ayudas';
+
+test.describe('repaso de tarjetas', () => {
+  test.use({ serviceWorkers: 'block' });
+
+  test.beforeEach(async ({ page }) => {
+    await usarBancoDePrueba(page);
+  });
+
+  async function abrir(page: import('@playwright/test').Page) {
+    await page.goto('./entrenar/repaso/');
+    await expect(page.locator('.repaso-contenedor')).toHaveAttribute('data-listo', 'true');
+  }
+
+  test('muestra la respuesta y califica', async ({ page }) => {
+    await abrir(page);
+    await expect(page.getByRole('status').filter({ hasText: 'Te quedan 3 tarjetas' })).toBeVisible();
+    await page.getByRole('button', { name: 'Mostrar respuesta' }).click();
+    await expect(page.getByText('¿Qué tan bien lo recordaste?')).toBeVisible();
+    await page.getByRole('button', { name: 'Bien' }).click();
+    await expect(page.getByRole('status').filter({ hasText: 'Te quedan 2 tarjetas' })).toBeVisible();
+  });
+
+  test('doble toque en Bien cuenta un solo repaso', async ({ page }) => {
+    await abrir(page);
+    await page.getByRole('button', { name: 'Mostrar respuesta' }).click();
+    await page.getByRole('button', { name: 'Bien' }).dblclick();
+    await expect(page.getByRole('status').filter({ hasText: 'Te quedan 2 tarjetas' })).toBeVisible();
+  });
+
+  test('lo repasado no vuelve hoy al recargar', async ({ page }) => {
+    await abrir(page);
+    for (let i = 0; i < 3; i++) {
+      await page.getByRole('button', { name: 'Mostrar respuesta' }).click();
+      await page.getByRole('button', { name: 'Fácil' }).click();
+    }
+    await expect(page.getByText('No tienes tarjetas pendientes por ahora')).toBeVisible();
+    await page.reload();
+    await expect(page.getByText('No tienes tarjetas pendientes por ahora')).toBeVisible();
+  });
+
+  test('sin violaciones WCAG con la respuesta visible', async ({ page }) => {
+    await abrir(page);
+    await page.getByRole('button', { name: 'Mostrar respuesta' }).click();
+    const resultado = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+      .analyze();
+    expect(resultado.violations).toEqual([]);
+  });
+});
+
+test.describe('repaso sin javascript', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('sin JavaScript avisa', async ({ page }) => {
+    await page.goto('./entrenar/repaso/');
+    expect(await page.content()).toContain('El repaso necesita JavaScript');
+  });
+});

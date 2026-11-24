@@ -618,9 +618,9 @@
     "semantic_hash": ""
   },
   "src/config/entrenamiento.ts": {
-    "mtime": 1795481824.3562362,
-    "seen": 1795540406.0548127,
-    "ast_hash": "f4a8d228a61f400881bb7098a2a712f9",
+    "mtime": 1795540834.3343892,
+    "seen": 1795540885.2501516,
+    "ast_hash": "9f2271fc231dcabe8a0c5504faf44c78",
     "semantic_hash": ""
   },
   "src/islands/Practica.tsx": {
@@ -795,6 +795,36 @@
     "mtime": 1795481862.1837325,
     "seen": 1795540406.0552523,
     "ast_hash": "2d1442ec184d451996d221ea043c2690",
+    "semantic_hash": ""
+  },
+  "src/islands/Repaso.tsx": {
+    "mtime": 1795540685.4150476,
+    "seen": 1795540885.250378,
+    "ast_hash": "3bb3cd04b4c1f428c8d847953fd49d2b",
+    "semantic_hash": ""
+  },
+  "src/lib/repaso.ts": {
+    "mtime": 1795540623.903139,
+    "seen": 1795540885.250504,
+    "ast_hash": "64655ffb036a85b4ad50c709a6a0bff6",
+    "semantic_hash": ""
+  },
+  "src/pages/entrenar/repaso.astro": {
+    "mtime": 1795540689.4651005,
+    "seen": 1795540885.2505827,
+    "ast_hash": "ea44e2a0cd7d540b680e575a7c591819",
+    "semantic_hash": ""
+  },
+  "tests/e2e/repaso.spec.ts": {
+    "mtime": 1795540596.0380442,
+    "seen": 1795540885.2507164,
+    "ast_hash": "0486b21a0801d27f5c337260cbb8390c",
+    "semantic_hash": ""
+  },
+  "tests/unit/repaso.test.ts": {
+    "mtime": 1795540595.9333618,
+    "seen": 1795540885.2508383,
+    "ast_hash": "8354385bc6b69d76c3e1986b347163a9",
     "semantic_hash": ""
   },
   "package-lock.json": {

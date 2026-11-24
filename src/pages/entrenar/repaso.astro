@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { Repaso } from '../../islands/Repaso';
+import { unirRuta } from '../../lib/rutas';
+import { SITIO } from '../../config/sitio';
+
+const urlPagina = `${SITIO.urlBase}${unirRuta('/entrenar/', 'repaso/')}`;
+---
+<Base
+  titulo="Repaso de tarjetas"
+  descripcion="Repaso espaciado de tarjetas para recordar conceptos y normas del concurso docente."
+>
+  <p class="antetitulo">Entrenamiento</p>
+  <h1>Repaso de tarjetas</h1>
+  <p>
+    El repaso espaciado te muestra cada tarjeta justo antes de que la olvides: lo que recuerdas
+    bien vuelve más tarde y lo que se te escapa vuelve pronto.
+  </p>
+
+  <noscript>
+    <p class="aviso-sin-js">
+      El repaso necesita JavaScript. Actívalo en tu navegador para usarlo.
+    </p>
+  </noscript>
+  <Repaso client:load urlPagina={urlPagina} />
+</Base>

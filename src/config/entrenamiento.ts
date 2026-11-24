@@ -45,3 +45,6 @@ export const FORMATO_DIAGNOSTICO: {
 } = {
   preguntasPorComponente: 4,
 };
+
+/** Tarjetas nuevas que se introducen por día en el repaso espaciado. */
+export const NUEVAS_POR_DIA = 10;
