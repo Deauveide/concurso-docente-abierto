@@ -204,6 +204,19 @@ test.describe('diagnóstico y simulacro', () => {
     await expect(page.getByRole('button', { name: 'Empezar el simulacro' })).toHaveCount(0);
   });
 
+  test('sin violaciones WCAG en el diagnóstico: inicio, prueba y resultado', async ({ page }) => {
+    await abrir(page, './entrenar/diagnostico/');
+    await sinViolaciones(page);
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    await page.locator('article[data-pregunta] input[type="radio"]').first().check();
+    await sinViolaciones(page);
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'Resultado' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Mi ruta' })).toBeVisible();
+    await sinViolaciones(page);
+  });
+
   test('sin violaciones WCAG durante la prueba y en el resultado', async ({ page }) => {
     await abrir(page, './entrenar/simulacro/');
     await sinViolaciones(page);

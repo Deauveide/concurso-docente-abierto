@@ -864,9 +864,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/prueba.spec.ts": {
-    "mtime": 1795543724.3770385,
-    "seen": 1795544529.0552022,
-    "ast_hash": "63e65fa77fee8953dd2e58796f638d1c",
+    "mtime": 1795544959.3426783,
+    "seen": 1795545083.4453025,
+    "ast_hash": "6dbea819227936311ba6d4eb90377b0e",
     "semantic_hash": ""
   },
   "tests/unit/prueba.test.ts": {
