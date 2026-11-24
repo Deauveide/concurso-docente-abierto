@@ -26,8 +26,12 @@
   "24": "MiRuta.tsx",
   "25": "package.json",
   "26": "Cuestionario.tsx",
-  "28": "Practica.tsx",
+  "27": "Repaso.tsx",
+  "28": "Cuestionario.tsx",
   "29": "ComponentePractica",
   "30": "progreso.ts",
-  "33": "prueba-escrita.mdx"
+  "31": "ComponentePractica",
+  "32": "dominio.ts",
+  "33": "prueba-escrita.mdx",
+  "34": "AlmacenProgreso"
 }

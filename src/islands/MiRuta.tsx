@@ -21,7 +21,8 @@ import {
   UMBRAL_REPASO_EJE,
 } from '../config/entrenamiento';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
-import { cargarBancos } from './Prueba';
+import { almacenLocal, cargarBancos } from './Prueba';
+import { borrarSesiones } from '../lib/sesion-prueba';
 
 interface Carga {
   almacen: AlmacenProgreso;
@@ -115,6 +116,8 @@ export function MiRuta(): JSX.Element {
     setBorrando(true);
     try {
       await carga.almacen.borrarTodo();
+      const ls = almacenLocal();
+      if (ls) borrarSesiones(ls);
       setIntentos([]);
       setPendientes(
         tarjetasPendientes(carga.idsTarjetas, {}, new Date(), NUEVAS_POR_DIA).length

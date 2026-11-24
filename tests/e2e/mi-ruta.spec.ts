@@ -116,6 +116,25 @@ test.describe('Mi ruta', () => {
     await expect(page.getByRole('link', { name: /Haz el diagnóstico/ })).toBeVisible();
   });
 
+  test('borrar mi progreso también borra las pruebas en curso', async ({ page }) => {
+    await page.goto('./entrenar/simulacro/');
+    await expect(page.locator('.prueba-contenedor')).toHaveAttribute('data-listo', 'true');
+    await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
+    await page.locator('input[type="radio"]').first().check();
+    await page.reload();
+    await expect(page.locator('.prueba-contenedor')).toHaveAttribute('data-listo', 'true');
+    await expect(page.getByRole('button', { name: 'Empezar el simulacro' })).toHaveCount(0);
+
+    await abrir(page);
+    await page.getByRole('button', { name: 'Borrar mi progreso' }).click();
+    await page.getByRole('button', { name: 'Sí, borrar' }).click();
+    await expect(page.getByText('Tu progreso se borró de este navegador.')).toBeVisible();
+
+    await page.goto('./entrenar/simulacro/');
+    await expect(page.locator('.prueba-contenedor')).toHaveAttribute('data-listo', 'true');
+    await expect(page.getByRole('button', { name: 'Empezar el simulacro' })).toBeVisible();
+  });
+
   test('la cuenta regresiva usa la hora de Colombia', async ({ page }) => {
     // 03:00 UTC del 21 de noviembre son las 22:00 del 20 en Bogotá: faltan 254 días, no 253.
     await page.clock.setFixedTime(new Date('2026-11-21T03:00:00Z'));

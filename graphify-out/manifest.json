@@ -846,9 +846,9 @@
     "semantic_hash": ""
   },
   "src/lib/sesion-prueba.ts": {
-    "mtime": 1795542210.407924,
-    "seen": 1795543272.9934947,
-    "ast_hash": "e244d100fd9fbcf4a65a48e29233ce0c",
+    "mtime": 1795546203.9228802,
+    "seen": 1795546318.517081,
+    "ast_hash": "cc21d30516c84cb0fb921a5483be5a21",
     "semantic_hash": ""
   },
   "src/pages/entrenar/diagnostico.astro": {
@@ -876,9 +876,9 @@
     "semantic_hash": ""
   },
   "tests/unit/sesion-prueba.test.ts": {
-    "mtime": 1795542161.9123788,
-    "seen": 1795543272.9936666,
-    "ast_hash": "0dc90e46877f8a8844eac1984b0921e9",
+    "mtime": 1795546204.0728633,
+    "seen": 1795546318.5172546,
+    "ast_hash": "1e88fed0e9009715db8eaeb09920037d",
     "semantic_hash": ""
   },
   "src/content/fuentes/conmerito-simulacros-2026.yaml": {
@@ -918,9 +918,9 @@
     "semantic_hash": ""
   },
   "src/islands/MiRuta.tsx": {
-    "mtime": 1795545530.698514,
-    "seen": 1795545987.6808841,
-    "ast_hash": "34e5bd407ce373b22eb86df1263ab0e2",
+    "mtime": 1795546204.0718627,
+    "seen": 1795546318.5169806,
+    "ast_hash": "24ca3739a5d45e003139c3596fcf88fe",
     "semantic_hash": ""
   },
   "src/lib/dominio.ts": {
@@ -942,9 +942,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/mi-ruta.spec.ts": {
-    "mtime": 1795545714.0349212,
-    "seen": 1795545987.6812963,
-    "ast_hash": "4c6604045d47b6a4827a321de0626e07",
+    "mtime": 1795546155.4704697,
+    "seen": 1795546318.5171614,
+    "ast_hash": "c16f778b1fc56f8cc9f09733b2f453cb",
     "semantic_hash": ""
   },
   "tests/unit/dominio.test.ts": {

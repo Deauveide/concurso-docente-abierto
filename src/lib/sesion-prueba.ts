@@ -77,3 +77,10 @@ export function borrarSesion(almacen: Pick<Storage, 'removeItem'>, modo: ModoPru
     // Nada que borrar si el almacén está bloqueado.
   }
 }
+
+const MODOS_PRUEBA: readonly ModoPrueba[] = ['diagnostico', 'simulacro', 'cuestionario'];
+
+/** Borra las pruebas en curso de todos los modos. No lanza si el almacén está bloqueado. */
+export function borrarSesiones(almacen: Pick<Storage, 'removeItem'>): void {
+  for (const modo of MODOS_PRUEBA) borrarSesion(almacen, modo);
+}

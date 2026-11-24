@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   borrarSesion,
+  borrarSesiones,
   cargarSesion,
   claveSesion,
   guardarSesion,
@@ -127,5 +128,27 @@ describe('guardarSesion y borrarSesion', () => {
       },
     };
     expect(() => borrarSesion(bloqueado, 'simulacro')).not.toThrow();
+  });
+});
+
+describe('borrarSesiones', () => {
+  it('borra la sesión de cada modo y deja lo demás', () => {
+    const a = almacenFalso({
+      [claveSesion('diagnostico')]: '{}',
+      [claveSesion('simulacro')]: '{}',
+      [claveSesion('cuestionario')]: '{}',
+      otra: 'x',
+    });
+    borrarSesiones(a);
+    expect([...a.mapa.keys()]).toEqual(['otra']);
+  });
+
+  it('no lanza si el almacén está bloqueado', () => {
+    const bloqueado = {
+      removeItem: () => {
+        throw new Error('bloqueado');
+      },
+    };
+    expect(() => borrarSesiones(bloqueado)).not.toThrow();
   });
 });
