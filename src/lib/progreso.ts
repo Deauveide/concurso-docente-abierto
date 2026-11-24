@@ -1,0 +1,228 @@
+import { z } from 'astro/zod';
+import { clear, createStore, get, update } from 'idb-keyval';
+import { COMPONENTES_PRACTICA, type ComponentePractica } from './esquemas';
+
+export const MODOS = ['practica', 'diagnostico', 'simulacro'] as const;
+export type ModoIntento = (typeof MODOS)[number];
+
+export interface Intento {
+  preguntaId: string;
+  componente: ComponentePractica;
+  opcion: string;
+  correcta: boolean;
+  fecha: string; /* YYYY-MM-DD de fechaColombia */
+  instante: number; /* ms */
+  modo: ModoIntento;
+  sesion?: string;
+}
+
+export interface EstadoGuardado {
+  dueAt: Date;
+  [campo: string]: unknown;
+}
+
+export interface RegistroTarjeta {
+  estado: EstadoGuardado;
+  primerRepaso: string; // YYYY-MM-DD
+}
+
+export const CLAVES_PROGRESO = {
+  intentos: 'intentos:v1',
+  tarjetas: 'tarjetas:v1',
+} as const;
+
+export interface RespaldoProgreso {
+  leer(clave: string): Promise<unknown>;
+  actualizar(clave: string, cambio: (anterior: unknown) => unknown): Promise<void>;
+  borrar(): Promise<void>;
+}
+
+export function respaldoIndexedDB(nombreBd = 'cd-progreso'): RespaldoProgreso {
+  const store = createStore(nombreBd, 'datos');
+  return {
+    async leer(clave: string): Promise<unknown> {
+      return get(clave, store);
+    },
+    async actualizar(clave: string, cambio: (anterior: unknown) => unknown): Promise<void> {
+      await update(clave, cambio, store);
+    },
+    async borrar(): Promise<void> {
+      await clear(store);
+    },
+  };
+}
+
+export function respaldoMemoria(): RespaldoProgreso {
+  const memoria = new Map<string, unknown>();
+  return {
+    async leer(clave: string): Promise<unknown> {
+      return memoria.get(clave);
+    },
+    async actualizar(clave: string, cambio: (anterior: unknown) => unknown): Promise<void> {
+      const actual = memoria.get(clave);
+      memoria.set(clave, cambio(actual));
+    },
+    async borrar(): Promise<void> {
+      memoria.clear();
+    },
+  };
+}
+
+const esquemaIntento = z.object({
+  preguntaId: z.string().min(1),
+  componente: z.enum(COMPONENTES_PRACTICA),
+  opcion: z.string().min(1),
+  correcta: z.boolean(),
+  fecha: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  instante: z.number().int(),
+  modo: z.enum(MODOS),
+  sesion: z.string().optional(),
+});
+
+const esquemaEstadoTarjeta = z.looseObject({
+  dueAt: z.date(),
+});
+
+const esquemaRegistroTarjeta = z.object({
+  estado: esquemaEstadoTarjeta,
+  primerRepaso: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+});
+
+export function limpiarIntentos(crudo: unknown): Intento[] {
+  if (!Array.isArray(crudo)) return [];
+  const validos: Intento[] = [];
+  for (const item of crudo) {
+    const res = esquemaIntento.safeParse(item);
+    if (res.success) {
+      validos.push(res.data as Intento);
+    }
+  }
+  return validos;
+}
+
+export function limpiarTarjetas(crudo: unknown): Record<string, RegistroTarjeta> {
+  if (!crudo || typeof crudo !== 'object' || Array.isArray(crudo)) return {};
+  const validos: Record<string, RegistroTarjeta> = {};
+  for (const [k, v] of Object.entries(crudo)) {
+    const res = esquemaRegistroTarjeta.safeParse(v);
+    if (res.success) {
+      validos[k] = res.data as RegistroTarjeta;
+    }
+  }
+  return validos;
+}
+
+export interface AlmacenProgreso {
+  readonly persistente: boolean;
+  intentos(): readonly Intento[];
+  tarjetas(): Readonly<Record<string, RegistroTarjeta>>;
+  registrarIntentos(nuevos: readonly Intento[]): Promise<void>;
+  guardarTarjeta(id: string, registro: RegistroTarjeta): Promise<void>;
+  borrarTodo(): Promise<void>;
+}
+
+function conTimeout<T>(promesa: Promise<T>, ms: number): Promise<T> {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('Timeout de almacenamiento')), ms);
+    promesa
+      .then((val) => {
+        clearTimeout(timer);
+        resolve(val);
+      })
+      .catch((err) => {
+        clearTimeout(timer);
+        reject(err);
+      });
+  });
+}
+
+export async function abrirProgreso(opciones?: {
+  respaldo?: () => RespaldoProgreso;
+  esperaMs?: number;
+}): Promise<AlmacenProgreso> {
+  let persistente = true;
+  let respaldo: RespaldoProgreso;
+  let intentosMemoria: Intento[] = [];
+  let tarjetasMemoria: Record<string, RegistroTarjeta> = {};
+
+  try {
+    const creador = opciones?.respaldo ?? (() => respaldoIndexedDB());
+    respaldo = creador();
+    const espera = opciones?.esperaMs ?? 3000;
+    const [crudoIntentos, crudoTarjetas] = await conTimeout(
+      Promise.all([
+        respaldo.leer(CLAVES_PROGRESO.intentos),
+        respaldo.leer(CLAVES_PROGRESO.tarjetas),
+      ]),
+      espera
+    );
+    intentosMemoria = limpiarIntentos(crudoIntentos);
+    tarjetasMemoria = limpiarTarjetas(crudoTarjetas);
+  } catch {
+    persistente = false;
+    respaldo = respaldoMemoria();
+  }
+
+  return {
+    get persistente() {
+      return persistente;
+    },
+    intentos() {
+      return intentosMemoria;
+    },
+    tarjetas() {
+      return tarjetasMemoria;
+    },
+    async registrarIntentos(nuevos: readonly Intento[]): Promise<void> {
+      intentosMemoria = [...intentosMemoria, ...nuevos];
+      if (persistente) {
+        try {
+          await respaldo.actualizar(CLAVES_PROGRESO.intentos, (anterior) => [
+            ...limpiarIntentos(anterior),
+            ...nuevos,
+          ]);
+        } catch {
+          persistente = false;
+          respaldo = respaldoMemoria();
+        }
+      }
+    },
+    async guardarTarjeta(id: string, registro: RegistroTarjeta): Promise<void> {
+      tarjetasMemoria = { ...tarjetasMemoria, [id]: registro };
+      if (persistente) {
+        try {
+          await respaldo.actualizar(CLAVES_PROGRESO.tarjetas, (anterior) => ({
+            ...limpiarTarjetas(anterior),
+            [id]: registro,
+          }));
+        } catch {
+          persistente = false;
+          respaldo = respaldoMemoria();
+        }
+      }
+    },
+    async borrarTodo(): Promise<void> {
+      intentosMemoria = [];
+      tarjetasMemoria = {};
+      if (persistente) {
+        try {
+          await respaldo.borrar();
+        } catch {
+          persistente = false;
+          respaldo = respaldoMemoria();
+        }
+      }
+    },
+  };
+}
+
+let instanciaGlobal: Promise<AlmacenProgreso> | null = null;
+export function obtenerProgreso(): Promise<AlmacenProgreso> {
+  if (!instanciaGlobal) {
+    instanciaGlobal = abrirProgreso();
+  }
+  return instanciaGlobal;
+}
+
+export const TEXTO_SIN_PERSISTENCIA =
+  'Este navegador no deja guardar tu progreso: lo que hagas se perderá al cerrar o recargar la página. Puede pasar en modo privado o si el almacenamiento está lleno o bloqueado.';

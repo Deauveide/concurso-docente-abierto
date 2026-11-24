@@ -1,14 +1,29 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { FORMATO_PRUEBA } from '../../src/config/entrenamiento';
 import type { DatosOpec } from '../../src/lib/entidades';
-import { esquemaFicha, esquemaFuente, esquemaLeccion, validarReglasPieza } from '../../src/lib/esquemas';
+import {
+  esquemaCaso,
+  esquemaFicha,
+  esquemaFuente,
+  esquemaLeccion,
+  esquemaPregunta,
+  esquemaTarjeta,
+  validarReglasPieza,
+  validarReglasPregunta,
+} from '../../src/lib/esquemas';
 import { leerFrontmatter, leerYaml } from './leer-contenido';
 
 const BASE = 'src/content';
 const fuentes = leerYaml(`${BASE}/fuentes`);
 const lecciones = leerFrontmatter(`${BASE}/lecciones`);
 const fichas = leerFrontmatter(`${BASE}/fichas`);
+const preguntas = leerYaml(`${BASE}/preguntas`);
+const casos = leerYaml(`${BASE}/casos`);
+const tarjetas = leerYaml(`${BASE}/tarjetas`);
+
 const idsFuentes = new Set(fuentes.map((f) => f.id));
+const casosMap = new Map(casos.map((c) => [c.id, c.datos as Record<string, unknown>]));
 const opec = JSON.parse(readFileSync('src/data/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
 const slugsOpec = new Set(opec.entidades.map((e) => e.slug));
 
@@ -37,8 +52,39 @@ describe('integridad del contenido', () => {
     }
   });
 
+  it('toda pregunta cumple el esquema y las reglas', () => {
+    for (const { id, datos } of preguntas) {
+      const res = esquemaPregunta.safeParse(datos);
+      expect(res.success, `pregunta ${id}: ${res.error?.message}`).toBe(true);
+      if (res.success) {
+        expect(validarReglasPieza(res.data), `pregunta ${id}`).toEqual([]);
+        expect(validarReglasPregunta(res.data), `pregunta ${id}`).toEqual([]);
+      }
+    }
+  });
+
+  it('todo caso cumple el esquema y las reglas', () => {
+    for (const { id, datos } of casos) {
+      const res = esquemaCaso.safeParse(datos);
+      expect(res.success, `caso ${id}: ${res.error?.message}`).toBe(true);
+      if (res.success) {
+        expect(validarReglasPieza(res.data), `caso ${id}`).toEqual([]);
+      }
+    }
+  });
+
+  it('toda tarjeta cumple el esquema y las reglas', () => {
+    for (const { id, datos } of tarjetas) {
+      const res = esquemaTarjeta.safeParse(datos);
+      expect(res.success, `tarjeta ${id}: ${res.error?.message}`).toBe(true);
+      if (res.success) {
+        expect(validarReglasPieza(res.data), `tarjeta ${id}`).toEqual([]);
+      }
+    }
+  });
+
   it('toda referencia a fuentes existe', () => {
-    for (const { id, datos } of [...lecciones, ...fichas]) {
+    for (const { id, datos } of [...lecciones, ...fichas, ...preguntas, ...casos, ...tarjetas]) {
       const pieza = datos as { fuentes?: string[]; acuerdo?: string };
       for (const fuente of pieza.fuentes ?? []) {
         expect(idsFuentes.has(fuente), `${id} cita la fuente inexistente "${fuente}"`).toBe(true);
@@ -46,6 +92,65 @@ describe('integridad del contenido', () => {
       if (pieza.acuerdo !== undefined) {
         expect(idsFuentes.has(pieza.acuerdo), `${id} cita el acuerdo inexistente "${pieza.acuerdo}"`).toBe(true);
       }
+    }
+  });
+
+  it('todo caso citado existe y es del mismo componente', () => {
+    for (const { id, datos } of preguntas) {
+      const p = datos as { caso?: string; componente?: string };
+      if (p.caso) {
+        expect(casosMap.has(p.caso), `pregunta ${id} cita el caso inexistente "${p.caso}"`).toBe(true);
+        const c = casosMap.get(p.caso);
+        if (c) {
+          expect(c.componente, `pregunta ${id} y caso ${p.caso} tienen diferente componente`).toBe(p.componente);
+        }
+      }
+    }
+  });
+
+  it('todo caso tiene preguntas según el formato', () => {
+    const preguntasPorCaso = new Map<string, number>();
+    for (const { datos } of preguntas) {
+      const p = datos as { caso?: string };
+      if (p.caso) {
+        preguntasPorCaso.set(p.caso, (preguntasPorCaso.get(p.caso) ?? 0) + 1);
+      }
+    }
+    for (const { id } of casos) {
+      const cant = preguntasPorCaso.get(id) ?? 0;
+      expect(cant, `caso ${id} no tiene preguntas`).toBeGreaterThan(0);
+      if (FORMATO_PRUEBA.preguntasPorCaso) {
+        expect(cant, `caso ${id} tiene ${cant} preguntas, fuera del rango`).toBeGreaterThanOrEqual(
+          FORMATO_PRUEBA.preguntasPorCaso.min
+        );
+        expect(cant, `caso ${id} tiene ${cant} preguntas, fuera del rango`).toBeLessThanOrEqual(
+          FORMATO_PRUEBA.preguntasPorCaso.max
+        );
+      }
+    }
+  });
+
+  it('toda pregunta respeta el formato', () => {
+    for (const { id, datos } of preguntas) {
+      const p = datos as { opciones: unknown[]; caso?: string };
+      expect(
+        p.opciones.length,
+        `pregunta ${id} tiene ${p.opciones.length} opciones, se esperaban ${FORMATO_PRUEBA.opcionesPorPregunta}`
+      ).toBe(FORMATO_PRUEBA.opcionesPorPregunta);
+      if (FORMATO_PRUEBA.soloConCaso) {
+        expect(Boolean(p.caso), `pregunta ${id} debe tener un caso asociado`).toBe(true);
+      }
+    }
+  });
+
+  it('la carpeta de cada pieza coincide con su componente', () => {
+    for (const { id, datos } of [...preguntas, ...casos, ...tarjetas]) {
+      const p = datos as { componente: string; area?: string };
+      const esperado =
+        p.componente === 'disciplinar'
+          ? `disciplinar/${p.area ?? 'lengua-castellana'}/`
+          : `${p.componente}/`;
+      expect(id.startsWith(esperado), `${id} no está en la carpeta esperada "${esperado}"`).toBe(true);
     }
   });
 

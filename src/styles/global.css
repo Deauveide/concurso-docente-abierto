@@ -258,3 +258,22 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 @media (min-width: 48rem) {
   .tabla-desplazable { margin-inline: -2.5rem; }
 }
+
+/* Práctica y Entrenamiento */
+.practica-contenedor { margin: 1rem 0; }
+.caso { background: var(--fondo-suave); border-left: 4px solid var(--acento); padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 0.25rem 0.25rem 0; }
+.caso h3 { margin-top: 0; }
+.enunciado { font-size: 1.1rem; font-weight: 600; margin: 1rem 0; }
+.opciones-grupo { border: 1px solid var(--borde); border-radius: 0.25rem; padding: 0.75rem 1rem; margin: 1rem 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.opcion-item { display: flex; align-items: center; gap: 0.75rem; min-height: 44px; padding: 0.5rem 0.75rem; border: 2px solid var(--borde); border-radius: 0.25rem; cursor: pointer; }
+.opcion-item.marcada { border-color: var(--acento); font-weight: 600; background: var(--fondo-suave); }
+.opcion-item input[type="radio"] { width: 1.5rem; height: 1.5rem; flex: none; }
+.botones-accion button { min-height: 44px; padding: 0.5rem 1.25rem; font: inherit; font-weight: 700; background: var(--acento); color: #ffffff; border: none; border-radius: 0.25rem; cursor: pointer; }
+.botones-accion button:disabled { opacity: 0.5; cursor: not-allowed; }
+.retroalimentacion { margin: 1.5rem 0; padding: 1rem; border: 2px solid var(--borde); border-radius: 0.25rem; background: var(--fondo-suave); }
+.retro-acierto { color: #03543f; font-weight: 700; font-size: 1.2rem; margin-top: 0; }
+.retro-error { color: #9b1c1c; font-weight: 700; font-size: 1.2rem; margin-top: 0; }
+.justificaciones { list-style: none; padding: 0; margin: 0.5rem 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.filtro-contexto-grupo { margin: 1rem 0; }
+.filtro-contexto-grupo select { width: 100%; min-height: 44px; font: inherit; padding: 0.5rem; border: 2px solid var(--texto); border-radius: 0.25rem; }
+

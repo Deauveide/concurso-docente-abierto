@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import { Practica } from '../../../islands/Practica';
+import { AREA_ACTIVA } from '../../../config/entrenamiento';
+import { COMPONENTES_PRACTICA, type ComponentePractica } from '../../../lib/esquemas';
+import { nombreComponente } from '../../../lib/nombres';
+import { enlace, unirRuta } from '../../../lib/rutas';
+import { SITIO } from '../../../config/sitio';
+
+export async function getStaticPaths() {
+  return COMPONENTES_PRACTICA.map((componente) => ({
+    params: { componente },
+  }));
+}
+
+const { componente } = Astro.params as { componente: ComponentePractica };
+const tituloComponente = nombreComponente(componente, AREA_ACTIVA);
+
+const lecciones = await getCollection('lecciones');
+const leccionGuia = lecciones.find((l) => l.id === `aprende/${componente}/que-evalua`);
+
+const urlPagina = `${SITIO.urlBase}${unirRuta('/entrenar/practica/', componente)}`;
+---
+<Base
+  titulo={`Práctica: ${tituloComponente}`}
+  descripcion={`Entrenamiento con preguntas de juicio situacional y retroalimentación explicativa para ${tituloComponente}.`}
+>
+  <p class="antetitulo">Práctica por componente</p>
+  <h1>{tituloComponente}</h1>
+
+  {leccionGuia && (
+    <p class="enlace-guia">
+      <a href={enlace(`/aprende/${componente}/que-evalua/`)}>
+        Aprende qué evalúa este componente y cómo prepararte →
+      </a>
+    </p>
+  )}
+
+  <noscript>
+    <p class="aviso-sin-js">
+      La práctica necesita JavaScript. Actívalo en tu navegador para usarla.
+    </p>
+  </noscript>
+  <Practica client:load componente={componente} urlPagina={urlPagina} />
+</Base>

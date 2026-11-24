@@ -1,6 +1,13 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
-import { esquemaFicha, esquemaFuente, esquemaLeccion } from './lib/esquemas';
+import {
+  esquemaFicha,
+  esquemaFuente,
+  esquemaLeccion,
+  esquemaPregunta,
+  esquemaCaso,
+  esquemaTarjeta,
+} from './lib/esquemas';
 
 const fuentes = defineCollection({
   loader: glob({ pattern: '**/*.yaml', base: './src/content/fuentes' }),
@@ -17,4 +24,19 @@ const fichas = defineCollection({
   schema: esquemaFicha,
 });
 
-export const collections = { fuentes, lecciones, fichas };
+const preguntas = defineCollection({
+  loader: glob({ pattern: '**/*.yaml', base: './src/content/preguntas' }),
+  schema: esquemaPregunta,
+});
+
+const casos = defineCollection({
+  loader: glob({ pattern: '**/*.yaml', base: './src/content/casos' }),
+  schema: esquemaCaso,
+});
+
+const tarjetas = defineCollection({
+  loader: glob({ pattern: '**/*.yaml', base: './src/content/tarjetas' }),
+  schema: esquemaTarjeta,
+});
+
+export const collections = { fuentes, lecciones, fichas, preguntas, casos, tarjetas };

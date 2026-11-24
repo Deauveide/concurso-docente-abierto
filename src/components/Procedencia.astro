@@ -1,6 +1,6 @@
 ---
 import type { Leccion } from '../lib/esquemas';
-import { formatearFecha } from '../lib/fechas';
+import { textoProcedencia } from '../lib/procedencia';
 import AvisoBorrador from './AvisoBorrador.astro';
 
 interface Props {
@@ -10,16 +10,8 @@ interface Props {
 }
 
 const { estado, elaborado_con, verificado_en } = Astro.props;
-const quien = {
-  ia: 'IA',
-  humano: 'una persona',
-  mixto: 'IA y una persona',
-}[elaborado_con];
 ---
 {estado === 'borrador' && <AvisoBorrador />}
 <p class="procedencia">
-  Elaborado con: {quien}
-  {verificado_en
-    ? ` · Verificado contra la fuente el ${formatearFecha(verificado_en)}`
-    : ' · Sin verificar'}
+  {textoProcedencia(elaborado_con, verificado_en)}
 </p>

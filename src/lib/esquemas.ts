@@ -12,6 +12,15 @@ export const COMPONENTES = [
   'entrevista',
   'psicotecnica',
 ] as const;
+
+export const COMPONENTES_PRACTICA = [
+  'lectura-critica',
+  'razonamiento-cuantitativo',
+  'competencias-blandas',
+  'pedagogico',
+  'disciplinar',
+] as const;
+export type ComponentePractica = (typeof COMPONENTES_PRACTICA)[number];
 export const CONTEXTOS = [
   'rural',
   'urbano',
@@ -83,14 +92,78 @@ export const esquemaFuente = z.object({
   notas: z.string().optional(),
 });
 
+export type Estado = (typeof ESTADOS)[number];
+export type ElaboradoCon = (typeof ELABORADO_CON)[number];
+export type Contexto = (typeof CONTEXTOS)[number];
+
+const LETRAS = ['a', 'b', 'c', 'd'] as const;
+
+export const esquemaOpcion = z.object({
+  id: z.enum(LETRAS),
+  texto: z.string().min(1),
+  justificacion: z.string().min(20),
+});
+
+export const esquemaPregunta = z.object({
+  ...camposPieza,
+  componente: z.enum(COMPONENTES_PRACTICA),
+  caso: z.string().optional(),
+  enunciado: z.string().min(10),
+  opciones: z.array(esquemaOpcion).min(3).max(4),
+  clave: z.enum(LETRAS),
+  dificultad: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+});
+
+export const esquemaCaso = z.object({
+  ...camposPieza,
+  componente: z.enum(COMPONENTES_PRACTICA),
+  texto: z.string().min(80),
+  atribucion: z.string().optional(),
+});
+
+export const esquemaTarjeta = z
+  .object({
+    ...camposPieza,
+    componente: z.enum(COMPONENTES_PRACTICA),
+    anverso: z.string().min(3),
+    reverso: z.string().min(3),
+  })
+  .omit({ titulo: true });
+
 export type Leccion = z.infer<typeof esquemaLeccion>;
 export type Ficha = z.infer<typeof esquemaFicha>;
 export type Fuente = z.infer<typeof esquemaFuente>;
+export type Pregunta = z.infer<typeof esquemaPregunta>;
+export type Caso = z.infer<typeof esquemaCaso>;
+export type Tarjeta = z.infer<typeof esquemaTarjeta>;
 
 export function validarReglasPieza(datos: { estado: string; verificado_en?: Date }): string[] {
   const errores: string[] = [];
   if (datos.estado !== 'borrador' && !datos.verificado_en) {
     errores.push('Una pieza verificada necesita la fecha verificado_en');
+  }
+  return errores;
+}
+
+export function validarReglasPregunta(p: {
+  opciones: readonly { id: string; texto: string; justificacion: string }[];
+  clave: string;
+}): string[] {
+  const errores: string[] = [];
+  const ids = p.opciones.map((o) => o.id);
+  if (!ids.includes(p.clave as any)) {
+    errores.push(`La clave "${p.clave}" no está entre las opciones`);
+  }
+  const repetidos = ids.filter((id, index) => ids.indexOf(id) !== index);
+  if (repetidos.length > 0) {
+    const unicos = [...new Set(repetidos)];
+    errores.push(`Ids de opción repetidos: ${unicos.join(', ')}`);
+  }
+  const patronRemision = /\b(opci[oó]n|literal)\s+[a-d]\b|(todas|ninguna) de las anteriores/i;
+  for (const o of p.opciones) {
+    if (patronRemision.test(o.texto) || patronRemision.test(o.justificacion)) {
+      errores.push(`La opción ${o.id} remite a otras opciones por su letra o como «las anteriores»`);
+    }
   }
   return errores;
 }
