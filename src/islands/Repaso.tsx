@@ -150,8 +150,8 @@ export function Repaso({ urlPagina }: Props): JSX.Element {
 
       {!actual && (
         <p>
-          <a href={enlace('/entrenar/')} class="boton-enlace">
-            Practicar con preguntas
+          <a href={enlace('/entrenar/practica/')} class="boton-enlace">
+            Ir a la práctica
           </a>
         </p>
       )}

@@ -39,6 +39,10 @@ test.describe('repaso de tarjetas', () => {
     await expect(page.getByText('No tienes tarjetas pendientes por ahora')).toBeVisible();
     await page.reload();
     await expect(page.getByText('No tienes tarjetas pendientes por ahora')).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Ir a la práctica' })).toHaveAttribute(
+      'href',
+      /\/entrenar\/practica\/$/
+    );
   });
 
   test('sin violaciones WCAG con la respuesta visible', async ({ page }) => {
