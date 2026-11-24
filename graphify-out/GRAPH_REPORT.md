@@ -1,17 +1,17 @@
 # Graph Report - CoNCursoDocente  (2026-11-24)
 
 ## Corpus Check
-- 135 files · ~39,781 words
+- 135 files · ~39,906 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .css 1)
 
 ## Summary
-- 584 nodes · 1124 edges · 29 communities (28 shown, 1 thin omitted)
+- 585 nodes · 1124 edges · 30 communities (28 shown, 2 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `218108e3`
+- Built from commit: `ca2f2914`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -73,7 +73,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (29 total, 1 thin omitted)
+## Communities (30 total, 2 thin omitted)
 
 ### Community 0 - "antecedentes.ts"
 Cohesion: 0.08
@@ -189,14 +189,14 @@ Nodes (3): Cómo usa este formato la plataforma, Lo que dice la convocatoria de 
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `astro/tsconfigs/strict`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 268 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 269 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `vitest` connect `esquemas.ts` to `antecedentes.ts`, `ComparadorEntidades.tsx`, `Leccion.astro`, `fechas.ts`, `package.json`, `Practica.tsx`, `progreso.ts`, `Procedencia.tsx`?**
-  _High betweenness centrality (0.097) - this node is a cross-community bridge._
+  _High betweenness centrality (0.096) - this node is a cross-community bridge._
 - **What connects `astro/tsconfigs/strict` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `antecedentes.ts` be split into smaller, more focused modules?**

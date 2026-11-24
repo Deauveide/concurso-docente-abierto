@@ -32,9 +32,12 @@ describe('planificador FSRS', () => {
 
   it('no lanza con un registro dañado', async () => {
     const p = await crearPlanificador();
-    expect(() =>
-      p.calificar({ estado: { dueAt: ahora }, primerRepaso: '2026-11-01' }, 'bien', ahora)
-    ).not.toThrow();
+    const dañado: RegistroTarjeta = { estado: { dueAt: ahora }, primerRepaso: '2026-11-01' };
+    expect(() => p.calificar(dañado, 'bien', ahora)).not.toThrow();
+    // Solo la rama de reinicio (newCard) fija el primer repaso en el día actual.
+    const reiniciado = p.calificar(dañado, 'bien', ahora);
+    expect(reiniciado.primerRepaso).toBe('2026-11-20');
+    expect(reiniciado.estado.reps).toBe(1);
   });
 
   it('expone las cuatro notas en español', () => {

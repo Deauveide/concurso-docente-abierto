@@ -24,10 +24,26 @@ test.describe('repaso de tarjetas', () => {
   });
 
   test('doble toque en Bien cuenta un solo repaso', async ({ page }) => {
+    await page.addInitScript(() => {
+      const w = window as unknown as { __escrituras: number };
+      w.__escrituras = 0;
+      const put = IDBObjectStore.prototype.put;
+      IDBObjectStore.prototype.put = function (this: IDBObjectStore, ...args: Parameters<typeof put>) {
+        if (args[1] === 'tarjetas:v1') w.__escrituras++;
+        return put.apply(this, args);
+      };
+    });
     await abrir(page);
     await page.getByRole('button', { name: 'Mostrar respuesta' }).click();
     await page.getByRole('button', { name: 'Bien' }).dblclick();
     await expect(page.getByRole('status').filter({ hasText: 'Te quedan 2 tarjetas' })).toBeVisible();
+
+    // Dos repasos de la misma tarjeta calcularían el mismo estado desde el mismo registro,
+    // así que lo observable es el número de escrituras a IndexedDB.
+    const escrituras = await page.evaluate(
+      () => (window as unknown as { __escrituras: number }).__escrituras
+    );
+    expect(escrituras).toBe(1);
   });
 
   test('lo repasado no vuelve hoy al recargar', async ({ page }) => {
