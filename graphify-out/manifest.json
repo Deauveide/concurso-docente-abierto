@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1795235918.733964,
-    "seen": 1795236179.9599164,
-    "ast_hash": "2693f27e8e1569c0572c458b30559845",
+    "mtime": 1795481773.9957101,
+    "seen": 1795540406.0547707,
+    "ast_hash": "801b8b6b0f433f96d0f3a2aab3ad9bdd",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "src/content.config.ts": {
-    "mtime": 1795233898.3049169,
-    "seen": 1795235008.130369,
-    "ast_hash": "e1917539caf87d8a9ee322289fdbce35",
+    "mtime": 1795482153.8128304,
+    "seen": 1795540406.054824,
+    "ast_hash": "6015e4b2813942528f26d0f3d778dca0",
     "semantic_hash": ""
   },
   "src/content/fuentes/acuerdo-245-2026-cartago.yaml": {
@@ -132,15 +132,15 @@
     "semantic_hash": ""
   },
   "src/lib/esquemas.ts": {
-    "mtime": 1795198208.8770015,
-    "seen": 1795198766.784689,
-    "ast_hash": "6a34737da7f901f102b6815f83c2fd65",
+    "mtime": 1795482113.3139896,
+    "seen": 1795540406.0549958,
+    "ast_hash": "f5be040cf59e9af1fe30279c3ddaf2cb",
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1795233788.9592702,
-    "seen": 1795235008.13047,
-    "ast_hash": "50b68cd9bf3da6a0fa036abfa2fd46e1",
+    "mtime": 1795482197.5050237,
+    "seen": 1795540406.0550835,
+    "ast_hash": "ba6fbb3231560d455a03a67ffa70e161",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -150,15 +150,15 @@
     "semantic_hash": ""
   },
   "tests/unit/esquemas.test.ts": {
-    "mtime": 1795198177.143267,
-    "seen": 1795198766.7847254,
-    "ast_hash": "344e233dd4e5a825a738b5789e7d6656",
+    "mtime": 1795482144.3907232,
+    "seen": 1795540406.055177,
+    "ast_hash": "b234fa9ea400035fc1c5dfbdeba9f119",
     "semantic_hash": ""
   },
   "src/components/AvisoBorrador.astro": {
-    "mtime": 1795199350.812332,
-    "seen": 1795199565.696234,
-    "ast_hash": "e8668e6dab5bc184ef8a0ff53b0fc1ff",
+    "mtime": 1795482333.6984665,
+    "seen": 1795540406.054778,
+    "ast_hash": "1d39fdf1c7b8ef35ffb825ab49f9cea7",
     "semantic_hash": ""
   },
   "src/components/BotonAporte.astro": {
@@ -180,9 +180,9 @@
     "semantic_hash": ""
   },
   "src/components/Procedencia.astro": {
-    "mtime": 1795199350.8795042,
-    "seen": 1795199565.696243,
-    "ast_hash": "c6b1f7f8d00c149aa7d828c2ca9b3ec6",
+    "mtime": 1795482339.972677,
+    "seen": 1795540406.054801,
+    "ast_hash": "e1e0e6b6e34094f766b582f55a68c12a",
     "semantic_hash": ""
   },
   "src/layouts/Base.astro": {
@@ -240,9 +240,9 @@
     "semantic_hash": ""
   },
   "tests/unit/procedencia.test.ts": {
-    "mtime": 1795199325.5209959,
-    "seen": 1795199565.6963007,
-    "ast_hash": "ac5218f37db5bcfc355209a5061c4195",
+    "mtime": 1795482543.378497,
+    "seen": 1795540406.055195,
+    "ast_hash": "5ef03a6ce43c9ef4ed316d7b3f40e728",
     "semantic_hash": ""
   },
   "src/content/lecciones/ruta/etapas.mdx": {
@@ -617,10 +617,190 @@
     "ast_hash": "2f5c378c61100dd804c37e07123555c5",
     "semantic_hash": ""
   },
+  "src/config/entrenamiento.ts": {
+    "mtime": 1795481824.3562362,
+    "seen": 1795540406.0548127,
+    "ast_hash": "f4a8d228a61f400881bb7098a2a712f9",
+    "semantic_hash": ""
+  },
+  "src/islands/Practica.tsx": {
+    "mtime": 1795539989.7272542,
+    "seen": 1795540406.0549536,
+    "ast_hash": "141be8fe552bf32ab32b8ddd1fff6e1e",
+    "semantic_hash": ""
+  },
+  "src/islands/partes/AvisoAlmacen.tsx": {
+    "mtime": 1795482797.9114463,
+    "seen": 1795540406.0549555,
+    "ast_hash": "7761330226fcbce3549758f29dc1f0f0",
+    "semantic_hash": ""
+  },
+  "src/islands/partes/Procedencia.tsx": {
+    "mtime": 1795482387.2545035,
+    "seen": 1795540406.0549638,
+    "ast_hash": "5317bb5952f03df286b83600858d8cea",
+    "semantic_hash": ""
+  },
+  "src/lib/azar.ts": {
+    "mtime": 1795482354.1570418,
+    "seen": 1795540406.0549898,
+    "ast_hash": "13c7aef0f3d6cf592fa035ed1901c8ed",
+    "semantic_hash": ""
+  },
+  "src/lib/banco.ts": {
+    "mtime": 1795482615.3958735,
+    "seen": 1795540406.054992,
+    "ast_hash": "c61846e463664c496fcc2d1ae0bd396d",
+    "semantic_hash": ""
+  },
+  "src/lib/nombres.ts": {
+    "mtime": 1795482121.8034346,
+    "seen": 1795540406.0550065,
+    "ast_hash": "0d8e09d610a6357e3c3f09b060fd2429",
+    "semantic_hash": ""
+  },
+  "src/lib/practica.ts": {
+    "mtime": 1795482854.836252,
+    "seen": 1795540406.055019,
+    "ast_hash": "092db377b4c186f23b4c2b288f748c5a",
+    "semantic_hash": ""
+  },
+  "src/lib/procedencia.ts": {
+    "mtime": 1795482592.804609,
+    "seen": 1795540406.0550208,
+    "ast_hash": "011d9839e13bf6051faf2e197cbfac4f",
+    "semantic_hash": ""
+  },
+  "src/lib/progreso.ts": {
+    "mtime": 1795482789.5858898,
+    "seen": 1795540406.0550225,
+    "ast_hash": "950faf216341811e1b3a0cb91bcb9e77",
+    "semantic_hash": ""
+  },
+  "src/lib/seleccion.ts": {
+    "mtime": 1795482380.4324994,
+    "seen": 1795540406.0550332,
+    "ast_hash": "b2a7353d38cd5edf8323a7eee0159ec1",
+    "semantic_hash": ""
+  },
+  "src/pages/aprende/[...slug].astro": {
+    "mtime": 1795481868.8919303,
+    "seen": 1795540406.055046,
+    "ast_hash": "4e214a78e3ee1a768ed6a81dc399e10e",
+    "semantic_hash": ""
+  },
+  "src/pages/aprende/index.astro": {
+    "mtime": 1795481873.6043851,
+    "seen": 1795540406.055048,
+    "ast_hash": "3107b8f2fb7bc73f6fc1b1ac830d2600",
+    "semantic_hash": ""
+  },
+  "src/pages/entrenar/banco/[componente].json.ts": {
+    "mtime": 1795482396.200066,
+    "seen": 1795540406.0550606,
+    "ast_hash": "92a1663c691fec8332777e36b96e7af9",
+    "semantic_hash": ""
+  },
+  "src/pages/entrenar/practica/[componente].astro": {
+    "mtime": 1795539994.5191038,
+    "seen": 1795540406.0550628,
+    "ast_hash": "7983e0bb5827d5d5e3e46e065c85bc98",
+    "semantic_hash": ""
+  },
+  "src/pages/entrenar/practica/index.astro": {
+    "mtime": 1795482933.0409126,
+    "seen": 1795540406.0550642,
+    "ast_hash": "d962597b925a095b9241279e62ee4b0c",
+    "semantic_hash": ""
+  },
+  "src/pages/entrenar/tarjetas.json.ts": {
+    "mtime": 1795482401.3279963,
+    "seen": 1795540406.055066,
+    "ast_hash": "c54a7a863201aa31e70f3471ba9786d4",
+    "semantic_hash": ""
+  },
+  "tests/e2e/aprende.spec.ts": {
+    "mtime": 1795482021.9776704,
+    "seen": 1795540406.0551074,
+    "ast_hash": "1aaeae1b8c4a69c59b719ecc14c5b2cc",
+    "semantic_hash": ""
+  },
+  "tests/e2e/ayudas.ts": {
+    "mtime": 1795482497.4334314,
+    "seen": 1795540406.0551093,
+    "ast_hash": "bc2d1776802c64e2ab3eadce42cbe602",
+    "semantic_hash": ""
+  },
+  "tests/e2e/banco.spec.ts": {
+    "mtime": 1795482504.586252,
+    "seen": 1795540406.0551174,
+    "ast_hash": "ca2c77d940e1e5d56451da31a0011b92",
+    "semantic_hash": ""
+  },
+  "tests/e2e/datos/banco-prueba.ts": {
+    "mtime": 1795482489.530279,
+    "seen": 1795540406.055119,
+    "ast_hash": "05a2e0202a6714d4f8dabb6a8bee797e",
+    "semantic_hash": ""
+  },
+  "tests/e2e/practica.spec.ts": {
+    "mtime": 1795482977.3585942,
+    "seen": 1795540406.0551364,
+    "ast_hash": "1b00ca8b6e2da03e90ce98b6360c8220",
+    "semantic_hash": ""
+  },
+  "tests/unit/azar.test.ts": {
+    "mtime": 1795482411.8942301,
+    "seen": 1795540406.0551562,
+    "ast_hash": "8ea62590a886ae92af8ebb7ef2ca3bf7",
+    "semantic_hash": ""
+  },
+  "tests/unit/banco.test.ts": {
+    "mtime": 1795482434.9974952,
+    "seen": 1795540406.0551646,
+    "ast_hash": "2b95d70071dd48548d6f36463668badf",
+    "semantic_hash": ""
+  },
+  "tests/unit/entrenamiento.test.ts": {
+    "mtime": 1795481831.128937,
+    "seen": 1795540406.055175,
+    "ast_hash": "892082083267394bdea06b88e265d319",
+    "semantic_hash": ""
+  },
+  "tests/unit/nombres.test.ts": {
+    "mtime": 1795482128.1206264,
+    "seen": 1795540406.0551808,
+    "ast_hash": "48561153e1dfcbe5cc5578ff67c7050b",
+    "semantic_hash": ""
+  },
+  "tests/unit/practica.test.ts": {
+    "mtime": 1795482866.0031166,
+    "seen": 1795540406.0551932,
+    "ast_hash": "832d5bdc06e8d131203f6b44e6ad75d5",
+    "semantic_hash": ""
+  },
+  "tests/unit/progreso.test.ts": {
+    "mtime": 1795482814.2013445,
+    "seen": 1795540406.0551968,
+    "ast_hash": "55dd4a9b72ffa4990f5bbe9c15d6df2d",
+    "semantic_hash": ""
+  },
+  "tests/unit/seleccion.test.ts": {
+    "mtime": 1795482453.9680448,
+    "seen": 1795540406.0552073,
+    "ast_hash": "7eeb79eeb5520f8fe359513cc227a897",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/aprende/prueba-escrita.mdx": {
+    "mtime": 1795481862.1837325,
+    "seen": 1795540406.0552523,
+    "ast_hash": "2d1442ec184d451996d221ea043c2690",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
-    "mtime": 1795235918.9153981,
-    "seen": 1795236179.9603293,
-    "ast_hash": "bfb4d1bccde6d6c2c7353d866890dcb4",
+    "mtime": 1795481774.2363524,
+    "seen": 1795540406.0552952,
+    "ast_hash": "7d524fa0725308f21f188ff95128d2bb",
     "semantic_hash": ""
   }
 }

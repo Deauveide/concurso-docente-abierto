@@ -1,17 +1,17 @@
-# Graph Report - CoNCursoDocente  (2026-11-21)
+# Graph Report - CoNCursoDocente  (2026-11-24)
 
 ## Corpus Check
-- 100 files · ~28,846 words
+- 130 files · ~38,189 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .css 1)
 
 ## Summary
-- 398 nodes · 613 edges · 30 communities (28 shown, 2 thin omitted)
+- 562 nodes · 1045 edges · 34 communities (32 shown, 2 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `14db6ced`
+- Built from commit: `5cabae61`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -44,61 +44,65 @@
 - devDependencies
 - package.json
 - scripts
-- leer-contenido.ts
+- Practica.tsx
 - @axe-core/playwright
+- progreso.ts
+- Procedencia.tsx
+- preact
+- prueba-escrita.mdx
 
 ## God Nodes (most connected - your core abstractions)
-1. `vitest` - 14 edges
-2. `CalculadoraAntecedentes()` - 13 edges
-3. `@playwright/test` - 11 edges
-4. `enlace()` - 11 edges
-5. `formatearFecha()` - 9 edges
-6. `astro` - 8 edges
-7. `ComparadorEntidades()` - 8 edges
-8. `DatosOpec` - 8 edges
-9. `scripts` - 7 edges
-10. `Sitio` - 7 edges
+1. `vitest` - 21 edges
+2. `Practica()` - 19 edges
+3. `enlace()` - 19 edges
+4. `ComponentePractica` - 16 edges
+5. `@playwright/test` - 15 edges
+6. `CalculadoraAntecedentes()` - 13 edges
+7. `astro` - 11 edges
+8. `formatearFecha()` - 10 edges
+9. `Sitio` - 9 edges
+10. `preact` - 8 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `cargarTarjetas()` --calls--> `enlace()`  [EXTRACTED]
+  src/lib/banco.ts → src/lib/rutas.ts
 - `Props` --references--> `DatosOpec`  [EXTRACTED]
   src/islands/ComparadorEntidades.tsx → src/lib/entidades.ts
 - `ComparadorEntidades()` --calls--> `formatearFecha()`  [EXTRACTED]
   src/islands/ComparadorEntidades.tsx → src/lib/fechas.ts
 - `ComparadorEntidades()` --calls--> `enlace()`  [EXTRACTED]
   src/islands/ComparadorEntidades.tsx → src/lib/rutas.ts
-- `fecha()` --calls--> `formatearFecha()`  [EXTRACTED]
-  src/pages/index.astro → src/lib/fechas.ts
-- `AlertaFormacion()` --calls--> `textoCierre()`  [EXTRACTED]
-  src/islands/AlertaFormacion.tsx → src/lib/alerta.ts
+- `Props` --references--> `ComponentePractica`  [EXTRACTED]
+  src/islands/Practica.tsx → src/lib/esquemas.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (30 total, 2 thin omitted)
+## Communities (34 total, 2 thin omitted)
 
 ### Community 0 - "antecedentes.ts"
-Cohesion: 0.08
-Nodes (40): almacenLocal(), alternar(), CalculadoraAntecedentes(), actualizar(), cambiarNumero(), CampoNumerico, CampoNumero(), CampoProps (+32 more)
+Cohesion: 0.07
+Nodes (44): almacenLocal(), alternar(), CalculadoraAntecedentes(), actualizar(), cambiarNumero(), CampoNumerico, CampoNumero(), CampoProps (+36 more)
 
 ### Community 1 - "tsconfig.json"
 Cohesion: 0.25
 Nodes (7): astro/tsconfigs/strict, compilerOptions, jsx, jsxImportSource, exclude, extends, include
 
 ### Community 2 - "ComparadorEntidades.tsx"
-Cohesion: 0.12
-Nodes (22): ComparadorEntidades(), Criterio, Props, TEXTO_TIPO, Tipo, TIPOS, DatosOpec, Entidad (+14 more)
+Cohesion: 0.14
+Nodes (19): ComparadorEntidades(), Criterio, Props, TEXTO_TIPO, Tipo, TIPOS, DatosOpec, Entidad (+11 more)
 
 ### Community 3 - "dependencies"
-Cohesion: 0.20
-Nodes (10): dependencies, astro@^7.4.13, @astrojs/mdx@^8.1.6, @astrojs/preact@^6.1.6, preact@^11.2.0, @vite-pwa/astro@^2.0.4, @astrojs/mdx, @astrojs/preact (+2 more)
+Cohesion: 0.22
+Nodes (7): astro@^7.4.13, @astrojs/mdx@^8.1.6, @vite-pwa/astro@^2.0.4, astro, @astrojs/mdx, @astrojs/preact, @vite-pwa/astro
 
 ### Community 4 - "Leccion.astro"
-Cohesion: 0.10
-Nodes (18): href, Props, Props, enlaces, CONCURSO, Sitio, SITIO, Props (+10 more)
+Cohesion: 0.08
+Nodes (23): href, Props, Props, enlaces, CONCURSO, AREA_ACTIVA, Sitio, Props (+15 more)
 
 ### Community 5 - "esquemas.ts"
-Cohesion: 0.08
-Nodes (28): astro, vitest, Props, collections, fichas, fuentes, lecciones, PiezaAporte (+20 more)
+Cohesion: 0.05
+Nodes (55): yaml@^2.9.1, vitest, yaml, FORMATO_DIAGNOSTICO, FORMATO_PRUEBA, FORMATO_SIMULACRO, FormatoPrueba, casos (+47 more)
 
 ### Community 6 - "Concurso Docente Abierto"
 Cohesion: 0.40
@@ -113,8 +117,8 @@ Cohesion: 0.17
 Nodes (11): A quién se aplica, Cuándo termina el período de prueba, Cuánto dura, El programa de pedagogía, Puedes hacerlo antes del nombramiento, Quién puede ofrecerlo, Qué debe lograr, Qué debes acreditar al terminar el período de prueba (+3 more)
 
 ### Community 10 - "fechas.ts"
-Cohesion: 0.20
-Nodes (16): AlertaFormacion(), Props, CONDICIONES_FORMACION, NOTA_INTENSIDAD_FORMACION, TEXTO_FECHA_CORTE, TEXTO_REGLA_FORMACION, textoCierre(), aUTC() (+8 more)
+Cohesion: 0.26
+Nodes (12): AlertaFormacion(), Props, textoCierre(), aUTC(), diasEntre(), EstadoCierre, estadoCierre(), fechaColombia() (+4 more)
 
 ### Community 11 - "etapas.mdx"
 Cohesion: 0.25
@@ -169,44 +173,60 @@ Cohesion: 0.06
 Nodes (34): concurrency, cancel-in-progress, group, needs, runs-on, steps, environment, needs (+26 more)
 
 ### Community 25 - "devDependencies"
-Cohesion: 0.18
-Nodes (11): devDependencies, @astrojs/check@^0.9.12, @playwright/test@^1.65.1, @types/node@^24.19.2, typescript@^6.0.3, @vite-pwa/assets-generator@^2.0.0, vitest@^5.1.1, @astrojs/check (+3 more)
+Cohesion: 0.15
+Nodes (13): devDependencies, @astrojs/check@^0.9.12, fake-indexeddb@^6.2.8, @playwright/test@^1.65.1, @types/node@^24.19.2, typescript@^6.0.3, @vite-pwa/assets-generator@^2.0.0, vitest@^5.1.1 (+5 more)
 
 ### Community 26 - "package.json"
-Cohesion: 0.20
-Nodes (9): yaml@^2.9.1, engines, node, license, name, private, type, version (+1 more)
+Cohesion: 0.25
+Nodes (7): engines, node, license, name, private, type, version
 
 ### Community 27 - "scripts"
 Cohesion: 0.29
 Nodes (7): scripts, build, check, dev, preview, test, test:e2e
 
-### Community 28 - "leer-contenido.ts"
-Cohesion: 0.48
-Nodes (5): idDe(), leerFrontmatter(), leerYaml(), listar(), Registro
+### Community 28 - "Practica.tsx"
+Cohesion: 0.07
+Nodes (50): AvisoAlmacen(), LETRAS_VISIBLES, Practica(), elegir(), reiniciar(), responder(), siguiente(), Props (+42 more)
 
 ### Community 29 - "@axe-core/playwright"
 Cohesion: 0.50
 Nodes (3): @axe-core/playwright@^4.14.0, @axe-core/playwright, paginas
 
+### Community 30 - "progreso.ts"
+Cohesion: 0.08
+Nodes (21): abrirProgreso(), AlmacenProgreso, CLAVES_PROGRESO, conTimeout(), esquemaEstadoTarjeta, esquemaIntento, esquemaRegistroTarjeta, EstadoGuardado (+13 more)
+
+### Community 31 - "Procedencia.tsx"
+Cohesion: 0.17
+Nodes (13): Props, SITIO, EnlaceAporte(), ProcedenciaPieza(), PiezaAporte, urlAporte(), ProcedenciaPublica, ElaboradoCon (+5 more)
+
+### Community 32 - "preact"
+Cohesion: 0.25
+Nodes (8): dependencies, @astrojs/preact@^6.1.6, idb-keyval@6.3.0, preact@^11.2.0, ts-fsrs@6.0.0, idb-keyval, preact, ts-fsrs
+
+### Community 33 - "prueba-escrita.mdx"
+Cohesion: 0.50
+Nodes (3): Cómo usa este formato la plataforma, Lo que dice la convocatoria de 2026, Lo que mostró el concurso anterior (referencia)
+
 ## Knowledge Gaps
 - **1 isolated node(s):** `astro/tsconfigs/strict`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 210 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 262 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `vitest` connect `esquemas.ts` to `antecedentes.ts`, `ComparadorEntidades.tsx`, `Leccion.astro`, `fechas.ts`, `devDependencies`, `package.json`?**
-  _High betweenness centrality (0.082) - this node is a cross-community bridge._
+- **Why does `vitest` connect `esquemas.ts` to `antecedentes.ts`, `ComparadorEntidades.tsx`, `Leccion.astro`, `fechas.ts`, `devDependencies`, `package.json`, `Practica.tsx`, `progreso.ts`, `Procedencia.tsx`?**
+  _High betweenness centrality (0.098) - this node is a cross-community bridge._
 - **What connects `astro/tsconfigs/strict` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `antecedentes.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
-- **Why does `preact` connect `dependencies` to `antecedentes.ts`, `ComparadorEntidades.tsx`, `package.json`, `fechas.ts`?**
-  _High betweenness centrality (0.050) - this node is a cross-community bridge._
+  _Cohesion score 0.07407407407407407 - nodes in this community are weakly interconnected._
+- **Why does `preact` connect `preact` to `antecedentes.ts`, `ComparadorEntidades.tsx`, `fechas.ts`, `package.json`, `Practica.tsx`, `Procedencia.tsx`?**
+  _High betweenness centrality (0.055) - this node is a cross-community bridge._
 - **Should `ComparadorEntidades.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.11954022988505747 - nodes in this community are weakly interconnected._
-- **Why does `astro` connect `esquemas.ts` to `antecedentes.ts`, `package.json`, `dependencies`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+  _Cohesion score 0.14153846153846153 - nodes in this community are weakly interconnected._
+- **Why does `astro` connect `dependencies` to `antecedentes.ts`, `esquemas.ts`, `package.json`, `Practica.tsx`, `progreso.ts`, `Procedencia.tsx`?**
+  _High betweenness centrality (0.043) - this node is a cross-community bridge._
 - **Should `Leccion.astro` be split into smaller, more focused modules?**
-  _Cohesion score 0.0975609756097561 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08127721335268505 - nodes in this community are weakly interconnected._

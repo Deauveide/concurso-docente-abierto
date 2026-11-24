@@ -27,6 +27,10 @@
   "25": "devDependencies",
   "26": "package.json",
   "27": "scripts",
-  "28": "leer-contenido.ts",
-  "29": "@axe-core/playwright"
+  "28": "Practica.tsx",
+  "29": "@axe-core/playwright",
+  "30": "progreso.ts",
+  "31": "Procedencia.tsx",
+  "32": "preact",
+  "33": "prueba-escrita.mdx"
 }
