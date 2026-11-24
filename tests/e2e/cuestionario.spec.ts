@@ -217,6 +217,43 @@ test.describe('cuestionario a medida', () => {
     );
   });
 
+  test('abre con el componente y el eje que llegan en la dirección', async ({ page }) => {
+    await page.goto('./entrenar/cuestionario/?componente=pedagogico&eje=pedagogia-y-didactica');
+    await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+
+    for (const nombre of NOMBRES) {
+      const casilla = grupoComponente(page, nombre).getByRole('checkbox', { name: `Incluir ${nombre}` });
+      if (nombre === 'Pedagogía y normativa') await expect(casilla).toBeChecked();
+      else await expect(casilla).not.toBeChecked();
+    }
+    const ejes = grupoComponente(page, 'Pedagogía y normativa').getByRole('listitem');
+    await expect(ejes.filter({ hasText: 'Pedagogía y didáctica' }).getByRole('checkbox')).toBeChecked();
+    await expect(ejes.filter({ hasText: 'Evaluación del aprendizaje' }).getByRole('checkbox')).not.toBeChecked();
+    // Solo la pregunta suelta lleva ese eje en el banco de prueba.
+    await expect(page.getByRole('status').filter({ hasText: 'disponible' })).toHaveText(
+      'Hay 1 pregunta disponible con esta selección.'
+    );
+  });
+
+  test('ignora un componente o un eje inválido en la dirección', async ({ page }) => {
+    for (const consulta of [
+      '?componente=inventado&eje=pedagogia-y-didactica',
+      '?componente=pedagogico&eje=inventado',
+      '?componente=lectura-critica&eje=pedagogia-y-didactica',
+    ]) {
+      await page.goto(`./entrenar/cuestionario/${consulta}`);
+      await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+      for (const nombre of NOMBRES) {
+        await expect(
+          grupoComponente(page, nombre).getByRole('checkbox', { name: `Incluir ${nombre}` })
+        ).toBeChecked();
+      }
+      await expect(page.getByRole('status').filter({ hasText: 'disponibles' })).toHaveText(
+        'Hay 15 preguntas disponibles con esta selección.'
+      );
+    }
+  });
+
   test('sin violaciones WCAG en la configuración y en el resultado', async ({ page }) => {
     await abrir(page);
     await page.getByRole('radio', { name: 'Prueba escrita' }).check();

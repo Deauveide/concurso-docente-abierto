@@ -1,0 +1,139 @@
+import { describe, expect, it } from 'vitest';
+import { calcularDominio, calcularDominioPorEje } from '../../src/lib/dominio';
+import type { Intento } from '../../src/lib/progreso';
+import type { ComponentePractica } from '../../src/lib/esquemas';
+
+function i(
+  id: string,
+  correcta: boolean,
+  instante: number,
+  componente: ComponentePractica = 'lectura-critica',
+  modo: Intento['modo'] = 'practica'
+): Intento {
+  return { preguntaId: id, componente, opcion: 'a', correcta, fecha: '2026-11-20', instante, modo };
+}
+
+const cuatroBienMas = ['p2', 'p3', 'p4', 'p5'].map((id, n) => i(id, true, 10 + n));
+
+describe('calcularDominio', () => {
+  it('sin intentos no hay datos en ningún componente', () => {
+    expect(calcularDominio([])['pedagogico']).toEqual({ estado: 'sin-datos', preguntas: 0 });
+  });
+
+  it('con menos del mínimo de preguntas distintas no hay datos', () => {
+    const cuatro = ['p1', 'p2', 'p3', 'p4'].map((id, n) => i(id, true, n));
+    expect(calcularDominio(cuatro)['lectura-critica']).toEqual({ estado: 'sin-datos', preguntas: 4 });
+  });
+
+  it('con cinco preguntas calcula el porcentaje redondeado', () => {
+    const cinco = [i('p1', false, 1), ...cuatroBienMas];
+    expect(calcularDominio(cinco)['lectura-critica']).toEqual({
+      estado: 'con-datos',
+      porcentaje: 80,
+      preguntas: 5,
+    });
+  });
+
+  it('si repites una pregunta cuenta la respuesta más reciente', () => {
+    const d = calcularDominio([i('p1', false, 1), i('p1', true, 2), ...cuatroBienMas]);
+    expect(d['lectura-critica']).toMatchObject({ porcentaje: 100, preguntas: 5 });
+  });
+
+  it('ordena por instante, no por posición en el arreglo', () => {
+    const d = calcularDominio([i('p1', true, 2), i('p1', false, 1), ...cuatroBienMas]);
+    expect(d['lectura-critica']).toMatchObject({ porcentaje: 100 });
+  });
+
+  it('en un empate de instante gana el último del arreglo', () => {
+    const bajas = cuatroBienMas.map((x) => ({ ...x, instante: 1 }));
+    const d = calcularDominio([i('p1', true, 5), i('p1', false, 5), ...bajas]);
+    expect(d['lectura-critica']).toMatchObject({ porcentaje: 80 });
+  });
+
+  it('solo cuentan las 20 preguntas más recientes', () => {
+    const viejas = Array.from({ length: 25 }, (_, n) => i(`v${n}`, false, n));
+    const nuevas = Array.from({ length: 20 }, (_, n) => i(`n${n}`, true, 100 + n));
+    expect(calcularDominio([...viejas, ...nuevas])['lectura-critica']).toEqual({
+      estado: 'con-datos',
+      porcentaje: 100,
+      preguntas: 20,
+    });
+  });
+
+  it('no mezcla componentes', () => {
+    const cincoDeLc = [i('p1', true, 1), ...cuatroBienMas];
+    expect(calcularDominio(cincoDeLc)['pedagogico']).toEqual({ estado: 'sin-datos', preguntas: 0 });
+  });
+
+  it('todos los modos pesan igual', () => {
+    const mezcla = [
+      i('p1', true, 1, 'lectura-critica', 'diagnostico'),
+      i('p2', true, 2, 'lectura-critica', 'diagnostico'),
+      i('p3', true, 3, 'lectura-critica', 'practica'),
+      i('p4', false, 4, 'lectura-critica', 'practica'),
+      i('p5', false, 5, 'lectura-critica', 'simulacro'),
+    ];
+    expect(calcularDominio(mezcla)['lectura-critica']).toMatchObject({ porcentaje: 60 });
+  });
+
+  it('los intentos de preguntas que ya no existen cuentan por su componente', () => {
+    const d = calcularDominio([i('borrada/x', true, 1), ...cuatroBienMas]);
+    expect(d['lectura-critica']).toMatchObject({ preguntas: 5 });
+  });
+
+  it('acepta reglas propias', () => {
+    const tres = [i('p1', true, 1), i('p2', true, 2), i('p3', false, 3)];
+    expect(calcularDominio(tres, { ventana: 20, minimo: 3 })['lectura-critica']).toMatchObject({
+      porcentaje: 67,
+    });
+  });
+});
+
+describe('calcularDominioPorEje', () => {
+  const rc = (id: string, ok: boolean, t: number) =>
+    i(`razonamiento-cuantitativo/${id}`, ok, t, 'razonamiento-cuantitativo');
+  const idsA = ['a1', 'a2', 'a3', 'a4', 'a5'];
+  const idsB = ['b1', 'b2', 'b3', 'b4', 'b5'];
+  const mapa = new Map<string, readonly string[]>([
+    ...idsA.map((id) => [`razonamiento-cuantitativo/${id}`, ['pensamiento-numerico']] as const),
+    ...idsB.map((id) => [`razonamiento-cuantitativo/${id}`, ['razonamiento-matematico']] as const),
+  ]);
+
+  it('dos ejes con datos distintos no se mezclan', () => {
+    const intentos = [
+      ...idsA.map((id, n) => rc(id, false, n)),
+      ...idsB.map((id, n) => rc(id, true, 10 + n)),
+    ];
+    const d = calcularDominioPorEje(intentos, mapa);
+    expect(d['razonamiento-cuantitativo/pensamiento-numerico']).toEqual({
+      estado: 'con-datos',
+      porcentaje: 0,
+      preguntas: 5,
+    });
+    expect(d['razonamiento-cuantitativo/razonamiento-matematico']).toEqual({
+      estado: 'con-datos',
+      porcentaje: 100,
+      preguntas: 5,
+    });
+  });
+
+  it('ignora preguntas que ya no existen y marca sin datos lo que no tiene intentos', () => {
+    const d = calcularDominioPorEje([rc('borrada', false, 1)], mapa);
+    expect(d['razonamiento-cuantitativo/pensamiento-numerico']).toEqual({
+      estado: 'sin-datos',
+      preguntas: 0,
+    });
+    expect(d['pedagogico/ofimatica']).toEqual({ estado: 'sin-datos', preguntas: 0 });
+  });
+
+  it('una pregunta con varios ejes cuenta en cada uno', () => {
+    const ids = ['x1', 'x2', 'x3', 'x4', 'x5'];
+    const m = new Map<string, readonly string[]>(
+      ids.map((id) => [`pedagogico/${id}`, ['ofimatica', 'planeacion-y-organizacion']] as const)
+    );
+    const intentos = ids.map((id, n) => i(`pedagogico/${id}`, n < 3, n, 'pedagogico'));
+    const d = calcularDominioPorEje(intentos, m);
+    expect(d['pedagogico/ofimatica']).toMatchObject({ porcentaje: 60 });
+    expect(d['pedagogico/planeacion-y-organizacion']).toMatchObject({ porcentaje: 60 });
+  });
+});

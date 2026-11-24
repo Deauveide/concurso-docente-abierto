@@ -1,0 +1,163 @@
+import { test, expect, type Page } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+import type { BancoComponente } from '../../src/lib/banco';
+import { usarBancoDePrueba } from './ayudas';
+import { bancoPara } from './datos/banco-prueba';
+
+const EJE_A_REPASAR = { id: 'pedagogia-y-didactica', nombre: 'Pedagogía y didáctica' };
+
+/** El banco de pedagogía con 5 preguntas sueltas del mismo eje, para poder medir un eje (mínimo 5). */
+function ampliar(b: BancoComponente): BancoComponente {
+  if (b.componente !== 'pedagogico') return b;
+  const suelta = b.preguntas.find((p) => !p.caso)!;
+  const extra = [2, 3, 4, 5].map((n) => ({ ...suelta, id: `pedagogico/suelta-${n}` }));
+  return { ...b, preguntas: [...b.preguntas, ...extra] };
+}
+
+async function abrir(page: Page) {
+  await page.goto('./entrenar/');
+  await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+}
+
+/** Responde la práctica del componente: bien o mal todas las preguntas, según `acertar`. */
+async function practicar(page: Page, componente: string, acertar: boolean) {
+  await page.goto(`./entrenar/practica/${componente}/`);
+  await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+  const banco = ampliar(bancoPara(componente as never));
+  for (let n = 0; n < banco.preguntas.length; n++) {
+    const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+    const p = banco.preguntas.find((x) => x.id === id)!;
+    const opcion = p.opciones.find((o) => (o.id === p.clave) === acertar)!;
+    await page.getByRole('radio', { name: new RegExp(opcion.texto.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) }).click();
+    await page.getByRole('button', { name: 'Responder' }).click();
+    const ultima = n === banco.preguntas.length - 1;
+    await page.getByRole('button', { name: ultima ? 'Ver resultado' : 'Siguiente pregunta' }).click();
+  }
+}
+
+async function sinViolaciones(page: Page) {
+  const resultado = await new AxeBuilder({ page })
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+    .analyze();
+  expect(resultado.violations).toEqual([]);
+}
+
+test.describe('Mi ruta', () => {
+  test.use({ serviceWorkers: 'block' });
+
+  test.beforeEach(async ({ page }) => {
+    await usarBancoDePrueba(page, ampliar);
+  });
+
+  test('sin progreso sugiere el diagnóstico', async ({ page }) => {
+    await abrir(page);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Mi ruta · Lengua Castellana');
+    await expect(page.getByRole('link', { name: /Haz el diagnóstico/ })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: 'Prueba eliminatoria (55 %)' })).toBeVisible();
+    await expect(page.getByText('Sin datos todavía (0 de 5 preguntas)')).toHaveCount(5);
+    await expect(
+      page.getByText(/El dominio es el porcentaje de aciertos en tus últimas 20 preguntas distintas/)
+    ).toBeVisible();
+    await expect(page.getByRole('heading', { level: 3, name: 'Ejes por repasar' })).toBeVisible();
+    await expect(
+      page.getByText('Ningún eje por debajo de 2/3 de aciertos, o aún no hay datos suficientes.')
+    ).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: 'Trámites' })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: 'Tu progreso en este dispositivo' })).toBeVisible();
+    await sinViolaciones(page);
+  });
+
+  test('después de practicar se ve el avance', async ({ page }) => {
+    await practicar(page, 'lectura-critica', true);
+    await page.goto('./entrenar/');
+    const fila = page.getByRole('listitem').filter({ hasText: 'Lectura crítica' });
+    await expect(fila).toContainText('Sin datos todavía (3 de 5 preguntas)');
+  });
+
+  test('un eje fallado en 5 preguntas aparece en "Ejes por repasar" y abre el cuestionario con él marcado', async ({
+    page,
+  }) => {
+    await practicar(page, 'pedagogico', false);
+    await abrir(page);
+    const pedagogia = page.getByRole('listitem').filter({ hasText: 'Pedagogía y normativa' }).first();
+    await expect(pedagogia).toContainText('0 %');
+
+    const ejes = page.getByRole('list', { name: 'Ejes por repasar' });
+    const enlaceEje = ejes.getByRole('link', { name: new RegExp(EJE_A_REPASAR.nombre) });
+    await expect(enlaceEje).toBeVisible();
+    await expect(enlaceEje).toHaveAttribute(
+      'href',
+      /\/entrenar\/cuestionario\/\?componente=pedagogico&eje=pedagogia-y-didactica$/
+    );
+    await sinViolaciones(page);
+
+    await enlaceEje.click();
+    await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+    await expect(
+      page.getByRole('group', { name: 'Pedagogía y normativa', exact: true }).getByRole('checkbox', {
+        name: EJE_A_REPASAR.nombre,
+      })
+    ).toBeChecked();
+  });
+
+  test('borrar mi progreso pide confirmación y vacía el avance', async ({ page }) => {
+    await practicar(page, 'lectura-critica', true);
+    await abrir(page);
+    const fila = page.getByRole('listitem').filter({ hasText: 'Lectura crítica' });
+    await expect(fila).toContainText('(3 de 5 preguntas)');
+
+    await page.getByRole('button', { name: 'Borrar mi progreso' }).click();
+    await expect(
+      page.getByText('Esto borra tus respuestas y repasos de este navegador. No se puede deshacer.')
+    ).toBeVisible();
+    await expect(fila).toContainText('(3 de 5 preguntas)');
+    await page.getByRole('button', { name: 'Sí, borrar' }).click();
+    await expect(fila).toContainText('(0 de 5 preguntas)');
+    await expect(page.getByRole('link', { name: /Haz el diagnóstico/ })).toBeVisible();
+  });
+
+  test('la cuenta regresiva usa la hora de Colombia', async ({ page }) => {
+    // 03:00 UTC del 21 de noviembre son las 22:00 del 20 en Bogotá: faltan 254 días, no 253.
+    await page.clock.setFixedTime(new Date('2026-11-21T03:00:00Z'));
+    await page.goto('./entrenar/');
+    await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+    await expect(page.getByText(/Faltan 254 días/)).toBeVisible();
+  });
+
+  test('con perfil guardado muestra el rango de antecedentes', async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem(
+        'cd:perfil-antecedentes:v1',
+        JSON.stringify({
+          titulosEducacion: [],
+          titulosOtrasAreas: ['profesional'],
+          saberProQuintil: null,
+          segundaLenguaB2: false,
+          cursosFormacion: 0,
+          aniosDocenciaRelacionada: 0,
+          aniosDocenciaUniversitaria: 2,
+          aniosOtrosCargosDocentes: 0,
+          aniosProyectosEducativos: 0,
+        })
+      );
+    });
+    await abrir(page);
+    await expect(page.getByText(/Antecedentes: entre .+ y .+ de 100 según tu calculadora\./)).toBeVisible();
+  });
+
+  test('sin violaciones WCAG', async ({ page }) => {
+    await practicar(page, 'lectura-critica', true);
+    await abrir(page);
+    await page.getByRole('button', { name: 'Borrar mi progreso' }).click();
+    await sinViolaciones(page);
+  });
+});
+
+test.describe('Mi ruta sin javascript', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('sin JavaScript avisa', async ({ page }) => {
+    await page.goto('./entrenar/');
+    expect(await page.content()).toContain('Mi ruta necesita JavaScript');
+  });
+});

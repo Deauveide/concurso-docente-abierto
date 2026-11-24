@@ -117,3 +117,6 @@ export const MINUTOS_POR_PREGUNTA = 2;
 
 /** Tamaños del cuestionario a medida (Decisión 16). */
 export const CUESTIONARIO = { tamanos: [10, 20, 40] as const, tamanoInicial: 20 };
+
+/** Dominio por componente: últimas `ventana` preguntas distintas; se muestra desde `minimo`. */
+export const DOMINIO = { ventana: 20, minimo: 5 } as const;

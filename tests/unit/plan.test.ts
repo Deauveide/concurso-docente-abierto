@@ -1,0 +1,145 @@
+import { describe, expect, it } from 'vitest';
+import { sugerirPlan, textoCuentaRegresiva, type EntradaPlan } from '../../src/lib/plan';
+import type { Dominio } from '../../src/lib/dominio';
+import { COMPONENTES_PRACTICA, type ComponentePractica } from '../../src/lib/esquemas';
+import { fechaColombia } from '../../src/lib/fechas';
+
+function dominio(
+  porc: Partial<Record<ComponentePractica, number>>
+): Record<ComponentePractica, Dominio> {
+  const r = {} as Record<ComponentePractica, Dominio>;
+  for (const c of COMPONENTES_PRACTICA) {
+    const p = porc[c];
+    r[c] =
+      p === undefined
+        ? { estado: 'sin-datos', preguntas: 0 }
+        : { estado: 'con-datos', porcentaje: p, preguntas: 8 };
+  }
+  return r;
+}
+
+const todos = dominio({
+  'lectura-critica': 80,
+  'razonamiento-cuantitativo': 80,
+  'competencias-blandas': 80,
+  pedagogico: 80,
+  disciplinar: 80,
+});
+const entradaVacia: EntradaPlan = {
+  dominio: dominio({}),
+  tarjetasPendientes: 0,
+  hizoDiagnostico: false,
+  ultimoSimulacro: null,
+  hoyISO: '2026-11-21',
+};
+const conDiagnostico: EntradaPlan = { ...entradaVacia, hizoDiagnostico: true };
+const todosConDatos: EntradaPlan = { ...conDiagnostico, dominio: todos };
+
+describe('sugerirPlan', () => {
+  it('sin diagnóstico lo primero es el diagnóstico', () => {
+    expect(sugerirPlan(entradaVacia)[0]).toMatchObject({
+      tipo: 'diagnostico',
+      ruta: '/entrenar/diagnostico/',
+    });
+  });
+
+  it('con tarjetas pendientes sugiere repaso y luego práctica', () => {
+    const acciones = sugerirPlan({ ...conDiagnostico, tarjetasPendientes: 12 });
+    expect(acciones.map((a) => a.tipo)).toEqual(['repaso', 'practica']);
+    expect(acciones[0].texto).toBe('Repasa 12 tarjetas.');
+  });
+
+  it('una sola tarjeta va en singular', () => {
+    expect(sugerirPlan({ ...conDiagnostico, tarjetasPendientes: 1 })[0].texto).toBe(
+      'Repasa 1 tarjeta.'
+    );
+  });
+
+  it('practica primero el componente sin datos', () => {
+    const e = {
+      ...conDiagnostico,
+      dominio: dominio({
+        'lectura-critica': 90,
+        'razonamiento-cuantitativo': 90,
+        'competencias-blandas': 90,
+        disciplinar: 90,
+      }),
+    };
+    const a = sugerirPlan(e).find((x) => x.tipo === 'practica');
+    expect(a?.componente).toBe('pedagogico');
+    expect(a?.ruta).toBe('/entrenar/practica/pedagogico/');
+    expect(a?.texto).toBe('Practica Pedagogía y normativa: aún no hay datos suficientes.');
+  });
+
+  it('con todos los datos practica el de menor dominio', () => {
+    const e = { ...todosConDatos, dominio: dominio({ ...Object.fromEntries(COMPONENTES_PRACTICA.map((c) => [c, 80])), 'razonamiento-cuantitativo': 40 }) };
+    const a = sugerirPlan(e).find((x) => x.tipo === 'practica');
+    expect(a?.componente).toBe('razonamiento-cuantitativo');
+    expect(a?.texto).toBe('Practica Razonamiento cuantitativo: es tu componente con menos dominio.');
+  });
+
+  it('en empate de dominio gana el primero en orden', () => {
+    expect(sugerirPlan(todosConDatos).find((x) => x.tipo === 'practica')?.componente).toBe(
+      'lectura-critica'
+    );
+  });
+
+  it('sin simulacro previo y con todo con datos sugiere simulacro', () => {
+    expect(sugerirPlan(todosConDatos).find((x) => x.tipo === 'simulacro')).toMatchObject({
+      texto: 'Haz un simulacro cronometrado.',
+      ruta: '/entrenar/simulacro/',
+    });
+  });
+
+  it('no sugiere simulacro si falta un componente con datos', () => {
+    const e = { ...conDiagnostico, dominio: dominio({ 'lectura-critica': 80 }) };
+    expect(sugerirPlan(e).some((a) => a.tipo === 'simulacro')).toBe(false);
+  });
+
+  it('el simulacro vuelve a los 14 días, no antes', () => {
+    expect(
+      sugerirPlan({ ...todosConDatos, ultimoSimulacro: '2026-11-10' }).some((a) => a.tipo === 'simulacro')
+    ).toBe(false);
+    expect(
+      sugerirPlan({ ...todosConDatos, ultimoSimulacro: '2026-11-07' }).some((a) => a.tipo === 'simulacro')
+    ).toBe(true);
+  });
+
+  it('sugiere un cuestionario del eje por repasar, después de la práctica', () => {
+    const e: EntradaPlan = {
+      ...todosConDatos,
+      ultimoSimulacro: '2026-11-20',
+      ejeARepasar: { componente: 'pedagogico', id: 'ofimatica', nombre: 'Ofimática' },
+    };
+    const acciones = sugerirPlan(e);
+    expect(acciones.map((a) => a.tipo)).toEqual(['practica', 'cuestionario']);
+    expect(acciones[1]).toMatchObject({
+      texto: 'Haz un cuestionario de Ofimática.',
+      ruta: '/entrenar/cuestionario/?componente=pedagogico&eje=ofimatica',
+    });
+  });
+});
+
+describe('textoCuentaRegresiva', () => {
+  it('cuenta los días hasta el inicio de la ventana', () => {
+    expect(textoCuentaRegresiva('2026-11-21', '2027-08-01')).toBe(
+      'Faltan 253 días para el inicio de la ventana estimada del examen (1 de agosto de 2027; estimación no oficial).'
+    );
+  });
+
+  it('usa el día de Colombia, no el de UTC', () => {
+    // 03:00 UTC del 21 son las 22:00 del 20 en Bogotá.
+    const hoy = fechaColombia(new Date('2026-11-21T03:00:00Z'));
+    expect(textoCuentaRegresiva(hoy, '2027-08-01')).toContain('Faltan 254 días');
+  });
+
+  it('singular, hoy y ya empezó', () => {
+    expect(textoCuentaRegresiva('2027-07-31', '2027-08-01')).toMatch(/^Falta 1 día /);
+    expect(textoCuentaRegresiva('2027-08-01', '2027-08-01')).toBe(
+      'Hoy empieza la ventana estimada del examen (estimación no oficial).'
+    );
+    expect(textoCuentaRegresiva('2027-08-02', '2027-08-01')).toBe(
+      'Ya empezó la ventana estimada del examen (estimación no oficial).'
+    );
+  });
+});

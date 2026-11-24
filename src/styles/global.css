@@ -302,3 +302,11 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .grupo-opciones .casilla input[type="checkbox"] { width: 1.5rem; height: 1.5rem; flex: none; }
 .repasar-eje { display: block; font-weight: 400; }
 .repasar-eje a { display: inline-block; min-height: 44px; padding: 0.5rem 0; }
+
+/* Mi ruta */
+.lista-dominio { list-style: none; margin: 0; padding: 0; }
+.lista-dominio li { margin: 0.75rem 0; }
+.valor-dominio { font-weight: 700; }
+.barra-dominio { height: 0.5rem; margin-top: 0.25rem; background: var(--borde); border-radius: 0.25rem; overflow: hidden; }
+.barra-dominio span { display: block; height: 100%; background: var(--acento); }
+.mi-ruta .botones-accion { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0; }

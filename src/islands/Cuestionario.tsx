@@ -79,6 +79,19 @@ function ejesEfectivos(ejes: SeleccionEjes): SeleccionEjes {
   return efectivos;
 }
 
+/** Componente y eje que llegan en la dirección (`?componente=…&eje=…`), si ambos son válidos. */
+export function seleccionDeDireccion(
+  consulta: string
+): { componente: ComponentePractica; eje: string } | null {
+  const params = new URLSearchParams(consulta);
+  const componente = COMPONENTES_PRACTICA.find((c) => c === params.get('componente'));
+  const eje = params.get('eje');
+  if (!componente || !eje) return null;
+  return EJES_REFERENCIA.porComponente[componente].some((e) => e.id === eje)
+    ? { componente, eje }
+    : null;
+}
+
 /** Isla del cuestionario a medida (Decisión 16). */
 export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.Element {
   const [bancos, setBancos] = useState<BancoComponente[]>([]);
@@ -106,6 +119,12 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
 
   useEffect(() => {
     let cancelado = false;
+    // Mi ruta enlaza con un eje por repasar: se abre con solo ese componente y ese eje marcados.
+    const deLaDireccion = seleccionDeDireccion(window.location.search);
+    if (deLaDireccion) {
+      setComponentes([deLaDireccion.componente]);
+      setEjes({ [deLaDireccion.componente]: [deLaDireccion.eje] });
+    }
     Promise.all([cargarBancos(), obtenerProgreso()])
       .then(([lista, prog]) => {
         if (cancelado) return;
