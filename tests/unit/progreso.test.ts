@@ -134,6 +134,14 @@ describe('almacén de progreso en IndexedDB', () => {
       limpiarIntentos([intento1, { basura: 1 }, 'x', { ...intento1, modo: 'otro' }])
     ).toEqual([intento1]);
     expect(limpiarIntentos('{')).toEqual([]);
+    // Los registros de las pruebas y del cuestionario conviven con los de la práctica.
+    const deCuestionario = { ...intento1, modo: 'cuestionario', sesion: 'c-1' };
+    const deSimulacro = { ...intento1, modo: 'simulacro', sesion: 's-1' };
+    expect(limpiarIntentos([intento1, deSimulacro, deCuestionario])).toEqual([
+      intento1,
+      deSimulacro,
+      deCuestionario,
+    ]);
 
     expect(
       limpiarTarjetas({

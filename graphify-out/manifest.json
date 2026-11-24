@@ -624,9 +624,9 @@
     "semantic_hash": ""
   },
   "src/islands/Practica.tsx": {
-    "mtime": 1795539989.7272542,
-    "seen": 1795540406.0549536,
-    "ast_hash": "141be8fe552bf32ab32b8ddd1fff6e1e",
+    "mtime": 1795542530.1709642,
+    "seen": 1795543272.9934146,
+    "ast_hash": "49c55cfd895ee245fcb0d3340ee63036",
     "semantic_hash": ""
   },
   "src/islands/partes/AvisoAlmacen.tsx": {
@@ -672,9 +672,9 @@
     "semantic_hash": ""
   },
   "src/lib/progreso.ts": {
-    "mtime": 1795482789.5858898,
-    "seen": 1795540406.0550225,
-    "ast_hash": "950faf216341811e1b3a0cb91bcb9e77",
+    "mtime": 1795542293.2966788,
+    "seen": 1795543272.993481,
+    "ast_hash": "81d604ce45cfa89626cc4444dc5aa44f",
     "semantic_hash": ""
   },
   "src/lib/seleccion.ts": {
@@ -780,9 +780,9 @@
     "semantic_hash": ""
   },
   "tests/unit/progreso.test.ts": {
-    "mtime": 1795482814.2013445,
-    "seen": 1795540406.0551968,
-    "ast_hash": "55dd4a9b72ffa4990f5bbe9c15d6df2d",
+    "mtime": 1795542259.2999027,
+    "seen": 1795543272.9936519,
+    "ast_hash": "265c5ef904d66902db215e751b62cbb5",
     "semantic_hash": ""
   },
   "tests/unit/seleccion.test.ts": {
@@ -825,6 +825,60 @@
     "mtime": 1795541347.317724,
     "seen": 1795541598.2428093,
     "ast_hash": "c9cd5c9eda52681095f75b4bb2e330fe",
+    "semantic_hash": ""
+  },
+  "src/islands/Prueba.tsx": {
+    "mtime": 1795543194.849109,
+    "seen": 1795543272.9934182,
+    "ast_hash": "b4bfa74d5543153f8416c7256343dcce",
+    "semantic_hash": ""
+  },
+  "src/islands/partes/VistaPregunta.tsx": {
+    "mtime": 1795542516.6224,
+    "seen": 1795543272.993432,
+    "ast_hash": "7ee07e1c546a40a37fb87ef1fcd92ecf",
+    "semantic_hash": ""
+  },
+  "src/lib/prueba.ts": {
+    "mtime": 1795542201.917492,
+    "seen": 1795543272.9934847,
+    "ast_hash": "8705347a600fbd939349d890452c5236",
+    "semantic_hash": ""
+  },
+  "src/lib/sesion-prueba.ts": {
+    "mtime": 1795542210.407924,
+    "seen": 1795543272.9934947,
+    "ast_hash": "e244d100fd9fbcf4a65a48e29233ce0c",
+    "semantic_hash": ""
+  },
+  "src/pages/entrenar/diagnostico.astro": {
+    "mtime": 1795542674.168177,
+    "seen": 1795543272.993522,
+    "ast_hash": "12ec2a6735c7a5aa2020f354a69ab2c6",
+    "semantic_hash": ""
+  },
+  "src/pages/entrenar/simulacro.astro": {
+    "mtime": 1795542674.3440857,
+    "seen": 1795543272.9935353,
+    "ast_hash": "44ec796a34fbd721d3a6ea5dafe0e8e5",
+    "semantic_hash": ""
+  },
+  "tests/e2e/prueba.spec.ts": {
+    "mtime": 1795542356.6344643,
+    "seen": 1795543272.9935987,
+    "ast_hash": "bf5c4dee73bd6a41221e6b802d180256",
+    "semantic_hash": ""
+  },
+  "tests/unit/prueba.test.ts": {
+    "mtime": 1795542153.7850516,
+    "seen": 1795543272.993655,
+    "ast_hash": "1fd35c8680620fef6b9ec7e974b4e923",
+    "semantic_hash": ""
+  },
+  "tests/unit/sesion-prueba.test.ts": {
+    "mtime": 1795542161.9123788,
+    "seen": 1795543272.9936666,
+    "ast_hash": "0dc90e46877f8a8844eac1984b0921e9",
     "semantic_hash": ""
   },
   "package-lock.json": {

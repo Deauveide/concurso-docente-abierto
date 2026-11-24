@@ -2,7 +2,7 @@ import { z } from 'astro/zod';
 import { clear, createStore, get, update } from 'idb-keyval';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from './esquemas';
 
-export const MODOS = ['practica', 'diagnostico', 'simulacro'] as const;
+export const MODOS = ['practica', 'diagnostico', 'simulacro', 'cuestionario'] as const;
 export type ModoIntento = (typeof MODOS)[number];
 
 export interface Intento {

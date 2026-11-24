@@ -277,3 +277,21 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .filtro-contexto-grupo { margin: 1rem 0; }
 .filtro-contexto-grupo select { width: 100%; min-height: 44px; font: inherit; padding: 0.5rem; border: 2px solid var(--texto); border-radius: 0.25rem; }
 
+
+/* Diagnóstico, simulacro y cuestionario */
+.prueba-contenedor, .cuestionario-contenedor { margin: 1rem 0; }
+.formato { color: #4a4a4a; font-size: 0.9rem; }
+.grupo-opciones { border: 1px solid var(--borde); border-radius: 0.25rem; margin: 1rem 0; padding: 0.5rem 1rem 1rem; }
+.grupo-opciones legend { font-weight: 700; padding: 0 0.25rem; }
+.grupo-opciones .casilla input[type="checkbox"], .grupo-opciones .casilla input[type="radio"] { width: 1.5rem; height: 1.5rem; flex: none; }
+.temporizador { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; margin: 0.5rem 0; }
+.prueba-contenedor .botones-accion, .cuestionario-contenedor .botones-accion { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.mapa-preguntas ul { list-style: none; margin: 1rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.mapa-preguntas button { min-width: 44px; min-height: 44px; font: inherit; font-weight: 600; background: var(--fondo); color: var(--texto); border: 2px solid var(--borde); border-radius: 0.25rem; cursor: pointer; }
+.mapa-preguntas button.respondida { background: var(--fondo-suave); border-color: var(--acento); }
+.mapa-preguntas button[aria-current] { outline: 3px solid var(--acento); outline-offset: 2px; }
+.confirmacion { border-left: 6px solid var(--aviso-borde); background: var(--aviso-fondo); color: var(--aviso-texto); padding: 0.75rem 1rem; margin: 1rem 0; }
+.lista-errores { padding-left: 1.25rem; }
+.lista-errores > li { margin: 1.5rem 0; padding-bottom: 1rem; border-bottom: 1px solid var(--borde); }
+.lista-errores details { margin: 0.5rem 0; }
+.lista-errores summary { min-height: 44px; cursor: pointer; }

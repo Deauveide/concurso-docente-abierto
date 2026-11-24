@@ -1,0 +1,131 @@
+import { describe, expect, it } from 'vitest';
+import {
+  borrarSesion,
+  cargarSesion,
+  claveSesion,
+  guardarSesion,
+  type SesionPrueba,
+} from '../../src/lib/sesion-prueba';
+
+const s: SesionPrueba = {
+  modo: 'simulacro',
+  id: 'simulacro-1',
+  semilla: 42,
+  inicio: 1_000,
+  minutos: 80,
+  preguntas: ['p1', 'p2'],
+  respuestas: { p1: 'a' },
+  actual: 1,
+};
+
+const vigentes = new Set(['p1', 'p2', 'p3']);
+
+function almacenFalso(inicial?: Record<string, string>) {
+  const mapa = new Map<string, string>(Object.entries(inicial ?? {}));
+  return {
+    mapa,
+    getItem: (k: string) => mapa.get(k) ?? null,
+    setItem: (k: string, v: string) => {
+      mapa.set(k, v);
+    },
+    removeItem: (k: string) => {
+      mapa.delete(k);
+    },
+  };
+}
+
+function con(valor: unknown, modo: SesionPrueba['modo'] = 'simulacro') {
+  return almacenFalso({ [claveSesion(modo)]: JSON.stringify(valor) });
+}
+
+describe('claveSesion', () => {
+  it('usa una clave por modo', () => {
+    expect(claveSesion('diagnostico')).toBe('cd:sesion-diagnostico:v1');
+    expect(claveSesion('simulacro')).toBe('cd:sesion-simulacro:v1');
+    expect(claveSesion('cuestionario')).toBe('cd:sesion-cuestionario:v1');
+  });
+});
+
+describe('cargarSesion', () => {
+  it('sin clave devuelve null', () => {
+    expect(cargarSesion(almacenFalso(), 'simulacro', vigentes)).toBeNull();
+  });
+
+  it('JSON dañado devuelve null', () => {
+    const a = almacenFalso({ [claveSesion('simulacro')]: '{' });
+    expect(cargarSesion(a, 'simulacro', vigentes)).toBeNull();
+  });
+
+  it('forma ajena devuelve null', () => {
+    expect(cargarSesion(con({ hola: 1 }), 'simulacro', vigentes)).toBeNull();
+  });
+
+  it('una sesión de otro modo guardada en la clave devuelve null', () => {
+    expect(cargarSesion(con({ ...s, modo: 'diagnostico' }), 'simulacro', vigentes)).toBeNull();
+  });
+
+  it('almacén que lanza devuelve null', () => {
+    const bloqueado: Pick<Storage, 'getItem'> = {
+      getItem: () => {
+        throw new DOMException('bloqueado', 'SecurityError');
+      },
+    };
+    expect(cargarSesion(bloqueado, 'simulacro', vigentes)).toBeNull();
+  });
+
+  it('ida y vuelta', () => {
+    const a = almacenFalso();
+    guardarSesion(a, s);
+    expect(cargarSesion(a, 'simulacro', vigentes)).toEqual(s);
+  });
+
+  it('descarta preguntas que ya no existen, con sus respuestas', () => {
+    expect(
+      cargarSesion(
+        con({ ...s, preguntas: ['p1', 'p2', 'p3'], respuestas: { p2: 'a' }, actual: 2 }),
+        'simulacro',
+        new Set(['p1', 'p3'])
+      )
+    ).toMatchObject({ preguntas: ['p1', 'p3'], respuestas: {}, actual: 1 });
+  });
+
+  it('sin preguntas vigentes devuelve null', () => {
+    expect(cargarSesion(con({ ...s, preguntas: ['p9'] }), 'simulacro', new Set(['p1']))).toBeNull();
+  });
+
+  it('acota la pregunta actual', () => {
+    expect(cargarSesion(con({ ...s, actual: 7 }), 'simulacro', vigentes)?.actual).toBe(1);
+    expect(cargarSesion(con({ ...s, actual: -3 }), 'simulacro', vigentes)?.actual).toBe(0);
+  });
+
+  it('una sesión sin límite de tiempo conserva minutos null', () => {
+    expect(cargarSesion(con({ ...s, minutos: null }), 'simulacro', vigentes)?.minutos).toBeNull();
+  });
+});
+
+describe('guardarSesion y borrarSesion', () => {
+  it('guardar con setItem que lanza no lanza', () => {
+    const lleno: Pick<Storage, 'setItem'> = {
+      setItem: () => {
+        throw new DOMException('lleno', 'QuotaExceededError');
+      },
+    };
+    expect(() => guardarSesion(lleno, s)).not.toThrow();
+  });
+
+  it('borrar quita la sesión del modo', () => {
+    const a = almacenFalso();
+    guardarSesion(a, s);
+    borrarSesion(a, 'simulacro');
+    expect(cargarSesion(a, 'simulacro', vigentes)).toBeNull();
+  });
+
+  it('borrar con removeItem que lanza no lanza', () => {
+    const bloqueado: Pick<Storage, 'removeItem'> = {
+      removeItem: () => {
+        throw new DOMException('bloqueado', 'SecurityError');
+      },
+    };
+    expect(() => borrarSesion(bloqueado, 'simulacro')).not.toThrow();
+  });
+});

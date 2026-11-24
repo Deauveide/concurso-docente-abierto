@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { Prueba } from '../../islands/Prueba';
+import { unirRuta } from '../../lib/rutas';
+import { SITIO } from '../../config/sitio';
+
+const urlPagina = `${SITIO.urlBase}${unirRuta('/entrenar/', 'diagnostico/')}`;
+---
+<Base
+  titulo="Diagnóstico"
+  descripcion="Diagnóstico sin tiempo límite con preguntas de los cinco componentes de la prueba escrita del concurso docente."
+>
+  <p class="antetitulo">Entrenamiento</p>
+  <h1>Diagnóstico</h1>
+  <p>
+    Responde unas pocas preguntas de cada componente para saber desde dónde empiezas. Puedes
+    cambiar tus respuestas antes de terminar.
+  </p>
+
+  <noscript>
+    <p class="aviso-sin-js">
+      El diagnóstico necesita JavaScript. Actívalo en tu navegador para usarlo.
+    </p>
+  </noscript>
+  <Prueba client:load modo="diagnostico" urlPagina={urlPagina} />
+</Base>

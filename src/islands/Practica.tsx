@@ -3,9 +3,7 @@ import type { JSX } from 'preact';
 import {
   cargarBanco,
   ordenOpciones,
-  parrafos,
   type BancoComponente,
-  type OpcionPublica,
   type PreguntaPublica,
 } from '../lib/banco';
 import { crearAzar, semillaNueva } from '../lib/azar';
@@ -21,14 +19,12 @@ import { obtenerProgreso, type AlmacenProgreso } from '../lib/progreso';
 import { fechaColombia } from '../lib/fechas';
 import { enlace } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
-import { EnlaceAporte, ProcedenciaPieza } from './partes/Procedencia';
+import { VistaPregunta } from './partes/VistaPregunta';
 
 interface Props {
   componente: ComponentePractica;
   urlPagina: string;
 }
-
-const LETRAS_VISIBLES = ['A', 'B', 'C', 'D'];
 
 export function Practica({ componente, urlPagina }: Props): JSX.Element {
   const [banco, setBanco] = useState<BancoComponente | null>(null);
@@ -206,12 +202,6 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
     );
   }
 
-  const letraCorrecta =
-    LETRAS_VISIBLES[opcionesBarajadas.findIndex((o) => o.id === preguntaActual.clave)];
-  const textoCorrecto = opcionesBarajadas.find(
-    (o) => o.id === preguntaActual.clave
-  )?.texto;
-
   return (
     <div class="practica-contenedor" data-listo="true">
       <AvisoAlmacen persistente={persistente} />
@@ -235,121 +225,41 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
         </div>
       )}
 
-      <article data-pregunta={preguntaActual.id}>
-        <h2 tabIndex={-1} ref={encabezadoRef}>
-          Pregunta {estado.indice + 1} de {preguntasRonda.length}
-        </h2>
-
-        {casoActual && (
-          <section class="caso">
-            <h3>Caso: {casoActual.titulo}</h3>
-            {parrafos(casoActual.texto).map((parr, i) => (
-              <p key={i}>{parr}</p>
-            ))}
-            {casoActual.atribucion && (
-              <p class="atribucion">
-                <small>{casoActual.atribucion}</small>
-              </p>
-            )}
-          </section>
-        )}
-
-        <p class="enunciado">{preguntaActual.enunciado}</p>
-
-        <fieldset class="opciones-grupo">
-          <legend>Opciones de respuesta</legend>
-          {opcionesBarajadas.map((opcion, idx) => {
-            const letra = LETRAS_VISIBLES[idx];
-            const marcada = estado.elegida === opcion.id;
-            return (
-              <label
-                key={opcion.id}
-                class={`opcion-item ${marcada ? 'marcada' : ''}`}
+      <VistaPregunta
+        pregunta={preguntaActual}
+        caso={casoActual}
+        opciones={opcionesBarajadas}
+        numero={estado.indice + 1}
+        total={preguntasRonda.length}
+        elegida={estado.elegida}
+        bloqueada={estado.fase === 'respondida'}
+        onElegir={elegir}
+        encabezadoRef={encabezadoRef}
+        acciones={
+          <div class="botones-accion">
+            {estado.fase === 'preguntando' ? (
+              <button
+                type="button"
+                onClick={responder}
+                disabled={estado.elegida === null}
               >
-                <input
-                  type="radio"
-                  name="opcion"
-                  value={opcion.id}
-                  checked={marcada}
-                  onChange={() => elegir(opcion.id)}
-                  disabled={estado.fase === 'respondida'}
-                />
-                <span class="opcion-texto">
-                  <strong>{letra}.</strong> {opcion.texto}
-                </span>
-              </label>
-            );
-          })}
-        </fieldset>
-
-        <div class="botones-accion">
-          {estado.fase === 'preguntando' ? (
-            <button
-              type="button"
-              onClick={responder}
-              disabled={estado.elegida === null}
-            >
-              Responder
-            </button>
-          ) : (
-            <button type="button" onClick={siguiente}>
-              {estado.indice === preguntasRonda.length - 1
-                ? 'Ver resultado'
-                : 'Siguiente pregunta'}
-            </button>
-          )}
-        </div>
-
-        {estado.fase === 'respondida' && (
-          <div aria-live="polite" tabIndex={-1} ref={retroRef} class="retroalimentacion">
-            <p class={estado.correcta ? 'retro-acierto' : 'retro-error'}>
-              {estado.correcta
-                ? '¡Correcto!'
-                : `Incorrecto. La respuesta correcta es la ${letraCorrecta}: ${textoCorrecto}.`}
-            </p>
-
-            <h3>Por qué</h3>
-            <ul class="justificaciones">
-              {opcionesBarajadas.map((opcion, idx) => {
-                const letra = LETRAS_VISIBLES[idx];
-                const esClave = opcion.id === preguntaActual.clave;
-                return (
-                  <li key={opcion.id}>
-                    <strong>{letra}.</strong> {opcion.texto} —{' '}
-                    <em>{esClave ? 'Correcta' : 'Incorrecta'}</em>: {opcion.justificacion}
-                  </li>
-                );
-              })}
-            </ul>
-
-            {preguntaActual.fuentes.length > 0 && (
-              <div class="fuentes-seccion">
-                <h3>Fuentes</h3>
-                <ul>
-                  {preguntaActual.fuentes.map((f, i) => (
-                    <li key={i}>
-                      <a href={f.url} target="_blank" rel="noopener">
-                        {f.titulo}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+                Responder
+              </button>
+            ) : (
+              <button type="button" onClick={siguiente}>
+                {estado.indice === preguntasRonda.length - 1
+                  ? 'Ver resultado'
+                  : 'Siguiente pregunta'}
+              </button>
             )}
-
-            <ProcedenciaPieza procedencia={preguntaActual.procedencia} />
-            {casoActual && <ProcedenciaPieza procedencia={casoActual.procedencia} />}
-
-            <p>
-              <EnlaceAporte
-                id={preguntaActual.id}
-                titulo={preguntaActual.titulo}
-                url={urlPagina}
-              />
-            </p>
           </div>
-        )}
-      </article>
+        }
+        retroalimentacion={
+          estado.fase === 'respondida'
+            ? { correcta: estado.correcta, urlPagina, ref: retroRef }
+            : null
+        }
+      />
     </div>
   );
 }

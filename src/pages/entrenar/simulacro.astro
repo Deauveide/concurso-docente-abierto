@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { Prueba } from '../../islands/Prueba';
+import { unirRuta } from '../../lib/rutas';
+import { SITIO } from '../../config/sitio';
+
+const urlPagina = `${SITIO.urlBase}${unirRuta('/entrenar/', 'simulacro/')}`;
+---
+<Base
+  titulo="Simulacro cronometrado"
+  descripcion="Simulacro con tiempo de la prueba escrita del concurso docente, con resultado por componente y análisis de errores."
+>
+  <p class="antetitulo">Entrenamiento</p>
+  <h1>Simulacro cronometrado</h1>
+  <p>
+    Responde con tiempo, como en la prueba. Puedes cambiar tus respuestas y moverte entre
+    preguntas; si recargas la página, el simulacro sigue donde lo dejaste.
+  </p>
+
+  <noscript>
+    <p class="aviso-sin-js">
+      El simulacro necesita JavaScript. Actívalo en tu navegador para usarlo.
+    </p>
+  </noscript>
+  <Prueba client:load modo="simulacro" urlPagina={urlPagina} />
+</Base>
