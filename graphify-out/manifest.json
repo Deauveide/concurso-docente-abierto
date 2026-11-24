@@ -1194,9 +1194,9 @@
     "semantic_hash": ""
   },
   "src/content/casos/razonamiento-cuantitativo/matricula-de-cuatro-sedes.yaml": {
-    "mtime": 1795561089.9177477,
-    "seen": 1795561761.6125736,
-    "ast_hash": "8b2c304701a59a000101b3b5081000fd",
+    "mtime": 1795562411.3099697,
+    "seen": 1795562615.1621773,
+    "ast_hash": "6a3710baba455aa2cd1b0a663876f49c",
     "semantic_hash": ""
   },
   "src/content/casos/razonamiento-cuantitativo/presupuesto-de-una-salida-pedagogica.yaml": {
@@ -1248,9 +1248,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/matricula-3-sumar-porcentajes.yaml": {
-    "mtime": 1795561274.3312695,
-    "seen": 1795561761.613328,
-    "ast_hash": "ee8b04003bd975d94077ce05eea0992d",
+    "mtime": 1795562411.310871,
+    "seen": 1795562615.1625903,
+    "ast_hash": "d5356730e00ce42ade318dceca7e5d49",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/restaurante-1-pescado-para-180.yaml": {
@@ -1344,9 +1344,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/razonamiento-cuantitativo/que-evalua.mdx": {
-    "mtime": 1795561364.0235145,
-    "seen": 1795561761.6167908,
-    "ast_hash": "dc1928052a618a120082ec7c4143f128",
+    "mtime": 1795562411.3138702,
+    "seen": 1795562615.1635346,
+    "ast_hash": "66ec1d09d4fbecf598ce140cf5abfa37",
     "semantic_hash": ""
   },
   "package-lock.json": {

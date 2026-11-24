@@ -8,7 +8,7 @@ ejes: [razonamiento-matematico]
 contextos: [rural, etnico-indigena]
 caso: razonamiento-cuantitativo/matricula-de-cuatro-sedes
 dificultad: 3
-enunciado: "En el informe para el consejo, un docente suma los cambios porcentuales de las cuatro sedes, −5 % + 15 % + 10 % + 8 % = 28 %, y concluye que la matrícula total de la institución creció 28 %. ¿Qué se puede decir de esa conclusión?"
+enunciado: "En el informe para esa reunión, un docente suma los cambios porcentuales de las cuatro sedes, −5 % + 15 % + 10 % + 8 % = 28 %, y concluye que la matrícula total de la institución creció 28 %. ¿Qué se puede decir de esa conclusión?"
 opciones:
   - id: a
     texto: "Es correcta: el cambio total de la institución es la suma de los cambios de sus sedes."
