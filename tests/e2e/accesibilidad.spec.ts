@@ -21,6 +21,7 @@ const paginas = [
   './aprende/lectura-critica/que-evalua/',
   './aprende/razonamiento-cuantitativo/que-evalua/',
   './aprende/competencias-blandas/que-evalua/',
+  './aprende/pedagogico/que-evalua/',
   './revision/',
   './esta-pagina-no-existe/',
 ];

@@ -1,0 +1,22 @@
+titulo: "Qué hacer con los borradores"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015, res-men-3842-2022]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+ejes: [evaluacion-del-aprendizaje]
+contextos: [rural, conflicto-posconflicto]
+caso: pedagogico/cronicas-del-regreso
+dificultad: 3
+enunciado: "Los estudiantes entregan los primeros borradores de sus crónicas. ¿Qué uso de esos borradores corresponde a una evaluación formativa?"
+opciones:
+  - id: a
+    texto: "Calificar cada borrador con nota numérica y promediar todas las notas al final, para que el esfuerzo de cada etapa quede registrado."
+    justificacion: "Con el promedio, los primeros intentos pesan en la nota final aunque el estudiante haya mejorado, y el borrador deja de ser un paso para mejorar. La evaluación institucional debe servir para «consolidar o reorientar los procesos educativos» (Decreto 1075 de 2015, art. 2.3.3.3.3.3, num. 2; Decreto 1290 de 2009, art. 3)."
+  - id: b
+    texto: "Devolverlos con comentarios según los criterios, pedir a cada estudiante que se autoevalúe y dar tiempo para reescribir antes de valorar la versión final."
+    justificacion: "Es retroalimentación con enfoque formativo (Res. MEN 3842 de 2022, num. 2.1.3.1, función 12): usa la evaluación para reorientar el proceso (Decreto 1075 de 2015, art. 2.3.3.3.3.3, num. 2) e incluye la autoevaluación, que todo SIEE debe prever (art. 2.3.3.3.3.4, num. 5). El estudiante tiene derecho a la asesoría de sus docentes para superar sus debilidades (art. 2.3.3.3.3.12, num. 4)."
+  - id: c
+    texto: "Corregir en rojo todos los errores de ortografía y puntuación y devolver cada borrador con una nota, sin pedir una nueva versión."
+    justificacion: "Corrige por el estudiante y no le da la oportunidad de mejorar su texto. La evaluación debe ser integral (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 1), no solo de la ortografía, y el seguimiento debe servir para mejorar los desempeños durante el proceso (art. 2.3.3.3.3.4, num. 4)."
+clave: b

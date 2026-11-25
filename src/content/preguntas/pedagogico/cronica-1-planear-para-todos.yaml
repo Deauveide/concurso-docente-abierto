@@ -1,0 +1,22 @@
+titulo: "Planear la unidad para todo el grupo"
+componente: pedagogico
+fuentes: [decreto-1421-2017, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+ejes: [pedagogia-y-didactica]
+contextos: [urbano, discapacidad-inclusion]
+caso: pedagogico/una-guia-de-cronicas-para-todo-el-grupo
+dificultad: 1
+enunciado: "¿Cómo debería Rafael planear la unidad, según el enfoque de educación inclusiva del Decreto 1421 de 2017?"
+opciones:
+  - id: a
+    texto: "Preparar para Daniela una actividad distinta y más corta, sobre otro tema, que ella pueda hacer sola en la biblioteca mientras el resto del grupo trabaja con la guía impresa."
+    justificacion: "El PIAR se lleva a cabo «en la institución y en el aula en conjunto con los demás estudiantes de su clase» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5), y la educación inclusiva promueve el aprendizaje con pares de la misma edad, «en un ambiente de aprendizaje común» (art. 2.3.3.5.1.4, num. 7, adicionado por el Decreto 1421 de 2017, art. 1)."
+  - id: b
+    texto: "Planear desde el comienzo varias formas de acceder a las crónicas y de mostrar lo aprendido, como texto digital, audio o crónica oral, para todo el grupo."
+    justificacion: "Es el Diseño Universal del Aprendizaje: objetivos, métodos, materiales, apoyos y evaluaciones pensados para que las experiencias sean accesibles para todos (Decreto 1075 de 2015, art. 2.3.3.5.1.4, num. 6, adicionado por el Decreto 1421 de 2017, art. 1). Lo que Daniela siga necesitando irá en su PIAR como ajuste razonable (num. 4)."
+  - id: c
+    texto: "Eximir a Daniela de la unidad de crónica y calificarla con otra actividad oral al final del año, para no recargarla."
+    justificacion: "Excluirla de la unidad la deja por fuera del currículo común. Ningún establecimiento puede negarse a hacer los ajustes razonables que el estudiante requiera (Decreto 1075 de 2015, art. 2.3.3.5.2.3.10), y el currículo flexible mantiene los mismos objetivos para todos, con distintas oportunidades de acceder a ellos (art. 2.3.3.5.1.4, num. 5)."
+clave: b

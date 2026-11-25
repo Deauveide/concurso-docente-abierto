@@ -1,0 +1,22 @@
+titulo: "Después del diagnóstico de lectura"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015, res-men-3842-2022, ley-1098-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+ejes: [pedagogia-y-didactica]
+contextos: [urbano, frontera, migracion]
+caso: pedagogico/la-lista-en-el-grupo-de-las-familias
+dificultad: 2
+enunciado: "Con lo que encontró en el diagnóstico, ¿qué decisión pedagógica es la más adecuada?"
+opciones:
+  - id: a
+    texto: "Duplicar la lectura semanal y darle más peso en la nota del período, para que los estudiantes entiendan que leer en casa es obligatorio."
+    justificacion: "No responde a lo que mostró el diagnóstico: falta de un lugar para leer, poco interés en la novela y libros que no han llegado. La evaluación sirve para identificar intereses y ritmos y para reorientar los procesos (Decreto 1075 de 2015, art. 2.3.3.3.3.3, nums. 1 y 2; Decreto 1290 de 2009, art. 3)."
+  - id: b
+    texto: "Separar a los estudiantes que llegaron de Venezuela en un grupo de nivelación aparte, mientras se ponen al día con los demás."
+    justificacion: "La ley sí pide programas de nivelación para quien presente dificultades de aprendizaje (Ley 1098 de 2006, art. 42, num. 6), pero el criterio no puede ser el lugar de origen: las instituciones deben evitar cualquier conducta discriminatoria (art. 42, num. 12). Además, el diagnóstico no ata las dificultades al país de origen: el desinterés por la novela aparece en estudiantes de los dos países."
+  - id: c
+    texto: "Abrir tiempo de lectura en clase, ofrecer varias obras de la biblioteca para elegir y conectarlas con historias de los estudiantes de los dos lados de la frontera."
+    justificacion: "Responde a lo que encontró: espacio, interés y acceso al libro. Usa la evaluación para reorientar el proceso (Decreto 1075 de 2015, art. 2.3.3.3.3.3, num. 2), relaciona la lectura con las experiencias previas de los estudiantes (Res. MEN 3842 de 2022, num. 2.1.3.1, función 10) y fomenta el conocimiento de las diversas culturas (Ley 1098 de 2006, art. 42, num. 7)."
+clave: c

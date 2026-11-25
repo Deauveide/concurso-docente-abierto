@@ -1,0 +1,22 @@
+titulo: "De pie al fondo del salón"
+componente: pedagogico
+fuentes: [ley-1098-2006, decreto-1075-2015, ley-1620-2013]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+ejes: [participacion-y-seguimiento-de-procesos-institucionales]
+contextos: [urbano, frontera, migracion]
+caso: pedagogico/la-lista-en-el-grupo-de-las-familias
+dificultad: 3
+enunciado: "Sobre la segunda propuesta, la de dejar de pie al fondo del salón a quien llegue sin la lectura, ¿qué es correcto?"
+opciones:
+  - id: a
+    texto: "Que es válida si el consejo directivo la incluye en el manual de convivencia, porque es la instancia que establece los estímulos y las sanciones."
+    justificacion: "El consejo directivo establece los estímulos y las sanciones del manual, pero «en ningún caso pueden ser contrarios a la dignidad del estudiante» (Decreto 1075 de 2015, art. 2.3.3.1.5.6, lit. i). Y la ley prohíbe incluir en los manuales sanciones que conlleven maltrato o medidas que afecten la dignidad (Ley 1098 de 2006, art. 45)."
+  - id: b
+    texto: "Que es válida si las familias la autorizan por escrito al comenzar el año, porque así nadie podrá reclamar después."
+    justificacion: "La autorización de las familias no vuelve válida una medida que la ley prohíbe: los educadores no pueden adoptar medidas que afecten la dignidad de sus estudiantes (Ley 1098 de 2006, art. 45), y en toda decisión que afecte a los niños prevalecen sus derechos (art. 9)."
+  - id: c
+    texto: "Que no puede aplicarse ni escribirse en el manual, porque la ley prohíbe a los educadores adoptar medidas que afecten la dignidad de sus estudiantes."
+    justificacion: "Los educadores no pueden imponer sanciones que conlleven maltrato físico o psicológico ni «adoptar medidas que de alguna manera afecten su dignidad», y su inclusión en los manuales está prohibida «bajo cualquier modalidad» (Ley 1098 de 2006, art. 45). El manual sí debe buscar formas de convivencia que permitan aprender del error (Ley 1620 de 2013, art. 21)."
+clave: c

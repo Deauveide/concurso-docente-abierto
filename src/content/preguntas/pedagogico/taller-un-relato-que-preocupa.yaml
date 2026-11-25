@@ -1,0 +1,21 @@
+titulo: "Un relato que preocupa"
+componente: pedagogico
+fuentes: [ley-1098-2006, res-men-3842-2022]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+ejes: [participacion-y-seguimiento-de-procesos-institucionales]
+contextos: [urbano]
+dificultad: 1
+enunciado: "En un taller de escritura autobiográfica de 8.° en un colegio de Medellín, Salomé escribe que su padrastro le pega con una correa cuando llega tarde a la casa. Al entregar el texto, le pide a su profesor que no se lo cuente a nadie. ¿Qué debe hacer el profesor? (Situación ficticia)."
+opciones:
+  - id: a
+    texto: "Guardar el texto, respetar lo que Salomé le pidió y estar atento por si aparecen señales físicas de maltrato antes de hacer cualquier cosa."
+    justificacion: "Docentes y directivos deben poner en marcha mecanismos para la detección oportuna, el apoyo y la orientación en casos de maltrato y violencia intrafamiliar, y para reportar a las autoridades competentes las situaciones de maltrato (Ley 1098 de 2006, art. 44, nums. 2 y 9). Esperar señales físicas deja a Salomé sin protección."
+  - id: b
+    texto: "Llamar al padrastro para hablar del tema y pedirle que no vuelva a hacerlo, sin involucrar todavía a otras personas del colegio."
+    justificacion: "Puede exponer a Salomé a nuevas agresiones, y no es el camino que fija la ley: las situaciones de maltrato se reportan a las autoridades competentes (Ley 1098 de 2006, art. 44, num. 9), y el Manual de Funciones pide conocer las rutas de atención y activar las rutas institucionales (Res. MEN 3842 de 2022, num. 2.1.3.1, funciones 22 y 27)."
+  - id: c
+    texto: "Hablar en privado con Salomé, decirle que para protegerla debe contarlo y avisar ese mismo día a rectoría u orientación."
+    justificacion: "Docentes y directivos deben reportar a las autoridades competentes las situaciones de maltrato (Ley 1098 de 2006, art. 44, num. 9), y en toda decisión prevalecen los derechos de la niña (art. 9). El Manual pide conocer las rutas de atención del territorio y activar las rutas institucionales (Res. MEN 3842 de 2022, num. 2.1.3.1, funciones 22 y 27)."
+clave: c

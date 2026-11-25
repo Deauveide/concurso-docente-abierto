@@ -1,0 +1,22 @@
+titulo: "La visita de doña Gladys"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+ejes: [comunicacion-institucional]
+contextos: [rural]
+caso: pedagogico/las-notas-del-primer-periodo
+dificultad: 2
+enunciado: "Doña Gladys no entiende por qué Wílmer quedó en desempeño bajo si entrega las tareas. ¿Cuál es la mejor respuesta de Yaneth?"
+opciones:
+  - id: a
+    texto: "Explicarle que la nota ya se reportó y que podrá ver el resultado completo cuando se entregue el boletín del período."
+    justificacion: "Las familias tienen derecho a conocer desde el inicio del año los criterios, procedimientos e instrumentos de evaluación y a recibir oportunamente respuesta a sus inquietudes sobre la evaluación de sus hijos (Decreto 1075 de 2015, art. 2.3.3.3.3.14, nums. 1 y 4; Decreto 1290 de 2009, art. 14). Remitirla al boletín es no responderle."
+  - id: b
+    texto: "Escucharla, mostrarle los criterios del SIEE y las evidencias de Wílmer, y acordar con ambos el plan de apoyo, explicándole cómo reclamar si no está de acuerdo."
+    justificacion: "El colegio debe mantener la interlocución con la familia y el estudiante para presentar los informes y el plan de actividades de apoyo y acordar compromisos (Decreto 1075 de 2015, art. 2.3.3.3.3.11, num. 4), y el SIEE define las instancias y los procedimientos de reclamación (art. 2.3.3.3.3.4, num. 10)."
+  - id: c
+    texto: "Pedirle que presente por escrito una reclamación ante el consejo directivo, porque es la instancia que decide sobre la evaluación y así la queja queda registrada desde el principio."
+    justificacion: "El consejo directivo sirve de instancia para decidir reclamaciones sobre evaluación o promoción (Decreto 1075 de 2015, art. 2.3.3.3.3.11, num. 7), pero enviarla allí sin escucharla omite la interlocución con la familia (num. 4) y salta las instancias y los procedimientos de reclamación que fija el SIEE (art. 2.3.3.3.3.4, num. 10)."
+clave: b

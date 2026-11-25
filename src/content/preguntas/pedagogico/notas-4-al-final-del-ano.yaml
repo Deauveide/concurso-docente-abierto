@@ -1,0 +1,22 @@
+titulo: "Perder un área al final del año"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+ejes: [participacion-y-seguimiento-de-procesos-institucionales, evaluacion-del-aprendizaje]
+contextos: [rural]
+caso: pedagogico/las-notas-del-primer-periodo
+dificultad: 3
+enunciado: "En noviembre, Wílmer sigue en desempeño bajo en Lengua Castellana. Un colega le dice a Yaneth que, según el Decreto 1290 de 2009, perder un área significa repetir el grado. ¿Qué es lo correcto?"
+opciones:
+  - id: a
+    texto: "Que el decreto obliga a que una comisión de evaluación y promoción estudie cada caso de pérdida, y que sin su concepto el colegio no puede decidir si Wílmer es promovido."
+    justificacion: "El decreto deja a cada establecimiento crear comisiones u otras instancias para el seguimiento de la evaluación y la promoción «si lo considera pertinente» (Decreto 1075 de 2015, art. 2.3.3.3.3.11, num. 5; Decreto 1290 de 2009, art. 11). Un SIEE puede crearlas, pero el decreto no las impone."
+  - id: b
+    texto: "Que el colega tiene razón, y que si Wílmer vuelve a reprobar el grado, el colegio puede negarle la matrícula del año siguiente."
+    justificacion: "Ninguna de las dos afirmaciones está en la norma: los criterios de promoción los fija cada establecimiento en su SIEE, y a quien no es promovido se le debe garantizar el cupo en todos los casos (Decreto 1075 de 2015, art. 2.3.3.3.3.6). El colegio también debe facilitar la promoción de quien no la obtuvo (art. 2.3.3.3.3.7)."
+  - id: c
+    texto: "Que los criterios de promoción los fija el SIEE de cada colegio, y que si Wílmer no es promovido, se le debe garantizar el cupo."
+    justificacion: "«Cada establecimiento educativo determinará los criterios de promoción escolar de acuerdo con el sistema institucional de evaluación de los estudiantes», y a quien no sea promovido se le debe garantizar el cupo «en todos los casos» (Decreto 1075 de 2015, art. 2.3.3.3.3.6; Decreto 1290 de 2009, art. 6)."
+clave: c

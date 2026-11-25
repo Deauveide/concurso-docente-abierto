@@ -1,0 +1,22 @@
+titulo: "El papel de doña Eusebia en el proyecto"
+componente: pedagogico
+fuentes: [ley-115-1994, decreto-1075-2015, res-men-3842-2022]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+ejes: [interaccion-con-la-comunidad-y-el-entorno]
+contextos: [rural, etnico-afro, ambiental]
+caso: pedagogico/voces-del-manglar
+dificultad: 1
+enunciado: "¿Cómo conviene vincular a doña Eusebia y a las recolectoras de piangua al proyecto?"
+opciones:
+  - id: a
+    texto: "Invitarlas al cierre del proyecto para que vean y escuchen las crónicas y las décimas que escribieron los estudiantes."
+    justificacion: "Las deja como público y no como conocedoras. La etnoeducación tiene en cuenta la interculturalidad y la participación comunitaria (Ley 115 de 1994, art. 56), y el Manual de Funciones pide vincular a la enseñanza las dinámicas del contexto y del territorio (Res. MEN 3842 de 2022, num. 2.1.3.1, función 20)."
+  - id: b
+    texto: "Planear con ellas sesiones en las que compartan lo que saben del manglar y de las décimas, y acordar cómo se usarán sus relatos."
+    justificacion: "Reconoce sus saberes como parte del contenido y vincula a la clase las dinámicas del territorio (Res. MEN 3842 de 2022, num. 2.1.3.1, función 20). Responde a la interculturalidad y la participación comunitaria que orientan la etnoeducación (Ley 115 de 1994, art. 56) y a lo que el PEI del colegio dice reconocer."
+  - id: c
+    texto: "Pedir a los estudiantes que busquen en internet información sobre el manglar, para no quitarles tiempo a las familias que trabajan."
+    justificacion: "Desaprovecha el saber de la comunidad que el propio PEI reconoce. El PEI debe responder a las necesidades de la comunidad local y de la región (Ley 115 de 1994, art. 73, parágrafo) y prever estrategias para articular la institución con las expresiones culturales locales y regionales (Decreto 1075 de 2015, art. 2.3.3.1.4.1, num. 12)."
+clave: b
