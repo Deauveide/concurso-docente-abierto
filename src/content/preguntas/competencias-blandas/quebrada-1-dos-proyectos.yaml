@@ -1,0 +1,22 @@
+titulo: "Dos proyectos sobre la misma quebrada"
+componente: competencias-blandas
+fuentes: [res-men-3842-2022]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [trabajo-en-equipo]
+contextos: [rural, etnico-indigena, ambiental]
+caso: competencias-blandas/el-agua-de-la-quebrada
+dificultad: 1
+enunciado: "¿Qué es lo más adecuado que puede hacer Óscar con su idea de proyecto?"
+opciones:
+  - id: a
+    texto: "Arrancar su propio proyecto sobre la quebrada con otro grupo de 9.°, para tener al final del año resultados propios que mostrar al rector."
+    justificacion: "Duplica un trabajo que ya existe y pone por delante el lucimiento propio. Lo que pide el cargo es lo contrario: participar de espacios de trabajo conjunto con docentes de otras áreas para articular y enriquecer el trabajo interdisciplinario (Res. MEN 3842 de 2022, num. 2.1.3.4, función 5)."
+  - id: b
+    texto: "Pedirle al rector que le entregue la dirección del proyecto de Rosalba, porque la lectura y la escritura atraviesan todas las áreas del currículo."
+    justificacion: "Busca resolver por la vía de la autoridad lo que se construye con la colega, y desconoce los dos años de trabajo de Rosalba con sus estudiantes. El trabajo en equipo es una de las competencias comportamentales del docente de aula (Res. MEN 3842 de 2022, num. 2.1.2)."
+  - id: c
+    texto: "Proponerle a Rosalba unir los dos proyectos: que sus estudiantes escriban crónicas y entrevisten a los mayores a partir de lo que miden en Ciencias."
+    justificacion: "Articula las dos áreas, como pide la función de participar de espacios de trabajo conjunto con docentes de otras áreas para articular y enriquecer el trabajo interdisciplinario (Res. MEN 3842 de 2022, num. 2.1.3.4, función 5), y vincula la enseñanza con las dinámicas propias del contexto y el territorio (num. 2.1.3.1, función 20)."
+clave: c

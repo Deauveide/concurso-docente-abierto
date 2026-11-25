@@ -1,0 +1,22 @@
+titulo: "La primera reunión con la comunidad"
+componente: competencias-blandas
+fuentes: [res-men-3842-2022]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [liderazgo]
+contextos: [rural, etnico-indigena, ambiental]
+caso: competencias-blandas/el-agua-de-la-quebrada
+dificultad: 2
+enunciado: "Rosalba acepta trabajar en conjunto, y los dos convocan una primera reunión con mayores de la comunidad, delegados del cabildo y estudiantes de 9.°. Óscar la coordina. ¿Cómo es mejor que la conduzca?"
+opciones:
+  - id: a
+    texto: "Preguntar qué quiere saber y cuidar la comunidad sobre la quebrada, y acordar entre todos objetivos y tareas, también las de los estudiantes."
+    justificacion: "Lidera convocando y construyendo acuerdos. La gestión comunitaria del docente incluye interactuar efectivamente con la comunidad educativa y potenciar su actividad pedagógica aprovechando el entorno social, cultural y productivo (Res. MEN 3842 de 2022, num. 2.1.1.3), y entre sus funciones está promover la participación activa de los estudiantes y sus familias (num. 2.1.3.1, función 23)."
+  - id: b
+    texto: "Llevar el proyecto ya escrito y pedir que lo aprueben en esa reunión, para no quitarles más tiempo a los mayores ni a los delegados del cabildo."
+    justificacion: "Convierte la reunión en un trámite de aprobación: la comunidad y los estudiantes quedan como espectadores de un proyecto sobre su propio territorio. El Manual de Funciones pide promover la participación activa de los estudiantes y sus familias (Res. MEN 3842 de 2022, num. 2.1.3.1, función 23)."
+  - id: c
+    texto: "Dejar que los mayores decidan todo el proyecto y limitarse a tomar notas durante la reunión, para no imponer una mirada de fuera."
+    justificacion: "Respetar el saber de los mayores no exige renunciar al papel pedagógico ni dejar sin voz a los estudiantes. Planificar los procesos de enseñanza y aprendizaje sigue siendo función del docente (Res. MEN 3842 de 2022, num. 2.1.3.1, función 6), y la participación activa de los estudiantes también hace parte de sus funciones (función 23)."
+clave: a

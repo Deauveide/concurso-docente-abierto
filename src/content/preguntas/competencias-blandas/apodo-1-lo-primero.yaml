@@ -1,0 +1,22 @@
+titulo: "Lo primero ante los apodos"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015, ley-1620-2013, res-men-3842-2022]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [rural, etnico-afro]
+caso: competencias-blandas/el-apodo-en-el-descanso
+dificultad: 1
+enunciado: "¿Qué es lo más adecuado que puede hacer la profesora Nelly en ese momento?"
+opciones:
+  - id: a
+    texto: "Llevar de inmediato a Wilmer y a Dairon a coordinación para que les hagan una anotación disciplinaria, porque el manual prohíbe los apodos."
+    justificacion: "Empieza por la sanción y se salta la escucha. El protocolo de las situaciones tipo I empieza por reunir de inmediato a las partes y mediar de manera pedagógica para que expongan sus puntos de vista y busquen la reparación de los daños (Decreto 1075 de 2015, art. 2.3.5.4.2.8, num. 1), y la ruta debe buscar soluciones «garantizando el debido proceso» (Ley 1620 de 2013, art. 31, num. 3)."
+  - id: b
+    texto: "Reunir enseguida a los dos, escuchar a cada uno, mediar para que reparen lo ocurrido y dejar constancia de lo que acuerden."
+    justificacion: "Es lo que pide el protocolo de las situaciones tipo I: reunir inmediatamente a las partes, mediar de manera pedagógica para que expongan sus puntos de vista, fijar la solución de manera imparcial y dejar constancia (Decreto 1075 de 2015, art. 2.3.5.4.2.8, nums. 1 y 2). La ley pide que el manual le conceda al educador el rol de orientador y mediador (Ley 1620 de 2013, art. 21)."
+  - id: c
+    texto: "No intervenir: es una broma entre niños de la misma edad, y si la profesora le da importancia frente a todos, la situación podría crecer."
+    justificacion: "Es una omisión. Un altercado entre estudiantes es un conflicto manejado inadecuadamente, una situación tipo I que se atiende con su protocolo (Decreto 1075 de 2015, arts. 2.3.5.4.2.5, num. 2, y 2.3.5.4.2.6, num. 1). Apoyar la resolución de conflictos entre los estudiantes, con el manual de convivencia como referente, es función del docente de aula (Res. MEN 3842 de 2022, num. 2.1.3.1, función 18)."
+clave: b

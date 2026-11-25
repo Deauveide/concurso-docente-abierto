@@ -1,0 +1,22 @@
+titulo: "La propuesta de los estudiantes"
+componente: competencias-blandas
+fuentes: [ley-1620-2013, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [urbano, frontera, migracion]
+caso: competencias-blandas/una-propuesta-para-el-manual
+dificultad: 1
+enunciado: "¿Cuál es la mejor respuesta de la profesora Marisol a la petición de sus estudiantes?"
+opciones:
+  - id: a
+    texto: "Explicarles que el manual lo deciden los directivos y que la propuesta, aunque está muy bien escrita, solo les sirve como ejercicio de clase."
+    justificacion: "Es falso y les quita a los estudiantes un derecho. El manual de convivencia es una herramienta construida, evaluada y ajustada por la comunidad educativa, «con la participación activa de los estudiantes y padres de familia» (Ley 1620 de 2013, art. 21), y su revisión anual debe ser un proceso participativo que involucre a los estudiantes (art. 17, num. 4)."
+  - id: b
+    texto: "Ayudarles a afinar los argumentos y a presentar la propuesta en la revisión del manual, que coordina el comité escolar de convivencia."
+    justificacion: "El manual se construye, evalúa y ajusta con la comunidad educativa bajo la coordinación del comité escolar de convivencia (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2), y el personero estudiantil y el presidente del consejo de estudiantes integran ese comité (Ley 1620 de 2013, art. 12). Además, une la ciudadanía con el aprendizaje del texto argumentativo."
+  - id: c
+    texto: "Reescribir ella misma la propuesta en un lenguaje más formal y enviarla a rectoría a nombre del curso, para que la tomen en serio."
+    justificacion: "Ayudar a mejorar un texto es parte de su trabajo; reemplazar la voz de los estudiantes, no. La ley pide que el manual les conceda a los estudiantes un rol activo para participar en la definición de acciones para el manejo de las situaciones de convivencia (Ley 1620 de 2013, art. 21)."
+clave: b

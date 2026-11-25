@@ -1,0 +1,22 @@
+titulo: "La petición de la madre de Samuel"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [etica]
+contextos: [urbano, discapacidad-inclusion]
+caso: competencias-blandas/los-equipos-de-la-clase
+dificultad: 3
+enunciado: "Como prevé el protocolo, el colegio informó a las familias de todos los estudiantes involucrados. Días después, la mamá de Samuel busca a la profesora y le pide los nombres de los compañeros y los teléfonos de sus familias para hablar directamente con ellas. ¿Qué debe responder la profesora?"
+opciones:
+  - id: a
+    texto: "Darle los nombres y los teléfonos, porque como madre de Samuel tiene derecho a saber quiénes lo agredieron y a hablar con sus familias."
+    justificacion: "Entrega datos de otros estudiantes y de sus familias. Los protocolos deben garantizar el derecho a la intimidad y a la confidencialidad de la información que se genere en las actuaciones (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 2), y en todas las acciones de la ruta debe garantizarse la protección de datos (art. 2.3.5.4.2.1)."
+  - id: b
+    texto: "Pedirle que no insista y que deje el asunto en manos del colegio, sin darle más información sobre lo que se está haciendo."
+    justificacion: "Le cierra la puerta a una madre que tiene derecho a participar. El protocolo de las situaciones tipo II prevé espacios en los que las partes y sus padres, madres o acudientes exponen y precisan lo acontecido (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 5), y cualquier persona puede quejarse ante la secretaría de educación si el colegio no actúa (art. 2.3.5.4.2.13)."
+  - id: c
+    texto: "Explicarle que no puede dar datos de otros estudiantes, y contarle qué espacios prevé el protocolo y cómo quejarse si el colegio no actúa."
+    justificacion: "Protege la confidencialidad que exigen los protocolos (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 2) y le muestra a la madre sus caminos: los espacios en que las partes y sus familias exponen lo ocurrido preservando la intimidad (art. 2.3.5.4.2.9, num. 5) y la queja ante la secretaría de educación si el colegio no actúa o aplica un protocolo equivocado (art. 2.3.5.4.2.13)."
+clave: c

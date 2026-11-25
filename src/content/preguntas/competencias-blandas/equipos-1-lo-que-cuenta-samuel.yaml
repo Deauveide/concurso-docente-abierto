@@ -1,0 +1,22 @@
+titulo: "Lo que cuenta Samuel"
+componente: competencias-blandas
+fuentes: [ley-1620-2013, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [etica]
+contextos: [urbano, discapacidad-inclusion]
+caso: competencias-blandas/los-equipos-de-la-clase
+dificultad: 2
+enunciado: "¿Qué debe hacer la profesora Luz Dary con lo que le contó Samuel?"
+opciones:
+  - id: a
+    texto: "Guardar el secreto, como pidió Samuel, y estar más atenta a cómo se forman los equipos para intervenir si vuelve a quedar solo."
+    justificacion: "Respeta el pedido de Samuel, pero lo deja solo frente a una situación que se repite desde hace un mes. Los docentes deben identificar, reportar y hacer seguimiento a los casos de acoso y violencia escolar (Ley 1620 de 2013, art. 19, num. 1), y en las instituciones oficiales la omisión de ese deber es falta disciplinaria (art. 38)."
+  - id: b
+    texto: "Explicarle a Samuel que ella tiene que reportar el caso al comité escolar de convivencia y cómo se protegerá su intimidad, y hacerlo."
+    justificacion: "Aislar a alguien de manera deliberada y burlarse de él son agresiones relacional y verbal (Decreto 1075 de 2015, art. 2.3.5.4.2.5, num. 3); como se repiten, es una situación tipo II (art. 2.3.5.4.2.6, num. 2). La profesora debe reportarla (Ley 1620 de 2013, art. 19, num. 1), y los protocolos deben garantizar la confidencialidad y proteger a quien informa (Decreto 1075 de 2015, art. 2.3.5.4.2.7, nums. 2 y 3)."
+  - id: c
+    texto: "Pedirles en la siguiente clase a los compañeros que le ofrezcan disculpas a Samuel frente al curso, para que el asunto quede cerrado."
+    justificacion: "Expone a Samuel justo como él temía. En la ruta de atención debe garantizarse el derecho a no ser revictimizado (Decreto 1075 de 2015, art. 2.3.5.4.2.1), y el protocolo de las situaciones tipo II abre espacios para que las partes expongan lo ocurrido preservando su intimidad y confidencialidad (art. 2.3.5.4.2.9, num. 5)."
+clave: b

@@ -1,0 +1,22 @@
+titulo: "Por qué es una situación tipo I"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [rural, etnico-afro]
+caso: competencias-blandas/el-apodo-en-el-descanso
+dificultad: 2
+enunciado: "La profesora clasifica lo ocurrido como una situación tipo I. ¿Qué rasgo del caso sustenta esa clasificación?"
+opciones:
+  - id: a
+    texto: "Que los apodos son agresión verbal, y la agresión verbal es siempre una situación tipo I."
+    justificacion: "Los apodos ofensivos sí son agresión verbal (Decreto 1075 de 2015, art. 2.3.5.4.2.5, num. 3, lit. b), pero la agresión escolar que se presenta de manera repetida o sistemática es una situación tipo II (art. 2.3.5.4.2.6, num. 2). La forma de la agresión no define el tipo."
+  - id: b
+    texto: "Que ocurrió durante el descanso y no en una clase."
+    justificacion: "El lugar o el momento no hacen parte de los criterios. La clasificación depende de si la situación es esporádica o repetida, de si causa daño al cuerpo o a la salud y de si constituye un presunto delito (Decreto 1075 de 2015, art. 2.3.5.4.2.6)."
+  - id: c
+    texto: "Que es un episodio esporádico y no causó daño al cuerpo ni a la salud de nadie."
+    justificacion: "Las situaciones tipo I son los conflictos manejados inadecuadamente y las situaciones esporádicas que inciden negativamente en el clima escolar y que «en ningún caso generan daños al cuerpo o a la salud» (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 1). En el caso es la primera vez y nadie resultó lastimado."
+clave: c

@@ -1,0 +1,22 @@
+titulo: "Una parte del proyecto que no llega"
+componente: competencias-blandas
+fuentes: [res-men-3842-2022, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [trabajo-en-equipo]
+contextos: [rural, etnico-indigena, ambiental]
+caso: competencias-blandas/el-agua-de-la-quebrada
+dificultad: 3
+enunciado: "Hernán se sumó al proyecto y se comprometió a hacer con sus estudiantes el mapa de la cuenca. A dos meses de la muestra en la que la comunidad verá los resultados, el mapa no ha avanzado y los estudiantes están preocupados. ¿Qué es lo más adecuado que puede hacer Óscar?"
+opciones:
+  - id: a
+    texto: "Hablar con Hernán en la reunión del equipo, revisar entre todos los acuerdos y las cargas, y reorganizar las tareas con una nueva fecha."
+    justificacion: "Trata el problema como un asunto del equipo: lo pone sobre la mesa, revisa los compromisos y busca una salida en la que el mapa se haga con los estudiantes de Sociales. El trabajo en equipo es una de las competencias comportamentales del docente de aula (Res. MEN 3842 de 2022, num. 2.1.2)."
+  - id: b
+    texto: "Informar por escrito al rector que Hernán no cumplió lo acordado, para que lo tenga en cuenta en su evaluación anual de desempeño."
+    justificacion: "En la evaluación anual de desempeño, el rector o el director rural evalúa a los docentes del establecimiento que dirige (Decreto 1075 de 2015, art. 2.4.1.5.1.6), pero acudir a él antes de hablar con el colega convierte un problema de organización del equipo en una queja y no resuelve el mapa que la comunidad espera."
+  - id: c
+    texto: "Hacer él mismo el mapa de la cuenca, sin comentarlo con nadie, para que el proyecto no quede mal ante la comunidad."
+    justificacion: "Parece solidario, pero oculta el problema, sobrecarga a una persona y deja a los estudiantes de Sociales sin la parte del proyecto que les correspondía. El equipo no aprende a revisar sus acuerdos, que es justo lo que hace falta para trabajar en equipo (Res. MEN 3842 de 2022, num. 2.1.2)."
+clave: a

@@ -1,0 +1,22 @@
+titulo: "Cuando los apodos se repiten"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015, ley-1620-2013]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [etica, ciudadania]
+contextos: [rural, etnico-afro]
+caso: competencias-blandas/el-apodo-en-el-descanso
+dificultad: 3
+enunciado: "Tres semanas después, en el seguimiento, Dairon cuenta que Wilmer y otros dos compañeros le dicen «Tortuga» casi todos los días y que ahora circulan en el grupo de WhatsApp del curso stickers con su cara. Un colega le sugiere a la profesora no llevar el caso más lejos: «Ya se atendió como tipo I; si lo subes al comité, el colegio queda mal en los informes». ¿Qué debe hacer la profesora?"
+opciones:
+  - id: a
+    texto: "Seguir tratándolo como tipo I y repetir la mediación entre Wilmer y Dairon, para que el caso no aparezca en los informes del colegio."
+    justificacion: "Pone la imagen del colegio por encima de la protección de Dairon. La agresión ya es repetida: es una situación tipo II, con su propio protocolo (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 2). En las instituciones oficiales, omitir el deber de hacer efectivo el Sistema de Convivencia Escolar es falta disciplinaria (Ley 1620 de 2013, art. 38)."
+  - id: b
+    texto: "Pedirle a coordinación que suspenda a Wilmer y a los otros dos estudiantes, sin pasar por el comité, para que el mensaje sea claro."
+    justificacion: "Se salta el protocolo y el debido proceso. En las situaciones tipo II hay que informar a las familias de todos los involucrados, abrir espacios para que las partes expongan lo ocurrido y determinar acciones restaurativas y consecuencias (Decreto 1075 de 2015, art. 2.3.5.4.2.9, nums. 4 a 6), que deben ser proporcionales (art. 2.3.5.4.2.7, num. 5)."
+  - id: c
+    texto: "Reportar el caso al comité escolar de convivencia por el canal del manual, porque ya es repetido y llegó al chat del curso."
+    justificacion: "La agresión verbal y electrónica repetida que no constituye delito es una situación tipo II (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 2), y el seguimiento del tipo I sirve para verificar si hay que acudir a otro protocolo (art. 2.3.5.4.2.8, num. 3). El docente debe reportar los casos de acoso y violencia escolar, también los que ocurren por medios electrónicos (Ley 1620 de 2013, art. 19, num. 1)."
+clave: c

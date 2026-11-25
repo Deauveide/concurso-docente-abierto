@@ -1,0 +1,22 @@
+titulo: "Quién construye y ajusta el manual"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015, ley-1620-2013]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [urbano, frontera, migracion]
+caso: competencias-blandas/una-propuesta-para-el-manual
+dificultad: 2
+enunciado: "Génesis pregunta quién decide los cambios al manual. Según la reglamentación de la Ley 1620 de 2013, ¿quiénes construyen, evalúan y ajustan el manual de convivencia, y bajo la coordinación de qué instancia?"
+opciones:
+  - id: a
+    texto: "La comunidad educativa (estudiantes, familias, docentes y directivos), bajo la coordinación del comité escolar de convivencia."
+    justificacion: "El manual «deberá ser construido, evaluado y ajustado por la comunidad educativa integrada por los estudiantes, padres y madres de familia, docentes y directivos docentes, bajo la coordinación del Comité Escolar de Convivencia» (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2). Su adopción corresponde al consejo directivo (art. 2.3.3.1.5.6, lit. c)."
+  - id: b
+    texto: "Los directivos docentes, que redactan los cambios y después envían el manual a la secretaría de educación para que lo apruebe."
+    justificacion: "Deja por fuera a estudiantes, familias y docentes, que según la norma construyen, evalúan y ajustan el manual (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2). Y la norma asigna la adopción del manual al consejo directivo del propio establecimiento (art. 2.3.3.1.5.6, lit. c)."
+  - id: c
+    texto: "El consejo de padres de familia, que aprueba los cambios en una asamblea general convocada para ese fin."
+    justificacion: "Las familias participan en la revisión y el ajuste del manual a través de las instancias de participación definidas en el proyecto educativo institucional (Ley 1620 de 2013, art. 22, num. 4), pero no lo aprueban: la adopción del manual corresponde al consejo directivo (Decreto 1075 de 2015, art. 2.3.3.1.5.6, lit. c)."
+clave: a

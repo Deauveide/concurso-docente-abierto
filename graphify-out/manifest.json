@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1795560342.1784945,
-    "seen": 1795561761.616173,
-    "ast_hash": "936784edc94d852a052654882ee7dc71",
+    "mtime": 1795563044.3205957,
+    "seen": 1795582024.8766518,
+    "ast_hash": "f1a7e359f3161d6cc8d80e5288803466",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -576,9 +576,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/accesibilidad.spec.ts": {
-    "mtime": 1795560342.1784945,
-    "seen": 1795561761.6162007,
-    "ast_hash": "619d7b1e6228eda845166545811f2ea5",
+    "mtime": 1795563044.3215573,
+    "seen": 1795582024.8766813,
+    "ast_hash": "54caa632bb3e85f3962fa42e0aa14361",
     "semantic_hash": ""
   },
   "tests/e2e/sin-conexion.spec.ts": {
@@ -1347,6 +1347,186 @@
     "mtime": 1795562674.3050587,
     "seen": 1795562774.0743654,
     "ast_hash": "fb783b559b809db399a2ab9f1656effa",
+    "semantic_hash": ""
+  },
+  "src/content/casos/competencias-blandas/el-agua-de-la-quebrada.yaml": {
+    "mtime": 1795563863.8972113,
+    "seen": 1795582024.875521,
+    "ast_hash": "c79c8c100a553b4fb3afbed21e2de3c7",
+    "semantic_hash": ""
+  },
+  "src/content/casos/competencias-blandas/el-apodo-en-el-descanso.yaml": {
+    "mtime": 1795563801.5220666,
+    "seen": 1795582024.875528,
+    "ast_hash": "1dfdd627ff1231fce39c84104f10fe0b",
+    "semantic_hash": ""
+  },
+  "src/content/casos/competencias-blandas/los-equipos-de-la-clase.yaml": {
+    "mtime": 1795564003.4026258,
+    "seen": 1795582024.875534,
+    "ast_hash": "592befcb214ee07f72296a6c28d3149a",
+    "semantic_hash": ""
+  },
+  "src/content/casos/competencias-blandas/una-propuesta-para-el-manual.yaml": {
+    "mtime": 1795563924.0989025,
+    "seen": 1795582024.8755403,
+    "ast_hash": "b7baa278d961d69684b9e1edee85976b",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/ley-1620-2013.yaml": {
+    "mtime": 1795563724.9900916,
+    "seen": 1795582024.8757534,
+    "ast_hash": "6fd20357ea37c3b792a895553738f140",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/apodo-1-lo-primero.yaml": {
+    "mtime": 1795581636.7503486,
+    "seen": 1795582024.8758264,
+    "ast_hash": "eaca55dbcb70e42fd7a09a5e0a685525",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/apodo-2-por-que-tipo-i.yaml": {
+    "mtime": 1795563814.2846055,
+    "seen": 1795582024.8758323,
+    "ast_hash": "6075f5acd237a136290c3e901e282ba4",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/apodo-3-los-mediadores.yaml": {
+    "mtime": 1795581636.7521017,
+    "seen": 1795582024.8758378,
+    "ast_hash": "1ab248cd9b1a36c1f68e9ce4d0045dce",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/apodo-4-cuando-se-repite.yaml": {
+    "mtime": 1795581636.7822864,
+    "seen": 1795582024.875843,
+    "ast_hash": "e33fd1c975c86b895f5c5e004c15e77a",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/equipos-1-lo-que-cuenta-samuel.yaml": {
+    "mtime": 1795581762.4403684,
+    "seen": 1795582024.8758485,
+    "ast_hash": "f1b73c256ca5582edd19d87674f295e3",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/equipos-2-con-quien-planear.yaml": {
+    "mtime": 1795581762.4403684,
+    "seen": 1795582024.8758519,
+    "ast_hash": "14897ef36748072540ea1824de878fc9",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/equipos-3-acuerdos-del-curso.yaml": {
+    "mtime": 1795564236.2845294,
+    "seen": 1795582024.8758547,
+    "ast_hash": "9b031e6280232e4a1185a8d39e31d37e",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/equipos-4-la-peticion-de-la-madre.yaml": {
+    "mtime": 1795581636.7860465,
+    "seen": 1795582024.8758576,
+    "ast_hash": "2c7799f3387ef8927ce23b0498d7cff5",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/manual-1-la-propuesta.yaml": {
+    "mtime": 1795564252.4197505,
+    "seen": 1795582024.8758607,
+    "ast_hash": "2bd2a4eeec8a69cf80abda54f2ae83a4",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/manual-2-quien-ajusta-el-manual.yaml": {
+    "mtime": 1795581636.7880564,
+    "seen": 1795582024.8758647,
+    "ast_hash": "80d8cf34d990268d79bada24171dff5b",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/manual-3-la-peticion-de-coordinacion.yaml": {
+    "mtime": 1795564252.4217603,
+    "seen": 1795582024.8758707,
+    "ast_hash": "363f550634e85ae991761991b1b3dd64",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/quebrada-1-dos-proyectos.yaml": {
+    "mtime": 1795564236.2905705,
+    "seen": 1795582024.8758764,
+    "ast_hash": "420e3e13cd940684adbd05d9b603fb8b",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/quebrada-2-la-primera-reunion.yaml": {
+    "mtime": 1795564252.4217603,
+    "seen": 1795582024.875882,
+    "ast_hash": "a0a967693791fbc1cd2b273c83537328",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/quebrada-3-una-parte-pendiente.yaml": {
+    "mtime": 1795564236.2966065,
+    "seen": 1795582024.8758872,
+    "ast_hash": "e2fe5d9cb2b76fd10fbddef246b35747",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/atencion-y-seguimiento.yaml": {
+    "mtime": 1795564101.5353377,
+    "seen": 1795582024.8760924,
+    "ast_hash": "ad9db7b2ed26ca0daf95e1e24a3f0ee0",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/comite-escolar-de-convivencia.yaml": {
+    "mtime": 1795564101.5390465,
+    "seen": 1795582024.8760989,
+    "ast_hash": "ce4c9fa7655dfb40ad0c0f8960bdfcd5",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/componentes-de-la-ruta.yaml": {
+    "mtime": 1795564101.5289042,
+    "seen": 1795582024.8761044,
+    "ast_hash": "231f3d04e4cab93672ad01eabb2ebf20",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/comportamentales-del-docente.yaml": {
+    "mtime": 1795564101.5226839,
+    "seen": 1795582024.87611,
+    "ast_hash": "0ffdd308e46dbbb6fe9bc78cafb576b2",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/comportamentales-en-la-evaluacion.yaml": {
+    "mtime": 1795564101.5226839,
+    "seen": 1795582024.8761156,
+    "ast_hash": "5f441546227d93c037c672ded129b02a",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/promocion-y-prevencion.yaml": {
+    "mtime": 1795564101.5316904,
+    "seen": 1795582024.876121,
+    "ast_hash": "b4f5b242dcb8f241bd94e4fcc61550eb",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/protocolo-tipo-iii.yaml": {
+    "mtime": 1795564101.5390465,
+    "seen": 1795582024.8761272,
+    "ast_hash": "6cc7a6f343a582e20570a901cee3192f",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/responsabilidades-del-docente.yaml": {
+    "mtime": 1795564101.5410552,
+    "seen": 1795582024.8761344,
+    "ast_hash": "a8b271a7d54b79726ae340cdaa282938",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/tipos-de-situaciones.yaml": {
+    "mtime": 1795564101.5370376,
+    "seen": 1795582024.876142,
+    "ast_hash": "10b9c1cb91d5297665fe4affc6d63d91",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/competencias-blandas/tres-pruebas-distintas.yaml": {
+    "mtime": 1795564101.5445752,
+    "seen": 1795582024.8761468,
+    "ast_hash": "919f319fb05c3b85fa5dd7cb57ffcd6d",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/aprende/competencias-blandas/que-evalua.mdx": {
+    "mtime": 1795564167.1353269,
+    "seen": 1795582024.8770638,
+    "ast_hash": "af50ced83b6a1212e9994cf0f98347a9",
     "semantic_hash": ""
   },
   "package-lock.json": {

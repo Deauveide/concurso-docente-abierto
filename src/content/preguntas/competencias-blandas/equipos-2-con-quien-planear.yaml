@@ -1,0 +1,22 @@
+titulo: "Con quién planear el cambio"
+componente: competencias-blandas
+fuentes: [ley-1620-2013, res-men-3842-2022]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-24
+elaborado_con: ia
+ejes: [trabajo-en-equipo]
+contextos: [urbano, discapacidad-inclusion]
+caso: competencias-blandas/los-equipos-de-la-clase
+dificultad: 2
+enunciado: "El comité escolar de convivencia ya conoce el caso y el colegio aplica el protocolo. La profesora quiere cambiar la forma de trabajar en su clase para que la exclusión no se repita. ¿Cuál es la manera más adecuada de prepararlo?"
+opciones:
+  - id: a
+    texto: "Resolverlo sola dentro de su clase, sin comentarlo con otros docentes, para no agrandar un caso que ya está en manos del comité."
+    justificacion: "La confidencialidad protege la información de las personas, no impide coordinarse con quienes ya hacen parte de la atención del caso, como la docente orientadora, que integra el comité escolar de convivencia (Ley 1620 de 2013, art. 12). Trabajar aislada desaprovecha a la orientadora y al director de grupo, que acompañan al mismo curso."
+  - id: b
+    texto: "Dejarle el asunto a la docente orientadora, que es la experta en estos casos, y mantener su clase como estaba hasta ahora."
+    justificacion: "La orientadora aporta, pero no reemplaza a la profesora en su aula. Los docentes deben transformar sus prácticas pedagógicas para construir ambientes de aprendizaje democráticos y tolerantes (Ley 1620 de 2013, art. 19, num. 2)."
+  - id: c
+    texto: "Planear con la orientadora y el director de grupo una estrategia para el curso, y consultar a Samuel y a su familia qué le sirve."
+    justificacion: "La orientación escolar participa en la definición de planes individuales y grupales de intervención integral e involucra a las familias (Ley 1620 de 2013, art. 32, nums. 5 y 8). El docente de aula debe identificar las necesidades de sus estudiantes, atenderlas a tiempo y activar las rutas institucionales (Res. MEN 3842 de 2022, num. 2.1.3.1, función 27)."
+clave: c
