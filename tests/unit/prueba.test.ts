@@ -4,6 +4,7 @@ import {
   calificarPrueba,
   duracionMinutos,
   formatearReloj,
+  textoAciertos,
   tiempoRestante,
 } from '../../src/lib/prueba';
 
@@ -147,5 +148,16 @@ describe('calificarPrueba por eje', () => {
       ['pedagogico', 'evaluacion-del-aprendizaje'],
     ]);
     expect(porEje.every((f) => f.repasar)).toBe(true);
+  });
+});
+
+describe('textoAciertos', () => {
+  it('concuerda en singular con una sola pregunta', () => {
+    expect(textoAciertos(1, 1)).toBe('Acertaste 1 de 1 pregunta.');
+    expect(textoAciertos(0, 1)).toBe('Acertaste 0 de 1 pregunta.');
+  });
+  it('usa el plural con varias preguntas', () => {
+    expect(textoAciertos(2, 3)).toBe('Acertaste 2 de 3 preguntas.');
+    expect(textoAciertos(0, 0)).toBe('Acertaste 0 de 0 preguntas.');
   });
 });

@@ -16,6 +16,7 @@ import {
   calificarPrueba,
   duracionMinutos,
   formatearReloj,
+  textoAciertos,
   tiempoRestante,
   type AjusteTiempo,
   type ModoPrueba,
@@ -462,7 +463,7 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
           </>
         )}
         <p>
-          Acertaste {resultado.correctas} de {resultado.total} preguntas.
+          {textoAciertos(resultado.correctas, resultado.total)}
         </p>
 
         <TablasResultado

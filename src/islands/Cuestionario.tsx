@@ -6,7 +6,7 @@ import { COMPONENTES_PRACTICA, type ComponentePractica } from '../lib/esquemas';
 import { nombreComponente } from '../lib/nombres';
 import { obtenerProgreso, type AlmacenProgreso } from '../lib/progreso';
 import { ESTADO_INICIAL_PRACTICA, pasoPractica, type EstadoPractica } from '../lib/practica';
-import { calificarPrueba, duracionMinutos, type AjusteTiempo } from '../lib/prueba';
+import { calificarPrueba, duracionMinutos, textoAciertos, type AjusteTiempo } from '../lib/prueba';
 import { cargarSesion, guardarSesion, type SesionPrueba } from '../lib/sesion-prueba';
 import {
   disponibles,
@@ -294,7 +294,7 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
           Resultado
         </h2>
         <p>
-          Acertaste {resultado.correctas} de {resultado.total} preguntas.
+          {textoAciertos(resultado.correctas, resultado.total)}
         </p>
         <TablasResultado resultado={resultado} componentesConLeccion={componentesConLeccion} />
         <div class="botones-accion">

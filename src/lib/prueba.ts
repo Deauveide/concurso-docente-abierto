@@ -160,3 +160,8 @@ function calificarPorEje(
   }
   return filas;
 }
+
+/** "Acertaste c de t preguntas.", con "pregunta" en singular cuando t es 1. */
+export function textoAciertos(correctas: number, total: number): string {
+  return `Acertaste ${correctas} de ${total} ${total === 1 ? 'pregunta' : 'preguntas'}.`;
+}

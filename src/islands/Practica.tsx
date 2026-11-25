@@ -16,6 +16,7 @@ import {
   type EstadoPractica,
 } from '../lib/practica';
 import { obtenerProgreso, type AlmacenProgreso } from '../lib/progreso';
+import { textoAciertos } from '../lib/prueba';
 import { fechaColombia } from '../lib/fechas';
 import { enlace } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
@@ -180,7 +181,7 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
         <AvisoAlmacen persistente={persistente} />
         <h2>Resultado de la ronda</h2>
         <p>
-          Acertaste {estado.aciertos} de {estado.total} preguntas.
+          {textoAciertos(estado.aciertos, estado.total)}
         </p>
         <div class="acciones-ronda">
           <button type="button" onClick={reiniciar}>
