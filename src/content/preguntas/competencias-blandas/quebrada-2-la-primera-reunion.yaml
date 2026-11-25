@@ -11,7 +11,7 @@ dificultad: 2
 enunciado: "Rosalba acepta trabajar en conjunto, y los dos convocan una primera reunión con mayores de la comunidad, delegados del cabildo y estudiantes de 9.°. Óscar la coordina. ¿Cómo es mejor que la conduzca?"
 opciones:
   - id: a
-    texto: "Preguntar qué quiere saber y cuidar la comunidad sobre la quebrada, y acordar entre todos objetivos y tareas, también las de los estudiantes."
+    texto: "Preguntar a la comunidad qué quiere saber de la quebrada y cómo cuidarla, y acordar entre todos objetivos y tareas, también las de los estudiantes."
     justificacion: "Lidera convocando y construyendo acuerdos. La gestión comunitaria del docente incluye interactuar efectivamente con la comunidad educativa y potenciar su actividad pedagógica aprovechando el entorno social, cultural y productivo (Res. MEN 3842 de 2022, num. 2.1.1.3), y entre sus funciones está promover la participación activa de los estudiantes y sus familias (num. 2.1.3.1, función 23)."
   - id: b
     texto: "Llevar el proyecto ya escrito y pedir que lo aprueben en esa reunión, para no quitarles más tiempo a los mayores ni a los delegados del cabildo."

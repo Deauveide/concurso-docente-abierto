@@ -1,0 +1,22 @@
+titulo: "Lo que pasó a la salida del colegio"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015, ley-1620-2013, ley-599-2000]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+ejes: [ciudadania, etica]
+contextos: [urbano, frontera, migracion]
+caso: competencias-blandas/una-propuesta-para-el-manual
+dificultad: 2
+enunciado: "Semanas después, Génesis le cuenta a la profesora Marisol que ayer, en la cuadra del colegio, un compañero de 11.° la amenazó con una navaja y le quitó el celular. No resultó herida. ¿Qué debe hacer la profesora?"
+opciones:
+  - id: a
+    texto: "Citar a Génesis y al compañero a una conversación para mediar entre los dos y lograr que le devuelva el celular sin agrandar el problema."
+    justificacion: "Trata como conflicto un posible delito: el Código Penal castiga el hurto (Ley 599 de 2000, art. 239) y lo agrava cuando se comete con violencia sobre las personas (art. 240), y una agresión escolar constitutiva de presunto delito es una situación tipo III (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 3). Mediar es el protocolo del tipo I (art. 2.3.5.4.2.8) y expone a Génesis a ser revictimizada (art. 2.3.5.4.2.1)."
+  - id: b
+    texto: "Informar de inmediato al rector, que preside el comité escolar de convivencia, para que se aplique el protocolo tipo III, y no averiguar ni mediar por su cuenta."
+    justificacion: "Una agresión escolar constitutiva de presunto delito es una situación tipo III (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 3). En ese protocolo, el rector, como presidente del comité (Ley 1620 de 2013, art. 12), informa a la Policía Nacional «de manera inmediata»; se informa a las familias, y el comité protege a la víctima, a quien se le atribuye la agresión y a quienes informaron (Decreto 1075 de 2015, art. 2.3.5.4.2.10, nums. 2, 3 y 6)."
+  - id: c
+    texto: "Esperar unos días mientras pregunta a otros estudiantes si vieron lo ocurrido, para no acusar al compañero sin tener pruebas suficientes."
+    justificacion: "Averiguar por su cuenta no le corresponde a la profesora y retrasa la protección de Génesis. El protocolo tipo III exige poner el caso en conocimiento de la Policía de manera inmediata (Decreto 1075 de 2015, art. 2.3.5.4.2.10, num. 3), y la ruta debe garantizar la atención inmediata y pertinente de los casos de violencia escolar que ocurran en el colegio o en sus alrededores (Ley 1620 de 2013, art. 29)."
+clave: b

@@ -1440,9 +1440,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/manual-3-la-peticion-de-coordinacion.yaml": {
-    "mtime": 1795564252.4217603,
-    "seen": 1795582024.8758707,
-    "ast_hash": "363f550634e85ae991761991b1b3dd64",
+    "mtime": 1795583099.878462,
+    "seen": 1795583548.4887874,
+    "ast_hash": "25ff73d70ce4b3c786c00f0d44a5eb3e",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/quebrada-1-dos-proyectos.yaml": {
@@ -1452,15 +1452,15 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/quebrada-2-la-primera-reunion.yaml": {
-    "mtime": 1795564252.4217603,
-    "seen": 1795582024.875882,
-    "ast_hash": "a0a967693791fbc1cd2b273c83537328",
+    "mtime": 1795583100.0096328,
+    "seen": 1795583548.488794,
+    "ast_hash": "6b4767003b4fd2f436c90c78febe6cc5",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/quebrada-3-una-parte-pendiente.yaml": {
-    "mtime": 1795564236.2966065,
-    "seen": 1795582024.8758872,
-    "ast_hash": "e2fe5d9cb2b76fd10fbddef246b35747",
+    "mtime": 1795583099.9400167,
+    "seen": 1795583548.4887965,
+    "ast_hash": "e9ce5cc8c35453b7662e40322c3428c9",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/atencion-y-seguimiento.yaml": {
@@ -1524,9 +1524,21 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/competencias-blandas/que-evalua.mdx": {
-    "mtime": 1795564167.1353269,
-    "seen": 1795582024.8770638,
-    "ast_hash": "af50ced83b6a1212e9994cf0f98347a9",
+    "mtime": 1795583100.2984629,
+    "seen": 1795583548.4891653,
+    "ast_hash": "052d65fe85f138b29b802d847a42e7a7",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/ley-599-2000.yaml": {
+    "mtime": 1795583067.3434534,
+    "seen": 1795583548.488739,
+    "ast_hash": "cb72d58cfd17d845be49b00742142edf",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/competencias-blandas/manual-4-a-la-salida-del-colegio.yaml": {
+    "mtime": 1795583210.696506,
+    "seen": 1795583548.4887896,
+    "ast_hash": "045433829b7b88ef89e58d5600ec47ce",
     "semantic_hash": ""
   },
   "package-lock.json": {
