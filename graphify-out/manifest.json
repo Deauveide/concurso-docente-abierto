@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "src/lib/rutas.ts": {
-    "mtime": 1795197433.0396352,
-    "seen": 1795197761.0275702,
-    "ast_hash": "04dc7dce908a08dc785f83ec19412333",
+    "mtime": 1795603259.2103949,
+    "seen": 1795603369.3660488,
+    "ast_hash": "39869b9588fd66c50cff4bbe3d8c588f",
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "tests/unit/rutas.test.ts": {
-    "mtime": 1795197393.7717862,
-    "seen": 1795197761.027586,
-    "ast_hash": "5de250ebabfe2f8650df6675f9f39fc2",
+    "mtime": 1795603241.7236893,
+    "seen": 1795603369.3661864,
+    "ast_hash": "e9f765f531f01d88d8b10d07cc131f3a",
     "semantic_hash": ""
   },
   "tsconfig.json": {
@@ -828,9 +828,9 @@
     "semantic_hash": ""
   },
   "src/islands/Prueba.tsx": {
-    "mtime": 1795543865.338756,
-    "seen": 1795544529.0549023,
-    "ast_hash": "f8392812ba4f896f53c7021d213b40e2",
+    "mtime": 1795603267.1618676,
+    "seen": 1795603369.3659923,
+    "ast_hash": "df2495c045c869fb600704c296f1beb5",
     "semantic_hash": ""
   },
   "src/islands/partes/VistaPregunta.tsx": {
@@ -906,9 +906,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/cuestionario.spec.ts": {
-    "mtime": 1795545473.9065146,
-    "seen": 1795545987.6812668,
-    "ast_hash": "8301805836563b9cfcdc5a30356b9e46",
+    "mtime": 1795603272.343138,
+    "seen": 1795603369.3661144,
+    "ast_hash": "8d97a2a220de55581f9edcdc806f62ea",
     "semantic_hash": ""
   },
   "tests/unit/cuestionario.test.ts": {

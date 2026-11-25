@@ -104,8 +104,8 @@
   "102": "quebrada-3-una-parte-pendiente.yaml",
   "103": "Prueba.tsx",
   "104": "cronica-2-el-piar-de-daniela.yaml",
-  "105": "leer-contenido.ts",
-  "106": "Procedencia.tsx",
+  "105": "entrenamiento.ts",
+  "106": "fechas.ts",
   "107": "cronica-3-la-guia-digital.yaml",
   "108": "el-agua-de-la-quebrada.yaml",
   "109": "el-apodo-en-el-descanso.yaml",
@@ -203,11 +203,10 @@
   "201": "secuencialidad.yaml",
   "202": "superestructura.yaml",
   "203": "tradicion-oral.yaml",
-  "204": "pages/index.astro",
+  "204": "Repaso.tsx",
   "205": "cuestionario.spec.ts",
-  "206": "@axe-core/playwright",
+  "206": "aportes.ts",
   "207": "scripts",
   "208": "disciplinar/que-evalua.mdx",
-  "209": "revision.astro",
-  "210": "prueba.spec.ts"
+  "209": "esquemas.ts"
 }

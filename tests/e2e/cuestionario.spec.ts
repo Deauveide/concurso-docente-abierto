@@ -213,7 +213,7 @@ test.describe('cuestionario a medida', () => {
     await expect(mal.getByRole('cell')).toHaveText(['0', '1', '0 %']);
     await expect(mal.getByRole('link', { name: /Repasa este eje/ })).toHaveAttribute(
       'href',
-      /\/entrenar\/practica\/pedagogico\/$/
+      /\/aprende\/pedagogico\/que-evalua\/$/
     );
   });
 

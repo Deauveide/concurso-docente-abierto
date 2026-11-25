@@ -37,7 +37,7 @@ import {
 import { CONCURSO } from '../config/concurso';
 import { fechaColombia } from '../lib/fechas';
 import { formatearNumero } from '../lib/numeros';
-import { enlace } from '../lib/rutas';
+import { enlace, enlaceRepaso } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
 import { EnlaceAporte, ProcedenciaPieza } from './partes/Procedencia';
 import {
@@ -137,16 +137,6 @@ function casoDe(bancos: readonly BancoComponente[], p: PreguntaPublica): CasoPub
 
 function nombreEje(componente: ComponentePractica, eje: string): string {
   return EJES_REFERENCIA.porComponente[componente]?.find((e) => e.id === eje)?.nombre ?? eje;
-}
-
-/** Lección "qué evalúa" del componente si existe; si no, su práctica. */
-function enlaceRepaso(
-  componente: ComponentePractica,
-  componentesConLeccion: readonly ComponentePractica[]
-): string {
-  return componentesConLeccion.includes(componente)
-    ? enlace(`/aprende/${componente}/que-evalua/`)
-    : enlace(`/entrenar/practica/${componente}/`);
 }
 
 /** Tabla por componente y, debajo, el autodiagnóstico por eje (Decisión 17). */
