@@ -1440,9 +1440,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/manual-3-la-peticion-de-coordinacion.yaml": {
-    "mtime": 1795583099.878462,
-    "seen": 1795583548.4887874,
-    "ast_hash": "25ff73d70ce4b3c786c00f0d44a5eb3e",
+    "mtime": 1795583887.3967664,
+    "seen": 1795584054.87478,
+    "ast_hash": "f99627d79c0e11e326d0c8872171431b",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/quebrada-1-dos-proyectos.yaml": {
@@ -1536,9 +1536,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/manual-4-a-la-salida-del-colegio.yaml": {
-    "mtime": 1795583210.696506,
-    "seen": 1795583548.4887896,
-    "ast_hash": "045433829b7b88ef89e58d5600ec47ce",
+    "mtime": 1795583906.0525534,
+    "seen": 1795584054.8747847,
+    "ast_hash": "1bf5f8b79241f99ad93ea5d0e0eee975",
     "semantic_hash": ""
   },
   "package-lock.json": {
