@@ -624,9 +624,9 @@
     "semantic_hash": ""
   },
   "src/islands/Practica.tsx": {
-    "mtime": 1795542530.1709642,
-    "seen": 1795543272.9934146,
-    "ast_hash": "49c55cfd895ee245fcb0d3340ee63036",
+    "mtime": 1795604187.181305,
+    "seen": 1795604288.932139,
+    "ast_hash": "bff6d1e6e9557faa412e4e4d6718bece",
     "semantic_hash": ""
   },
   "src/islands/partes/AvisoAlmacen.tsx": {
@@ -744,9 +744,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/practica.spec.ts": {
-    "mtime": 1795482977.3585942,
-    "seen": 1795540406.0551364,
-    "ast_hash": "1b00ca8b6e2da03e90ce98b6360c8220",
+    "mtime": 1795604127.6271076,
+    "seen": 1795604288.9325726,
+    "ast_hash": "3d142c46fdb5e99ba8fee47a3b1c1035",
     "semantic_hash": ""
   },
   "tests/unit/azar.test.ts": {
@@ -834,9 +834,9 @@
     "semantic_hash": ""
   },
   "src/islands/partes/VistaPregunta.tsx": {
-    "mtime": 1795542516.6224,
-    "seen": 1795543272.993432,
-    "ast_hash": "7ee07e1c546a40a37fb87ef1fcd92ecf",
+    "mtime": 1795604187.179296,
+    "seen": 1795604288.932172,
+    "ast_hash": "1fb0f06b694d05a326fc001e71bc149f",
     "semantic_hash": ""
   },
   "src/lib/prueba.ts": {
@@ -888,9 +888,9 @@
     "semantic_hash": ""
   },
   "src/islands/Cuestionario.tsx": {
-    "mtime": 1795545626.3268843,
-    "seen": 1795545987.6808782,
-    "ast_hash": "0648ed6356265248dd2e21285f011ac8",
+    "mtime": 1795604187.1830575,
+    "seen": 1795604288.9321253,
+    "ast_hash": "6f476ae287b6ddb144658c3293d6854f",
     "semantic_hash": ""
   },
   "src/lib/cuestionario.ts": {
@@ -906,9 +906,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/cuestionario.spec.ts": {
-    "mtime": 1795603272.343138,
-    "seen": 1795603369.3661144,
-    "ast_hash": "8d97a2a220de55581f9edcdc806f62ea",
+    "mtime": 1795604127.6250968,
+    "seen": 1795604288.932521,
+    "ast_hash": "bd6601c6d45e8ebbd0897c006fde4c17",
     "semantic_hash": ""
   },
   "tests/unit/cuestionario.test.ts": {

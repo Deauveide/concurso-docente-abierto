@@ -1,7 +1,7 @@
 # Graph Report - CoNCursoDocente  (2026-11-25)
 
 ## Corpus Check
-- 343 files · ~97,190 words
+- 343 files · ~97,388 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .css 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8b05c348`
+- Built from commit: `93a74d2d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 

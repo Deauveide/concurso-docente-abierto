@@ -45,6 +45,20 @@ test.describe('práctica por componente', () => {
     await expect(page.getByText('Incorrecto. La respuesta correcta es la')).toBeVisible();
   });
 
+  test('doble toque en Responder muestra la justificación y no salta a la siguiente', async ({ page }) => {
+    await page.goto('./entrenar/practica/lectura-critica/');
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 3');
+
+    await page.locator('input[type="radio"]').first().click();
+    await page.getByRole('button', { name: 'Responder' }).dblclick();
+
+    await expect(page.locator('.retroalimentacion')).toBeVisible();
+    await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 3');
+    await expect(page.getByRole('button', { name: 'Siguiente pregunta' })).toBeVisible();
+  });
+
   test('se responde solo con el teclado', async ({ page }) => {
     await page.goto('./entrenar/practica/lectura-critica/');
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');

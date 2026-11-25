@@ -324,17 +324,22 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
         }
         encabezadoRef={encabezadoRef}
         acciones={
-          <div class="botones-accion">
-            {estado.fase === 'preguntando' ? (
+          estado.fase === 'preguntando' ? (
+            <div class="botones-accion">
               <button type="button" onClick={() => void responder()} disabled={estado.elegida === null}>
                 Responder
               </button>
-            ) : (
+            </div>
+          ) : null
+        }
+        accionesTrasRetro={
+          estado.fase === 'respondida' ? (
+            <div class="botones-accion">
               <button type="button" onClick={siguiente}>
                 {estado.indice === ronda.preguntas.length - 1 ? 'Ver resultado' : 'Siguiente pregunta'}
               </button>
-            )}
-          </div>
+            </div>
+          ) : null
         }
         retroalimentacion={
           estado.fase === 'respondida'

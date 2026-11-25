@@ -236,8 +236,8 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
         onElegir={elegir}
         encabezadoRef={encabezadoRef}
         acciones={
-          <div class="botones-accion">
-            {estado.fase === 'preguntando' ? (
+          estado.fase === 'preguntando' ? (
+            <div class="botones-accion">
               <button
                 type="button"
                 onClick={responder}
@@ -245,14 +245,19 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
               >
                 Responder
               </button>
-            ) : (
+            </div>
+          ) : null
+        }
+        accionesTrasRetro={
+          estado.fase === 'respondida' ? (
+            <div class="botones-accion">
               <button type="button" onClick={siguiente}>
                 {estado.indice === preguntasRonda.length - 1
                   ? 'Ver resultado'
                   : 'Siguiente pregunta'}
               </button>
-            )}
-          </div>
+            </div>
+          ) : null
         }
         retroalimentacion={
           estado.fase === 'respondida'

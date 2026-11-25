@@ -148,6 +148,21 @@ test.describe('cuestionario a medida', () => {
     await expect(page.getByRole('button', { name: 'Hacer otro cuestionario' })).toBeVisible();
   });
 
+  test('doble toque en Responder muestra la justificación y no salta a la siguiente', async ({ page }) => {
+    await abrir(page);
+    await soloComponente(page, 'Lectura crítica');
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'Pregunta 1 de 3' })).toBeVisible();
+
+    await page.locator('article[data-pregunta] input[type="radio"]').first().check();
+    await page.getByRole('button', { name: 'Responder' }).dblclick();
+
+    await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+    await expect(page.getByRole('heading', { level: 2, name: 'Pregunta 1 de 3' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Siguiente pregunta' })).toBeVisible();
+    expect(await intentosGuardados(page)).toHaveLength(1);
+  });
+
   test('prueba escrita muestra el temporizador y califica al final, con la tabla por eje', async ({ page }) => {
     await abrir(page);
     await page.getByRole('radio', { name: 'Prueba escrita' }).check();

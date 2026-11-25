@@ -79,6 +79,11 @@ interface Props {
   encabezadoRef?: Ref<HTMLHeadingElement>;
   /** Botones que van entre las opciones y la retroalimentación. */
   acciones?: ComponentChildren;
+  /**
+   * Botones que van debajo de la retroalimentación, como "Siguiente pregunta". Quedan lejos de "Responder"
+   * para que un doble toque en el celular no salte la justificación antes de leerla.
+   */
+  accionesTrasRetro?: ComponentChildren;
   /** Retroalimentación al responder, con fuentes y procedencia. */
   retroalimentacion?: {
     correcta: boolean;
@@ -164,6 +169,8 @@ export function VistaPregunta(props: Props): JSX.Element {
           {caso && <ProcedenciaPieza procedencia={caso.procedencia} />}
         </>
       ) : null}
+
+      {props.accionesTrasRetro}
     </article>
   );
 }
