@@ -918,21 +918,21 @@
     "semantic_hash": ""
   },
   "src/islands/MiRuta.tsx": {
-    "mtime": 1795546204.0718627,
-    "seen": 1795546318.5169806,
-    "ast_hash": "24ca3739a5d45e003139c3596fcf88fe",
+    "mtime": 1795603947.3286073,
+    "seen": 1795604071.2438233,
+    "ast_hash": "8200cac29c12ecbd6199bf0745eb733a",
     "semantic_hash": ""
   },
   "src/lib/dominio.ts": {
-    "mtime": 1795545378.9996524,
-    "seen": 1795545987.680996,
-    "ast_hash": "7562c54fb64d5e28e5dff3c00f9af341",
+    "mtime": 1795603947.3302257,
+    "seen": 1795604071.2438567,
+    "ast_hash": "120179dee7ca984be2803782afef3e2e",
     "semantic_hash": ""
   },
   "src/lib/plan.ts": {
-    "mtime": 1795545383.927562,
-    "seen": 1795545987.6810381,
-    "ast_hash": "d99501a8d42089f2e672b7e32326690f",
+    "mtime": 1795603947.3322375,
+    "seen": 1795604071.2438712,
+    "ast_hash": "feec432c5754af67313e136b5b3bdefe",
     "semantic_hash": ""
   },
   "src/pages/entrenar/index.astro": {
@@ -942,21 +942,21 @@
     "semantic_hash": ""
   },
   "tests/e2e/mi-ruta.spec.ts": {
-    "mtime": 1795546155.4704697,
-    "seen": 1795546318.5171614,
-    "ast_hash": "c16f778b1fc56f8cc9f09733b2f453cb",
+    "mtime": 1795603905.2258408,
+    "seen": 1795604071.2439628,
+    "ast_hash": "a2d9c9d6c729d30beac0619044c0515f",
     "semantic_hash": ""
   },
   "tests/unit/dominio.test.ts": {
-    "mtime": 1795545339.1988022,
-    "seen": 1795545987.6813793,
-    "ast_hash": "cb5cf82004c649ba54ad4330d640c7e1",
+    "mtime": 1795603767.090339,
+    "seen": 1795604071.243995,
+    "ast_hash": "00a222b4ed3537e9e33a0bf3c778a8f7",
     "semantic_hash": ""
   },
   "tests/unit/plan.test.ts": {
-    "mtime": 1795545344.4329486,
-    "seen": 1795545987.6814313,
-    "ast_hash": "d84949d48beec73c24d771a0a6aea645",
+    "mtime": 1795603836.2901518,
+    "seen": 1795604071.244012,
+    "ast_hash": "c1ae8bd6399c9637ddcda1191a446f22",
     "semantic_hash": ""
   },
   "src/pages/revision.astro": {

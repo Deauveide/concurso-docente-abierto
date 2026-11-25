@@ -74,6 +74,42 @@ test.describe('Mi ruta', () => {
     await expect(fila).toContainText('Sin datos todavía (3 de 5 preguntas)');
   });
 
+  test('después del diagnóstico el plan practica el componente con menos aciertos en él', async ({ page }) => {
+    // Bien todo, salvo razonamiento cuantitativo. Con unas 3 o 4 preguntas por componente ninguno llega al
+    // mínimo del dominio (5), así que el plan se guía por el diagnóstico (regla R8).
+    await page.goto('./entrenar/diagnostico/');
+    await expect(page.locator('.prueba-contenedor')).toHaveAttribute('data-listo', 'true');
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    const titulo = page.getByRole('heading', { level: 2, name: /^Pregunta 1 de \d+$/ });
+    await expect(titulo).toBeVisible();
+    const total = Number((await titulo.textContent())!.match(/de (\d+)/)![1]);
+    for (let n = 1; n <= total; n++) {
+      await expect(page.getByRole('heading', { level: 2, name: `Pregunta ${n} de ${total}` })).toBeVisible();
+      const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+      const componente = id.split('/')[0];
+      const p = ampliar(bancoPara(componente as never)).preguntas.find((x) => x.id === id)!;
+      const acertar = componente !== 'razonamiento-cuantitativo';
+      const opcion = p.opciones.find((o) => (o.id === p.clave) === acertar)!;
+      await page.getByRole('radio', { name: new RegExp(opcion.texto.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) }).check();
+      if (n < total) await page.getByRole('button', { name: 'Siguiente' }).click();
+    }
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'Resultado' })).toBeVisible();
+
+    await abrir(page);
+    await expect(
+      page.getByRole('link', { name: 'Practica Razonamiento cuantitativo: en el diagnóstico acertaste 0 %.' })
+    ).toHaveAttribute('href', /\/entrenar\/practica\/razonamiento-cuantitativo\/$/);
+    const dominio = page.locator('.lista-dominio');
+    await expect(
+      dominio.getByRole('listitem').filter({ hasText: 'Razonamiento cuantitativo' })
+    ).toContainText(/Sin datos todavía \(\d de 5 preguntas\) · diagnóstico: 0 %/);
+    await expect(dominio.getByRole('listitem').filter({ hasText: 'Lectura crítica' })).toContainText(
+      '· diagnóstico: 100 %'
+    );
+    await sinViolaciones(page);
+  });
+
   test('un eje fallado en 5 preguntas aparece en "Ejes por repasar" y abre el cuestionario con él marcado', async ({
     page,
   }) => {

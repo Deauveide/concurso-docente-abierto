@@ -2,6 +2,7 @@ import { AREA_ACTIVA } from '../config/entrenamiento';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from './esquemas';
 import { diasEntre, formatearFecha } from './fechas';
 import { nombreComponente } from './nombres';
+import { formatearNumero } from './numeros';
 import type { Dominio } from './dominio';
 
 export interface Accion {
@@ -26,6 +27,8 @@ export interface EntradaPlan {
   hoyISO: string;
   /** El eje con menos aciertos entre los que están por debajo del umbral, si lo hay. */
   ejeARepasar?: EjePorRepasar | null;
+  /** Porcentaje por componente en el diagnóstico más reciente (`porcentajeDiagnostico`). */
+  diagnostico?: Partial<Record<ComponentePractica, number>>;
 }
 
 const DIAS_ENTRE_SIMULACROS = 14;
@@ -50,11 +53,20 @@ export function sugerirPlan(e: EntradaPlan): Accion[] {
     });
   }
 
-  const sinDatos = COMPONENTES_PRACTICA.find((c) => e.dominio[c].estado === 'sin-datos');
+  // Regla R8: entre los componentes sin datos, primero el de menor porcentaje en el diagnóstico más
+  // reciente; los que no salieron en él van después, en el orden de COMPONENTES_PRACTICA.
+  const diagnostico = e.diagnostico ?? {};
+  const sinDatos = COMPONENTES_PRACTICA.filter((c) => e.dominio[c].estado === 'sin-datos');
+  const conDiagnostico = sinDatos
+    .filter((c) => diagnostico[c] !== undefined)
+    .sort((a, b) => (diagnostico[a] ?? 0) - (diagnostico[b] ?? 0));
   let elegido: ComponentePractica;
   let motivo: string;
-  if (sinDatos) {
-    elegido = sinDatos;
+  if (conDiagnostico.length > 0) {
+    elegido = conDiagnostico[0];
+    motivo = `en el diagnóstico acertaste ${formatearNumero(diagnostico[elegido] ?? 0)} %`;
+  } else if (sinDatos.length > 0) {
+    elegido = sinDatos[0];
     motivo = 'aún no hay datos suficientes';
   } else {
     elegido = COMPONENTES_PRACTICA.reduce((peor, c) => {
@@ -80,7 +92,7 @@ export function sugerirPlan(e: EntradaPlan): Accion[] {
     });
   }
 
-  const todosConDatos = !sinDatos;
+  const todosConDatos = sinDatos.length === 0;
   const toca =
     e.ultimoSimulacro === null || diasEntre(e.ultimoSimulacro, e.hoyISO) >= DIAS_ENTRE_SIMULACROS;
   if (todosConDatos && toca) {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calcularDominio, calcularDominioPorEje } from '../../src/lib/dominio';
+import { calcularDominio, calcularDominioPorEje, porcentajeDiagnostico } from '../../src/lib/dominio';
 import type { Intento } from '../../src/lib/progreso';
 import type { ComponentePractica } from '../../src/lib/esquemas';
 
@@ -135,5 +135,32 @@ describe('calcularDominioPorEje', () => {
     const d = calcularDominioPorEje(intentos, m);
     expect(d['pedagogico/ofimatica']).toMatchObject({ porcentaje: 60 });
     expect(d['pedagogico/planeacion-y-organizacion']).toMatchObject({ porcentaje: 60 });
+  });
+});
+
+describe('porcentajeDiagnostico', () => {
+  const d = (
+    id: string,
+    correcta: boolean,
+    instante: number,
+    componente: ComponentePractica,
+    sesion: string
+  ): Intento => ({ ...i(id, correcta, instante, componente, 'diagnostico'), sesion });
+
+  it('sin diagnóstico no hay porcentajes', () => {
+    expect(porcentajeDiagnostico([i('p1', true, 1)])).toEqual({});
+  });
+
+  it('usa solo el diagnóstico más reciente, por componente', () => {
+    const intentos = [
+      d('v1', true, 1, 'lectura-critica', 'viejo'),
+      d('v2', true, 2, 'pedagogico', 'viejo'),
+      d('n1', true, 10, 'lectura-critica', 'nuevo'),
+      d('n2', false, 11, 'lectura-critica', 'nuevo'),
+      d('n3', false, 12, 'lectura-critica', 'nuevo'),
+      d('n4', false, 13, 'pedagogico', 'nuevo'),
+      i('p9', true, 20, 'pedagogico', 'practica'),
+    ];
+    expect(porcentajeDiagnostico(intentos)).toEqual({ 'lectura-critica': 33, pedagogico: 0 });
   });
 });

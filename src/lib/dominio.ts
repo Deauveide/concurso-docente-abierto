@@ -77,3 +77,25 @@ export function calcularDominioPorEje(
   }
   return resultado;
 }
+
+/**
+ * Porcentaje de aciertos por componente en el diagnóstico más reciente (regla R8 de la revisión final).
+ * El diagnóstico más reciente es la sesión del último intento en modo `diagnostico`, por `instante`.
+ * Sirve para ordenar la práctica mientras un componente no llega al mínimo del dominio.
+ */
+export function porcentajeDiagnostico(
+  intentos: readonly Intento[]
+): Partial<Record<ComponentePractica, number>> {
+  const delDiagnostico = intentos.filter((i) => i.modo === 'diagnostico');
+  if (delDiagnostico.length === 0) return {};
+  const ultimo = delDiagnostico.reduce((a, b) => (b.instante >= a.instante ? b : a));
+  const deLaSesion = delDiagnostico.filter((i) => i.sesion === ultimo.sesion);
+  const resultado: Partial<Record<ComponentePractica, number>> = {};
+  for (const c of COMPONENTES_PRACTICA) {
+    const delComponente = ultimosPorPregunta(deLaSesion.filter((i) => i.componente === c));
+    if (delComponente.length === 0) continue;
+    const aciertos = delComponente.filter((i) => i.correcta).length;
+    resultado[c] = Math.round((aciertos / delComponente.length) * 100);
+  }
+  return resultado;
+}

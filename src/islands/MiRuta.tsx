@@ -5,7 +5,7 @@ import { COMPONENTES_PRACTICA, type ComponentePractica } from '../lib/esquemas';
 import { nombreComponente } from '../lib/nombres';
 import { obtenerProgreso, type AlmacenProgreso, type Intento } from '../lib/progreso';
 import { tarjetasPendientes } from '../lib/repaso';
-import { calcularDominio, calcularDominioPorEje } from '../lib/dominio';
+import { calcularDominio, calcularDominioPorEje, porcentajeDiagnostico } from '../lib/dominio';
 import { sugerirPlan, textoCuentaRegresiva, type EjePorRepasar } from '../lib/plan';
 import { rangoAntecedentes } from '../lib/antecedentes';
 import { CLAVE_PERFIL, cargarPerfil } from '../lib/perfil-almacen';
@@ -95,6 +95,7 @@ export function MiRuta(): JSX.Element {
   }, [confirmando]);
 
   const dominio = useMemo(() => calcularDominio(intentos), [intentos]);
+  const diagnostico = useMemo(() => porcentajeDiagnostico(intentos), [intentos]);
   const ejesPorRepasar = useMemo<(EjePorRepasar & { porcentaje: number })[]>(() => {
     if (!carga) return [];
     const porEje = calcularDominioPorEje(intentos, carga.ejesDePregunta);
@@ -148,6 +149,7 @@ export function MiRuta(): JSX.Element {
       .reduce<string | null>((max, i) => (max === null || i.fecha > max ? i.fecha : max), null),
     hoyISO: carga.hoy,
     ejeARepasar: ejesPorRepasar[0] ?? null,
+    diagnostico,
   });
   const peso = Math.round(CONCURSO.ponderacionDocente.aptitudes * 100);
   const umbralPct = Math.round(UMBRAL_REPASO_EJE * 100);
@@ -175,13 +177,16 @@ export function MiRuta(): JSX.Element {
         <ul class="lista-dominio">
           {COMPONENTES_PRACTICA.map((c: ComponentePractica) => {
             const d = dominio[c];
+            const diag = diagnostico[c];
             return (
               <li key={c}>
                 <a href={enlace(`/entrenar/practica/${c}/`)}>{nombreComponente(c, AREA_ACTIVA)}</a>{' '}
                 <span class="valor-dominio">
                   {d.estado === 'con-datos'
                     ? `${formatearNumero(d.porcentaje)} %`
-                    : `Sin datos todavía (${d.preguntas} de ${DOMINIO.minimo} preguntas)`}
+                    : `Sin datos todavía (${d.preguntas} de ${DOMINIO.minimo} preguntas)${
+                        diag === undefined ? '' : ` · diagnóstico: ${formatearNumero(diag)} %`
+                      }`}
                 </span>
                 <div class="barra-dominio" aria-hidden="true">
                   <span style={{ width: `${d.estado === 'con-datos' ? d.porcentaje : 0}%` }} />

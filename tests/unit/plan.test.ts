@@ -71,6 +71,46 @@ describe('sugerirPlan', () => {
     expect(a?.texto).toBe('Practica Pedagogía y normativa: aún no hay datos suficientes.');
   });
 
+  it('entre los sin datos practica el de menor porcentaje en el diagnóstico (R8)', () => {
+    const e: EntradaPlan = {
+      ...conDiagnostico,
+      diagnostico: {
+        'lectura-critica': 75,
+        'razonamiento-cuantitativo': 100,
+        'competencias-blandas': 25,
+        pedagogico: 50,
+      },
+    };
+    const a = sugerirPlan(e).find((x) => x.tipo === 'practica');
+    expect(a?.componente).toBe('competencias-blandas');
+    expect(a?.ruta).toBe('/entrenar/practica/competencias-blandas/');
+    expect(a?.texto).toBe('Practica Competencias blandas: en el diagnóstico acertaste 25 %.');
+  });
+
+  it('los sin datos que no salieron en el diagnóstico van después, en su orden', () => {
+    const e: EntradaPlan = {
+      ...conDiagnostico,
+      dominio: dominio({ 'competencias-blandas': 90 }),
+      diagnostico: { disciplinar: 100 },
+    };
+    const a = sugerirPlan(e).find((x) => x.tipo === 'practica');
+    expect(a?.componente).toBe('disciplinar');
+    expect(a?.texto).toBe('Practica Disciplinar: Lengua Castellana: en el diagnóstico acertaste 100 %.');
+
+    const sinNinguno = sugerirPlan({ ...e, diagnostico: {} }).find((x) => x.tipo === 'practica');
+    expect(sinNinguno?.componente).toBe('lectura-critica');
+    expect(sinNinguno?.texto).toBe('Practica Lectura crítica: aún no hay datos suficientes.');
+  });
+
+  it('el diagnóstico de un componente con datos no cambia la regla de menor dominio', () => {
+    const e = {
+      ...todosConDatos,
+      dominio: dominio({ ...Object.fromEntries(COMPONENTES_PRACTICA.map((c) => [c, 80])), pedagogico: 60 }),
+      diagnostico: { 'lectura-critica': 0 },
+    };
+    expect(sugerirPlan(e).find((x) => x.tipo === 'practica')?.componente).toBe('pedagogico');
+  });
+
   it('con todos los datos practica el de menor dominio', () => {
     const e = { ...todosConDatos, dominio: dominio({ ...Object.fromEntries(COMPONENTES_PRACTICA.map((c) => [c, 80])), 'razonamiento-cuantitativo': 40 }) };
     const a = sugerirPlan(e).find((x) => x.tipo === 'practica');
