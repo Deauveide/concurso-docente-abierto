@@ -12,7 +12,7 @@ dificultad: 3
 enunciado: "Tres abuelas contaron el mismo relato de maneras distintas. ¿Qué trabajo con las versiones corresponde mejor al estándar de Literatura de 6.° y 7.° sobre la tradición oral?"
 opciones:
   - id: a
-    texto: "Averiguar cuál de las tres versiones es la original y publicar solo esa en la cartilla, para no confundir a los lectores."
+    texto: "Averiguar cuál de las tres versiones es la original y publicar solo esa en la cartilla, con el nombre de quien la contó."
     justificacion: "Buscar la versión «correcta» desconoce rasgos que los Estándares piden caracterizar en la tradición oral, como la autoría colectiva y la evolución (p. 36). Las diferencias entre las versiones son material de estudio, no errores."
   - id: b
     texto: "Reescribir el relato como los cuentos del libro de texto, con «Había una vez» y una moraleja, para que se lea como literatura."

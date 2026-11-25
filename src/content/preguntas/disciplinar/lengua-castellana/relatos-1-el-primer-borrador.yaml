@@ -12,7 +12,7 @@ dificultad: 2
 enunciado: "¿Cómo debería Nelsy responder al primer borrador de Yoliana?"
 opciones:
   - id: a
-    texto: "Marcar en rojo todos los errores de concordancia, puntuación y tildes, para que no se le escape ninguno, y ponerle la nota a ese borrador."
+    texto: "Marcar en rojo todos los errores de concordancia, puntuación y tildes, y ponerle la nota a ese borrador como si fuera la versión final."
     justificacion: "El borrador es una etapa del proceso: los Estándares de 6.° y 7.° piden reescribir el texto atendiendo a su coherencia y su cohesión (p. 36). Marcarlo todo a la vez y calificar la primera versión cierra el proceso antes de la reescritura y no le dice a Yoliana por dónde empezar."
   - id: b
     texto: "Comentarle lo logrado del comienzo, señalarle dos o tres aspectos según los criterios acordados con el grupo y pedirle otra versión."

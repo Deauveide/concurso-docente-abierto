@@ -12,7 +12,7 @@ dificultad: 3
 enunciado: "En la discusión, un estudiante dice: «Esos venezolanos vienen es a robar». Una compañera venezolana sale del salón llorando. ¿Qué debería hacer Hernando, según el factor Ética de la comunicación?"
 opciones:
   - id: a
-    texto: "Suspender el tema de la migración por lo que queda de la unidad y pasar a otro asunto, para que la situación no se repita."
+    texto: "Suspender el tema de la migración por lo que queda de la unidad y pasar a otro asunto del plan de estudios."
     justificacion: "Callar el tema evita el momento difícil, pero deja la generalización sin respuesta. Los Estándares de 10.° y 11.° piden argumentar sobre temas que «puedan ser objeto de intolerancia, segregación, señalamientos» (p. 41), no evitarlos."
   - id: b
     texto: "Frenar la generalización, buscar a la compañera y, en la clase siguiente, trabajar la diferencia entre un hecho y una generalización."

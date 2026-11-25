@@ -1830,9 +1830,9 @@
     "semantic_hash": ""
   },
   "src/content/casos/disciplinar/lengua-castellana/la-cancion-del-boga.yaml": {
-    "mtime": 1795599693.3084574,
-    "seen": 1795600627.3862271,
-    "ast_hash": "c18ebfdf0e03c655be51d72a5ed707fa",
+    "mtime": 1795601673.2864425,
+    "seen": 1795601829.0472906,
+    "ast_hash": "675c88b6382c0798c7a6cf44ef866f2b",
     "semantic_hash": ""
   },
   "src/content/casos/disciplinar/lengua-castellana/la-emisora-de-la-vereda.yaml": {
@@ -1884,63 +1884,63 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/boga-1-por-que-escribe-asi.yaml": {
-    "mtime": 1795600017.2454877,
-    "seen": 1795600627.3867593,
-    "ast_hash": "b05ab0d39be59639c135d5818a53bb93",
+    "mtime": 1795601635.1927218,
+    "seen": 1795601829.047628,
+    "ast_hash": "1aa6ad983d675774a7a5ba2f8d5a0451",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/boga-2-errores-o-variante.yaml": {
-    "mtime": 1795600344.3470006,
-    "seen": 1795600627.3867643,
-    "ast_hash": "ed95e31aea99da0f12152bb0fea34475",
+    "mtime": 1795601549.3594599,
+    "seen": 1795601829.04763,
+    "ast_hash": "e1c5a643510a06eede30db5b7a16931b",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/boga-3-la-musica-del-poema.yaml": {
-    "mtime": 1795600353.0374866,
-    "seen": 1795600627.3867698,
-    "ast_hash": "c81fe954cc550424ba8c0ff3eea58078",
+    "mtime": 1795601553.1634753,
+    "seen": 1795601829.047632,
+    "ast_hash": "948dc7a2eb645b95bf7aad7614af83a9",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/el-cuento-y-el-corto.yaml": {
-    "mtime": 1795600040.6034355,
-    "seen": 1795600627.386775,
-    "ast_hash": "e3ff4f8daa0b80988f052f812f390319",
+    "mtime": 1795601699.2373483,
+    "seen": 1795601829.047634,
+    "ast_hash": "20ccc4cecb058b5bf1c7ab8743633997",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/emisora-1-para-el-oido.yaml": {
-    "mtime": 1795600357.3458836,
-    "seen": 1795600627.3867805,
-    "ast_hash": "517739fe73f5c43420a587bd33a77430",
+    "mtime": 1795601706.7039094,
+    "seen": 1795601829.0476358,
+    "ast_hash": "0f01b0a7d210eaf3589dd12eac04d9c5",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/emisora-2-gracias-a-la-junta.yaml": {
-    "mtime": 1795600370.1969857,
-    "seen": 1795600627.3867857,
-    "ast_hash": "84eb0d9ab93b60d89efc5e0111f855ba",
+    "mtime": 1795601581.1010935,
+    "seen": 1795601829.0476377,
+    "ast_hash": "742a2e708e872022b4845411cc92565e",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/emisora-3-lo-que-pidio-dona-ermelina.yaml": {
-    "mtime": 1795600379.0736625,
-    "seen": 1795600627.386791,
-    "ast_hash": "02203ab2f3ab1cfdd41ab558149d5822",
+    "mtime": 1795601589.2125616,
+    "seen": 1795601829.0476398,
+    "ast_hash": "99adf7e3d3c30e980fee12bce76ab663",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/relatos-1-el-primer-borrador.yaml": {
-    "mtime": 1795599890.5693529,
-    "seen": 1795600627.3867962,
-    "ast_hash": "9da646f22bf99af0fb32eb90b983043a",
+    "mtime": 1795601702.847232,
+    "seen": 1795601829.0476418,
+    "ast_hash": "4abb23f3df0371da9eeb6376311ed9d0",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/relatos-2-las-risas.yaml": {
-    "mtime": 1795599895.489858,
-    "seen": 1795600627.386802,
-    "ast_hash": "67745d83994d37586ee4207d20035a15",
+    "mtime": 1795601597.0992684,
+    "seen": 1795601829.047644,
+    "ast_hash": "910d46f65f874449d61f85c8ac2d12e0",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/relatos-3-tres-versiones.yaml": {
-    "mtime": 1795599900.5542493,
-    "seen": 1795600627.3868072,
-    "ast_hash": "b8fdc66d531155efe0b8356630c8136a",
+    "mtime": 1795601600.912258,
+    "seen": 1795601829.0476458,
+    "ast_hash": "bd6118dc8e20603a5eea7874b03220cc",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/siglo-de-oro-con-pocos-libros.yaml": {
@@ -1950,21 +1950,21 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/titulares-1-lo-que-cambia.yaml": {
-    "mtime": 1795600383.2819912,
-    "seen": 1795600627.3868177,
-    "ast_hash": "f1659d84942bd60f8b08270e7ffd677c",
+    "mtime": 1795601608.7257288,
+    "seen": 1795601829.0476499,
+    "ast_hash": "bc7d7bf18b6657af35c01fa3b4aba0a7",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/titulares-2-una-semana-de-noticias.yaml": {
-    "mtime": 1795600391.8395731,
-    "seen": 1795600627.3868227,
-    "ast_hash": "9de07afca9e160b01a1b51a026a57820",
+    "mtime": 1795601612.7411356,
+    "seen": 1795601829.0476515,
+    "ast_hash": "397db56b82937cdb6f9d2cb0048b988a",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/titulares-3-una-generalizacion.yaml": {
-    "mtime": 1795599915.4031668,
-    "seen": 1795600627.3868277,
-    "ast_hash": "a6906e88385707d97f7f5ac06dd466be",
+    "mtime": 1795601616.8184514,
+    "seen": 1795601829.0476534,
+    "ast_hash": "1125780a704af9d74ee09302570fba8f",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/tres-preguntas-sobre-un-relato.yaml": {
@@ -2070,9 +2070,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/disciplinar/que-evalua.mdx": {
-    "mtime": 1795600253.2320437,
-    "seen": 1795600627.3884642,
-    "ast_hash": "cf79529fa40fa6ef0c5a2709f8407695",
+    "mtime": 1795601647.2541285,
+    "seen": 1795601829.0481257,
+    "ast_hash": "6d8308bef1a950ca706b3fcc8cd76d18",
     "semantic_hash": ""
   },
   "package-lock.json": {

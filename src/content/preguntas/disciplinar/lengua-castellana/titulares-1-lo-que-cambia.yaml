@@ -12,10 +12,10 @@ dificultad: 2
 enunciado: "¿Qué muestra la comparación de los dos titulares?"
 opciones:
   - id: a
-    texto: "Que el periódico digital publicó una noticia falsa y la emisora una verdadera, porque los titulares no coinciden en los hechos."
-    justificacion: "Los dos titulares coinciden en los hechos: cuarenta familias venezolanas en un lote del barrio. El caso no da información para decir que una noticia es falsa; lo que cambia es cómo se nombra y se valora el hecho."
+    texto: "Que el periódico digital publicó una noticia falsa sobre el lote y la emisora comunitaria publicó una verdadera."
+    justificacion: "Los dos titulares coinciden en los hechos: cuarenta familias llegaron a un lote del barrio. El periódico las llama «extranjeras» y la emisora, «venezolanas». El caso no da información para decir que una noticia es falsa; lo que cambia es cómo se nombra y se valora el hecho."
   - id: b
-    texto: "Que los dos titulares dicen lo mismo con distinto estilo, así que da igual cuál se lea para conocer el hecho."
+    texto: "Que los dos titulares dicen lo mismo con distinto estilo y que da igual cuál se lea para conocer el hecho."
     justificacion: "Pasa por alto la elección de palabras. Los Lineamientos incluyen en el nivel extratextual la intención del texto y sus «componentes ideológico y político» (num. 4.2, Tabla 1): «invasión» y «se toman» no informan lo mismo que «se instalan»."
   - id: c
     texto: "Que comparten los hechos, pero «invasión», «se toman» y la foto de la cerca presentan a las familias como una amenaza."

@@ -12,12 +12,12 @@ dificultad: 1
 enunciado: "Varias personas se perdieron en el primer programa. ¿Qué deben trabajar los estudiantes para el siguiente?"
 opciones:
   - id: a
-    texto: "Leer el mismo texto más despacio y con más volumen, porque el problema estuvo en la forma de leer y no en el texto."
+    texto: "Leer el mismo texto más despacio y con más volumen, porque el problema estuvo en la forma de leerlo y no en el texto mismo."
     justificacion: "La voz importa, pero no arregla un texto pensado para leerse. Los Lineamientos recuerdan que quien escucha va tejiendo el significado de inmediato, «con pocas posibilidades de volver atrás» (num. 3.3): el texto mismo tiene que cambiar."
   - id: b
-    texto: "Reescribir el guion para el oído: oraciones cortas, anunciar el tema, repetir las ideas clave y ensayar en voz alta."
+    texto: "Reescribir el guion, porque quien escucha no puede releer: oraciones cortas, anunciar el tema y repetir las ideas clave."
     justificacion: "El DBA 7 de grado 10.° pide producir textos orales atendiendo a los interlocutores, al propósito y a la situación comunicativa. En la radio el oyente no puede releer (Lineamientos, num. 3.3), así que el guion se organiza para escucharse."
   - id: c
-    texto: "Memorizar el texto escrito tal como está, para que la lectura suene más natural y no se note que lo están leyendo."
+    texto: "Memorizar el texto escrito tal como está y decirlo de memoria frente al micrófono, sin papeles ni pausas para leer."
     justificacion: "Memorizar mejora la fluidez, pero conserva las oraciones largas que hicieron perder a los oyentes. El problema es que el texto no se escribió para escucharse (Lineamientos, num. 3.3; DBA 7, grado 10.°)."
 clave: b
