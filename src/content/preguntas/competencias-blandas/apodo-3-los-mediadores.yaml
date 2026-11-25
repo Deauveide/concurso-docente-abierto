@@ -11,7 +11,7 @@ dificultad: 2
 enunciado: "La profesora quiere apoyarse en los mediadores escolares de 9.° para atender la situación. ¿Cuál es la forma de hacerlo que corresponde al protocolo de las situaciones tipo I?"
 opciones:
   - id: a
-    texto: "Invitar a dos mediadores al diálogo entre Wilmer y Dairon y encargarse ella de la constancia y el seguimiento, pues el protocolo los exige."
+    texto: "Invitar a dos mediadores al diálogo entre Wilmer y Dairon y hacerse cargo ella del caso, pues el protocolo exige constancia y seguimiento."
     justificacion: "Los estudiantes capacitados como mediadores pueden participar en el manejo de estos casos «en los términos fijados en el Manual de Convivencia» (Decreto 1075 de 2015, art. 2.3.5.4.2.8, parágrafo). El protocolo sigue exigiendo constancia y seguimiento (nums. 2 y 3), y el manual del caso pide que un docente acompañe a los mediadores."
   - id: b
     texto: "Dejar el caso por completo en manos de los mediadores, para que aprendan a resolverlo sin adultos, y no volver a preguntar por él."
