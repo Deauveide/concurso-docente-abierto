@@ -8,5 +8,6 @@ consultado_en: 2026-11-25
 notas: >-
   Recomendación del W3C del 12 de diciembre de 2024, en inglés. Se usa como referencia técnica para preparar
   materiales digitales accesibles: alternativa en texto para el contenido no textual (criterio 1.1.1), estructura que
-  puede determinarse por programa, como los títulos (1.3.1), y texto real en lugar de imágenes de texto (1.4.5). Las
+  puede determinarse por programa, como los títulos (1.3.1), y texto real en lugar de imágenes de texto (1.4.5). El criterio 2.2.1 (tiempo ajustable) se cumple, entre otras
+  formas, si el usuario puede desactivar el límite de tiempo antes de encontrarlo. Las
   pautas están pensadas para contenido web; la plataforma las cita como referencia, no como norma colombiana.

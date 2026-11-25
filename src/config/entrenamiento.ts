@@ -4,6 +4,7 @@ export interface FormatoPrueba {
   oficial: boolean;
   etiqueta: string;
   opcionesPorPregunta: 3 | 4;
+  /** Cuántas preguntas trae cada caso: regla editorial de la plataforma, no un dato oficial. */
   preguntasPorCaso: { min: number; max: number } | null;
   soloConCaso: boolean;
   notaCalificacion: string;
@@ -15,13 +16,14 @@ export const AREA_ACTIVA = 'lengua-castellana';
 export const FORMATO_PRUEBA: FormatoPrueba = {
   oficial: false,
   etiqueta:
-    'Formato provisional: la CNSC aún no publica la Guía de Orientación de 2026; se toma como referencia el concurso anterior de población mayoritaria (2022).',
+    'Formato provisional: la CNSC aún no publica la Guía de Orientación de 2026, y este formato se basa en fuentes secundarias no oficiales sobre la prueba de 2022.',
   opcionesPorPregunta: 3,
+  // Regla editorial de la plataforma para escribir los casos, no un dato oficial de la CNSC.
   preguntasPorCaso: { min: 2, max: 5 },
   soloConCaso: false,
   notaCalificacion:
-    'La CNSC califica en escala estandarizada de 0 a 100 puntos y exige un mínimo aprobatorio de 60 puntos; en esta plataforma el puntaje del simulacro corresponde al porcentaje directo de aciertos.',
-  fuentes: ['anexo-tecnico-2026', 'acuerdo-270-2026-bogota'],
+    'La CNSC no ha publicado cómo calificará la prueba escrita de 2026. Aquí el puntaje es el porcentaje de respuestas correctas. Para docentes, el mínimo aprobatorio es 60 sobre 100 (Acuerdo 270 de 2026, art. 13).',
+  fuentes: ['anexo-tecnico-2026', 'acuerdo-270-2026-bogota', 'conmerito-simulacros-2026'],
 };
 
 export const FORMATO_SIMULACRO: {

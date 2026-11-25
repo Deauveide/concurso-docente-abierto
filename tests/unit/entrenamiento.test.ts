@@ -36,6 +36,18 @@ describe('formato de la prueba y entrenamiento', () => {
     expect(FORMATO_DIAGNOSTICO.preguntasPorComponente).toBeGreaterThanOrEqual(3);
   });
 
+  it('no atribuye a la CNSC una escala que no ha publicado y cita el mínimo aprobatorio', () => {
+    // El Anexo y el Acuerdo 270 no dicen cómo se calculará el puntaje de 2026 (revisión final, F2).
+    expect(FORMATO_PRUEBA.notaCalificacion).not.toMatch(/estandarizada/i);
+    expect(FORMATO_PRUEBA.notaCalificacion).toMatch(/no ha publicado/);
+    expect(FORMATO_PRUEBA.notaCalificacion).toMatch(/60 sobre 100/);
+    expect(FORMATO_PRUEBA.notaCalificacion).toContain('Acuerdo 270 de 2026, art. 13');
+    if (!FORMATO_PRUEBA.oficial) {
+      expect(FORMATO_PRUEBA.etiqueta).toMatch(/fuentes secundarias/);
+      expect(FORMATO_PRUEBA.etiqueta).not.toMatch(/se toma como referencia el concurso anterior/);
+    }
+  });
+
   it('los ejes de competencias blandas son los cuatro del Anexo Técnico 2.1', () => {
     expect(EJES_REFERENCIA.porComponente['competencias-blandas'].map((e) => e.id)).toEqual([
       'liderazgo',

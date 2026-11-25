@@ -618,9 +618,9 @@
     "semantic_hash": ""
   },
   "src/config/entrenamiento.ts": {
-    "mtime": 1795560006.1739724,
-    "seen": 1795560158.305565,
-    "ast_hash": "e6ecb8fdeb6b61d72e7a1ebf0762e10f",
+    "mtime": 1795603518.4072962,
+    "seen": 1795603608.270315,
+    "ast_hash": "3711575446f0fba7cea89db4cf7066db",
     "semantic_hash": ""
   },
   "src/islands/Practica.tsx": {
@@ -762,9 +762,9 @@
     "semantic_hash": ""
   },
   "tests/unit/entrenamiento.test.ts": {
-    "mtime": 1795559967.7401407,
-    "seen": 1795560158.3059347,
-    "ast_hash": "b0b1e11c13514241e9c4dfa4f0701201",
+    "mtime": 1795603498.0245948,
+    "seen": 1795603608.2722573,
+    "ast_hash": "eb9a0e7511125360b40e8242439d343c",
     "semantic_hash": ""
   },
   "tests/unit/nombres.test.ts": {
@@ -792,9 +792,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/prueba-escrita.mdx": {
-    "mtime": 1795560006.1749713,
-    "seen": 1795560158.305995,
-    "ast_hash": "67bc504669e6e6eb9c45a2a882dd7f59",
+    "mtime": 1795603575.032004,
+    "seen": 1795603608.2724493,
+    "ast_hash": "d470efedd740824153989090172367cd",
     "semantic_hash": ""
   },
   "src/islands/Repaso.tsx": {
@@ -882,9 +882,9 @@
     "semantic_hash": ""
   },
   "src/content/fuentes/conmerito-simulacros-2026.yaml": {
-    "mtime": 1795543395.6635604,
-    "seen": 1795544529.0548089,
-    "ast_hash": "790aaba516eaf450ba033ae94b010cb3",
+    "mtime": 1795603575.0340154,
+    "seen": 1795603608.2705626,
+    "ast_hash": "a2d91f16790e6f3ba954b32f66788110",
     "semantic_hash": ""
   },
   "src/islands/Cuestionario.tsx": {
@@ -1596,9 +1596,9 @@
     "semantic_hash": ""
   },
   "src/content/fuentes/w3c-wcag-22.yaml": {
-    "mtime": 1795585059.8405056,
-    "seen": 1795586245.7125123,
-    "ast_hash": "90ea39280c8356a16eb7fbf65cb66db2",
+    "mtime": 1795603575.032004,
+    "seen": 1795603608.2707605,
+    "ast_hash": "b3cd01ffaa6fefe73c10ef9daa31b432",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/cronica-1-planear-para-todos.yaml": {
