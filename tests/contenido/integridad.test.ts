@@ -209,4 +209,5 @@ describe('contenido semilla', () => {
   metaSemilla('razonamiento-cuantitativo', { preguntas: 12, tarjetas: 5, contextos: 4 });
   metaSemilla('competencias-blandas', { preguntas: 12, tarjetas: 5, contextos: 5 });
   metaSemilla('pedagogico', { preguntas: 12, tarjetas: 10, contextos: 5 });
+  metaSemilla('disciplinar', { preguntas: 12, tarjetas: 10, contextos: 4 });
 });

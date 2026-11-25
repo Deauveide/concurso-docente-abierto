@@ -138,9 +138,9 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1795584325.149871,
-    "seen": 1795586245.7135131,
-    "ast_hash": "aed0e3e5cec4295a39ba8e7d2c3abcc5",
+    "mtime": 1795587890.6515236,
+    "seen": 1795600627.388014,
+    "ast_hash": "09994201cb0836495c0604bcfe4da346",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -576,9 +576,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/accesibilidad.spec.ts": {
-    "mtime": 1795584325.151884,
-    "seen": 1795586245.7135315,
-    "ast_hash": "e71ee647c2f85e48c860c2d19369430a",
+    "mtime": 1795587890.8184602,
+    "seen": 1795600627.3880365,
+    "ast_hash": "d0b7b688243a21269176f44c5fe8429f",
     "semantic_hash": ""
   },
   "tests/e2e/sin-conexion.spec.ts": {
@@ -1821,6 +1821,258 @@
     "mtime": 1795587292.5254054,
     "seen": 1795587562.429671,
     "ast_hash": "9f56a5e9a8edcc74c2b1477dc8dae7a2",
+    "semantic_hash": ""
+  },
+  "src/content/casos/disciplinar/lengua-castellana/dos-titulares-del-mismo-hecho.yaml": {
+    "mtime": 1795599693.2360597,
+    "seen": 1795600627.3862207,
+    "ast_hash": "9a3683a387642721c566a83fa2151270",
+    "semantic_hash": ""
+  },
+  "src/content/casos/disciplinar/lengua-castellana/la-cancion-del-boga.yaml": {
+    "mtime": 1795599693.3084574,
+    "seen": 1795600627.3862271,
+    "ast_hash": "c18ebfdf0e03c655be51d72a5ed707fa",
+    "semantic_hash": ""
+  },
+  "src/content/casos/disciplinar/lengua-castellana/la-emisora-de-la-vereda.yaml": {
+    "mtime": 1795599693.3806052,
+    "seen": 1795600627.3862345,
+    "ast_hash": "24b8c25eafb753e5ef3f5c3bdae7d598",
+    "semantic_hash": ""
+  },
+  "src/content/casos/disciplinar/lengua-castellana/relatos-de-la-lluvia.yaml": {
+    "mtime": 1795599693.1332867,
+    "seen": 1795600627.3862412,
+    "ast_hash": "e4f011ecd2ae88b4eb4e8d97eea6cbb6",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/banrep-boletin-obeso-1983.yaml": {
+    "mtime": 1795599623.6716602,
+    "seen": 1795600627.3864229,
+    "ast_hash": "511da596280797d07ce12bbdc166c75f",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/ley-23-1982.yaml": {
+    "mtime": 1795599623.5264826,
+    "seen": 1795600627.3865366,
+    "ast_hash": "e29db7efbab4e74463384ed82fa31352",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/men-dba-lenguaje-2016.yaml": {
+    "mtime": 1795599623.4240136,
+    "seen": 1795600627.38655,
+    "ast_hash": "20b44582ffbaf40dbfa5b761f6f3ad1c",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/men-estandares-lenguaje-2006.yaml": {
+    "mtime": 1795599623.3650827,
+    "seen": 1795600627.386563,
+    "ast_hash": "0c1484d37be8de4a957e1e654579e755",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/men-lineamientos-lengua-castellana-1998.yaml": {
+    "mtime": 1795599623.4753814,
+    "seen": 1795600627.3865712,
+    "ast_hash": "49ad9efb0b7e01f61ab24375fd4904c0",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/obeso-cantos-populares-1877.yaml": {
+    "mtime": 1795599623.596069,
+    "seen": 1795600627.386593,
+    "ast_hash": "7f6c73dce48220a8370222206ca5f9be",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/boga-1-por-que-escribe-asi.yaml": {
+    "mtime": 1795600017.2454877,
+    "seen": 1795600627.3867593,
+    "ast_hash": "b05ab0d39be59639c135d5818a53bb93",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/boga-2-errores-o-variante.yaml": {
+    "mtime": 1795600344.3470006,
+    "seen": 1795600627.3867643,
+    "ast_hash": "ed95e31aea99da0f12152bb0fea34475",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/boga-3-la-musica-del-poema.yaml": {
+    "mtime": 1795600353.0374866,
+    "seen": 1795600627.3867698,
+    "ast_hash": "c81fe954cc550424ba8c0ff3eea58078",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/el-cuento-y-el-corto.yaml": {
+    "mtime": 1795600040.6034355,
+    "seen": 1795600627.386775,
+    "ast_hash": "e3ff4f8daa0b80988f052f812f390319",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/emisora-1-para-el-oido.yaml": {
+    "mtime": 1795600357.3458836,
+    "seen": 1795600627.3867805,
+    "ast_hash": "517739fe73f5c43420a587bd33a77430",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/emisora-2-gracias-a-la-junta.yaml": {
+    "mtime": 1795600370.1969857,
+    "seen": 1795600627.3867857,
+    "ast_hash": "84eb0d9ab93b60d89efc5e0111f855ba",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/emisora-3-lo-que-pidio-dona-ermelina.yaml": {
+    "mtime": 1795600379.0736625,
+    "seen": 1795600627.386791,
+    "ast_hash": "02203ab2f3ab1cfdd41ab558149d5822",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/relatos-1-el-primer-borrador.yaml": {
+    "mtime": 1795599890.5693529,
+    "seen": 1795600627.3867962,
+    "ast_hash": "9da646f22bf99af0fb32eb90b983043a",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/relatos-2-las-risas.yaml": {
+    "mtime": 1795599895.489858,
+    "seen": 1795600627.386802,
+    "ast_hash": "67745d83994d37586ee4207d20035a15",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/relatos-3-tres-versiones.yaml": {
+    "mtime": 1795599900.5542493,
+    "seen": 1795600627.3868072,
+    "ast_hash": "b8fdc66d531155efe0b8356630c8136a",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/siglo-de-oro-con-pocos-libros.yaml": {
+    "mtime": 1795600035.8361893,
+    "seen": 1795600627.3868127,
+    "ast_hash": "bc24fbba3c72e9b39521fe164701ece6",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/titulares-1-lo-que-cambia.yaml": {
+    "mtime": 1795600383.2819912,
+    "seen": 1795600627.3868177,
+    "ast_hash": "f1659d84942bd60f8b08270e7ffd677c",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/titulares-2-una-semana-de-noticias.yaml": {
+    "mtime": 1795600391.8395731,
+    "seen": 1795600627.3868227,
+    "ast_hash": "9de07afca9e160b01a1b51a026a57820",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/titulares-3-una-generalizacion.yaml": {
+    "mtime": 1795599915.4031668,
+    "seen": 1795600627.3868277,
+    "ast_hash": "a6906e88385707d97f7f5ac06dd466be",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/tres-preguntas-sobre-un-relato.yaml": {
+    "mtime": 1795600026.0764327,
+    "seen": 1795600627.386833,
+    "ast_hash": "0ebfc6796e48a57aed6bce5cf25066c8",
+    "semantic_hash": ""
+  },
+  "src/content/preguntas/disciplinar/lengua-castellana/un-parrafo-con-ella.yaml": {
+    "mtime": 1795600400.334096,
+    "seen": 1795600627.386838,
+    "ast_hash": "a5eb5b05811d07db4ea864c8bc036152",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/bilinguismo-coordinado.yaml": {
+    "mtime": 1795600137.084359,
+    "seen": 1795600627.3872247,
+    "ast_hash": "07193270b51241f9202d3bfff68b8ab0",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/cinco-ejes-de-los-lineamientos.yaml": {
+    "mtime": 1795600126.9648745,
+    "seen": 1795600627.38723,
+    "ast_hash": "5744a5f49964f6406d94a31156670887",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/cinco-factores.yaml": {
+    "mtime": 1795600126.9588313,
+    "seen": 1795600627.387235,
+    "ast_hash": "8a63087eeef4f37e937481fccd8ba184",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/coherencia-y-cohesion.yaml": {
+    "mtime": 1795600126.9699073,
+    "seen": 1795600627.3872397,
+    "ast_hash": "af848db6f12a245373446cb1eb38adc0",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/competencias-del-lenguaje.yaml": {
+    "mtime": 1795600126.965885,
+    "seen": 1795600627.387247,
+    "ast_hash": "af54c36f1684556ec86e4679ebc09eac",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/dba-numerados-y-flexibles.yaml": {
+    "mtime": 1795600126.9628615,
+    "seen": 1795600627.3872538,
+    "ast_hash": "0f0ee7bc17dd8e8d91d2ecaafd832bfe",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/de-estetica-a-literatura.yaml": {
+    "mtime": 1795600126.960846,
+    "seen": 1795600627.3872614,
+    "ast_hash": "e8989d160342030a19911436f8e238b8",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/estructura-de-los-dba.yaml": {
+    "mtime": 1795600126.9628615,
+    "seen": 1795600627.3872678,
+    "ast_hash": "f4d7bc28289c456a2872265126f884e0",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/etica-transversal.yaml": {
+    "mtime": 1795600126.960846,
+    "seen": 1795600627.3872738,
+    "ast_hash": "1adedef02def7dc64868864fdfafefdd",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/intra-inter-extratextual.yaml": {
+    "mtime": 1795600126.9678972,
+    "seen": 1795600627.387279,
+    "ast_hash": "fe6fcacd411ac2c4873293427dcbe1b6",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/la-rejilla.yaml": {
+    "mtime": 1795600126.9699073,
+    "seen": 1795600627.3872848,
+    "ast_hash": "ba1f40c871f74218c94f2e31e1983afe",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/niveles-de-lectura.yaml": {
+    "mtime": 1795600126.965885,
+    "seen": 1795600627.3872905,
+    "ast_hash": "74f95bc38e4bde527f7db5d96c1edcb6",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/secuencialidad.yaml": {
+    "mtime": 1795600126.9628615,
+    "seen": 1795600627.3873084,
+    "ast_hash": "8f496eb7ec8a47ae85c1bd914db01610",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/superestructura.yaml": {
+    "mtime": 1795600126.9678972,
+    "seen": 1795600627.3873148,
+    "ast_hash": "4a8569217511f7c46765aa64235b1947",
+    "semantic_hash": ""
+  },
+  "src/content/tarjetas/disciplinar/lengua-castellana/tradicion-oral.yaml": {
+    "mtime": 1795600126.9719193,
+    "seen": 1795600627.3873205,
+    "ast_hash": "adea2037a6b695803eb2ca78418b38af",
+    "semantic_hash": ""
+  },
+  "src/content/lecciones/aprende/disciplinar/que-evalua.mdx": {
+    "mtime": 1795600253.2320437,
+    "seen": 1795600627.3884642,
+    "ast_hash": "cf79529fa40fa6ef0c5a2709f8407695",
     "semantic_hash": ""
   },
   "package-lock.json": {

@@ -1,0 +1,23 @@
+titulo: "La música del poema"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-dba-lenguaje-2016, men-lineamientos-lengua-castellana-1998, obeso-cantos-populares-1877]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [etnico-afro, urbano]
+caso: disciplinar/lengua-castellana/la-cancion-del-boga
+dificultad: 3
+enunciado: "Leidy quiere trabajar con este poema el DBA 4 de grado 8.°: «Comprende que el género lírico es una construcción mediada por la musicalidad, la rima y el uso de figuras retóricas…». ¿Qué actividad se ajusta mejor?"
+opciones:
+  - id: a
+    texto: "Leerlo en voz alta y marcar la rima en «á» de los versos pares, el verso que invierte el anterior y el verso corto final de cada estrofa."
+    justificacion: "Pone el foco en lo que nombra el DBA 4 de grado 8.°: la musicalidad, la rima y los recursos de repetición. Una de sus evidencias es identificar los elementos formales asociados a las figuras retóricas y al tipo de rima utilizada."
+  - id: b
+    texto: "Pasar el poema a prosa y resumir qué le ocurre al boga, porque lo importante es entender la historia que cuenta."
+    justificacion: "El resumen recupera el contenido, pero pierde lo que el DBA 4 de grado 8.° pide comprender: que la lírica se construye con musicalidad, rima y figuras. Al pasar el poema a prosa desaparecen la rima y las repeticiones."
+  - id: c
+    texto: "Dictar la biografía de Obeso y las características del romanticismo, y evaluarlas después con un cuestionario sobre fechas, autores y obras."
+    justificacion: "Los Lineamientos critican la enseñanza de la literatura reducida a la periodización, con listas de autores y obras y cuestionarios por llenar, en la que las obras no se leen a fondo (num. 4.3). El contexto ayuda, pero no reemplaza la lectura del poema."
+clave: a

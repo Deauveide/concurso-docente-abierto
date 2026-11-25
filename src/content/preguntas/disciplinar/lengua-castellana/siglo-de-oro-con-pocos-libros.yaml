@@ -1,0 +1,22 @@
+titulo: "El Siglo de Oro con pocos libros"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-dba-lenguaje-2016, men-lineamientos-lengua-castellana-1998]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [rural]
+dificultad: 2
+enunciado: "Un profesor de 10.° de un colegio rural de Nariño, con una biblioteca pequeña, va a trabajar el DBA 3 de grado 10.°: «Caracteriza la literatura en un momento particular de la historia desde el acercamiento a sus principales exponentes, textos, temáticas y recursos estilísticos». Elige el Siglo de Oro español, el periodo del ejemplo del DBA. ¿Qué plan se ajusta mejor?"
+opciones:
+  - id: a
+    texto: "Dictar los autores, las fechas y las características del periodo, y evaluarlos con los fragmentos que trae el libro de texto."
+    justificacion: "Es el énfasis que critican los Lineamientos: listas de autores y obras, cuestionarios y obras que, si acaso, se leen en fragmentos o resúmenes (num. 4.3). El DBA pide acercarse a los textos y a sus recursos estilísticos."
+  - id: b
+    texto: "Leer completos algunos textos breves del periodo, como el soneto de Garcilaso que trae el DBA, y deducir de ellos temas y recursos."
+    justificacion: "Sigue el ejemplo del DBA 3 de grado 10.°: identificar el contexto, las obras y los autores de un periodo, y relacionar el texto con el momento en que se produjo y con el actual. Los Lineamientos piden trabajar con «textos completos y no fragmentos» (num. 4.2)."
+  - id: c
+    texto: "Proyectar una película sobre la España del siglo XVI en lugar de leer, porque el español de esa época les resultará difícil."
+    justificacion: "La película puede dar contexto, pero el DBA 3 de grado 10.° pide acercarse a los exponentes, los textos y los recursos estilísticos del periodo. La dificultad del idioma se acompaña durante la lectura; no es razón para dejar de leer."
+clave: b

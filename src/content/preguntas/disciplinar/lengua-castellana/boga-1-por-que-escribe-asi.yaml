@@ -1,0 +1,23 @@
+titulo: "Por qué Obeso escribe así"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [obeso-cantos-populares-1877, banrep-boletin-obeso-1983, men-dba-lenguaje-2016]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [etnico-afro, urbano]
+caso: disciplinar/lengua-castellana/la-cancion-del-boga
+dificultad: 2
+enunciado: "¿Qué explicación sobre la grafía del poema («trite», «etá», «er») es correcta y le sirve a Leidy para responderle a Yeison?"
+opciones:
+  - id: a
+    texto: "Que el poema es la traducción al castellano de una canción en una lengua africana, y que la traducción conservó palabras de esa lengua."
+    justificacion: "El poema está escrito en castellano. «Trite», «etá» y «er» son palabras del castellano escritas como se pronunciaban en el habla que el poema representa, la de la costa atlántica según la leyó Rufino José Cuervo (prólogo de la edición de 2009)."
+  - id: b
+    texto: "Que Obeso representa por escrito el habla de los bogas del Magdalena: es una decisión de autor que le da voz al personaje que canta."
+    justificacion: "El prólogo de la edición de 2009 destaca que la obra expone en la poesía «el lenguaje de los bogas del río Magdalena». Una evidencia del DBA 3 de grado 8.° es determinar la identidad cultural presente en los textos literarios y relacionarla con épocas y autores."
+  - id: c
+    texto: "Que Obeso no dominaba la escritura y que el poema conserva los errores que el editor de 1877 no alcanzó a corregir."
+    justificacion: "Obeso fue educador, novelista, comediógrafo y traductor (Boletín Cultural y Bibliográfico, 1983). La grafía es una elección: representa una pronunciación, como lo leyeron en su época filólogos como Rufino José Cuervo (prólogo de la edición de 2009)."
+clave: b

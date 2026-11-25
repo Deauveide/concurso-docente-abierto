@@ -1,0 +1,22 @@
+titulo: "El cuento y el cortometraje"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-dba-lenguaje-2016, men-estandares-lenguaje-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [etnico-afro, urbano]
+dificultad: 3
+enunciado: "Un colectivo juvenil de Quibdó hizo un cortometraje a partir de un cuento de una escritora de la región. La profesora de 9.° quiere trabajar el DBA 4 de grado 9.°: «Compara los formatos de obras literarias y de producciones audiovisuales con el propósito de analizar elementos propios de la narración». ¿Qué propuesta se ajusta mejor?"
+opciones:
+  - id: a
+    texto: "Ver el corto en lugar de leer el cuento, porque a varios estudiantes les cuesta leer y la película cuenta la misma historia."
+    justificacion: "Con buena intención, quita una de las dos obras que el DBA 4 de grado 9.° pide comparar. A quienes les cuesta leer se les acompaña en la lectura del cuento; reemplazarla los deja sin esa práctica."
+  - id: b
+    texto: "Leer el cuento, ver el corto y comparar cómo narra cada uno: la voz y las descripciones en uno; los planos, la música y los ruidos en el otro."
+    justificacion: "Responde a las evidencias del DBA 4 de grado 9.°: reconocer cómo se presentan los contenidos en el texto literario y en el audiovisual (planos, ángulos, movimientos de cámara) y los sonidos de la producción: ruidos ambientales, música y voces."
+  - id: c
+    texto: "Analizar solo el cuento, porque el cine le corresponde al área de Educación Artística y no al plan de Lengua Castellana."
+    justificacion: "Los Estándares incluyen el cine entre los sistemas no verbales que «se pueden y deben abordar» en la formación en lenguaje (p. 26), y le dedican un factor: Medios de comunicación y otros sistemas simbólicos (p. 29)."
+clave: b

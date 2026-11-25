@@ -1,0 +1,22 @@
+titulo: "Tres preguntas sobre un relato"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-lineamientos-lengua-castellana-1998]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [urbano]
+dificultad: 1
+enunciado: "En un colegio de Pereira, una profesora de 5.° lee un relato con su grupo y prepara tres preguntas. Según los niveles de lectura de los Lineamientos Curriculares, ¿cuál corresponde al nivel crítico-intertextual?"
+opciones:
+  - id: a
+    texto: "¿Qué hizo el personaje apenas llegó a la orilla del río, según el segundo párrafo?"
+    justificacion: "Pide recuperar lo que el texto dice. Es del nivel literal, que los Lineamientos describen como «retener la letra» o parafrasear lo leído (num. 5.2)."
+  - id: b
+    texto: "¿Por qué crees que el personaje le ocultó a su hermana lo que había visto en el río?"
+    justificacion: "Pide completar lo que el texto no dice a partir de lo que sí dice. Es del nivel inferencial, en el que, según los Lineamientos, se infiere «lo no dicho en el acto de decir» (num. 5.2)."
+  - id: c
+    texto: "¿En qué se parece este relato a la leyenda de la semana pasada, y qué opinas de lo que decidió el personaje?"
+    justificacion: "Relaciona el texto con otro y pide un juicio sobre lo leído. Los Lineamientos describen el nivel crítico-intertextual como la puesta en red de saberes de varias procedencias y el momento en que el lector emite juicios sobre lo leído (num. 5.2)."
+clave: c

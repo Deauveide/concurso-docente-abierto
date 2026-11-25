@@ -1,0 +1,23 @@
+titulo: "El primer borrador de Yoliana"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-estandares-lenguaje-2006, men-lineamientos-lengua-castellana-1998]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [etnico-indigena, rural]
+caso: disciplinar/lengua-castellana/relatos-de-la-lluvia
+dificultad: 2
+enunciado: "¿Cómo debería Nelsy responder al primer borrador de Yoliana?"
+opciones:
+  - id: a
+    texto: "Marcar en rojo todos los errores de concordancia, puntuación y tildes, para que no se le escape ninguno, y ponerle la nota a ese borrador."
+    justificacion: "El borrador es una etapa del proceso: los Estándares de 6.° y 7.° piden reescribir el texto atendiendo a su coherencia y su cohesión (p. 36). Marcarlo todo a la vez y calificar la primera versión cierra el proceso antes de la reescritura y no le dice a Yoliana por dónde empezar."
+  - id: b
+    texto: "Comentarle lo logrado del comienzo, señalarle dos o tres aspectos según los criterios acordados con el grupo y pedirle otra versión."
+    justificacion: "Los Lineamientos proponen evaluar la escritura con criterios explícitos que maestros y estudiantes acuerdan en una rejilla, y ponerlos en escena en la reescritura (num. 5.3.5). Pedir otra versión sigue el subproceso «Reescribo un texto» de los Estándares de 6.° y 7.° (p. 36)."
+  - id: c
+    texto: "Pedirle que entregue el relato solo de forma oral, ya que el castellano no es su lengua materna, y eximirla de la versión escrita."
+    justificacion: "Con buena intención, la deja sin la escritura en castellano que el grupo está aprendiendo. Los Lineamientos proponen enseñar el castellano como segunda lengua para lograr un bilingüismo coordinado «sin detrimento» de la lengua materna (num. 4.4.1): su escritura se apoya, no se suprime."
+clave: b

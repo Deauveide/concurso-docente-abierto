@@ -1,0 +1,23 @@
+titulo: "Tres versiones del mismo relato"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-estandares-lenguaje-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [etnico-indigena, rural]
+caso: disciplinar/lengua-castellana/relatos-de-la-lluvia
+dificultad: 3
+enunciado: "Tres abuelas contaron el mismo relato de maneras distintas. ¿Qué trabajo con las versiones corresponde mejor al estándar de Literatura de 6.° y 7.° sobre la tradición oral?"
+opciones:
+  - id: a
+    texto: "Averiguar cuál de las tres versiones es la original y publicar solo esa en la cartilla, para no confundir a los lectores."
+    justificacion: "Buscar la versión «correcta» desconoce rasgos que los Estándares piden caracterizar en la tradición oral, como la autoría colectiva y la evolución (p. 36). Las diferencias entre las versiones son material de estudio, no errores."
+  - id: b
+    texto: "Reescribir el relato como los cuentos del libro de texto, con «Había una vez» y una moraleja, para que se lea como literatura."
+    justificacion: "Supone que el relato oral solo es literatura si se parece a un cuento escrito. El estándar dice que la tradición oral es «fuente de la conformación y desarrollo de la literatura» (Estándares, p. 36); imponerle otra estructura borra lo propio del relato."
+  - id: c
+    texto: "Comparar las versiones, ver qué se mantiene y qué cambia, y publicarlas todas con el nombre de quien contó cada una, si está de acuerdo."
+    justificacion: "Es lo que pide el estándar: caracterizar rasgos de la tradición oral como el origen, la autoría colectiva, la función social, la evolución y las recurrencias temáticas (Estándares, p. 36). Nombrar a cada narradora, con su permiso, reconoce a quien cuenta."
+clave: c

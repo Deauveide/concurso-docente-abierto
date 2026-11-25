@@ -1,0 +1,23 @@
+titulo: "«Gracias a la junta»"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-estandares-lenguaje-2006, men-dba-lenguaje-2016]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [rural, conflicto-posconflicto]
+caso: disciplinar/lengua-castellana/la-emisora-de-la-vereda
+dificultad: 3
+enunciado: "Los estudiantes quieren emitir como un hecho que «la carretera la arreglaron gracias a la junta». ¿Qué les debería proponer Arley?"
+opciones:
+  - id: a
+    texto: "Cortar esa frase para no generar conflictos en una vereda que apenas se está recuperando, y emitir el resto de la entrevista."
+    justificacion: "Evitar el conflicto no enseña a tratar la información. La frase puede emitirse como lo que es, una declaración; lo que falta es atribuirla y contrastarla con otras fuentes, como piden los Estándares de 8.° y 9.° (p. 39)."
+  - id: b
+    texto: "Emitirla como un hecho, porque la dice el presidente de la junta de acción comunal, que conoce mejor que nadie la historia de la vereda."
+    justificacion: "El cargo no convierte una afirmación en un hecho comprobado. Los Estándares de 8.° y 9.° piden confrontar la información con la que proviene de otras fuentes (p. 39), y el DBA 1 de grado 11.° compara la parcialidad y la imparcialidad en el tratamiento de la información."
+  - id: c
+    texto: "Presentarla como lo que dijo el entrevistado y buscar otras fuentes, como vecinos o documentos, antes de darla como un hecho."
+    justificacion: "Es lo que pide el factor de medios desde 8.° y 9.°: retomar la información de forma crítica y selectiva «para confrontarla con la que proviene de otras fuentes» (Estándares, p. 39). Atribuir la frase a quien la dijo separa la declaración del hecho."
+clave: c

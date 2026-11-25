@@ -1,0 +1,23 @@
+titulo: "Las risas en la lectura en voz alta"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-estandares-lenguaje-2006, men-lineamientos-lengua-castellana-1998]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [etnico-indigena, rural]
+caso: disciplinar/lengua-castellana/relatos-de-la-lluvia
+dificultad: 1
+enunciado: "Dos compañeros se ríen de cómo pronuncia Yoliana algunas palabras. ¿Qué respuesta se apoya mejor en el factor Ética de la comunicación de los Estándares?"
+opciones:
+  - id: a
+    texto: "Detener la burla y dedicar una sesión a las formas de hablar castellano que hay en la región y en el curso."
+    justificacion: "Los Estándares de 6.° y 7.° piden identificar las variantes lingüísticas del entorno y reconocer que las variantes lingüísticas y culturales «no impiden respetar al otro como interlocutor válido» (p. 37). Convertir la burla en objeto de estudio trabaja ese estándar con todo el grupo."
+  - id: b
+    texto: "Corregirle la pronunciación delante del grupo, para mostrar que con práctica puede hablar el castellano estándar."
+    justificacion: "Corregirla en público hace de su manera de hablar el problema y respalda la burla. El estándar de ética de 6.° y 7.° va en otra dirección: reconocer las variantes del entorno y respetar a quien habla como interlocutor válido (p. 37)."
+  - id: c
+    texto: "Hablar en privado con los dos compañeros y, para evitarle otro mal rato, no volver a pedirle a Yoliana que lea en voz alta."
+    justificacion: "Hablar con quienes se burlaron puede ayudar, pero dejar de pedirle que lea la aparta de la oralidad, que los Lineamientos ponen en el centro del eje de ética de la comunicación (num. 4.4), y deja sin trabajar con el grupo el respeto por las variantes (Estándares, p. 37)."
+clave: a

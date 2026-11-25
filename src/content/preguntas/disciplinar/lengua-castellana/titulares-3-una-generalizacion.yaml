@@ -1,0 +1,23 @@
+titulo: "Una generalización en clase"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-estandares-lenguaje-2006, men-lineamientos-lengua-castellana-1998]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [frontera, migracion, urbano]
+caso: disciplinar/lengua-castellana/dos-titulares-del-mismo-hecho
+dificultad: 3
+enunciado: "En la discusión, un estudiante dice: «Esos venezolanos vienen es a robar». Una compañera venezolana sale del salón llorando. ¿Qué debería hacer Hernando, según el factor Ética de la comunicación?"
+opciones:
+  - id: a
+    texto: "Suspender el tema de la migración por lo que queda de la unidad y pasar a otro asunto, para que la situación no se repita."
+    justificacion: "Callar el tema evita el momento difícil, pero deja la generalización sin respuesta. Los Estándares de 10.° y 11.° piden argumentar sobre temas que «puedan ser objeto de intolerancia, segregación, señalamientos» (p. 41), no evitarlos."
+  - id: b
+    texto: "Frenar la generalización, buscar a la compañera y, en la clase siguiente, trabajar la diferencia entre un hecho y una generalización."
+    justificacion: "Atiende primero a la estudiante afectada y luego vuelve el episodio trabajo del área: los Estándares de 10.° y 11.° piden usar el diálogo y la argumentación para superar enfrentamientos y argumentar sobre temas que pueden ser objeto de intolerancia (p. 41)."
+  - id: c
+    texto: "Dejar que la discusión siga sin intervenir, porque en un debate todas las opiniones valen lo mismo y el docente no toma partido."
+    justificacion: "Un debate no es aceptar cualquier afirmación sin razones. El factor de ética de 10.° y 11.° pide respeto por la diversidad cultural y social (Estándares, p. 41), y los Lineamientos, una cultura de la argumentación que exige explicitar razones (num. 4.4)."
+clave: b

@@ -1,0 +1,23 @@
+titulo: "Lo que cambia entre los titulares"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-lineamientos-lengua-castellana-1998, men-dba-lenguaje-2016]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [frontera, migracion, urbano]
+caso: disciplinar/lengua-castellana/dos-titulares-del-mismo-hecho
+dificultad: 2
+enunciado: "¿Qué muestra la comparación de los dos titulares?"
+opciones:
+  - id: a
+    texto: "Que el periódico digital publicó una noticia falsa y la emisora una verdadera, porque los titulares no coinciden en los hechos."
+    justificacion: "Los dos titulares coinciden en los hechos: cuarenta familias venezolanas en un lote del barrio. El caso no da información para decir que una noticia es falsa; lo que cambia es cómo se nombra y se valora el hecho."
+  - id: b
+    texto: "Que los dos titulares dicen lo mismo con distinto estilo, así que da igual cuál se lea para conocer el hecho."
+    justificacion: "Pasa por alto la elección de palabras. Los Lineamientos incluyen en el nivel extratextual la intención del texto y sus «componentes ideológico y político» (num. 4.2, Tabla 1): «invasión» y «se toman» no informan lo mismo que «se instalan»."
+  - id: c
+    texto: "Que comparten los hechos, pero «invasión», «se toman» y la foto de la cerca presentan a las familias como una amenaza."
+    justificacion: "Es una lectura del nivel extratextual: reconocer la intención y el componente ideológico de un texto (Lineamientos, num. 4.2, Tabla 1). Una evidencia del DBA 1 de grado 10.° es analizar los discursos ideológicos expresados a través de distintos medios de comunicación."
+clave: c

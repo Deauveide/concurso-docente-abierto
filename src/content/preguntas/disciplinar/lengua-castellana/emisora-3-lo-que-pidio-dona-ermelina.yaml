@@ -1,0 +1,23 @@
+titulo: "Lo que pidió doña Ermelina"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-lineamientos-lengua-castellana-1998, men-estandares-lenguaje-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [rural, conflicto-posconflicto]
+caso: disciplinar/lengua-castellana/la-emisora-de-la-vereda
+dificultad: 2
+enunciado: "Para el grupo, la parte que doña Ermelina pidió no emitir es la más conmovedora de la entrevista. ¿Qué deberían hacer?"
+opciones:
+  - id: a
+    texto: "Emitir solo lo que ella autorizó, mostrarle antes la versión editada y hablar con el grupo de por qué se respeta su decisión."
+    justificacion: "Los Lineamientos ubican en el eje de ética de la comunicación los «derechos y deberes de la comunicación» y sus límites (num. 4.4). Ella decide qué cuenta en público, y respetarlo es parte de lo que el grupo aprende al producir medios."
+  - id: b
+    texto: "Emitir la parte completa, pero cambiar el nombre de doña Ermelina y distorsionar su voz, para que nadie en la vereda sepa quién es."
+    justificacion: "En una vereda, una historia puede reconocerse aunque cambien el nombre y la voz. Además, ella no pidió anonimato: pidió que esa parte no se emitiera, y los derechos y deberes de la comunicación incluyen sus límites (Lineamientos, num. 4.4)."
+  - id: c
+    texto: "Retirar toda la entrevista, porque hablar del conflicto puede hacerle daño, aunque ella haya aceptado contar su historia."
+    justificacion: "Con intención de protegerla, decide por ella y le quita la palabra que quiso dar. La ética de la comunicación busca dar a todos los involucrados «la posibilidad de expresar sus opiniones, sus posturas, sus argumentos» (Estándares, p. 23)."
+clave: a

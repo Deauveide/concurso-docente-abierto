@@ -1,0 +1,23 @@
+titulo: "Una semana de noticias"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-dba-lenguaje-2016, men-lineamientos-lengua-castellana-1998]
+estado: verificado-contra-fuente
+verificado_en: 2026-11-25
+elaborado_con: ia
+contextos: [frontera, migracion, urbano]
+caso: disciplinar/lengua-castellana/dos-titulares-del-mismo-hecho
+dificultad: 1
+enunciado: "Hernando quiere trabajar el DBA 1 de grado 10.°: «Asume una posición crítica y propositiva frente a los medios de comunicación masiva para analizar su influencia en la sociedad actual». ¿Qué actividad se ajusta mejor?"
+opciones:
+  - id: a
+    texto: "Seguir una semana la cobertura del hecho en varios medios, comparar a quién citan y qué fotos usan, y escribirle a uno de ellos."
+    justificacion: "Responde a las evidencias del DBA 1 de grado 10.°: analizar los discursos de distintos medios y valorar sus visiones de mundo para tomar una posición propia. Escribirle al medio convierte el análisis en una propuesta, la parte «propositiva» del enunciado."
+  - id: b
+    texto: "Hacer una prueba escrita sobre las funciones de los medios y las partes de la noticia, con las definiciones que trae el libro de texto."
+    justificacion: "Los Lineamientos admiten estudiar la estructura de la noticia, pero siempre que el trabajo esté «inscrito en un acto comunicativo real» (num. 4.2). Memorizar definiciones no lleva a analizar cómo los medios cubren un hecho que el curso conoce."
+  - id: c
+    texto: "No llevar noticias locales a clase mientras el tema siga caliente, para cuidar la convivencia, y usar noticias de otros países."
+    justificacion: "Con intención de cuidar, deja por fuera los medios con los que el curso interactúa. El DBA 1 de grado 10.° pide analizar la influencia de los medios en la sociedad actual, y el caso ofrece una situación cercana para hacerlo con cuidado."
+clave: a
