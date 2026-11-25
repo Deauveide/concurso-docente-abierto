@@ -86,7 +86,8 @@ export const esquemaFuente = z.object({
   emisor: z.string(),
   numero: z.string().optional(),
   anio: z.number().int(),
-  url: z.url(),
+  // Se pinta como href y los aportes llegan por PR: solo http o https, nunca javascript: ni data:.
+  url: z.url({ protocol: /^https?$/ }),
   copia_archivo: z.string().optional(),
   consultado_en: z.coerce.date(),
   notas: z.string().optional(),
@@ -136,6 +137,24 @@ export type Fuente = z.infer<typeof esquemaFuente>;
 export type Pregunta = z.infer<typeof esquemaPregunta>;
 export type Caso = z.infer<typeof esquemaCaso>;
 export type Tarjeta = z.infer<typeof esquemaTarjeta>;
+
+/**
+ * La carpeta de una pregunta, un caso o una tarjeta debe coincidir con su componente. Las disciplinares van en
+ * `disciplinar/<area>/` y deben declarar `area`: sin ella el esquema pone "comun" y el banco, que filtra por
+ * área, la dejaría fuera sin aviso.
+ */
+export function validarCarpetaPieza(id: string, p: { componente: string; area?: unknown }): string[] {
+  let esperado: string;
+  if (p.componente === 'disciplinar') {
+    if (typeof p.area !== 'string' || p.area === '' || p.area === 'comun') {
+      return [`${id}: una pieza disciplinar debe declarar su área (por ejemplo, area: lengua-castellana)`];
+    }
+    esperado = `disciplinar/${p.area}/`;
+  } else {
+    esperado = `${p.componente}/`;
+  }
+  return id.startsWith(esperado) ? [] : [`${id} no está en la carpeta esperada "${esperado}"`];
+}
 
 export function validarReglasPieza(datos: { estado: string; verificado_en?: Date }): string[] {
   const errores: string[] = [];

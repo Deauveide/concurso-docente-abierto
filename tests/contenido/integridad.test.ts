@@ -10,6 +10,7 @@ import {
   esquemaLeccion,
   esquemaPregunta,
   esquemaTarjeta,
+  validarCarpetaPieza,
   validarReglasPieza,
   validarReglasPregunta,
 } from '../../src/lib/esquemas';
@@ -174,14 +175,9 @@ describe('integridad del contenido', () => {
     }
   });
 
-  it('la carpeta de cada pieza coincide con su componente', () => {
+  it('la carpeta de cada pieza coincide con su componente y las disciplinares declaran su área', () => {
     for (const { id, datos } of [...preguntas, ...casos, ...tarjetas]) {
-      const p = datos as { componente: string; area?: string };
-      const esperado =
-        p.componente === 'disciplinar'
-          ? `disciplinar/${p.area ?? 'lengua-castellana'}/`
-          : `${p.componente}/`;
-      expect(id.startsWith(esperado), `${id} no está en la carpeta esperada "${esperado}"`).toBe(true);
+      expect(validarCarpetaPieza(id, datos as { componente: string; area?: unknown })).toEqual([]);
     }
   });
 

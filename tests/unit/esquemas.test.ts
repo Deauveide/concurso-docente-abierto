@@ -5,6 +5,7 @@ import {
   esquemaLeccion,
   esquemaPregunta,
   esquemaTarjeta,
+  validarCarpetaPieza,
   validarReglasPieza,
   validarReglasPregunta,
 } from '../../src/lib/esquemas';
@@ -68,6 +69,16 @@ describe('esquemas de contenido', () => {
       consultado_en: '2026-11-20',
     };
     expect(esquemaFuente.safeParse(fuente).success).toBe(false);
+  });
+
+  it('una fuente solo admite enlaces http o https', () => {
+    // Las URL de las fuentes se pintan como href y los aportes llegan por PR.
+    const base = { titulo: 'Ley', tipo: 'ley', emisor: 'Congreso', anio: 1994, consultado_en: '2026-11-20' };
+    expect(esquemaFuente.safeParse({ ...base, url: 'https://www.ejemplo.gov.co/ley' }).success).toBe(true);
+    expect(esquemaFuente.safeParse({ ...base, url: 'http://www.ejemplo.gov.co/ley' }).success).toBe(true);
+    for (const url of ['javascript:alert(1)', 'data:text/html,hola', 'ftp://ejemplo.org/ley', 'file:///c:/ley.pdf']) {
+      expect(esquemaFuente.safeParse({ ...base, url }).success, url).toBe(false);
+    }
   });
 
   it('valida esquemas de pregunta, caso y tarjeta', () => {
@@ -136,5 +147,19 @@ describe('esquemas de contenido', () => {
         elaborado_con: 'ia',
       }).success
     ).toBe(false);
+  });
+
+  it('una pieza disciplinar sin área explícita no pasa: el esquema le pondría "comun" y saldría del banco', () => {
+    const sinArea = { componente: 'disciplinar' };
+    expect(validarCarpetaPieza('disciplinar/lengua-castellana/x', sinArea)).not.toEqual([]);
+    // Ya validada por el esquema, el área por omisión es "comun", que tampoco es un área disciplinar.
+    const parseada = esquemaPregunta.parse({ ...preguntaBase, componente: 'disciplinar' });
+    expect(parseada.area).toBe('comun');
+    expect(validarCarpetaPieza('disciplinar/lengua-castellana/x', parseada)).not.toEqual([]);
+    expect(
+      validarCarpetaPieza('disciplinar/lengua-castellana/x', { componente: 'disciplinar', area: 'lengua-castellana' })
+    ).toEqual([]);
+    expect(validarCarpetaPieza('pedagogico/x', { componente: 'pedagogico' })).toEqual([]);
+    expect(validarCarpetaPieza('pedagogico/x', { componente: 'lectura-critica' })).not.toEqual([]);
   });
 });
