@@ -1,8 +1,8 @@
 {
   "astro.config.mjs": {
-    "mtime": 1795277861.3260992,
-    "seen": 1795278485.3060458,
-    "ast_hash": "48b4467cde8e2111546a643a7db4a675",
+    "mtime": 1795603671.4460983,
+    "seen": 1795603732.6817746,
+    "ast_hash": "519a25fccfa35ee0303d6a08f8b41c0e",
     "semantic_hash": ""
   },
   "package.json": {
@@ -582,9 +582,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/sin-conexion.spec.ts": {
-    "mtime": 1795556790.4206822,
-    "seen": 1795557445.3956852,
-    "ast_hash": "f2ac20d64456272fdb754ce39cb51238",
+    "mtime": 1795603633.1908073,
+    "seen": 1795603732.6831946,
+    "ast_hash": "9179eab4a993b30f56a4c0220989090f",
     "semantic_hash": ""
   },
   "public/icono.svg": {

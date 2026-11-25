@@ -70,3 +70,19 @@ for (const [ruta, listo] of [
     await context.setOffline(false);
   });
 }
+
+// "Ejes por repasar" y la acción del día enlazan al cuestionario con el componente y el eje en la dirección:
+// el service worker debe servir la página precacheada aunque la dirección traiga esos parámetros.
+test('el cuestionario abre sin conexión con el componente y el eje en la dirección', async ({ page, context }) => {
+  await activarServiceWorker(page, '/entrenar/banco/pedagogico.json');
+
+  await context.setOffline(true);
+  await page.goto('./entrenar/cuestionario/?componente=pedagogico&eje=pedagogia-y-didactica');
+  await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+  const grupo = page.getByRole('group', { name: 'Pedagogía y normativa', exact: true });
+  await expect(grupo.getByRole('checkbox', { name: 'Incluir Pedagogía y normativa' })).toBeChecked();
+  await expect(
+    grupo.getByRole('listitem').filter({ hasText: 'Pedagogía y didáctica' }).getByRole('checkbox')
+  ).toBeChecked();
+  await context.setOffline(false);
+});
