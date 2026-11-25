@@ -1578,9 +1578,9 @@
     "semantic_hash": ""
   },
   "src/content/fuentes/decreto-1421-2017.yaml": {
-    "mtime": 1795585059.7257364,
-    "seen": 1795586245.71238,
-    "ast_hash": "da76cbe9cb188b0d379dfe084dfdbd95",
+    "mtime": 1795587291.9524155,
+    "seen": 1795587562.429544,
+    "ast_hash": "e11be983838b57b7a91664dcd5094d98",
     "semantic_hash": ""
   },
   "src/content/fuentes/ley-1098-2006.yaml": {
@@ -1602,21 +1602,21 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/cronica-1-planear-para-todos.yaml": {
-    "mtime": 1795585432.7805758,
-    "seen": 1795586245.712715,
-    "ast_hash": "b0d4375cd596ce24ea92a1939d26d923",
+    "mtime": 1795587292.007446,
+    "seen": 1795587562.429828,
+    "ast_hash": "561701585d47092042714704c3385d2d",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/cronica-2-el-piar-de-daniela.yaml": {
-    "mtime": 1795585439.1326277,
-    "seen": 1795586245.7127204,
-    "ast_hash": "2ab977e19be4f7094a101551164b268d",
+    "mtime": 1795587292.009455,
+    "seen": 1795587562.42983,
+    "ast_hash": "3cb2e8788aa98cb16ffcdb8cbc9700a5",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/cronica-3-la-guia-digital.yaml": {
-    "mtime": 1795585447.070555,
-    "seen": 1795586245.712726,
-    "ast_hash": "b138fe4b9e6563441fd77006ff43145b",
+    "mtime": 1795587335.4174266,
+    "seen": 1795587562.4298322,
+    "ast_hash": "c3257e597f58e192693e48094614a995",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/lista-1-el-grupo-de-las-familias.yaml": {
@@ -1680,9 +1680,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/regreso-1-el-orden-de-la-unidad.yaml": {
-    "mtime": 1795585936.3838215,
-    "seen": 1795586245.7127836,
-    "ast_hash": "aecca8c61cea8f3dd7da7d3035817490",
+    "mtime": 1795587335.4094014,
+    "seen": 1795587562.429877,
+    "ast_hash": "17f599ff96f22e8dde32a6823014fb88",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/regreso-2-los-borradores.yaml": {
@@ -1698,15 +1698,15 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/taller-un-relato-que-preocupa.yaml": {
-    "mtime": 1795585936.3818102,
-    "seen": 1795586245.712799,
-    "ast_hash": "61e3ab31b2a813a7de64a9d1b50a9b6f",
+    "mtime": 1795587292.1602447,
+    "seen": 1795587562.4298913,
+    "ast_hash": "7841bb70f56f37c4da50073310bc5ce7",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/ajustes-razonables.yaml": {
-    "mtime": 1795585745.7129047,
-    "seen": 1795586245.7130084,
-    "ast_hash": "21b30eed9df62b388e2cb9506947511c",
+    "mtime": 1795587292.0114627,
+    "seen": 1795587562.4300473,
+    "ast_hash": "f147bec15e089644136d75b1cef7b51f",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/competencias-funcionales.yaml": {
@@ -1716,9 +1716,9 @@
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/decreto-unico-1075.yaml": {
-    "mtime": 1795585745.8805127,
-    "seen": 1795586245.7130196,
-    "ast_hash": "f892b071681692498e0bc5149fab191c",
+    "mtime": 1795587292.0134737,
+    "seen": 1795587562.4300518,
+    "ast_hash": "c0f20b1cb644fc465f528e1b634f9d41",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/derechos-humanos-en-la-escuela.yaml": {
@@ -1728,9 +1728,9 @@
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/dua.yaml": {
-    "mtime": 1795585745.7108946,
-    "seen": 1795586245.7130299,
-    "ast_hash": "cfb35542b41968c4eb0137cb591964ea",
+    "mtime": 1795587292.0114627,
+    "seen": 1795587562.430063,
+    "ast_hash": "a1471999cb824830f9c0cb6717b40f9d",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/escala-de-valoracion.yaml": {
@@ -1770,9 +1770,9 @@
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/piar.yaml": {
-    "mtime": 1795585745.7129047,
-    "seen": 1795586245.713066,
-    "ast_hash": "a3e41e6e3e015bec36afbef9cbea26ad",
+    "mtime": 1795587292.0134737,
+    "seen": 1795587562.430099,
+    "ast_hash": "d5e0bc28c892696cd0e0587390a7665e",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/promocion.yaml": {
@@ -1788,9 +1788,9 @@
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/reportar-el-maltrato.yaml": {
-    "mtime": 1795585745.714913,
-    "seen": 1795586245.713082,
-    "ast_hash": "2f2127a8bcd3d09b419cb7959929d317",
+    "mtime": 1795587292.1602447,
+    "seen": 1795587562.4301057,
+    "ast_hash": "ccb00f55724a6acc2ccdd918be2abd9d",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/ruta-y-otras-entidades.yaml": {
@@ -1806,15 +1806,21 @@
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/siee.yaml": {
-    "mtime": 1795585745.708884,
-    "seen": 1795586245.7130969,
-    "ast_hash": "d3aaaf938b65ae6fe452eecd53fa58f4",
+    "mtime": 1795587308.1114683,
+    "seen": 1795587562.4301257,
+    "ast_hash": "e014d2a6bb9879593a52ad40a9d43af6",
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/pedagogico/que-evalua.mdx": {
-    "mtime": 1795585855.2605546,
-    "seen": 1795586245.7138896,
-    "ast_hash": "f8b8a3c4ad83ecb875c5b1c5dbddaff2",
+    "mtime": 1795587292.007446,
+    "seen": 1795587562.4307106,
+    "ast_hash": "76d94a2181392c046d50b0f3a6c4b4c9",
+    "semantic_hash": ""
+  },
+  "src/content/fuentes/w3c-wcag2ict-22.yaml": {
+    "mtime": 1795587292.5254054,
+    "seen": 1795587562.429671,
+    "ast_hash": "9f56a5e9a8edcc74c2b1477dc8dae7a2",
     "semantic_hash": ""
   },
   "package-lock.json": {

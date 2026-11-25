@@ -1,6 +1,6 @@
 titulo: "La guía digital de crónicas"
 componente: pedagogico
-fuentes: [decreto-1421-2017, decreto-1075-2015, w3c-wcag-22]
+fuentes: [decreto-1421-2017, decreto-1075-2015, w3c-wcag-22, w3c-wcag2ict-22]
 estado: verificado-contra-fuente
 verificado_en: 2026-11-25
 elaborado_con: ia
@@ -12,11 +12,11 @@ enunciado: "Rafael quiere que Daniela pueda leer la guía de crónicas con su le
 opciones:
   - id: a
     texto: "El documento hecho en el procesador de texto, con los títulos marcados con los estilos del programa y una descripción escrita de cada fotografía."
-    justificacion: "Las pautas WCAG 2.2 piden una alternativa en texto para el contenido no textual, como las fotos (criterio 1.1.1), y una estructura que pueda determinarse por programa, como los títulos (1.3.1). Eso da la accesibilidad a la información y las comunicaciones que pide la norma (Decreto 1075 de 2015, art. 2.3.3.5.1.4, num. 1, adicionado por el Decreto 1421 de 2017, art. 1)."
+    justificacion: "Como referencia, las pautas WCAG 2.2, que el W3C orienta a aplicar a documentos no web (nota WCAG2ICT), piden texto alternativo para las fotos (criterio 1.1.1) y títulos determinables por programa (1.3.1). Así se logra la accesibilidad a la información que pide la norma (Decreto 1075 de 2015, art. 2.3.3.5.1.4, num. 1, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1)."
   - id: b
     texto: "Una copia escaneada en PDF de la guía impresa, que conserva exactamente el diseño, la letra y las fotos del original y se abre en cualquier computador."
-    justificacion: "Una página escaneada es una imagen: el texto queda como imagen de texto y las fotos no tienen descripción. Las pautas WCAG 2.2 piden usar texto real en lugar de imágenes de texto (criterio 1.4.5) y una alternativa en texto para las imágenes (criterio 1.1.1)."
+    justificacion: "Una página escaneada es una imagen: el texto queda como imagen de texto y las fotos no tienen descripción. Como referencia, las pautas WCAG 2.2 piden usar texto real en lugar de imágenes de texto (criterio 1.4.5) y una alternativa en texto para las imágenes (criterio 1.1.1)."
   - id: c
     texto: "La guía impresa en letra de 20 puntos, con más espacio entre líneas y las fotografías ampliadas."
-    justificacion: "Ampliar la letra puede servirle a un estudiante con baja visión, pero Daniela es ciega y lee con lector de pantalla o en braille. Los ajustes razonables se basan en las necesidades específicas de cada estudiante (Decreto 1075 de 2015, art. 2.3.3.5.1.4, num. 4, adicionado por el Decreto 1421 de 2017, art. 1)."
+    justificacion: "Ampliar la letra puede servirle a un estudiante con baja visión, pero Daniela es ciega y lee con lector de pantalla o en braille. Los ajustes razonables se basan en las necesidades específicas de cada estudiante (Decreto 1075 de 2015, art. 2.3.3.5.1.4, num. 4, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1)."
 clave: a

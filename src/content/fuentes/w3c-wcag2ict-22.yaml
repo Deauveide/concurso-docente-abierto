@@ -1,0 +1,11 @@
+titulo: "Guía para aplicar WCAG 2 a las TIC no web (WCAG2ICT)"
+tipo: guia
+emisor: World Wide Web Consortium (W3C)
+anio: 2025
+url: https://www.w3.org/TR/wcag2ict-22/
+consultado_en: 2026-11-25
+notas: >-
+  Nota de grupo del W3C del 11 de diciembre de 2025, en inglés. Explica cómo aplicar los criterios de WCAG 2.0, 2.1 y
+  2.2 a documentos y programas que no son web; da como ejemplos de documentos las cartas, las hojas de cálculo, los
+  libros y las presentaciones. Es una orientación informativa: no es normativa ni fija requisitos. La plataforma la
+  cita para justificar que las pautas WCAG 2.2 sirven de referencia al preparar documentos de procesador de texto.
