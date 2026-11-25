@@ -43,12 +43,15 @@ describe('formato de la prueba y entrenamiento', () => {
     expect(FORMATO_PRUEBA.notaCalificacion).toMatch(/60 sobre 100/);
     expect(FORMATO_PRUEBA.notaCalificacion).toContain('Acuerdo 270 de 2026, art. 13');
     if (!FORMATO_PRUEBA.oficial) {
-      // Ninguna fuente registrada da esas cifras: son reglas editoriales (R3 de los residuales).
-      expect(FORMATO_PRUEBA.etiqueta).toMatch(/reglas editoriales de la plataforma/);
-      expect(FORMATO_PRUEBA.etiqueta).not.toMatch(/fuentes secundarias/);
+      // Tres opciones y ~2 minutos: los reporta una fuente secundaria no oficial (ConMérito, p. 1 del simulacro 1).
+      // "De 2 a 5 preguntas por caso" es regla editorial: ninguna fuente la da.
+      expect(FORMATO_PRUEBA.etiqueta).toMatch(/fuente secundaria no oficial/);
+      expect(FORMATO_PRUEBA.etiqueta).toMatch(/ConMérito/);
+      expect(FORMATO_PRUEBA.etiqueta).toMatch(/regla editorial de la plataforma/);
       const leccion = readFileSync('src/content/lecciones/aprende/prueba-escrita.mdx', 'utf-8');
-      expect(leccion).toMatch(/Son reglas editoriales de la plataforma/);
-      expect(leccion).not.toMatch(/basadas en lo que reportan fuentes secundarias/);
+      expect(leccion).toMatch(/fuente secundaria no oficial/);
+      expect(leccion).toMatch(/regla editorial de la plataforma/);
+      expect(leccion).not.toMatch(/ninguna fuente consultada da esas cifras/);
       expect(FORMATO_PRUEBA.etiqueta).not.toMatch(/se toma como referencia el concurso anterior/);
     }
   });
