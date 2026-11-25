@@ -12,10 +12,10 @@ dificultad: 1
 enunciado: "¿Cómo puede Leidy aprovechar los comentarios de Yeison y de Mariana?"
 opciones:
   - id: a
-    texto: "Darle la razón a Yeison y pedirle al curso que copie el poema con la ortografía actual, corrigiendo cada tilde y cada letra."
+    texto: "Darle la razón a Yeison y pedirle al curso que copie el poema con la ortografía actual, porque así se escribe bien."
     justificacion: "Corregir el poema lo trata como un error y borra lo que lo hace valioso. Los Estándares de 6.° y 7.°, que los de 8.° y 9.° suponen (p. 31), piden identificar las variantes lingüísticas del entorno y entender que encierran «una visión particular del mundo» (p. 37)."
   - id: b
-    texto: "Darle la razón a Mariana y explicarle al curso que la norma del castellano escrito es una imposición que nadie necesita aprender."
+    texto: "Darle la razón a Mariana y dejar de lado la norma del castellano escrito, porque es una imposición que nadie necesita aprender."
     justificacion: "Valora el habla del abuelo, pero le niega al curso una herramienta que necesita. Los Estándares esperan que en la Educación Media el estudiante adecúe la lengua a lo que demandan «el interlocutor y el contexto comunicativo» (p. 28), y eso incluye la norma escrita."
   - id: c
     texto: "Retomar los dos comentarios y estudiar dónde y cuándo se usa cada forma del castellano, y por qué el poema elige la del boga."

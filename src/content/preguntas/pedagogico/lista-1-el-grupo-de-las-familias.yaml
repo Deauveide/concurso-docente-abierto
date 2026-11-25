@@ -11,10 +11,10 @@ dificultad: 1
 enunciado: "¿Cómo debería responder Jhon Jairo a la propuesta de publicar la lista en el grupo de mensajería de las familias?"
 opciones:
   - id: a
-    texto: "No publicarla, e informar a cada familia por los canales del colegio cómo va su hijo y qué compromisos se proponen."
+    texto: "No publicarla, pues expone a los estudiantes, e informar a cada familia por los canales del colegio cómo va su hijo."
     justificacion: "Exponer a los estudiantes ante todas las familias afecta su dignidad, y la ley los protege contra toda conducta que la afecte (Ley 1098 de 2006, art. 33). Informar a cada familia sí es necesario: el colegio debe mantener la interlocución con los padres y el estudiante y acordar compromisos (Decreto 1075 de 2015, art. 2.3.3.3.3.11, num. 4)."
   - id: b
-    texto: "Publicarla solo con los nombres de pila, sin apellidos, para que las familias se enteren sin exponer del todo a los estudiantes."
+    texto: "Publicarla solo con los nombres de pila, sin apellidos: así las familias se enteran sin exponer del todo a los estudiantes."
     justificacion: "En un curso donde las familias se conocen, el nombre de pila basta para identificar a un niño, así que sigue siendo una exposición pública. Las instituciones deben respetar en toda circunstancia la dignidad de los miembros de la comunidad educativa (Ley 1098 de 2006, art. 42, num. 3), y la ley protege a los niños contra lo que afecte su dignidad (art. 33)."
   - id: c
     texto: "No informar todavía a las familias y esperar al boletín del período, para no generar conflictos en el grupo de mensajería."

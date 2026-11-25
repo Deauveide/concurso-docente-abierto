@@ -11,7 +11,7 @@ dificultad: 1
 enunciado: "Antes de reportar las notas del primer período, ¿qué debe hacer Yaneth?"
 opciones:
   - id: a
-    texto: "Calcular las notas con las tres evidencias y los pesos que fija el SIEE, incluida la autoevaluación."
+    texto: "Calcular las notas con las tres evidencias y los pesos del SIEE, incluida la autoevaluación, ya que el examen es solo una de ellas."
     justificacion: "Los criterios de evaluación, las estrategias de valoración integral y la autoevaluación hacen parte del SIEE (Decreto 1075 de 2015, art. 2.3.3.3.3.4, nums. 1, 3 y 5; Decreto 1290 de 2009, art. 4), y el estudiante tiene derecho a ser evaluado de manera integral (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 1)."
   - id: b
     texto: "Reportar las notas del examen tal como están, porque cada docente decide cómo evalúa los aprendizajes de su área."

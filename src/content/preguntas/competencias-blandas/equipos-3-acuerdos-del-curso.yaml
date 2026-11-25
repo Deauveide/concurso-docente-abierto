@@ -11,10 +11,10 @@ dificultad: 1
 enunciado: "La profesora quiere revisar con todo el curso cómo se forman y cómo funcionan los equipos. ¿Qué forma de liderar ese cambio es la más adecuada?"
 opciones:
   - id: a
-    texto: "Construir con el curso acuerdos sobre cómo se forman los equipos y qué papel tiene cada integrante, sin señalar a Samuel."
+    texto: "Construir con el curso acuerdos para formar los equipos y definir el papel de cada integrante, sin señalar a Samuel."
     justificacion: "Los docentes deben transformar sus prácticas para construir ambientes de aprendizaje democráticos que potencien la participación y la construcción colectiva de estrategias para la resolución de conflictos (Ley 1620 de 2013, art. 19, num. 2), y construir ambientes que fomenten el aprendizaje autónomo y cooperativo (Res. MEN 3842 de 2022, num. 2.1.3.1, función 7)."
   - id: b
-    texto: "Anunciar que quien deje a un compañero por fuera de un equipo perderá puntos en la nota de la actividad, para que nadie vuelva a hacerlo."
+    texto: "Anunciar que quien deje a un compañero por fuera de un equipo perderá puntos en la nota de la actividad."
     justificacion: "Usa la nota como castigo. Los propósitos de la evaluación de los estudiantes son valorar sus avances, consolidar o reorientar los procesos, apoyar a quienes lo necesitan, determinar la promoción y ajustar el plan de mejoramiento (Decreto 1075 de 2015, art. 2.3.3.3.3.3); sancionar una conducta no está entre ellos. Además, no construye ningún acuerdo con el curso."
   - id: c
     texto: "Permitir que Samuel trabaje solo con ella mientras se resuelve el caso, para evitarle malos ratos con sus compañeros."

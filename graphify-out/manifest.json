@@ -1044,9 +1044,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/aviso-4-acceso-al-taller.yaml": {
-    "mtime": 1795557233.0494595,
-    "seen": 1795557445.3937762,
-    "ast_hash": "3acb76e8db7766ec40848ae676791f95",
+    "mtime": 1795604875.1212027,
+    "seen": 1795617305.5253916,
+    "ast_hash": "95ad95b52a51554314b5aa6bf7ae9fee",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/cosecha-1-lo-que-hacen-hoy.yaml": {
@@ -1068,9 +1068,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/cosecha-4-vacio-del-argumento.yaml": {
-    "mtime": 1795560006.1759737,
-    "seen": 1795560158.3056676,
-    "ast_hash": "f1a282ba98a51d21f7344236fbddb45c",
+    "mtime": 1795604912.5898435,
+    "seen": 1795617305.5254173,
+    "ast_hash": "602e661fbe469c2528f659030e870160",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/guajira-1-quien-decide.yaml": {
@@ -1392,9 +1392,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/apodo-3-los-mediadores.yaml": {
-    "mtime": 1795581636.7521017,
-    "seen": 1795582024.8758378,
-    "ast_hash": "1ab248cd9b1a36c1f68e9ce4d0045dce",
+    "mtime": 1795604912.5642245,
+    "seen": 1795617305.5251594,
+    "ast_hash": "0459e9b798dcc2cd7f477507b717fef3",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/apodo-4-cuando-se-repite.yaml": {
@@ -1416,9 +1416,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/equipos-3-acuerdos-del-curso.yaml": {
-    "mtime": 1795564236.2845294,
-    "seen": 1795582024.8758547,
-    "ast_hash": "9b031e6280232e4a1185a8d39e31d37e",
+    "mtime": 1795604957.1893766,
+    "seen": 1795617305.5251906,
+    "ast_hash": "11787d45b1b0b2433fbaa1e6e584a01c",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/equipos-4-la-peticion-de-la-madre.yaml": {
@@ -1458,9 +1458,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/quebrada-3-una-parte-pendiente.yaml": {
-    "mtime": 1795583099.9400167,
-    "seen": 1795583548.4887965,
-    "ast_hash": "e9ce5cc8c35453b7662e40322c3428c9",
+    "mtime": 1795604942.4296868,
+    "seen": 1795617305.5252512,
+    "ast_hash": "9b3930047ee7513c8bac46045b96a6a3",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/atencion-y-seguimiento.yaml": {
@@ -1608,9 +1608,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/cronica-2-el-piar-de-daniela.yaml": {
-    "mtime": 1795587292.009455,
-    "seen": 1795587562.42983,
-    "ast_hash": "3cb2e8788aa98cb16ffcdb8cbc9700a5",
+    "mtime": 1795604841.698539,
+    "seen": 1795617305.5254898,
+    "ast_hash": "f4bd9c9170938477f425422b21f915cf",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/cronica-3-la-guia-digital.yaml": {
@@ -1620,15 +1620,15 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/lista-1-el-grupo-de-las-familias.yaml": {
-    "mtime": 1795585936.29818,
-    "seen": 1795586245.7127316,
-    "ast_hash": "86d884d1ed1596ac325aa3ebffb559f9",
+    "mtime": 1795604841.785788,
+    "seen": 1795617305.525504,
+    "ast_hash": "0ff099398adc0920bf92b6a53d368a5f",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/lista-2-despues-del-diagnostico.yaml": {
-    "mtime": 1795585582.0497398,
-    "seen": 1795586245.712737,
-    "ast_hash": "45b359857c2401a42a793f68bdc1b49f",
+    "mtime": 1795604841.785788,
+    "seen": 1795617305.5255098,
+    "ast_hash": "0677fc691ac7c94efe6e488ead7daaa7",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/lista-3-de-pie-al-fondo.yaml": {
@@ -1644,27 +1644,27 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/manglar-2-en-el-plan-de-estudios.yaml": {
-    "mtime": 1795585482.4056206,
-    "seen": 1795586245.7127519,
-    "ast_hash": "bc6e97825f8b590eef07184dc8f1ff19",
+    "mtime": 1795604841.7183852,
+    "seen": 1795617305.5255537,
+    "ast_hash": "8accaac939fcaa25b78ca38ea4d1bc0d",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/manglar-3-diez-tabletas.yaml": {
-    "mtime": 1795585489.282456,
-    "seen": 1795586245.7127566,
-    "ast_hash": "77864ca8864688d07a628a8ae3338f61",
+    "mtime": 1795604841.7399938,
+    "seen": 1795617305.5255597,
+    "ast_hash": "06ce55f951165a94e3f46f5b596da141",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/notas-1-antes-de-reportar.yaml": {
-    "mtime": 1795585936.3798003,
-    "seen": 1795586245.712762,
-    "ast_hash": "52fe0af7d8cc89e6ff8bf4d8c7c3a1ea",
+    "mtime": 1795604841.7420063,
+    "seen": 1795617305.5255659,
+    "ast_hash": "bb40ac6357de84797faaef0fa59a2e85",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/notas-2-la-hoja-de-calculo.yaml": {
-    "mtime": 1795585392.4180014,
-    "seen": 1795586245.712767,
-    "ast_hash": "242ce71901cf13c5da3c3a82385b36c4",
+    "mtime": 1795604841.758109,
+    "seen": 1795617305.525572,
+    "ast_hash": "c35217d8b7204d62e89a6ff2a0a7de69",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/notas-3-la-visita-de-dona-gladys.yaml": {
@@ -1692,9 +1692,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/regreso-3-la-abuela-de-keiner.yaml": {
-    "mtime": 1795585949.1404805,
-    "seen": 1795586245.7127936,
-    "ast_hash": "7ba7418161db63dc43222595869e6f46",
+    "mtime": 1795604841.7601209,
+    "seen": 1795617305.5256064,
+    "ast_hash": "ccd87db316e749746dfcd375709cc1ce",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/taller-un-relato-que-preocupa.yaml": {
@@ -1890,9 +1890,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/boga-2-errores-o-variante.yaml": {
-    "mtime": 1795601549.3594599,
-    "seen": 1795601829.04763,
-    "ast_hash": "e1c5a643510a06eede30db5b7a16931b",
+    "mtime": 1795605018.5930696,
+    "seen": 1795617305.525266,
+    "ast_hash": "828767081146c60c8bae10bfd6a5b19a",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/boga-3-la-musica-del-poema.yaml": {
@@ -1908,9 +1908,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/emisora-1-para-el-oido.yaml": {
-    "mtime": 1795601706.7039094,
-    "seen": 1795601829.0476358,
-    "ast_hash": "0f01b0a7d210eaf3589dd12eac04d9c5",
+    "mtime": 1795605018.5435762,
+    "seen": 1795617305.5252876,
+    "ast_hash": "587e546d113884c49382c636833fa7fa",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/emisora-2-gracias-a-la-junta.yaml": {
@@ -1926,9 +1926,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/relatos-1-el-primer-borrador.yaml": {
-    "mtime": 1795601702.847232,
-    "seen": 1795601829.0476418,
-    "ast_hash": "4abb23f3df0371da9eeb6376311ed9d0",
+    "mtime": 1795605049.0662997,
+    "seen": 1795617305.5253098,
+    "ast_hash": "2e9aef70ce1a5aa76a714781e382999c",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/relatos-2-las-risas.yaml": {
@@ -1974,9 +1974,9 @@
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/un-parrafo-con-ella.yaml": {
-    "mtime": 1795600400.334096,
-    "seen": 1795600627.386838,
-    "ast_hash": "a5eb5b05811d07db4ea864c8bc036152",
+    "mtime": 1795605018.5415628,
+    "seen": 1795617305.5253649,
+    "ast_hash": "5818ce39bf6614a904b5ac3b00f5f6da",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/bilinguismo-coordinado.yaml": {

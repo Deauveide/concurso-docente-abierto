@@ -11,12 +11,12 @@ dificultad: 3
 enunciado: "Una persona que usa silla de ruedas quiere asistir al taller de escritura de cartas. ¿Qué puede concluir con lo que dice el aviso?"
 opciones:
   - id: a
-    texto: "Que puede asistir sin inconvenientes, porque el aviso anuncia una semana de lectura accesible."
+    texto: "Que puede asistir sin inconvenientes, como a toda actividad de una semana de lectura accesible."
     justificacion: "El encabezado anuncia la intención de la semana, pero la tabla solo menciona la rampa en la fila de los cuentos del sábado. Tomar el título como garantía para todas las actividades es ir más allá de lo que el aviso dice."
   - id: b
     texto: "Que el aviso no le asegura el acceso al taller y que puede pedir ese apoyo con tiempo."
     justificacion: "Para el taller, el aviso no dice nada sobre el acceso físico, y la nota al pie indica cómo pedir un apoyo que no aparece. Es la conclusión que el texto permite, sin suponer de más ni de menos."
   - id: c
-    texto: "Que no puede asistir, porque la rampa de acceso solo está disponible el día sábado."
+    texto: "Que no puede asistir: la rampa de acceso solo está disponible el día sábado."
     justificacion: "El aviso menciona la rampa en la fila del sábado, pero no dice que falte los demás días ni que el taller esté en otro piso. Concluir que no puede asistir también va más allá del texto."
 clave: b

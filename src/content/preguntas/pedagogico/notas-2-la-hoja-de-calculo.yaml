@@ -11,12 +11,12 @@ dificultad: 2
 enunciado: "Yaneth organiza las notas de 7.° B en una hoja de cálculo para preparar el informe del período. ¿Qué organización es coherente con el SIEE del colegio?"
 opciones:
   - id: a
-    texto: "Una sola columna con la nota final de cada estudiante; al cerrar el período se borran las notas parciales y las autoevaluaciones para que el archivo quede liviano y sea fácil de enviar."
+    texto: "Una sola columna con la nota final de cada estudiante; al cerrar el período se borran las notas parciales y las autoevaluaciones, y el archivo queda liviano y fácil de enviar."
     justificacion: "Sin las evidencias no se puede sustentar una nota ante una reclamación ni hacer el seguimiento durante el año, que el SIEE debe prever (Decreto 1075 de 2015, art. 2.3.3.3.3.4, nums. 4 y 10). El Manual de Funciones pide registrar el desempeño escolar para fortalecer la retroalimentación (Res. MEN 3842 de 2022, num. 2.1.3.1, función 15)."
   - id: b
     texto: "Una columna por evidencia, otra que calcule la nota del período con los pesos del SIEE y otra que muestre el desempeño en la escala nacional según los rangos del SIEE."
     justificacion: "Refleja lo que fija el SIEE: las evidencias y sus pesos, la escala institucional y su equivalencia con la escala nacional, que toda escala debe expresar (Decreto 1075 de 2015, arts. 2.3.3.3.3.4, num. 2, y 2.3.3.3.3.5; Decreto 1290 de 2009, arts. 4 y 5). Conservar las columnas de evidencias permite explicar cada nota."
   - id: c
-    texto: "Las columnas de evidencias y una fórmula que marque desempeño básico desde 3,5, porque el grupo es fuerte y así la escala exige más."
+    texto: "Las columnas de evidencias y una fórmula que marque desempeño básico desde 3,5: una escala más exigente para un grupo fuerte."
     justificacion: "La escala de valoración y su equivalencia con la escala nacional las define y adopta el establecimiento en su SIEE (Decreto 1075 de 2015, arts. 2.3.3.3.3.4, num. 2, y 2.3.3.3.3.5). Una docente no puede mover los rangos para su grupo: en este colegio, el desempeño básico empieza en 3,0."
 clave: b

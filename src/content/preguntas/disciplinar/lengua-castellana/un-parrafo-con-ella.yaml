@@ -11,10 +11,10 @@ dificultad: 2
 enunciado: "En una escuela rural de Sucre, un estudiante de 6.° escribió: «María le prestó el cuaderno a Laura porque ella no había ido a clase. Ella se lo devolvió al otro día, pero le faltaban dos hojas. Entonces ella se puso brava». ¿Qué debería señalarle su profesora?"
 opciones:
   - id: a
-    texto: "Que no se sabe a quién se refiere cada «ella», y pedirle que relea el párrafo y cambie algunos pronombres por nombres."
+    texto: "Que no se sabe a quién se refiere cada «ella», pues puede ser María o Laura, y pedirle que cambie algunos pronombres por nombres."
     justificacion: "Es un problema de cohesión. Los Lineamientos ubican la pronominalización (anáforas y catáforas) entre los recursos que dan cohesión al texto, en el nivel intratextual (num. 4.2), y los Estándares de 6.° y 7.° incluyen los pronombres al reescribir (p. 36)."
   - id: b
-    texto: "Que el texto no tiene un tema claro y salta de un asunto a otro, así que debe hacer un plan del texto y volver a empezar desde cero."
+    texto: "Que el texto no tiene un tema claro y salta de un asunto a otro, y que debe hacer un plan del texto y volver a empezar desde cero."
     justificacion: "El texto sí sigue un tema: el préstamo del cuaderno. La coherencia global, que los Lineamientos describen como el seguimiento de un eje temático (num. 4.2, Tabla 1), se cumple; el problema está en la referencia de los pronombres."
   - id: c
     texto: "Que tiene errores de tildes y de puntuación, y que debe corregirlos con el diccionario antes de entregar la versión final."
