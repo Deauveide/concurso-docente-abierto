@@ -420,9 +420,24 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
         modo,
         sesion: s.id,
       }));
-    if (almacen && intentos.length > 0) {
+    // Del diagnóstico se guarda también el resultado por componente, con las omitidas en el total,
+    // para que Mi ruta muestre el mismo porcentaje que la pantalla de resultado (R1 de los residuales).
+    const guardarDiagnostico = modo === 'diagnostico' && lista.length > 0;
+    if (almacen && (intentos.length > 0 || guardarDiagnostico)) {
       try {
-        await almacen.registrarIntentos(intentos);
+        if (intentos.length > 0) await almacen.registrarIntentos(intentos);
+        if (guardarDiagnostico) {
+          await almacen.registrarDiagnostico({
+            sesion: s.id,
+            fecha: fechaColombia(momento),
+            instante: momento.getTime(),
+            porComponente: resultado.porComponente.map(({ componente, correctas, total }) => ({
+              componente,
+              correctas,
+              total,
+            })),
+          });
+        }
       } catch {
         /* se sigue: el aviso explica que no se guarda */
       }

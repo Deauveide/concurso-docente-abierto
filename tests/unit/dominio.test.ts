@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { calcularDominio, calcularDominioPorEje, porcentajeDiagnostico } from '../../src/lib/dominio';
-import type { Intento } from '../../src/lib/progreso';
+import type { Intento, ResultadoDiagnostico } from '../../src/lib/progreso';
 import type { ComponentePractica } from '../../src/lib/esquemas';
 
 function i(
@@ -162,5 +162,50 @@ describe('porcentajeDiagnostico', () => {
       i('p9', true, 20, 'pedagogico', 'practica'),
     ];
     expect(porcentajeDiagnostico(intentos)).toEqual({ 'lectura-critica': 33, pedagogico: 0 });
+  });
+
+  // Revisión de residuales, R1: la pantalla de resultado divide entre el total, con las omitidas.
+  const registro = (
+    sesion: string,
+    instante: number,
+    porComponente: ResultadoDiagnostico['porComponente']
+  ): ResultadoDiagnostico => ({ sesion, fecha: '2026-11-20', instante, porComponente });
+
+  it('con el resultado guardado divide entre el total: 1 de 3 con 2 omitidas es 33 %', () => {
+    // Solo se guardan intentos de las respondidas: con ellos saldría 100 %.
+    const intentos = [d('n1', true, 10, 'lectura-critica', 'nuevo')];
+    expect(porcentajeDiagnostico(intentos)).toEqual({ 'lectura-critica': 100 });
+    const guardados = [registro('nuevo', 10, [{ componente: 'lectura-critica', correctas: 1, total: 3 }])];
+    expect(porcentajeDiagnostico(intentos, guardados)).toEqual({ 'lectura-critica': 33 });
+  });
+
+  it('un componente con todas sus preguntas omitidas cuenta 0 %', () => {
+    const guardados = [
+      registro('nuevo', 10, [
+        { componente: 'lectura-critica', correctas: 2, total: 3 },
+        { componente: 'pedagogico', correctas: 0, total: 3 },
+      ]),
+    ];
+    const intentos = [
+      d('n1', true, 10, 'lectura-critica', 'nuevo'),
+      d('n2', true, 10, 'lectura-critica', 'nuevo'),
+    ];
+    expect(porcentajeDiagnostico(intentos, guardados)).toEqual({ 'lectura-critica': 67, pedagogico: 0 });
+    // Sin intentos del diagnóstico (todo omitido) también vale el resultado guardado.
+    expect(porcentajeDiagnostico([], guardados)).toEqual({ 'lectura-critica': 67, pedagogico: 0 });
+  });
+
+  it('usa el resultado guardado más reciente', () => {
+    const guardados = [
+      registro('nuevo', 20, [{ componente: 'pedagogico', correctas: 1, total: 4 }]),
+      registro('viejo', 5, [{ componente: 'pedagogico', correctas: 4, total: 4 }]),
+    ];
+    expect(porcentajeDiagnostico([], guardados)).toEqual({ pedagogico: 25 });
+  });
+
+  it('si un diagnóstico sin resultado guardado es más reciente, se calcula con sus intentos', () => {
+    const guardados = [registro('viejo', 5, [{ componente: 'pedagogico', correctas: 0, total: 3 }])];
+    const intentos = [d('n1', true, 30, 'pedagogico', 'nuevo')];
+    expect(porcentajeDiagnostico(intentos, guardados)).toEqual({ pedagogico: 100 });
   });
 });

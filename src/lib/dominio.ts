@@ -1,5 +1,5 @@
 import { COMPONENTES_PRACTICA, type ComponentePractica } from './esquemas';
-import type { Intento } from './progreso';
+import type { Intento, ResultadoDiagnostico } from './progreso';
 import { DOMINIO, EJES_REFERENCIA } from '../config/entrenamiento';
 
 export type Dominio =
@@ -80,17 +80,36 @@ export function calcularDominioPorEje(
 
 /**
  * Porcentaje de aciertos por componente en el diagnóstico más reciente (regla R8 de la revisión final).
- * El diagnóstico más reciente es la sesión del último intento en modo `diagnostico`, por `instante`.
  * Sirve para ordenar la práctica mientras un componente no llega al mínimo del dominio.
+ *
+ * Si hay un resultado guardado al terminar el diagnóstico, se usa el más reciente: es el mismo de la
+ * pantalla de resultado, con las preguntas sin responder como incorrectas (R1 de los residuales).
+ * Si no lo hay, o si un diagnóstico sin resultado guardado es posterior, se calcula con los intentos de
+ * la sesión del último intento en modo `diagnostico`, que solo incluyen las preguntas respondidas.
  */
 export function porcentajeDiagnostico(
-  intentos: readonly Intento[]
+  intentos: readonly Intento[],
+  guardados: readonly ResultadoDiagnostico[] = []
 ): Partial<Record<ComponentePractica, number>> {
   const delDiagnostico = intentos.filter((i) => i.modo === 'diagnostico');
-  if (delDiagnostico.length === 0) return {};
-  const ultimo = delDiagnostico.reduce((a, b) => (b.instante >= a.instante ? b : a));
-  const deLaSesion = delDiagnostico.filter((i) => i.sesion === ultimo.sesion);
+  const ultimo =
+    delDiagnostico.length > 0
+      ? delDiagnostico.reduce((a, b) => (b.instante >= a.instante ? b : a))
+      : null;
+  const guardado =
+    guardados.length > 0 ? guardados.reduce((a, b) => (b.instante >= a.instante ? b : a)) : null;
   const resultado: Partial<Record<ComponentePractica, number>> = {};
+
+  if (guardado && (!ultimo || guardado.instante >= ultimo.instante)) {
+    for (const c of COMPONENTES_PRACTICA) {
+      const fila = guardado.porComponente.find((f) => f.componente === c);
+      if (fila && fila.total > 0) resultado[c] = Math.round((fila.correctas / fila.total) * 100);
+    }
+    return resultado;
+  }
+
+  if (!ultimo) return resultado;
+  const deLaSesion = delDiagnostico.filter((i) => i.sesion === ultimo.sesion);
   for (const c of COMPONENTES_PRACTICA) {
     const delComponente = ultimosPorPregunta(deLaSesion.filter((i) => i.componente === c));
     if (delComponente.length === 0) continue;

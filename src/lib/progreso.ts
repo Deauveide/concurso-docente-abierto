@@ -21,6 +21,17 @@ export interface EstadoGuardado {
   [campo: string]: unknown;
 }
 
+/**
+ * Resultado por componente de un diagnóstico terminado, tal como lo muestra la pantalla de resultado:
+ * las preguntas sin responder cuentan en `total` (revisión de residuales, R1).
+ */
+export interface ResultadoDiagnostico {
+  sesion: string;
+  fecha: string; /* YYYY-MM-DD de fechaColombia */
+  instante: number; /* ms */
+  porComponente: { componente: ComponentePractica; correctas: number; total: number }[];
+}
+
 export interface RegistroTarjeta {
   estado: EstadoGuardado;
   primerRepaso: string; // YYYY-MM-DD
@@ -29,6 +40,7 @@ export interface RegistroTarjeta {
 export const CLAVES_PROGRESO = {
   intentos: 'intentos:v1',
   tarjetas: 'tarjetas:v1',
+  diagnosticos: 'diagnosticos:v1',
 } as const;
 
 export interface RespaldoProgreso {
@@ -88,6 +100,31 @@ const esquemaRegistroTarjeta = z.object({
   primerRepaso: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
 });
 
+const esquemaResultadoDiagnostico = z.object({
+  sesion: z.string().min(1),
+  fecha: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  instante: z.number().int(),
+  porComponente: z.array(
+    z
+      .object({
+        componente: z.enum(COMPONENTES_PRACTICA),
+        correctas: z.number().int().min(0),
+        total: z.number().int().min(1),
+      })
+      .refine((f) => f.correctas <= f.total)
+  ),
+});
+
+export function limpiarDiagnosticos(crudo: unknown): ResultadoDiagnostico[] {
+  if (!Array.isArray(crudo)) return [];
+  const validos: ResultadoDiagnostico[] = [];
+  for (const item of crudo) {
+    const res = esquemaResultadoDiagnostico.safeParse(item);
+    if (res.success) validos.push(res.data as ResultadoDiagnostico);
+  }
+  return validos;
+}
+
 export function limpiarIntentos(crudo: unknown): Intento[] {
   if (!Array.isArray(crudo)) return [];
   const validos: Intento[] = [];
@@ -116,7 +153,9 @@ export interface AlmacenProgreso {
   readonly persistente: boolean;
   intentos(): readonly Intento[];
   tarjetas(): Readonly<Record<string, RegistroTarjeta>>;
+  diagnosticos(): readonly ResultadoDiagnostico[];
   registrarIntentos(nuevos: readonly Intento[]): Promise<void>;
+  registrarDiagnostico(resultado: ResultadoDiagnostico): Promise<void>;
   guardarTarjeta(id: string, registro: RegistroTarjeta): Promise<void>;
   borrarTodo(): Promise<void>;
 }
@@ -146,21 +185,24 @@ export async function abrirProgreso(opciones?: {
   let original: RespaldoProgreso | null = null;
   let intentosMemoria: Intento[] = [];
   let tarjetasMemoria: Record<string, RegistroTarjeta> = {};
+  let diagnosticosMemoria: ResultadoDiagnostico[] = [];
   const creador = opciones?.respaldo ?? (() => respaldoIndexedDB());
   const espera = opciones?.esperaMs ?? 3000;
 
   try {
     respaldo = creador();
     original = respaldo;
-    const [crudoIntentos, crudoTarjetas] = await conTimeout(
+    const [crudoIntentos, crudoTarjetas, crudoDiagnosticos] = await conTimeout(
       Promise.all([
         respaldo.leer(CLAVES_PROGRESO.intentos),
         respaldo.leer(CLAVES_PROGRESO.tarjetas),
+        respaldo.leer(CLAVES_PROGRESO.diagnosticos),
       ]),
       espera
     );
     intentosMemoria = limpiarIntentos(crudoIntentos);
     tarjetasMemoria = limpiarTarjetas(crudoTarjetas);
+    diagnosticosMemoria = limpiarDiagnosticos(crudoDiagnosticos);
   } catch {
     persistente = false;
     respaldo = respaldoMemoria();
@@ -176,6 +218,9 @@ export async function abrirProgreso(opciones?: {
     tarjetas() {
       return tarjetasMemoria;
     },
+    diagnosticos() {
+      return diagnosticosMemoria;
+    },
     async registrarIntentos(nuevos: readonly Intento[]): Promise<void> {
       intentosMemoria = [...intentosMemoria, ...nuevos];
       if (persistente) {
@@ -183,6 +228,20 @@ export async function abrirProgreso(opciones?: {
           await respaldo.actualizar(CLAVES_PROGRESO.intentos, (anterior) => [
             ...limpiarIntentos(anterior),
             ...nuevos,
+          ]);
+        } catch {
+          persistente = false;
+          respaldo = respaldoMemoria();
+        }
+      }
+    },
+    async registrarDiagnostico(resultado: ResultadoDiagnostico): Promise<void> {
+      diagnosticosMemoria = [...diagnosticosMemoria, resultado];
+      if (persistente) {
+        try {
+          await respaldo.actualizar(CLAVES_PROGRESO.diagnosticos, (anterior) => [
+            ...limpiarDiagnosticos(anterior),
+            resultado,
           ]);
         } catch {
           persistente = false;
@@ -207,6 +266,7 @@ export async function abrirProgreso(opciones?: {
     async borrarTodo(): Promise<void> {
       intentosMemoria = [];
       tarjetasMemoria = {};
+      diagnosticosMemoria = [];
       if (persistente) {
         try {
           await respaldo.borrar();

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { sugerirPlan, textoCuentaRegresiva, type EntradaPlan } from '../../src/lib/plan';
-import type { Dominio } from '../../src/lib/dominio';
+import { porcentajeDiagnostico, type Dominio } from '../../src/lib/dominio';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../../src/lib/esquemas';
 import { fechaColombia } from '../../src/lib/fechas';
 
@@ -100,6 +100,29 @@ describe('sugerirPlan', () => {
     const sinNinguno = sugerirPlan({ ...e, diagnostico: {} }).find((x) => x.tipo === 'practica');
     expect(sinNinguno?.componente).toBe('lectura-critica');
     expect(sinNinguno?.texto).toBe('Practica Lectura crítica: aún no hay datos suficientes.');
+  });
+
+  it('un componente omitido por completo en el diagnóstico va primero, con 0 % (R1 de residuales)', () => {
+    const diagnostico = porcentajeDiagnostico(
+      [],
+      [
+        {
+          sesion: 'd-1',
+          fecha: '2026-11-20',
+          instante: 10,
+          porComponente: [
+            { componente: 'lectura-critica', correctas: 1, total: 3 },
+            { componente: 'razonamiento-cuantitativo', correctas: 2, total: 3 },
+            { componente: 'competencias-blandas', correctas: 3, total: 3 },
+            { componente: 'pedagogico', correctas: 1, total: 3 },
+            { componente: 'disciplinar', correctas: 0, total: 3 },
+          ],
+        },
+      ]
+    );
+    const a = sugerirPlan({ ...conDiagnostico, diagnostico }).find((x) => x.tipo === 'practica');
+    expect(a?.componente).toBe('disciplinar');
+    expect(a?.texto).toBe('Practica Disciplinar: Lengua Castellana: en el diagnóstico acertaste 0 %.');
   });
 
   it('el diagnóstico de un componente con datos no cambia la regla de menor dominio', () => {

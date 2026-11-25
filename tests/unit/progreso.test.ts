@@ -4,11 +4,13 @@ import { describe, expect, it } from 'vitest';
 import {
   abrirProgreso,
   CLAVES_PROGRESO,
+  limpiarDiagnosticos,
   limpiarIntentos,
   limpiarTarjetas,
   respaldoIndexedDB,
   type Intento,
   type RegistroTarjeta,
+  type ResultadoDiagnostico,
   type RespaldoProgreso,
 } from '../../src/lib/progreso';
 
@@ -30,6 +32,16 @@ const intento2: Intento = {
   fecha: '2026-11-20',
   instante: 2000,
   modo: 'practica',
+};
+
+const diagnostico1: ResultadoDiagnostico = {
+  sesion: 'diagnostico-1',
+  fecha: '2026-11-20',
+  instante: 3000,
+  porComponente: [
+    { componente: 'lectura-critica', correctas: 1, total: 3 },
+    { componente: 'pedagogico', correctas: 0, total: 3 },
+  ],
 };
 
 const tarjetaValida: RegistroTarjeta = {
@@ -197,6 +209,59 @@ describe('almacén de progreso en IndexedDB', () => {
     const despues = await abrirProgreso({ respaldo: () => respaldoIndexedDB(bd) });
     expect(despues.intentos()).toEqual([]);
     expect(despues.tarjetas()).toEqual({});
+  });
+
+  it('el resultado del diagnóstico se guarda y se lee al reabrir', async () => {
+    const bd = 'bd-diagnostico';
+    const a1 = await abrirProgreso({ respaldo: () => respaldoIndexedDB(bd) });
+    expect(a1.diagnosticos()).toEqual([]);
+    await a1.registrarDiagnostico(diagnostico1);
+    expect(a1.diagnosticos()).toEqual([diagnostico1]);
+
+    const a2 = await abrirProgreso({ respaldo: () => respaldoIndexedDB(bd) });
+    expect(a2.diagnosticos()).toEqual([diagnostico1]);
+  });
+
+  it('resultados de diagnóstico dañados se descartan sin perder los válidos', () => {
+    const fila = diagnostico1.porComponente[0];
+    expect(
+      limpiarDiagnosticos([
+        diagnostico1,
+        { ...diagnostico1, porComponente: [{ ...fila, correctas: 4, total: 3 }] },
+        { ...diagnostico1, porComponente: [{ ...fila, total: 0, correctas: 0 }] },
+        { ...diagnostico1, porComponente: [{ ...fila, componente: 'otro' }] },
+        { ...diagnostico1, fecha: 'ayer' },
+        'x',
+      ])
+    ).toEqual([diagnostico1]);
+    expect(limpiarDiagnosticos({ a: 1 })).toEqual([]);
+  });
+
+  it('guardar el diagnóstico con la escritura rota pasa a memoria sin lanzar', async () => {
+    const fallaActualizar: RespaldoProgreso = {
+      async leer() {
+        return undefined;
+      },
+      async actualizar() {
+        throw new Error('Fallo al persistir');
+      },
+      async borrar() {},
+    };
+    const a = await abrirProgreso({ respaldo: () => fallaActualizar });
+    await expect(a.registrarDiagnostico(diagnostico1)).resolves.toBeUndefined();
+    expect(a.persistente).toBe(false);
+    expect(a.diagnosticos()).toEqual([diagnostico1]);
+  });
+
+  it('borrarTodo también borra los resultados del diagnóstico', async () => {
+    const bd = 'bd-borrar-diagnostico';
+    const a1 = await abrirProgreso({ respaldo: () => respaldoIndexedDB(bd) });
+    await a1.registrarDiagnostico(diagnostico1);
+    await a1.borrarTodo();
+    expect(a1.diagnosticos()).toEqual([]);
+
+    const a2 = await abrirProgreso({ respaldo: () => respaldoIndexedDB(bd) });
+    expect(a2.diagnosticos()).toEqual([]);
   });
 
   it('borrarTodo no lanza si IndexedDB tampoco deja borrar', async () => {

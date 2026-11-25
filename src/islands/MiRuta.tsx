@@ -3,7 +3,12 @@ import type { JSX } from 'preact';
 import { cargarTarjetas } from '../lib/banco';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../lib/esquemas';
 import { nombreComponente } from '../lib/nombres';
-import { obtenerProgreso, type AlmacenProgreso, type Intento } from '../lib/progreso';
+import {
+  obtenerProgreso,
+  type AlmacenProgreso,
+  type Intento,
+  type ResultadoDiagnostico,
+} from '../lib/progreso';
 import { tarjetasPendientes } from '../lib/repaso';
 import { calcularDominio, calcularDominioPorEje, porcentajeDiagnostico } from '../lib/dominio';
 import { sugerirPlan, textoCuentaRegresiva, type EjePorRepasar } from '../lib/plan';
@@ -54,6 +59,7 @@ export function MiRuta(): JSX.Element {
   const [errorCarga, setErrorCarga] = useState(false);
   const [persistente, setPersistente] = useState(true);
   const [intentos, setIntentos] = useState<readonly Intento[]>([]);
+  const [diagnosticos, setDiagnosticos] = useState<readonly ResultadoDiagnostico[]>([]);
   const [pendientes, setPendientes] = useState(0);
   const [confirmando, setConfirmando] = useState(false);
   const [borrando, setBorrando] = useState(false);
@@ -77,6 +83,7 @@ export function MiRuta(): JSX.Element {
           rangoAntecedentes: leerRangoAntecedentes(),
         });
         setIntentos(almacen.intentos());
+        setDiagnosticos(almacen.diagnosticos());
         setPendientes(
           tarjetasPendientes(idsTarjetas, almacen.tarjetas(), ahora, NUEVAS_POR_DIA).length
         );
@@ -95,7 +102,10 @@ export function MiRuta(): JSX.Element {
   }, [confirmando]);
 
   const dominio = useMemo(() => calcularDominio(intentos), [intentos]);
-  const diagnostico = useMemo(() => porcentajeDiagnostico(intentos), [intentos]);
+  const diagnostico = useMemo(
+    () => porcentajeDiagnostico(intentos, diagnosticos),
+    [intentos, diagnosticos]
+  );
   const ejesPorRepasar = useMemo<(EjePorRepasar & { porcentaje: number })[]>(() => {
     if (!carga) return [];
     const porEje = calcularDominioPorEje(intentos, carga.ejesDePregunta);
@@ -120,6 +130,7 @@ export function MiRuta(): JSX.Element {
       const ls = almacenLocal();
       if (ls) borrarSesiones(ls);
       setIntentos([]);
+      setDiagnosticos([]);
       setPendientes(
         tarjetasPendientes(carga.idsTarjetas, {}, new Date(), NUEVAS_POR_DIA).length
       );
@@ -143,7 +154,7 @@ export function MiRuta(): JSX.Element {
   const acciones = sugerirPlan({
     dominio,
     tarjetasPendientes: pendientes,
-    hizoDiagnostico: intentos.some((i) => i.modo === 'diagnostico'),
+    hizoDiagnostico: diagnosticos.length > 0 || intentos.some((i) => i.modo === 'diagnostico'),
     ultimoSimulacro: intentos
       .filter((i) => i.modo === 'simulacro')
       .reduce<string | null>((max, i) => (max === null || i.fecha > max ? i.fecha : max), null),
