@@ -73,6 +73,33 @@ test.describe('práctica por componente', () => {
     await expect(retro).toBeFocused();
   });
 
+  test('con el teclado el foco pasa a la retroalimentación sin esperar a que se guarde', async ({ page }) => {
+    // La escritura en IndexedDB no termina nunca: la transacción se mantiene viva con lecturas en cadena.
+    await page.addInitScript(() => {
+      const put = IDBObjectStore.prototype.put;
+      IDBObjectStore.prototype.put = function (...args: Parameters<IDBObjectStore['put']>) {
+        const almacen = this;
+        const hasta = Date.now() + 20_000;
+        const girar = () => {
+          if (Date.now() < hasta) almacen.get('__colgado__').onsuccess = girar;
+        };
+        girar();
+        return put.apply(this, args);
+      };
+    });
+    await page.goto('./entrenar/practica/lectura-critica/');
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+
+    await page.locator('input[type="radio"]').first().focus();
+    await page.keyboard.press('ArrowDown');
+    await page.keyboard.press('Tab');
+    await page.keyboard.press('Enter');
+
+    const retro = page.locator('.retroalimentacion');
+    await expect(retro).toBeVisible();
+    await expect(retro).toBeFocused({ timeout: 2_000 });
+  });
+
   test('una ronda completa muestra el resultado', async ({ page }) => {
     await page.goto('./entrenar/practica/lectura-critica/');
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');

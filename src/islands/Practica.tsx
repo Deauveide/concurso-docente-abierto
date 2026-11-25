@@ -40,6 +40,14 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
 
   const retroRef = useRef<HTMLDivElement>(null);
   const encabezadoRef = useRef<HTMLHeadingElement>(null);
+  const enfocarRetro = useRef(false);
+
+  useEffect(() => {
+    if (enfocarRetro.current && retroRef.current) {
+      enfocarRetro.current = false;
+      retroRef.current.focus();
+    }
+  });
 
   useEffect(() => {
     let cancelado = false;
@@ -109,6 +117,9 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
 
   async function responder() {
     const res = pasoPractica(estado, { tipo: 'responder' }, preguntasRonda);
+    // "Responder" desaparece al responder: el foco va a la retroalimentación en cuanto se pinta,
+    // sin esperar a que termine de guardarse el intento.
+    if (res.estado.fase === 'respondida') enfocarRetro.current = true;
     setEstado(res.estado);
 
     if (res.respuesta && almacen) {
@@ -124,11 +135,6 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
       ]);
       setPersistente(almacen.persistente);
     }
-
-    // Foco en retroalimentación
-    setTimeout(() => {
-      retroRef.current?.focus();
-    }, 50);
   }
 
   function siguiente() {
