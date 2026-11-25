@@ -16,7 +16,7 @@ export const AREA_ACTIVA = 'lengua-castellana';
 export const FORMATO_PRUEBA: FormatoPrueba = {
   oficial: false,
   etiqueta:
-    'Formato provisional: la CNSC aún no publica la Guía de Orientación de 2026, y este formato se basa en fuentes secundarias no oficiales sobre la prueba de 2022.',
+    'Formato provisional: la CNSC aún no publica la Guía de Orientación de 2026. Las opciones por pregunta, las preguntas por caso y el tiempo por pregunta son reglas editoriales de la plataforma, no datos oficiales.',
   opcionesPorPregunta: 3,
   // Regla editorial de la plataforma para escribir los casos, no un dato oficial de la CNSC.
   preguntasPorCaso: { min: 2, max: 5 },
@@ -111,7 +111,7 @@ export const EJES_REFERENCIA: {
 /** Un eje con menos de esta proporción de aciertos se marca "Repasa este eje". */
 export const UMBRAL_REPASO_EJE = 2 / 3;
 
-/** Referencia de 2022: 5 horas para unas 142 preguntas (fuente secundaria). */
+/** Minutos por pregunta del cuestionario cronometrado: regla editorial de la plataforma, no un dato oficial. */
 export const MINUTOS_POR_PREGUNTA = 2;
 
 /** Tamaños del cuestionario a medida (Decisión 16). */

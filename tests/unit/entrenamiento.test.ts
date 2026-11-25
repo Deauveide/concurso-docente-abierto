@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { COMPONENTES_PRACTICA } from '../../src/lib/esquemas';
 import {
   CUESTIONARIO,
@@ -43,7 +43,12 @@ describe('formato de la prueba y entrenamiento', () => {
     expect(FORMATO_PRUEBA.notaCalificacion).toMatch(/60 sobre 100/);
     expect(FORMATO_PRUEBA.notaCalificacion).toContain('Acuerdo 270 de 2026, art. 13');
     if (!FORMATO_PRUEBA.oficial) {
-      expect(FORMATO_PRUEBA.etiqueta).toMatch(/fuentes secundarias/);
+      // Ninguna fuente registrada da esas cifras: son reglas editoriales (R3 de los residuales).
+      expect(FORMATO_PRUEBA.etiqueta).toMatch(/reglas editoriales de la plataforma/);
+      expect(FORMATO_PRUEBA.etiqueta).not.toMatch(/fuentes secundarias/);
+      const leccion = readFileSync('src/content/lecciones/aprende/prueba-escrita.mdx', 'utf-8');
+      expect(leccion).toMatch(/Son reglas editoriales de la plataforma/);
+      expect(leccion).not.toMatch(/basadas en lo que reportan fuentes secundarias/);
       expect(FORMATO_PRUEBA.etiqueta).not.toMatch(/se toma como referencia el concurso anterior/);
     }
   });

@@ -618,9 +618,9 @@
     "semantic_hash": ""
   },
   "src/config/entrenamiento.ts": {
-    "mtime": 1795603518.4072962,
-    "seen": 1795603608.270315,
-    "ast_hash": "3711575446f0fba7cea89db4cf7066db",
+    "mtime": 1795620845.477538,
+    "seen": 1795621501.6543927,
+    "ast_hash": "b18a7ba982b805694943aa41617c2981",
     "semantic_hash": ""
   },
   "src/islands/Practica.tsx": {
@@ -762,9 +762,9 @@
     "semantic_hash": ""
   },
   "tests/unit/entrenamiento.test.ts": {
-    "mtime": 1795603498.0245948,
-    "seen": 1795603608.2722573,
-    "ast_hash": "eb9a0e7511125360b40e8242439d343c",
+    "mtime": 1795620809.4057896,
+    "seen": 1795621501.6595178,
+    "ast_hash": "ea528fdfaa5ecfb3ae6b87c5a4044a2b",
     "semantic_hash": ""
   },
   "tests/unit/nombres.test.ts": {
@@ -792,9 +792,9 @@
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/prueba-escrita.mdx": {
-    "mtime": 1795603575.032004,
-    "seen": 1795603608.2724493,
-    "ast_hash": "d470efedd740824153989090172367cd",
+    "mtime": 1795620827.7196062,
+    "seen": 1795621501.6606987,
+    "ast_hash": "3c3e5918b168f74c2cd2084744f660a0",
     "semantic_hash": ""
   },
   "src/islands/Repaso.tsx": {
