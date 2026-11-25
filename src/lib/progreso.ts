@@ -142,13 +142,16 @@ export async function abrirProgreso(opciones?: {
 }): Promise<AlmacenProgreso> {
   let persistente = true;
   let respaldo: RespaldoProgreso;
+  // El almacén real, aunque la sesión haya pasado a memoria: "Borrar mi progreso" también lo vacía.
+  let original: RespaldoProgreso | null = null;
   let intentosMemoria: Intento[] = [];
   let tarjetasMemoria: Record<string, RegistroTarjeta> = {};
+  const creador = opciones?.respaldo ?? (() => respaldoIndexedDB());
+  const espera = opciones?.esperaMs ?? 3000;
 
   try {
-    const creador = opciones?.respaldo ?? (() => respaldoIndexedDB());
     respaldo = creador();
-    const espera = opciones?.esperaMs ?? 3000;
+    original = respaldo;
     const [crudoIntentos, crudoTarjetas] = await conTimeout(
       Promise.all([
         respaldo.leer(CLAVES_PROGRESO.intentos),
@@ -211,6 +214,15 @@ export async function abrirProgreso(opciones?: {
           persistente = false;
           respaldo = respaldoMemoria();
         }
+        return;
+      }
+      // La sesión empezó o siguió en memoria (lectura colgada o fallida): igual se intenta vaciar el
+      // almacén real, para que lo borrado no reaparezca al recargar. Nunca lanza ni espera de más.
+      await respaldo.borrar();
+      try {
+        await conTimeout((original ?? creador()).borrar(), espera);
+      } catch {
+        // Sin acceso al almacén: queda vacío lo que está en memoria.
       }
     },
   };

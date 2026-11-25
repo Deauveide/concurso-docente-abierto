@@ -180,4 +180,39 @@ describe('almacén de progreso en IndexedDB', () => {
     expect(a2.intentos()).toEqual([]);
     expect(a2.tarjetas()).toEqual({});
   });
+
+  it('borrarTodo también vacía IndexedDB si la sesión empezó en memoria por una lectura colgada', async () => {
+    const bd = 'bd-borrar-colgada';
+    const previo = await abrirProgreso({ respaldo: () => respaldoIndexedDB(bd) });
+    await previo.registrarIntentos([intento1]);
+    await previo.guardarTarjeta('t1', tarjetaValida);
+
+    // La lectura no responde a tiempo, pero el almacén sigue ahí: al borrar hay que vaciarlo igual.
+    const real = respaldoIndexedDB(bd);
+    const lento: RespaldoProgreso = { ...real, leer: () => new Promise(() => {}) };
+    const a = await abrirProgreso({ respaldo: () => lento, esperaMs: 50 });
+    expect(a.persistente).toBe(false);
+    await expect(a.borrarTodo()).resolves.toBeUndefined();
+
+    const despues = await abrirProgreso({ respaldo: () => respaldoIndexedDB(bd) });
+    expect(despues.intentos()).toEqual([]);
+    expect(despues.tarjetas()).toEqual({});
+  });
+
+  it('borrarTodo no lanza si IndexedDB tampoco deja borrar', async () => {
+    const roto: RespaldoProgreso = {
+      leer: () => new Promise(() => {}),
+      async actualizar() {},
+      async borrar() {
+        throw new Error('Fallo al borrar');
+      },
+    };
+    const a = await abrirProgreso({ respaldo: () => roto, esperaMs: 50 });
+    await expect(a.borrarTodo()).resolves.toBeUndefined();
+    expect(a.intentos()).toEqual([]);
+
+    const colgado: RespaldoProgreso = { ...roto, borrar: () => new Promise(() => {}) };
+    const b = await abrirProgreso({ respaldo: () => colgado, esperaMs: 50 });
+    await expect(b.borrarTodo()).resolves.toBeUndefined();
+  });
 });
