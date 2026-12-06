@@ -1,5 +1,5 @@
 import type { JSX } from 'preact';
-import { SITIO } from '../../config/sitio';
+import { PAQUETE } from '@concurso/paquete';
 import { urlAporte } from '../../lib/aportes';
 import type { ProcedenciaPublica } from '../../lib/banco';
 import {
@@ -31,7 +31,7 @@ export function EnlaceAporte(props: {
   titulo: string;
   url: string;
 }): JSX.Element {
-  const href = urlAporte(SITIO.repo, props);
+  const href = urlAporte(PAQUETE.json.sitio.repo, props);
 
   return (
     <a

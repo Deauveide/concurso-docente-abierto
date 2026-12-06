@@ -1,6 +1,6 @@
 import type { BancoComponente, TarjetaPublica } from '../../../src/lib/banco';
 import type { ComponentePractica } from '../../../src/lib/esquemas';
-import { EJES_REFERENCIA } from '../../../src/config/entrenamiento';
+import { EJES_REFERENCIA } from '@concurso/entrenamiento';
 
 export const BANCO_PRUEBA: BancoComponente = {
   componente: 'lectura-critica',

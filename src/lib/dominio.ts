@@ -1,6 +1,6 @@
 import { COMPONENTES_PRACTICA, type ComponentePractica } from './esquemas';
 import type { Intento, ResultadoDiagnostico } from './progreso';
-import { DOMINIO, EJES_REFERENCIA } from '../config/entrenamiento';
+import { DOMINIO, EJES_REFERENCIA } from '@concurso/entrenamiento';
 
 export type Dominio =
   | { estado: 'sin-datos'; preguntas: number }

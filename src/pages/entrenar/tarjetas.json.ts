@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { AREA_ACTIVA } from '../../config/entrenamiento';
+import { AREA_ACTIVA } from '@concurso/entrenamiento';
 import { construirTarjetas } from '../../lib/banco';
 
 export const GET: APIRoute = async () => {

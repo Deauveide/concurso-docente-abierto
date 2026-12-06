@@ -1,7 +1,7 @@
 import type { PreguntaPublica } from './banco';
 import type { ComponentePractica } from './esquemas';
 import { truncar2 } from './antecedentes';
-import { EJES_REFERENCIA, UMBRAL_REPASO_EJE } from '../config/entrenamiento';
+import { EJES_REFERENCIA, UMBRAL_REPASO_EJE } from '@concurso/entrenamiento';
 
 export type ModoPrueba = 'diagnostico' | 'simulacro' | 'cuestionario';
 export type AjusteTiempo = 'normal' | 'adicional' | 'sin-limite';

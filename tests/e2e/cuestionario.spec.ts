@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { EJES_REFERENCIA } from '../../src/config/entrenamiento';
+import { EJES_REFERENCIA } from '@concurso/entrenamiento';
 import { usarBancoDePrueba } from './ayudas';
 import { BANCO_PRUEBA } from './datos/banco-prueba';
 

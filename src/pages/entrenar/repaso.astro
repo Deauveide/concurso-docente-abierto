@@ -2,9 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import { Repaso } from '../../islands/Repaso';
 import { unirRuta } from '../../lib/rutas';
-import { SITIO } from '../../config/sitio';
+import { PAQUETE } from '@concurso/paquete';
 
-const urlPagina = `${SITIO.urlBase}${unirRuta('/entrenar/', 'repaso/')}`;
+const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/entrenar/', 'repaso/')}`;
 ---
 <Base
   titulo="Repaso de tarjetas"

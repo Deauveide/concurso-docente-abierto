@@ -1,5 +1,5 @@
 ---
-import { SITIO } from '../config/sitio';
+import { PAQUETE } from '@concurso/paquete';
 import { urlAporte } from '../lib/aportes';
 
 interface Props {
@@ -9,6 +9,6 @@ interface Props {
 }
 
 const { id, titulo, url } = Astro.props;
-const href = urlAporte(SITIO.repo, { id, titulo, url });
+const href = urlAporte(PAQUETE.json.sitio.repo, { id, titulo, url });
 ---
 <a class="boton-aporte" href={href} target="_blank" rel="noopener">Sugerir corrección o aporte<span class="solo-lectores"> (se abre en una pestaña nueva)</span></a>

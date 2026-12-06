@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITIO } from '../config/sitio';
+import { PAQUETE } from '@concurso/paquete';
 import Navegacion from '../components/Navegacion.astro';
 import { enlace } from '../lib/rutas';
 
@@ -9,8 +9,8 @@ interface Props {
   descripcion?: string;
 }
 
-const { titulo, descripcion = SITIO.descripcion } = Astro.props;
-const tituloCompleto = titulo === SITIO.nombre ? titulo : `${titulo} · ${SITIO.nombre}`;
+const { titulo, descripcion = PAQUETE.json.sitio.descripcion } = Astro.props;
+const tituloCompleto = titulo === PAQUETE.json.sitio.nombre ? titulo : `${titulo} · ${PAQUETE.json.sitio.nombre}`;
 ---
 <!doctype html>
 <html lang="es-CO">
@@ -28,7 +28,7 @@ const tituloCompleto = titulo === SITIO.nombre ? titulo : `${titulo} · ${SITIO.
     <a class="saltar" href="#contenido">Saltar al contenido</a>
     <header class="cabecera">
       <div class="cabecera-interior">
-        <p class="nombre-sitio">{SITIO.nombre}</p>
+        <p class="nombre-sitio">{PAQUETE.json.sitio.nombre}</p>
         <Navegacion />
       </div>
     </header>

@@ -9,7 +9,7 @@ import {
   FORMATO_DIAGNOSTICO,
   MINUTOS_POR_PREGUNTA,
   UMBRAL_REPASO_EJE,
-} from '../../src/config/entrenamiento';
+} from '@concurso/entrenamiento';
 
 describe('formato de la prueba y entrenamiento', () => {
   it('cumple las restricciones del formato de prueba', () => {

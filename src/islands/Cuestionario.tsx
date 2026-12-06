@@ -19,7 +19,7 @@ import {
   CUESTIONARIO,
   EJES_REFERENCIA,
   MINUTOS_POR_PREGUNTA,
-} from '../config/entrenamiento';
+} from '@concurso/entrenamiento';
 import { fechaColombia } from '../lib/fechas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
 import { VistaPregunta } from './partes/VistaPregunta';

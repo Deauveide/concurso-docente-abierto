@@ -3,10 +3,10 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { Prueba } from '../../islands/Prueba';
 import { unirRuta } from '../../lib/rutas';
-import { SITIO } from '../../config/sitio';
+import { PAQUETE } from '@concurso/paquete';
 import { COMPONENTES_PRACTICA } from '../../lib/esquemas';
 
-const urlPagina = `${SITIO.urlBase}${unirRuta('/entrenar/', 'simulacro/')}`;
+const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/entrenar/', 'simulacro/')}`;
 const lecciones = await getCollection('lecciones');
 const componentesConLeccion = COMPONENTES_PRACTICA.filter((c) =>
   lecciones.some((l) => l.id === `aprende/${c}/que-evalua`)

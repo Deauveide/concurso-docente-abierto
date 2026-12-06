@@ -2,24 +2,34 @@ import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import preact from '@astrojs/preact';
 import { AstroPWAIntegration as AstroPWA } from '@vite-pwa/astro';
+import { fileURLToPath } from 'node:url';
+import { idConcursoActivo, leerPaqueteJson } from './src/motor/elegir-paquete.mjs';
+
+// El paquete se elige al compilar: CONCURSO=<id> o el docente si no está.
+const RAIZ = fileURLToPath(new URL('.', import.meta.url));
+const ID_CONCURSO = idConcursoActivo(process.env, RAIZ);
+const { sitio } = leerPaqueteJson(ID_CONCURSO, RAIZ);
 
 export default defineConfig({
-  site: 'https://deauveide.github.io',
-  base: '/concurso-docente-abierto',
+  site: new URL(sitio.urlBase).origin,
+  base: sitio.base,
   trailingSlash: 'always',
+  vite: {
+    resolve: { alias: { '@concurso': fileURLToPath(new URL(`./concursos/${ID_CONCURSO}`, import.meta.url)) } },
+  },
   integrations: [
     mdx(),
     preact(),
     AstroPWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'Concurso Docente Abierto',
-        short_name: 'Concurso Docente',
+        name: sitio.nombre,
+        short_name: sitio.nombreCorto,
         lang: 'es-CO',
-        start_url: '/concurso-docente-abierto/',
-        scope: '/concurso-docente-abierto/',
+        start_url: `${sitio.base}/`,
+        scope: `${sitio.base}/`,
         display: 'standalone',
-        theme_color: '#1d4e89',
+        theme_color: sitio.colorTema,
         background_color: '#ffffff',
         icons: [
           { src: 'pwa-192x192.png', sizes: '192x192', type: 'image/png' },

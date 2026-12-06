@@ -1,4 +1,4 @@
-import type { ComponentePractica } from '../lib/esquemas';
+import type { ComponentePractica } from '../../src/lib/esquemas';
 
 export interface FormatoPrueba {
   oficial: boolean;

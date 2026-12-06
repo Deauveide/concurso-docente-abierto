@@ -1,0 +1,16 @@
+{
+  "sitio": {
+    "id": "docente-2026",
+    "nombre": "Concurso Docente Abierto",
+    "nombreCorto": "Concurso Docente",
+    "descripcion": "Preparación gratuita y abierta para el concurso de méritos docente de la CNSC",
+    "concursoCorto": "concurso docente",
+    "idioma": "es-CO",
+    "repo": { "owner": "Deauveide", "nombre": "concurso-docente-abierto" },
+    "urlBase": "https://deauveide.github.io/concurso-docente-abierto",
+    "base": "/concurso-docente-abierto",
+    "colorTema": "#1d4e89"
+  },
+  "paginas": [],
+  "navegacion": []
+}

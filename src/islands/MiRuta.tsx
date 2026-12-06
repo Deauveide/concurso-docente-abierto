@@ -17,14 +17,14 @@ import { CLAVE_PERFIL, cargarPerfil } from '../lib/perfil-almacen';
 import { fechaColombia } from '../lib/fechas';
 import { formatearNumero } from '../lib/numeros';
 import { enlace } from '../lib/rutas';
-import { CONCURSO } from '../config/concurso';
+import { CONCURSO } from '@concurso/concurso';
 import {
   AREA_ACTIVA,
   DOMINIO,
   EJES_REFERENCIA,
   NUEVAS_POR_DIA,
   UMBRAL_REPASO_EJE,
-} from '../config/entrenamiento';
+} from '@concurso/entrenamiento';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
 import { almacenLocal, cargarBancos } from './Prueba';
 import { borrarSesiones } from '../lib/sesion-prueba';

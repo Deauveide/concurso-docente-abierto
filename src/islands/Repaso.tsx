@@ -9,7 +9,7 @@ import {
   type Nota,
   type Planificador,
 } from '../lib/repaso';
-import { NUEVAS_POR_DIA } from '../config/entrenamiento';
+import { NUEVAS_POR_DIA } from '@concurso/entrenamiento';
 import { enlace } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
 import { EnlaceAporte, ProcedenciaPieza } from './partes/Procedencia';

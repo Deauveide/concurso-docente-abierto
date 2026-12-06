@@ -34,8 +34,8 @@ import {
   FORMATO_DIAGNOSTICO,
   FORMATO_PRUEBA,
   FORMATO_SIMULACRO,
-} from '../config/entrenamiento';
-import { CONCURSO } from '../config/concurso';
+} from '@concurso/entrenamiento';
+import { CONCURSO } from '@concurso/concurso';
 import { fechaColombia } from '../lib/fechas';
 import { formatearNumero } from '../lib/numeros';
 import { enlace, enlaceRepaso } from '../lib/rutas';

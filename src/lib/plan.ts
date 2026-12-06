@@ -1,4 +1,4 @@
-import { AREA_ACTIVA } from '../config/entrenamiento';
+import { AREA_ACTIVA } from '@concurso/entrenamiento';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from './esquemas';
 import { diasEntre, formatearFecha } from './fechas';
 import { nombreComponente } from './nombres';

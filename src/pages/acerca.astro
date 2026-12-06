@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
-import { SITIO } from '../config/sitio';
+import { PAQUETE } from '@concurso/paquete';
 import { enlace } from '../lib/rutas';
 
-const urlRepo = `https://github.com/${SITIO.repo.owner}/${SITIO.repo.nombre}`;
+const urlRepo = `https://github.com/${PAQUETE.json.sitio.repo.owner}/${PAQUETE.json.sitio.repo.nombre}`;
 ---
 <Base
   titulo="Acerca de este sitio"
@@ -11,7 +11,7 @@ const urlRepo = `https://github.com/${SITIO.repo.owner}/${SITIO.repo.nombre}`;
 >
   <h1>Acerca de este sitio</h1>
   <p>
-    {SITIO.nombre} es una plataforma gratuita y abierta para preparar el concurso de méritos docente de la CNSC. No
+    {PAQUETE.json.sitio.nombre} es una plataforma gratuita y abierta para preparar el concurso de méritos docente de la CNSC. No
     cobra, no pide cuentas y funciona también sin conexión.
   </p>
 

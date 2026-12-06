@@ -2,11 +2,11 @@
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { Practica } from '../../../islands/Practica';
-import { AREA_ACTIVA } from '../../../config/entrenamiento';
+import { AREA_ACTIVA } from '@concurso/entrenamiento';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../../../lib/esquemas';
 import { nombreComponente } from '../../../lib/nombres';
 import { enlace, unirRuta } from '../../../lib/rutas';
-import { SITIO } from '../../../config/sitio';
+import { PAQUETE } from '@concurso/paquete';
 
 export async function getStaticPaths() {
   return COMPONENTES_PRACTICA.map((componente) => ({
@@ -20,7 +20,7 @@ const tituloComponente = nombreComponente(componente, AREA_ACTIVA);
 const lecciones = await getCollection('lecciones');
 const leccionGuia = lecciones.find((l) => l.id === `aprende/${componente}/que-evalua`);
 
-const urlPagina = `${SITIO.urlBase}${unirRuta('/entrenar/practica/', componente)}`;
+const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/entrenar/practica/', componente)}`;
 ---
 <Base
   titulo={`Práctica: ${tituloComponente}`}

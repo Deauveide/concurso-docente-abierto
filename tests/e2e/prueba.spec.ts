@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { EJES_REFERENCIA, FORMATO_PRUEBA, FORMATO_SIMULACRO } from '../../src/config/entrenamiento';
+import { EJES_REFERENCIA, FORMATO_PRUEBA, FORMATO_SIMULACRO } from '@concurso/entrenamiento';
 import { usarBancoDePrueba } from './ayudas';
 
 // El banco de prueba da 3 preguntas por componente: 15 en total.

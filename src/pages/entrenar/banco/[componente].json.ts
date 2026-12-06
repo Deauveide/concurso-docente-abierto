@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { AREA_ACTIVA } from '../../../config/entrenamiento';
+import { AREA_ACTIVA } from '@concurso/entrenamiento';
 import { construirBanco } from '../../../lib/banco';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../../../lib/esquemas';
 

@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { EJES_REFERENCIA, FORMATO_PRUEBA } from '../../src/config/entrenamiento';
+import { EJES_REFERENCIA, FORMATO_PRUEBA } from '@concurso/entrenamiento';
 import type { DatosOpec } from '../../src/lib/entidades';
 import {
   type ComponentePractica,

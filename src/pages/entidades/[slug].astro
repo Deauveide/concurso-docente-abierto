@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Procedencia from '../../components/Procedencia.astro';
 import ListaFuentes from '../../components/ListaFuentes.astro';
 import BotonAporte from '../../components/BotonAporte.astro';
-import { SITIO } from '../../config/sitio';
+import { PAQUETE } from '@concurso/paquete';
 import opec from '../../data/opec-lengua-castellana.json';
 import { formatearEntero, type DatosOpec } from '../../lib/entidades';
 import { formatearFecha } from '../../lib/fechas';
@@ -40,7 +40,7 @@ export async function getStaticPaths() {
 const { ficha, entidad, consultadoEn, fuentes } = Astro.props;
 const { Content } = await render(ficha);
 const datos = ficha.data;
-const urlPublica = `${SITIO.urlBase}${unirRuta('/', `entidades/${datos.slug}`)}`;
+const urlPublica = `${PAQUETE.json.sitio.urlBase}${unirRuta('/', `entidades/${datos.slug}`)}`;
 ---
 <Base titulo={datos.titulo} descripcion={datos.resumen}>
   <article>
