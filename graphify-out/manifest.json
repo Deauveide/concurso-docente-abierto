@@ -6,15 +6,15 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1796595372.363958,
-    "seen": 1796595804.077735,
-    "ast_hash": "cda1f19792d19073f52a4f8a701a9a5b",
+    "mtime": 1796597201.227481,
+    "seen": 1796597808.0711594,
+    "ast_hash": "214df7234133150f8d5535f4d4992e33",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
-    "mtime": 1795197646.8149173,
-    "seen": 1795197761.0275602,
-    "ast_hash": "351b539bf8164f16aaa2856ce3d7f156",
+    "mtime": 1796597270.8957615,
+    "seen": 1796597808.0711677,
+    "ast_hash": "289fe99a4e4d28432eb0e35a393d640e",
     "semantic_hash": ""
   },
   "src/lib/rutas.ts": {
@@ -42,21 +42,21 @@
     "semantic_hash": ""
   },
   "vitest.config.ts": {
-    "mtime": 1796587723.9689944,
-    "seen": 1796588063.6177168,
-    "ast_hash": "36a56f53fbcc25e5a4e3650931f280d6",
+    "mtime": 1796597599.6685839,
+    "seen": 1796597808.0715637,
+    "ast_hash": "27727765a9005a1002c05cb2e1636ade",
     "semantic_hash": ""
   },
   "LICENSE-CONTENIDO.md": {
-    "mtime": 1796586629.3776069,
-    "seen": 1796587282.9583085,
-    "ast_hash": "480cca672cb9aea250a51001a291c240",
+    "mtime": 1796597237.2106278,
+    "seen": 1796597808.0715659,
+    "ast_hash": "b332fe72d9b18c922677e14cd76cade0",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796586629.4035034,
-    "seen": 1796587282.9583168,
-    "ast_hash": "d3d2cc466186f9dc9b0284042761b3dd",
+    "mtime": 1796597250.645336,
+    "seen": 1796597808.0715675,
+    "ast_hash": "a59810e0a5b450f7644ddb09892993f9",
     "semantic_hash": ""
   },
   "src/content.config.ts": {
@@ -246,9 +246,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/desplegar.yml": {
-    "mtime": 1796595372.3659747,
-    "seen": 1796595804.0770752,
-    "ast_hash": "fb54198ed78cf4eb6b211b9189903c58",
+    "mtime": 1796597227.8749707,
+    "seen": 1796597808.0701494,
+    "ast_hash": "221aff67ff16abfff2a27c1faa2b931c",
     "semantic_hash": ""
   },
   "src/pages/404.astro": {
@@ -618,14 +618,14 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/paquete.json": {
-    "mtime": 1796595099.7149074,
-    "seen": 1796595804.0776742,
+    "mtime": 1796597499.1792617,
+    "seen": 1796597808.0710812,
     "ast_hash": "168837e7e5ef8a29bb996ecf414d0939",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paquete.ts": {
-    "mtime": 1796595119.9807756,
-    "seen": 1796595804.0776763,
+    "mtime": 1796597474.5968676,
+    "seen": 1796597808.0710835,
     "ast_hash": "fac8409a4ed2e3ec9e4caf5a82e64725",
     "semantic_hash": ""
   },
@@ -2184,14 +2184,14 @@
     "semantic_hash": ""
   },
   "concursos/prueba/paquete.json": {
-    "mtime": 1796595099.637336,
-    "seen": 1796595804.0777307,
-    "ast_hash": "19b4ad0be3ca58a3c10deecdf01d3f64",
+    "mtime": 1796597561.6222217,
+    "seen": 1796597808.0711553,
+    "ast_hash": "b999f3444ff3d0b998a38ec566893ba3",
     "semantic_hash": ""
   },
   "concursos/prueba/paquete.ts": {
-    "mtime": 1796595087.1861367,
-    "seen": 1796595804.0777326,
+    "mtime": 1796597471.63996,
+    "seen": 1796597808.0711572,
     "ast_hash": "1079540f299f3812d7270f91266b13ad",
     "semantic_hash": ""
   },
@@ -2202,9 +2202,9 @@
     "semantic_hash": ""
   },
   "scripts/verificar-paquete.mjs": {
-    "mtime": 1796595312.233871,
-    "seen": 1796595804.07775,
-    "ast_hash": "9e5a8a945c39f00cafa02dbfb5792532",
+    "mtime": 1796597374.1850605,
+    "seen": 1796597808.071181,
+    "ast_hash": "93798491e277867bf79eb7fb4657a17d",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/lecciones/aprende/basico/que-evalua.mdx": {
@@ -2213,10 +2213,16 @@
     "ast_hash": "41462902c3489ebb8117b9aab32ca3f9",
     "semantic_hash": ""
   },
+  "concursos/prueba/paginas/index.astro": {
+    "mtime": 1796597330.8656142,
+    "seen": 1796597808.0711527,
+    "ast_hash": "80afa73fe26369bd0ad4715761b218d6",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
-    "mtime": 1795622748.642058,
-    "seen": 1796584217.27317,
-    "ast_hash": "7d524fa0725308f21f188ff95128d2bb",
+    "mtime": 1796597201.4804044,
+    "seen": 1796597808.0716732,
+    "ast_hash": "ada3fa0fea41fd277d2e39c4a6939f64",
     "semantic_hash": ""
   }
 }
