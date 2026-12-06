@@ -6,7 +6,8 @@
     "jsx": "react-jsx",
     "jsxImportSource": "preact",
     "paths": {
-      "@concurso/*": ["./concursos/docente-2026/*"]
+      "@concurso/*": ["./concursos/docente-2026/*"],
+      "@motor/*": ["./src/*"]
     }
   }
 }

@@ -14,15 +14,14 @@ import {
   validarReglasPieza,
   validarReglasPregunta,
 } from '../../src/lib/esquemas';
-import { leerFrontmatter, leerYaml } from './leer-contenido';
+import { CONTENIDO, leerFrontmatter, leerYaml } from './leer-contenido';
 
-const BASE = 'src/content';
-const fuentes = leerYaml(`${BASE}/fuentes`);
-const lecciones = leerFrontmatter(`${BASE}/lecciones`);
-const fichas = leerFrontmatter(`${BASE}/fichas`);
-const preguntas = leerYaml(`${BASE}/preguntas`);
-const casos = leerYaml(`${BASE}/casos`);
-const tarjetas = leerYaml(`${BASE}/tarjetas`);
+const fuentes = leerYaml(`${CONTENIDO}/fuentes`);
+const lecciones = leerFrontmatter(`${CONTENIDO}/lecciones`);
+const fichas = leerFrontmatter(`${CONTENIDO}/fichas`);
+const preguntas = leerYaml(`${CONTENIDO}/preguntas`);
+const casos = leerYaml(`${CONTENIDO}/casos`);
+const tarjetas = leerYaml(`${CONTENIDO}/tarjetas`);
 
 const idsFuentes = new Set(fuentes.map((f) => f.id));
 const casosMap = new Map(casos.map((c) => [c.id, c.datos as Record<string, unknown>]));
@@ -53,7 +52,7 @@ function metaSemilla(
       expect(ejesCubiertos.has(eje.id), `${componente}: ninguna pregunta cubre el eje "${eje.id}"`).toBe(true);
     }
     expect(
-      existsSync(`${BASE}/lecciones/aprende/${componente}/que-evalua.mdx`),
+      existsSync(`${CONTENIDO}/lecciones/aprende/${componente}/que-evalua.mdx`),
       `${componente}: falta la lección aprende/${componente}/que-evalua.mdx`
     ).toBe(true);
   });

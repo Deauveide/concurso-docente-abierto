@@ -2,6 +2,9 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parse } from 'yaml';
 
+/** Carpeta del contenido del paquete docente, que es el que leen las pruebas. */
+export const CONTENIDO = 'concursos/docente-2026/contenido';
+
 export type Registro = { id: string; datos: unknown };
 
 function listar(dir: string, extensiones: string[]): string[] {

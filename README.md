@@ -19,7 +19,7 @@ npm run test:e2e   # pruebas de extremo a extremo (Playwright)
 ## Licencias
 
 - Código: MIT (`LICENSE`).
-- Contenido (`src/content/` y `src/data/`): CC BY-SA 4.0 (`LICENSE-CONTENIDO.md`), con atribución a «Colaboradores de Concurso Docente Abierto».
+- Contenido (`concursos/docente-2026/contenido/` y `src/data/`): CC BY-SA 4.0 (`LICENSE-CONTENIDO.md`), con atribución a «Colaboradores de Concurso Docente Abierto».
 
 ## Cómo aportar
 

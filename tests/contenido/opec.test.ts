@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { DatosOpec } from '../../src/lib/entidades';
 import { TIPOS_ETC } from '../../src/lib/esquemas';
-import { leerYaml } from './leer-contenido';
+import { CONTENIDO, leerYaml } from './leer-contenido';
 
 const datos = JSON.parse(readFileSync('src/data/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
 const slugs = datos.entidades.map((e) => e.slug);
@@ -27,8 +27,8 @@ describe('datos de la OPEC de Lengua Castellana', () => {
     }
   });
 
-  it('la fuente existe en src/content/fuentes', () => {
-    expect(leerYaml('src/content/fuentes').map((f) => f.id)).toContain(datos.fuente);
+  it('la fuente existe en las fuentes del paquete', () => {
+    expect(leerYaml(`${CONTENIDO}/fuentes`).map((f) => f.id)).toContain(datos.fuente);
   });
 
   it('cada entidad tiene un tipo de ETC válido y enlaza el PDF de su acuerdo en la CNSC', () => {

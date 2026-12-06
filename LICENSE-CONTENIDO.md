@@ -1,6 +1,6 @@
 # Licencia del contenido
 
-El contenido de este proyecto, es decir, los archivos de `src/content/` y `src/data/`, se publica bajo la licencia **Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
+El contenido de este proyecto, es decir, los archivos de `concursos/docente-2026/contenido/` y `src/data/`, se publica bajo la licencia **Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
 
 Texto legal completo: <https://creativecommons.org/licenses/by-sa/4.0/legalcode.es>
 

@@ -10,13 +10,14 @@ import {
   MINUTOS_POR_PREGUNTA,
   UMBRAL_REPASO_EJE,
 } from '@concurso/entrenamiento';
+import { CONTENIDO } from '../contenido/leer-contenido';
 
 describe('formato de la prueba y entrenamiento', () => {
   it('cumple las restricciones del formato de prueba', () => {
     expect([3, 4]).toContain(FORMATO_PRUEBA.opcionesPorPregunta);
     expect(FORMATO_PRUEBA.fuentes.length).toBeGreaterThan(0);
     for (const id of FORMATO_PRUEBA.fuentes) {
-      expect(existsSync(`src/content/fuentes/${id}.yaml`), id).toBe(true);
+      expect(existsSync(`${CONTENIDO}/fuentes/${id}.yaml`), id).toBe(true);
     }
     if (!FORMATO_PRUEBA.oficial) {
       expect(FORMATO_PRUEBA.etiqueta).toMatch(/^Formato provisional/);
@@ -48,7 +49,7 @@ describe('formato de la prueba y entrenamiento', () => {
       expect(FORMATO_PRUEBA.etiqueta).toMatch(/fuente secundaria no oficial/);
       expect(FORMATO_PRUEBA.etiqueta).toMatch(/ConMérito/);
       expect(FORMATO_PRUEBA.etiqueta).toMatch(/regla editorial de la plataforma/);
-      const leccion = readFileSync('src/content/lecciones/aprende/prueba-escrita.mdx', 'utf-8');
+      const leccion = readFileSync(`${CONTENIDO}/lecciones/aprende/prueba-escrita.mdx`, 'utf-8');
       expect(leccion).toMatch(/fuente secundaria no oficial/);
       expect(leccion).toMatch(/regla editorial de la plataforma/);
       expect(leccion).not.toMatch(/ninguna fuente consultada da esas cifras/);
@@ -71,7 +72,7 @@ describe('formato de la prueba y entrenamiento', () => {
     if (!EJES_REFERENCIA.oficial) expect(EJES_REFERENCIA.etiqueta).toMatch(/^Ejes provisionales/);
     expect(EJES_REFERENCIA.fuentes.length).toBeGreaterThan(0);
     for (const id of EJES_REFERENCIA.fuentes) {
-      expect(existsSync(`src/content/fuentes/${id}.yaml`), id).toBe(true);
+      expect(existsSync(`${CONTENIDO}/fuentes/${id}.yaml`), id).toBe(true);
     }
     expect(Object.keys(EJES_REFERENCIA.porComponente).sort()).toEqual([...COMPONENTES_PRACTICA].sort());
     for (const ejes of Object.values(EJES_REFERENCIA.porComponente)) {

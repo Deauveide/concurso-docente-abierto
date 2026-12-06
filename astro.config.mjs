@@ -15,7 +15,12 @@ export default defineConfig({
   base: sitio.base,
   trailingSlash: 'always',
   vite: {
-    resolve: { alias: { '@concurso': fileURLToPath(new URL(`./concursos/${ID_CONCURSO}`, import.meta.url)) } },
+    resolve: {
+      alias: {
+        '@concurso': fileURLToPath(new URL(`./concursos/${ID_CONCURSO}`, import.meta.url)),
+        '@motor': fileURLToPath(new URL('./src', import.meta.url)),
+      },
+    },
   },
   integrations: [
     mdx(),
