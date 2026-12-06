@@ -10,6 +10,7 @@ import type {
 } from './esquemas';
 import { crearAzar, barajar, hashTexto } from './azar';
 import { enlace } from './rutas';
+import { PAQUETE } from '@concurso/paquete';
 
 export interface FuentePublica {
   titulo: string;
@@ -92,7 +93,7 @@ export function construirBanco(
     .filter((p) => {
       if (p.data.componente !== componente) return false;
       if (componente === 'disciplinar') {
-        return (p.data.area ?? 'lengua-castellana') === area;
+        return (p.data.area ?? PAQUETE.areaActiva) === area;
       }
       return true;
     })
@@ -188,7 +189,7 @@ export function construirTarjetas(
   return tarjetas
     .filter((t) => {
       if (t.data.componente === 'disciplinar') {
-        return (t.data.area ?? 'lengua-castellana') === area;
+        return (t.data.area ?? PAQUETE.areaActiva) === area;
       }
       return true;
     })

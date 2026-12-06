@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
+  COMPONENTES_PRACTICA,
+  crearEsquemas,
   esquemaCaso,
   esquemaFuente,
   esquemaLeccion,
@@ -9,6 +11,7 @@ import {
   validarReglasPieza,
   validarReglasPregunta,
 } from '../../src/lib/esquemas';
+import { PAQUETE } from '@concurso/paquete';
 
 const leccionMinima = {
   titulo: 'Cómo inscribirse',
@@ -161,5 +164,40 @@ describe('esquemas de contenido', () => {
     ).toEqual([]);
     expect(validarCarpetaPieza('pedagogico/x', { componente: 'pedagogico' })).toEqual([]);
     expect(validarCarpetaPieza('pedagogico/x', { componente: 'lectura-critica' })).not.toEqual([]);
+  });
+});
+
+describe('esquemas construidos desde un paquete', () => {
+  const falso = {
+    componentes: [{ id: 'funcional', nombre: 'Funcional' }],
+    otrosComponentes: ['tramite'],
+    contextos: [],
+  } as const;
+
+  it('una pregunta solo admite los componentes de práctica del paquete', () => {
+    const { esquemaPregunta: pregunta } = crearEsquemas(falso);
+    expect(pregunta.safeParse({ ...preguntaBase, componente: 'pedagogico' }).success).toBe(false);
+    expect(pregunta.safeParse({ ...preguntaBase, componente: 'funcional' }).success).toBe(true);
+  });
+
+  it('una lección admite también los otros componentes del paquete', () => {
+    const { esquemaLeccion: leccion } = crearEsquemas(falso);
+    expect(leccion.safeParse({ ...leccionMinima, componente: 'tramite' }).success).toBe(true);
+    expect(leccion.safeParse({ ...leccionMinima, componente: 'entrevista' }).success).toBe(false);
+  });
+
+  it('si el paquete no declara contextos, solo se acepta la lista vacía', () => {
+    const { esquemaPregunta: pregunta } = crearEsquemas(falso);
+    const base = { ...preguntaBase, componente: 'funcional' };
+    expect(pregunta.safeParse({ ...base, contextos: ['rural'] }).success).toBe(false);
+    expect(pregunta.safeParse({ ...base, contextos: [] }).success).toBe(true);
+  });
+
+  it('con el paquete docente, las cinco ids de práctica siguen aceptadas', () => {
+    const ids = PAQUETE.componentes.map((c) => c.id);
+    expect([...COMPONENTES_PRACTICA]).toEqual(ids);
+    for (const componente of ids) {
+      expect(esquemaPregunta.safeParse({ ...preguntaBase, componente }).success, componente).toBe(true);
+    }
   });
 });

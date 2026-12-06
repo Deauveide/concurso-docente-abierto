@@ -126,9 +126,9 @@
     "semantic_hash": ""
   },
   "src/lib/esquemas.ts": {
-    "mtime": 1795622749.198558,
-    "seen": 1796584217.2727852,
-    "ast_hash": "82118fd65b9f2d2228eeab792ee5d0d0",
+    "mtime": 1796585628.816794,
+    "seen": 1796585729.606323,
+    "ast_hash": "0c4d3af8bf3def9b3e396e86e7542dcb",
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
@@ -144,9 +144,9 @@
     "semantic_hash": ""
   },
   "tests/unit/esquemas.test.ts": {
-    "mtime": 1795622749.3654504,
-    "seen": 1796584217.2730155,
-    "ast_hash": "3c8f363411de80dd1ab24dc15089749e",
+    "mtime": 1796585359.2458677,
+    "seen": 1796585729.606774,
+    "ast_hash": "217b9e61599a1a4108939b9c1741e9fb",
     "semantic_hash": ""
   },
   "src/components/AvisoBorrador.astro": {
@@ -630,15 +630,15 @@
     "semantic_hash": ""
   },
   "src/lib/banco.ts": {
-    "mtime": 1795622749.1804626,
-    "seen": 1796584217.2727644,
-    "ast_hash": "3d3b2d3e3f8c8e8b6ffb4b44a5476f59",
+    "mtime": 1796585431.3476896,
+    "seen": 1796585729.6063,
+    "ast_hash": "c8e23326cda2cefea2e918310cc04e0f",
     "semantic_hash": ""
   },
   "src/lib/nombres.ts": {
-    "mtime": 1795622749.198558,
-    "seen": 1796584217.2727892,
-    "ast_hash": "0d8e09d610a6357e3c3f09b060fd2429",
+    "mtime": 1796585431.1138399,
+    "seen": 1796585729.6063316,
+    "ast_hash": "9ae2d12621a91dce63204ffc493b2166",
     "semantic_hash": ""
   },
   "src/lib/practica.ts": {

@@ -1,39 +1,21 @@
 import { z } from 'astro/zod';
+import { PAQUETE } from '@concurso/paquete';
+import type { Paquete } from '../motor/paquete';
 
 export const ESTADOS = ['borrador', 'verificado-contra-fuente', 'revisado-por-docente'] as const;
 export const ELABORADO_CON = ['ia', 'humano', 'mixto'] as const;
-export const COMPONENTES = [
-  'lectura-critica',
-  'razonamiento-cuantitativo',
-  'competencias-blandas',
-  'pedagogico',
-  'disciplinar',
-  'tramite',
-  'entrevista',
-  'psicotecnica',
-] as const;
 
-export const COMPONENTES_PRACTICA = [
-  'lectura-critica',
-  'razonamiento-cuantitativo',
-  'competencias-blandas',
-  'pedagogico',
-  'disciplinar',
-] as const;
-export type ComponentePractica = (typeof COMPONENTES_PRACTICA)[number];
-export const CONTEXTOS = [
-  'rural',
-  'urbano',
-  'etnico-indigena',
-  'etnico-afro',
-  'etnico-raizal',
-  'etnico-rom',
-  'frontera',
-  'conflicto-posconflicto',
-  'ambiental',
-  'migracion',
-  'discapacidad-inclusion',
-] as const;
+/** Las ids de una lista `{ id, nombre }`, como tupla con sus literales. */
+type Ids<T extends readonly { id: string }[]> = { readonly [K in keyof T]: T[K] extends { id: infer I } ? I : never };
+function idsDe<const T extends readonly { id: string }[]>(xs: T): Ids<T> {
+  return xs.map((x) => x.id) as unknown as Ids<T>;
+}
+
+/** Los componentes de práctica (pregunta, caso, tarjeta) y los contextos los declara el paquete del concurso. */
+export const COMPONENTES_PRACTICA = idsDe(PAQUETE.componentes);
+export type ComponentePractica = (typeof PAQUETE.componentes)[number]['id'];
+export const COMPONENTES = [...COMPONENTES_PRACTICA, ...PAQUETE.otrosComponentes] as const;
+export const CONTEXTOS = idsDe(PAQUETE.contextos);
 export const TIPOS_FUENTE = [
   'ley',
   'decreto',
@@ -50,36 +32,6 @@ export const TIPOS_FUENTE = [
 ] as const;
 export const TIPOS_ETC = ['departamento', 'municipio', 'distrito'] as const;
 
-const camposPieza = {
-  titulo: z.string().min(3),
-  componente: z.enum(COMPONENTES),
-  area: z.string().default('comun'),
-  ejes: z.array(z.string()).default([]),
-  contextos: z.array(z.enum(CONTEXTOS)).default([]),
-  fuentes: z.array(z.string()).min(1),
-  estado: z.enum(ESTADOS),
-  elaborado_con: z.enum(ELABORADO_CON),
-  verificado_en: z.coerce.date().optional(),
-  licencia: z.literal('CC-BY-SA-4.0').default('CC-BY-SA-4.0'),
-};
-
-export const esquemaLeccion = z.object({
-  ...camposPieza,
-  resumen: z.string().max(200),
-  orden: z.number().int().nonnegative(),
-});
-
-export const esquemaFicha = z.object({
-  ...camposPieza,
-  componente: z.literal('tramite').default('tramite'),
-  entidad: z.string(),
-  slug: z.string().regex(/^[a-z0-9-]+$/),
-  departamento: z.string(),
-  tipo_etc: z.enum(TIPOS_ETC),
-  acuerdo: z.string(),
-  resumen: z.string().max(200),
-});
-
 export const esquemaFuente = z.object({
   titulo: z.string(),
   tipo: z.enum(TIPOS_FUENTE),
@@ -95,7 +47,7 @@ export const esquemaFuente = z.object({
 
 export type Estado = (typeof ESTADOS)[number];
 export type ElaboradoCon = (typeof ELABORADO_CON)[number];
-export type Contexto = (typeof CONTEXTOS)[number];
+export type Contexto = (typeof PAQUETE.contextos)[number]['id'];
 
 const LETRAS = ['a', 'b', 'c', 'd'] as const;
 
@@ -105,31 +57,87 @@ export const esquemaOpcion = z.object({
   justificacion: z.string().min(20),
 });
 
-export const esquemaPregunta = z.object({
-  ...camposPieza,
-  componente: z.enum(COMPONENTES_PRACTICA),
-  caso: z.string().optional(),
-  enunciado: z.string().min(10),
-  opciones: z.array(esquemaOpcion).min(3).max(4),
-  clave: z.enum(LETRAS),
-  dificultad: z.union([z.literal(1), z.literal(2), z.literal(3)]),
-});
+type DeclaracionPaquete = Pick<Paquete, 'componentes' | 'otrosComponentes' | 'contextos'>;
 
-export const esquemaCaso = z.object({
-  ...camposPieza,
-  componente: z.enum(COMPONENTES_PRACTICA),
-  texto: z.string().min(80),
-  atribucion: z.string().optional(),
-});
+/**
+ * Una lista de ids como enum de Zod. Si el paquete no declara ninguna, no cabe ningún valor: se dice
+ * de forma explícita en vez de usar un `z.enum([])`, cuyo mensaje sale vacío.
+ */
+function enumDe<T extends string>(ids: readonly T[], que: string): z.ZodType<T> {
+  if (ids.length === 0) return z.never({ error: `El paquete no declara ${que}` }) as unknown as z.ZodType<T>;
+  return z.enum(ids as readonly [T, ...T[]]) as unknown as z.ZodType<T>;
+}
 
-export const esquemaTarjeta = z
-  .object({
+/** Los esquemas de las piezas de contenido, con `componente` y `contextos` restringidos a los del paquete. */
+export function crearEsquemas<const P extends DeclaracionPaquete>(p: P) {
+  type Practica = P['componentes'][number]['id'];
+  type Otro = P['otrosComponentes'][number];
+  type Ctx = P['contextos'][number]['id'];
+  const idsPractica: Practica[] = p.componentes.map((c) => c.id);
+  const practica = enumDe(idsPractica, 'componentes');
+  const todos = enumDe<Practica | Otro>([...idsPractica, ...p.otrosComponentes], 'componentes');
+  const contexto = enumDe<Ctx>(p.contextos.map((c) => c.id), 'contextos');
+
+  const camposPieza = {
+    titulo: z.string().min(3),
+    componente: todos,
+    area: z.string().default('comun'),
+    ejes: z.array(z.string()).default([]),
+    contextos: z.array(contexto).default([]),
+    fuentes: z.array(z.string()).min(1),
+    estado: z.enum(ESTADOS),
+    elaborado_con: z.enum(ELABORADO_CON),
+    verificado_en: z.coerce.date().optional(),
+    licencia: z.literal('CC-BY-SA-4.0').default('CC-BY-SA-4.0'),
+  };
+
+  const esquemaLeccion = z.object({
     ...camposPieza,
-    componente: z.enum(COMPONENTES_PRACTICA),
-    anverso: z.string().min(3),
-    reverso: z.string().min(3),
-  })
-  .omit({ titulo: true });
+    resumen: z.string().max(200),
+    orden: z.number().int().nonnegative(),
+  });
+
+  const esquemaFicha = z.object({
+    ...camposPieza,
+    componente: z.literal('tramite').default('tramite'),
+    entidad: z.string(),
+    slug: z.string().regex(/^[a-z0-9-]+$/),
+    departamento: z.string(),
+    tipo_etc: z.enum(TIPOS_ETC),
+    acuerdo: z.string(),
+    resumen: z.string().max(200),
+  });
+
+  const esquemaPregunta = z.object({
+    ...camposPieza,
+    componente: practica,
+    caso: z.string().optional(),
+    enunciado: z.string().min(10),
+    opciones: z.array(esquemaOpcion).min(3).max(4),
+    clave: z.enum(LETRAS),
+    dificultad: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  });
+
+  const esquemaCaso = z.object({
+    ...camposPieza,
+    componente: practica,
+    texto: z.string().min(80),
+    atribucion: z.string().optional(),
+  });
+
+  const esquemaTarjeta = z
+    .object({
+      ...camposPieza,
+      componente: practica,
+      anverso: z.string().min(3),
+      reverso: z.string().min(3),
+    })
+    .omit({ titulo: true });
+
+  return { esquemaLeccion, esquemaFicha, esquemaPregunta, esquemaCaso, esquemaTarjeta };
+}
+
+export const { esquemaLeccion, esquemaFicha, esquemaPregunta, esquemaCaso, esquemaTarjeta } = crearEsquemas(PAQUETE);
 
 export type Leccion = z.infer<typeof esquemaLeccion>;
 export type Ficha = z.infer<typeof esquemaFicha>;
