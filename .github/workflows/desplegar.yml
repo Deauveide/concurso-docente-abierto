@@ -36,6 +36,9 @@ jobs:
       - uses: actions/checkout@v7
       # Instala, compila y sube el artefacto de Pages (dist/) por sí misma
       - uses: withastro/action@v6
+        # El paquete del concurso se elige al compilar; se declara para no depender del valor por defecto
+        env:
+          CONCURSO: docente-2026
         with:
           node-version: 24
 
