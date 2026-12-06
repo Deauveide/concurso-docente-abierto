@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1795622748.6440704,
-    "seen": 1796584217.271914,
-    "ast_hash": "801b8b6b0f433f96d0f3a2aab3ad9bdd",
+    "mtime": 1796595372.363958,
+    "seen": 1796595804.077735,
+    "ast_hash": "cda1f19792d19073f52a4f8a701a9a5b",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "tsconfig.json": {
-    "mtime": 1796587141.9015834,
-    "seen": 1796587282.9583044,
-    "ast_hash": "b47035f32e2ffe3283c06617d53eb31b",
+    "mtime": 1796595266.71493,
+    "seen": 1796595804.0780017,
+    "ast_hash": "43d14505d10869e61cd0ea3fb07647fd",
     "semantic_hash": ""
   },
   "vitest.config.ts": {
@@ -150,9 +150,9 @@
     "semantic_hash": ""
   },
   "src/pages/ruta/index.astro": {
-    "mtime": 1795199464.5694091,
-    "seen": 1795199565.6962852,
-    "ast_hash": "48d246fa874f02d89f41aac89e9521ee",
+    "mtime": 1796595337.333111,
+    "seen": 1796595804.0778906,
+    "ast_hash": "9f0836cd6cf35a8555d9e90d78798237",
     "semantic_hash": ""
   },
   "tests/e2e/ruta.spec.ts": {
@@ -246,9 +246,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/desplegar.yml": {
-    "mtime": 1795278021.3678627,
-    "seen": 1795278485.3060365,
-    "ast_hash": "79d82337419b7935ac3d84b353ffb679",
+    "mtime": 1796595372.3659747,
+    "seen": 1796595804.0770752,
+    "ast_hash": "fb54198ed78cf4eb6b211b9189903c58",
     "semantic_hash": ""
   },
   "src/pages/404.astro": {
@@ -456,9 +456,9 @@
     "semantic_hash": ""
   },
   "src/islands/Prueba.tsx": {
-    "mtime": 1796584674.8413084,
-    "seen": 1796584996.5709095,
-    "ast_hash": "998c7349fe4c26fb1b7ace8cdf6e4c50",
+    "mtime": 1796595337.3232925,
+    "seen": 1796595804.0777726,
+    "ast_hash": "34660159afb7ebb2cac91fd0851a105c",
     "semantic_hash": ""
   },
   "src/islands/partes/VistaPregunta.tsx": {
@@ -558,9 +558,9 @@
     "semantic_hash": ""
   },
   "src/pages/entrenar/index.astro": {
-    "mtime": 1796587788.15395,
-    "seen": 1796588063.617515,
-    "ast_hash": "36363ae504a2d1eb836104bcd50b04f2",
+    "mtime": 1796595337.3293357,
+    "seen": 1796595804.0778732,
+    "ast_hash": "8673013cf4bb309b28a8fbd2667de21f",
     "semantic_hash": ""
   },
   "tests/e2e/mi-ruta.spec.ts": {
@@ -582,9 +582,9 @@
     "semantic_hash": ""
   },
   "src/pages/revision.astro": {
-    "mtime": 1795622749.2760637,
-    "seen": 1796584217.2728894,
-    "ast_hash": "d78f3c8654080123981dbd5a52e588b3",
+    "mtime": 1796595337.331097,
+    "seen": 1796595804.077886,
+    "ast_hash": "68d4e7259eb539ec3069f819e74f7a31",
     "semantic_hash": ""
   },
   "tests/e2e/navegacion.spec.ts": {
@@ -600,9 +600,9 @@
     "semantic_hash": ""
   },
   "scripts/texto-paginas.mjs": {
-    "mtime": 1796584000.2859156,
-    "seen": 1796584217.2719278,
-    "ast_hash": "32511e836153c795fe5c3b0d1eaefcc7",
+    "mtime": 1796595191.5246813,
+    "seen": 1796595804.077748,
+    "ast_hash": "75a6ff685ae55164511b310cffad7cbe",
     "semantic_hash": ""
   },
   "concursos/docente-2026/concurso.ts": {
@@ -612,21 +612,21 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/entrenamiento.ts": {
-    "mtime": 1796584660.8787541,
-    "seen": 1796584996.569916,
-    "ast_hash": "3fbbe43ef1f6dea131ea93d3a0f37ffa",
+    "mtime": 1796595120.0020938,
+    "seen": 1796595804.0776439,
+    "ast_hash": "9c1f8510edf1551974149959ce51ce52",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paquete.json": {
-    "mtime": 1796587712.0118754,
-    "seen": 1796588063.6173048,
-    "ast_hash": "6b34516323eb1826f799832b6428a4be",
+    "mtime": 1796595099.7149074,
+    "seen": 1796595804.0776742,
+    "ast_hash": "168837e7e5ef8a29bb996ecf414d0939",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paquete.ts": {
-    "mtime": 1796588127.8434033,
-    "seen": 1796588465.0426023,
-    "ast_hash": "6be6d6f096519c4e58d67bb0d57cd43e",
+    "mtime": 1796595119.9807756,
+    "seen": 1796595804.0776763,
+    "ast_hash": "fac8409a4ed2e3ec9e4caf5a82e64725",
     "semantic_hash": ""
   },
   "src/motor/elegir-paquete.mjs": {
@@ -636,9 +636,9 @@
     "semantic_hash": ""
   },
   "src/motor/paquete.ts": {
-    "mtime": 1796584614.55509,
-    "seen": 1796584996.5709765,
-    "ast_hash": "08de0cfa8a6bcf646c582a90aafdcd5e",
+    "mtime": 1796595337.3253052,
+    "seen": 1796595804.077851,
+    "ast_hash": "9541e080c97a321ad5517350f6fda4c9",
     "semantic_hash": ""
   },
   "tests/unit/elegir-paquete.test.ts": {
@@ -2115,6 +2115,102 @@
     "mtime": 1796587707.0002081,
     "seen": 1796588063.6174781,
     "ast_hash": "fffc08e4a683d71662b0e3f6af66b920",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/fuentes/manual-de-prueba.yaml": {
+    "mtime": 1796595179.585361,
+    "seen": 1796595804.077696,
+    "ast_hash": "3483d8945f6e355f4638164d48948be6",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/preguntas/aplicado/cajas-de-lapices.yaml": {
+    "mtime": 1796595179.8696027,
+    "seen": 1796595804.0776982,
+    "ast_hash": "05aa7b1e6f23e54009c07f2832dcc77e",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/preguntas/aplicado/sillas-del-salon.yaml": {
+    "mtime": 1796595179.9298801,
+    "seen": 1796595804.0777001,
+    "ast_hash": "e73a011472e058068cb137d8623abe85",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/preguntas/basico/numero-mayor.yaml": {
+    "mtime": 1796595179.8023863,
+    "seen": 1796595804.0777018,
+    "ast_hash": "9d2d433640d047b0b4adfca4bc2df4d5",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/preguntas/basico/suma-sencilla.yaml": {
+    "mtime": 1796595739.299177,
+    "seen": 1796595804.0777118,
+    "ast_hash": "092f09a48c216508fff5c0d6969c8f7f",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/tarjetas/aplicado/multiplicar-grupos.yaml": {
+    "mtime": 1796595180.123348,
+    "seen": 1796595804.0777206,
+    "ast_hash": "17bb4b1975b81bf6d2c37a689e58cb55",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/tarjetas/aplicado/revisar-el-resultado.yaml": {
+    "mtime": 1796595180.185696,
+    "seen": 1796595804.0777223,
+    "ast_hash": "f6b67602f4a711ab328e10902f783745",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/tarjetas/basico/que-es-comparar.yaml": {
+    "mtime": 1796595180.0729053,
+    "seen": 1796595804.0777245,
+    "ast_hash": "72604cefc3c821e8fa98b780ff8808ce",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/tarjetas/basico/que-es-sumar.yaml": {
+    "mtime": 1796595180.006665,
+    "seen": 1796595804.0777256,
+    "ast_hash": "58bb11b6d570c8ff22f77506a2794110",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/entrenamiento.ts": {
+    "mtime": 1796595159.7213414,
+    "seen": 1796595804.0777276,
+    "ast_hash": "3a5b0327a2903d95c09d2452ecddec2e",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/islas/SeccionTramites.tsx": {
+    "mtime": 1796595087.269366,
+    "seen": 1796595804.077729,
+    "ast_hash": "6e55fe20f1b31609217afa562b8046e1",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/paquete.json": {
+    "mtime": 1796595099.637336,
+    "seen": 1796595804.0777307,
+    "ast_hash": "19b4ad0be3ca58a3c10deecdf01d3f64",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/paquete.ts": {
+    "mtime": 1796595087.1861367,
+    "seen": 1796595804.0777326,
+    "ast_hash": "1079540f299f3812d7270f91266b13ad",
+    "semantic_hash": ""
+  },
+  "scripts/lib/paginas-html.mjs": {
+    "mtime": 1796595191.5246813,
+    "seen": 1796595804.0777457,
+    "ast_hash": "b6ebea3822c401f9a5a279b95b5a1c54",
+    "semantic_hash": ""
+  },
+  "scripts/verificar-paquete.mjs": {
+    "mtime": 1796595312.233871,
+    "seen": 1796595804.07775,
+    "ast_hash": "9e5a8a945c39f00cafa02dbfb5792532",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contenido/lecciones/aprende/basico/que-evalua.mdx": {
+    "mtime": 1796595721.6718402,
+    "seen": 1796595804.0780604,
+    "ast_hash": "41462902c3489ebb8117b9aab32ca3f9",
     "semantic_hash": ""
   },
   "package-lock.json": {

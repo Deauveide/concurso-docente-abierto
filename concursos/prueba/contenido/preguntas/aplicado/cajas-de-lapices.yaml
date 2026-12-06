@@ -1,0 +1,19 @@
+titulo: "Cajas de lápices"
+componente: aplicado
+ejes: [aplicacion]
+fuentes: [manual-de-prueba]
+estado: borrador
+elaborado_con: ia
+dificultad: 1
+enunciado: "Si una caja trae seis lápices, ¿cuántos traen dos cajas?"
+opciones:
+  - id: a
+    texto: "Doce"
+    justificacion: "Es la respuesta correcta según el enunciado inventado."
+  - id: b
+    texto: "Diez"
+    justificacion: "No corresponde a lo que pide el enunciado inventado."
+  - id: c
+    texto: "Ocho"
+    justificacion: "Tampoco corresponde a lo que pide el enunciado inventado."
+clave: a

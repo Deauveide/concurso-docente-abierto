@@ -1,0 +1,19 @@
+titulo: "Una suma sencilla"
+componente: basico
+ejes: [conceptos]
+fuentes: [manual-de-prueba]
+estado: borrador
+elaborado_con: ia
+dificultad: 1
+enunciado: "¿Cuánto es dos más tres?"
+opciones:
+  - id: a
+    texto: "Cinco"
+    justificacion: "Es la respuesta correcta según el enunciado inventado."
+  - id: b
+    texto: "Cuatro"
+    justificacion: "No corresponde a lo que pide el enunciado inventado."
+  - id: c
+    texto: "Seis"
+    justificacion: "Tampoco corresponde a lo que pide el enunciado inventado."
+clave: a

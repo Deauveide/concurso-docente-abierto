@@ -1,0 +1,19 @@
+titulo: "Sillas del salón"
+componente: aplicado
+ejes: [aplicacion]
+fuentes: [manual-de-prueba]
+estado: borrador
+elaborado_con: ia
+dificultad: 1
+enunciado: "Un salón tiene cuatro filas de tres sillas. ¿Cuántas sillas hay?"
+opciones:
+  - id: a
+    texto: "Doce"
+    justificacion: "Es la respuesta correcta según el enunciado inventado."
+  - id: b
+    texto: "Siete"
+    justificacion: "No corresponde a lo que pide el enunciado inventado."
+  - id: c
+    texto: "Catorce"
+    justificacion: "Tampoco corresponde a lo que pide el enunciado inventado."
+clave: a

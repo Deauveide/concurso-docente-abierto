@@ -1,0 +1,18 @@
+{
+  "sitio": {
+    "id": "prueba",
+    "nombre": "Concurso de Prueba",
+    "nombreCorto": "Prueba",
+    "descripcion": "Paquete mínimo e inventado para comprobar que el motor compila cualquier concurso",
+    "concursoCorto": "concurso de prueba",
+    "concursoLargo": "concurso de prueba",
+    "revisor": "especialista",
+    "idioma": "es-CO",
+    "repo": { "owner": "Deauveide", "nombre": "concurso-docente-abierto" },
+    "urlBase": "https://deauveide.github.io/concurso-prueba",
+    "base": "/concurso-prueba",
+    "colorTema": "#3b5d3a"
+  },
+  "paginas": [],
+  "navegacion": []
+}

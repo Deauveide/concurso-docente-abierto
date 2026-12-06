@@ -1,0 +1,19 @@
+titulo: "El número mayor"
+componente: basico
+ejes: [conceptos]
+fuentes: [manual-de-prueba]
+estado: borrador
+elaborado_con: ia
+dificultad: 1
+enunciado: "¿Cuál de estos números es el mayor?"
+opciones:
+  - id: a
+    texto: "Nueve"
+    justificacion: "Es la respuesta correcta según el enunciado inventado."
+  - id: b
+    texto: "Siete"
+    justificacion: "No corresponde a lo que pide el enunciado inventado."
+  - id: c
+    texto: "Ocho"
+    justificacion: "Tampoco corresponde a lo que pide el enunciado inventado."
+clave: a
