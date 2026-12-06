@@ -13,6 +13,6 @@
     "base": "/concurso-prueba",
     "colorTema": "#3b5d3a"
   },
-  "paginas": [],
-  "navegacion": []
+  "paginas": [{ "patron": "/", "archivo": "paginas/index.astro" }],
+  "navegacion": [{ "texto": "Entrenar", "ruta": "/entrenar/" }]
 }

@@ -1,0 +1,10 @@
+---
+import Base from '@motor/layouts/Base.astro';
+import { PAQUETE } from '../paquete';
+import { enlace } from '@motor/lib/rutas';
+---
+<Base titulo={PAQUETE.json.sitio.nombre}>
+  <h1>{PAQUETE.json.sitio.nombre}</h1>
+  <p>Un sitio mínimo, con preguntas inventadas, para practicar con el motor.</p>
+  <p><a href={enlace('/entrenar/')}>Entrenar para la prueba</a></p>
+</Base>

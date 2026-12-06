@@ -4,12 +4,15 @@
 //   node scripts/verificar-paquete.mjs <id>
 //
 // Falla (código 1, con el motivo) si:
+//   - `sitio.urlBase` no termina en `sitio.base`;
+//   - para un id distinto de docente-2026, `almacen.progreso` o `almacen.prefijoClaves` no contienen
+//     el id o coinciden con los de otro paquete de concursos/ (compartirían el progreso guardado);
 //   - el build falla;
 //   - para un id distinto de docente-2026, alguna página muestra "docente" o "Lengua Castellana"
 //     o enlaza a /herramientas/antecedentes/ o a /entidades/ (Review Focus 4);
 //   - el manifiesto no tiene start_url y scope iguales a <base>/, o algún enlace interno
 //     no empieza por la base del paquete (Review Focus 5);
-//   - falta la página de inicio del entrenamiento o la práctica de algún componente.
+//   - falta la portada (index.html), la página de inicio del entrenamiento o la práctica de algún componente.
 
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, rmSync } from 'node:fs';
@@ -24,14 +27,52 @@ const ID_DOCENTE = 'docente-2026';
 const TEXTOS_DOCENTES = [/docente/i, /lengua castellana/i];
 const RUTAS_DOCENTES = ['/herramientas/antecedentes/', '/entidades/'];
 
-/** Los componentes de práctica del paquete: salen de su `paquete.ts`, que se carga con Vite por los alias. */
-async function componentesDe(id) {
+/** El `PAQUETE` de `concursos/<id>/paquete.ts`, que se carga con Vite por los alias. */
+async function paqueteDe(id) {
   const { module } = await runnerImport(join(RAIZ, 'concursos', id, 'paquete.ts'), {
     configFile: false,
     logLevel: 'error',
     resolve: { alias: { '@motor': join(RAIZ, 'src'), '@concurso': join(RAIZ, 'concursos', id) } },
   });
-  return module.PAQUETE.componentes.map((c) => c.id);
+  return module.PAQUETE;
+}
+
+/** Los ids de los demás paquetes de concursos/ (carpetas con paquete.json y paquete.ts). */
+function otrosPaquetes(id) {
+  const carpeta = join(RAIZ, 'concursos');
+  return readdirSync(carpeta, { withFileTypes: true })
+    .filter((e) => e.isDirectory() && e.name !== id)
+    .map((e) => e.name)
+    .filter((otro) => ['paquete.json', 'paquete.ts'].every((f) => existsSync(join(carpeta, otro, f))))
+    .sort();
+}
+
+/**
+ * Lo que el paquete declara y se puede revisar sin compilar: la dirección pública y,
+ * fuera del docente, que su almacén sea solo suyo (spec §7.1).
+ */
+async function revisarDeclaracion(id, sitio, paquete) {
+  const motivos = [];
+  const sinBarra = (s) => s.replace(/\/+$/, '');
+  if (!sinBarra(sitio.urlBase).endsWith(sinBarra(sitio.base))) {
+    motivos.push(`paquete.json: sitio.urlBase "${sitio.urlBase}" no termina en sitio.base "${sitio.base}"`);
+  }
+  if (id === ID_DOCENTE) return motivos;
+  const { almacen } = paquete;
+  for (const campo of ['progreso', 'prefijoClaves']) {
+    if (!almacen[campo].includes(id)) {
+      motivos.push(`paquete.ts: almacen.${campo} es "${almacen[campo]}" y no contiene el id "${id}"`);
+    }
+  }
+  for (const otro of otrosPaquetes(id)) {
+    const ajeno = (await paqueteDe(otro)).almacen;
+    for (const campo of ['progreso', 'prefijoClaves']) {
+      if (almacen[campo] === ajeno[campo]) {
+        motivos.push(`paquete.ts: almacen.${campo} "${almacen[campo]}" es el mismo del paquete ${otro}`);
+      }
+    }
+  }
+  return motivos;
 }
 
 function compilar(id, salida) {
@@ -88,12 +129,21 @@ async function verificar(id) {
   const salida = `dist-${id}`;
   const carpeta = join(RAIZ, salida);
 
+  const paquete = await paqueteDe(id);
+  const declaracion = await revisarDeclaracion(id, sitio, paquete);
+  if (declaracion.length > 0) return declaracion;
+
   const fallo = compilar(id, salida);
   if (fallo) return [fallo];
 
   // Páginas que todo paquete debe tener.
-  const componentes = await componentesDe(id);
-  for (const ruta of ['entrenar/index.html', ...componentes.map((c) => `entrenar/practica/${c}/index.html`)]) {
+  const componentes = paquete.componentes.map((c) => c.id);
+  const obligatorias = [
+    'index.html',
+    'entrenar/index.html',
+    ...componentes.map((c) => `entrenar/practica/${c}/index.html`),
+  ];
+  for (const ruta of obligatorias) {
     if (!existsSync(join(carpeta, ruta))) motivos.push(`falta la página ${ruta}`);
   }
 
