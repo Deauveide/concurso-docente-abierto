@@ -1,4 +1,5 @@
-import type { ComponentePractica } from '../../src/lib/esquemas';
+import type { ComponentePractica } from '@motor/lib/esquemas';
+import { PAQUETE } from './paquete';
 
 export interface FormatoPrueba {
   oficial: boolean;
@@ -11,7 +12,8 @@ export interface FormatoPrueba {
   fuentes: string[];
 }
 
-export const AREA_ACTIVA = 'lengua-castellana';
+/** Una sola fuente: el área activa la declara el paquete. */
+export const AREA_ACTIVA = PAQUETE.areaActiva;
 
 export const FORMATO_PRUEBA: FormatoPrueba = {
   oficial: false,

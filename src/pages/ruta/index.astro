@@ -2,12 +2,13 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { enlace } from '../../lib/rutas';
+import { PAQUETE } from '@concurso/paquete';
 
 const lecciones = (await getCollection('lecciones'))
   .filter((l) => l.id.startsWith('ruta/'))
   .sort((a, b) => a.data.orden - b.data.orden);
 ---
-<Base titulo="Ruta del concurso" descripcion="Los pasos del concurso de méritos docente, uno por uno.">
+<Base titulo="Ruta del concurso" descripcion={`Los pasos del ${PAQUETE.json.sitio.concursoLargo}, uno por uno.`}>
   <h1>Ruta del concurso</h1>
   <ul>
     {lecciones.map((l) => (

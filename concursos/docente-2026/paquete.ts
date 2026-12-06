@@ -1,5 +1,6 @@
-import { definirPaquete, type PaqueteJson } from '../../src/motor/paquete';
+import { definirPaquete, type PaqueteJson } from '@motor/motor/paquete';
 import paqueteJson from './paquete.json' with { type: 'json' };
+import { CONCURSO } from './concurso';
 
 export const PAQUETE = definirPaquete({
   // El JSON infiere `idioma: string`; el literal 'es-CO' lo fija la interfaz.
@@ -28,5 +29,10 @@ export const PAQUETE = definirPaquete({
     { id: 'discapacidad-inclusion', nombre: 'Discapacidad e inclusión' },
   ],
   almacen: { progreso: 'cd-progreso', prefijoClaves: 'cd' },
-  prueba: { pesoEscrita: 0.55, examenEstimadoInicio: '2027-08-01' },
+  // Una sola fuente: los datos de la prueba salen de `CONCURSO`.
+  prueba: {
+    pesoEscrita: CONCURSO.ponderacionDocente.aptitudes,
+    examenEstimadoInicio: CONCURSO.examenEstimadoInicio,
+    minimoAprobatorio: { puntaje: CONCURSO.minimoAprobatorioDocente, cita: 'Acuerdo, art. 13' },
+  },
 });

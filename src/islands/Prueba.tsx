@@ -35,7 +35,7 @@ import {
   FORMATO_PRUEBA,
   FORMATO_SIMULACRO,
 } from '@concurso/entrenamiento';
-import { CONCURSO } from '@concurso/concurso';
+import { PAQUETE } from '@concurso/paquete';
 import { fechaColombia } from '../lib/fechas';
 import { formatearNumero } from '../lib/numeros';
 import { enlace, enlaceRepaso } from '../lib/rutas';
@@ -471,9 +471,11 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
             <p class="resultado-frase">
               Puntaje del simulacro: {formatearNumero(resultado.puntaje)} de 100.
             </p>
-            <p>
-              {`Referencia: la prueba eliminatoria se aprueba con ${CONCURSO.minimoAprobatorioDocente}/100 (Acuerdo, art. 13).`}
-            </p>
+            {PAQUETE.prueba.minimoAprobatorio !== null && (
+              <p>
+                {`Referencia: la prueba eliminatoria se aprueba con ${PAQUETE.prueba.minimoAprobatorio.puntaje}/100 (${PAQUETE.prueba.minimoAprobatorio.cita}).`}
+              </p>
+            )}
             <p class="formato">{FORMATO_PRUEBA.notaCalificacion}</p>
           </>
         )}
