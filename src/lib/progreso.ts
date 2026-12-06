@@ -1,5 +1,6 @@
 import { z } from 'astro/zod';
 import { clear, createStore, get, update } from 'idb-keyval';
+import { PAQUETE } from '@concurso/paquete';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from './esquemas';
 
 export const MODOS = ['practica', 'diagnostico', 'simulacro', 'cuestionario'] as const;
@@ -49,7 +50,10 @@ export interface RespaldoProgreso {
   borrar(): Promise<void>;
 }
 
-export function respaldoIndexedDB(nombreBd = 'cd-progreso'): RespaldoProgreso {
+/** Nombre del almacén IndexedDB del paquete activo; el docente conserva `cd-progreso`. */
+export const NOMBRE_BD_PROGRESO = PAQUETE.almacen.progreso;
+
+export function respaldoIndexedDB(nombreBd: string = NOMBRE_BD_PROGRESO): RespaldoProgreso {
   const store = createStore(nombreBd, 'datos');
   return {
     async leer(clave: string): Promise<unknown> {

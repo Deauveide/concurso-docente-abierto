@@ -7,12 +7,19 @@ import {
   limpiarDiagnosticos,
   limpiarIntentos,
   limpiarTarjetas,
+  NOMBRE_BD_PROGRESO,
   respaldoIndexedDB,
   type Intento,
   type RegistroTarjeta,
   type ResultadoDiagnostico,
   type RespaldoProgreso,
 } from '../../src/lib/progreso';
+
+describe('NOMBRE_BD_PROGRESO', () => {
+  it('con el paquete docente es el almacén que ya usan los usuarios', () => {
+    expect(NOMBRE_BD_PROGRESO).toBe('cd-progreso');
+  });
+});
 
 const intento1: Intento = {
   preguntaId: 'lectura-critica/p1',

@@ -654,9 +654,9 @@
     "semantic_hash": ""
   },
   "src/lib/progreso.ts": {
-    "mtime": 1795622749.2076514,
-    "seen": 1796584217.2728071,
-    "ast_hash": "180b0fc1331147c0d2b6779ca953f78d",
+    "mtime": 1796586095.4862125,
+    "seen": 1796586149.7104135,
+    "ast_hash": "ff59e8e6367e5856e02b497da6b6db7e",
     "semantic_hash": ""
   },
   "src/lib/seleccion.ts": {
@@ -762,9 +762,9 @@
     "semantic_hash": ""
   },
   "tests/unit/progreso.test.ts": {
-    "mtime": 1795622749.3745394,
-    "seen": 1796584217.2730436,
-    "ast_hash": "2749729228b68f5de1fc0d22b9219480",
+    "mtime": 1796586086.8417003,
+    "seen": 1796586149.7105832,
+    "ast_hash": "8d6f2feeb50f93b3394e298f7556a7e0",
     "semantic_hash": ""
   },
   "tests/unit/seleccion.test.ts": {
@@ -828,9 +828,9 @@
     "semantic_hash": ""
   },
   "src/lib/sesion-prueba.ts": {
-    "mtime": 1795622749.2166996,
-    "seen": 1796584217.2728224,
-    "ast_hash": "cc21d30516c84cb0fb921a5483be5a21",
+    "mtime": 1796586086.8417003,
+    "seen": 1796586149.710427,
+    "ast_hash": "ab20ffa9c4ddcb367a8d3f6a497dbd84",
     "semantic_hash": ""
   },
   "src/pages/entrenar/diagnostico.astro": {
@@ -858,9 +858,9 @@
     "semantic_hash": ""
   },
   "tests/unit/sesion-prueba.test.ts": {
-    "mtime": 1795622749.431963,
-    "seen": 1796584217.2730594,
-    "ast_hash": "afe81b167517c1709dc99f8f4d44c0e6",
+    "mtime": 1796586086.850557,
+    "seen": 1796586149.7105958,
+    "ast_hash": "b019714e738b7cc8c1b0f9660bc73b7e",
     "semantic_hash": ""
   },
   "src/content/fuentes/conmerito-simulacros-2026.yaml": {

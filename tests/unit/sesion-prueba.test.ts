@@ -40,6 +40,10 @@ function con(valor: unknown, modo: SesionPrueba['modo'] = 'simulacro') {
 }
 
 describe('claveSesion', () => {
+  it('con el paquete docente conserva la clave del modo simulacro', () => {
+    expect(claveSesion('simulacro')).toBe('cd:sesion-simulacro:v1');
+  });
+
   it('usa una clave por modo', () => {
     expect(claveSesion('diagnostico')).toBe('cd:sesion-diagnostico:v1');
     expect(claveSesion('simulacro')).toBe('cd:sesion-simulacro:v1');

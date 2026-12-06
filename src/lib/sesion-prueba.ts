@@ -1,4 +1,5 @@
 import { z } from 'astro/zod';
+import { PAQUETE } from '@concurso/paquete';
 import type { ModoPrueba } from './prueba';
 
 /** Prueba en curso guardada en localStorage para sobrevivir a una recarga. */
@@ -25,7 +26,7 @@ const esquemaSesion = z.object({
 });
 
 export function claveSesion(modo: ModoPrueba): string {
-  return `cd:sesion-${modo}:v1`;
+  return `${PAQUETE.almacen.prefijoClaves}:sesion-${modo}:v1`;
 }
 
 /**
