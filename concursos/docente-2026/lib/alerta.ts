@@ -1,4 +1,4 @@
-import type { EstadoCierre } from './fechas';
+import type { EstadoCierre } from '@motor/lib/fechas';
 
 const CIERRE = 'cierre de inscripciones de la modalidad abierta';
 

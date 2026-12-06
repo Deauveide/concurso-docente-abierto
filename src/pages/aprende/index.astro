@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { PAQUETE } from '@concurso/paquete';
 import { enlace } from '../../lib/rutas';
 
 const lecciones = (await getCollection('lecciones'))
@@ -9,7 +10,7 @@ const lecciones = (await getCollection('lecciones'))
 ---
 <Base
   titulo="Aprende sobre las pruebas"
-  descripcion="Estructura, componentes y metodología de las pruebas escritas del concurso docente."
+  descripcion={`Estructura, componentes y metodología de las pruebas escritas del ${PAQUETE.json.sitio.concursoCorto}.`}
 >
   <h1>Aprende</h1>
   <p class="introduccion">

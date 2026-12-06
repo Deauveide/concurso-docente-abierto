@@ -1,9 +1,9 @@
 ---
 import { getEntry } from 'astro:content';
-import Base from '../../layouts/Base.astro';
-import CalculadoraAntecedentes from '../../islands/CalculadoraAntecedentes';
-import ListaFuentes from '../../components/ListaFuentes.astro';
-import { enlace } from '../../lib/rutas';
+import Base from '@motor/layouts/Base.astro';
+import CalculadoraAntecedentes from '../../islas/CalculadoraAntecedentes';
+import ListaFuentes from '@motor/components/ListaFuentes.astro';
+import { enlace } from '@motor/lib/rutas';
 
 const fuentes = await Promise.all(
   ['anexo-tecnico-2026', 'acuerdo-270-2026-bogota'].map(async (id) => {

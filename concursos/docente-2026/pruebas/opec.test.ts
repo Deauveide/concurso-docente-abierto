@@ -1,10 +1,10 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import type { DatosOpec } from '../../src/lib/entidades';
-import { TIPOS_ETC } from '../../src/lib/esquemas';
-import { CONTENIDO, leerYaml } from './leer-contenido';
+import type { DatosOpec } from '../lib/entidades';
+import { TIPOS_ETC } from '@motor/lib/esquemas';
+import { CONTENIDO, leerYaml } from '../../../tests/contenido/leer-contenido';
 
-const datos = JSON.parse(readFileSync('src/data/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
+const datos = JSON.parse(readFileSync('concursos/docente-2026/datos/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
 const slugs = datos.entidades.map((e) => e.slug);
 
 describe('datos de la OPEC de Lengua Castellana', () => {

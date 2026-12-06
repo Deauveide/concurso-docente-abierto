@@ -7,8 +7,8 @@ import {
   type DatosOpec,
   type Entidad,
 } from '../lib/entidades';
-import { formatearFecha } from '../lib/fechas';
-import { enlace } from '../lib/rutas';
+import { formatearFecha } from '@motor/lib/fechas';
+import { enlace } from '@motor/lib/rutas';
 
 interface Props {
   datos: DatosOpec;

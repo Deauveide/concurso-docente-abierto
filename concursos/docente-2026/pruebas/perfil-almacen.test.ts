@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import type { PerfilAntecedentes } from '../../src/lib/antecedentes';
-import { CLAVE_PERFIL, PERFIL_VACIO, cargarPerfil, guardarPerfil } from '../../src/lib/perfil-almacen';
+import type { PerfilAntecedentes } from '../lib/antecedentes';
+import { CLAVE_PERFIL, PERFIL_VACIO, cargarPerfil, guardarPerfil } from '../lib/perfil-almacen';
 
 const comunicador = {
   ...PERFIL_VACIO,

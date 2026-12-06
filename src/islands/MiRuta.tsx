@@ -12,12 +12,11 @@ import {
 import { tarjetasPendientes } from '../lib/repaso';
 import { calcularDominio, calcularDominioPorEje, porcentajeDiagnostico } from '../lib/dominio';
 import { sugerirPlan, textoCuentaRegresiva, type EjePorRepasar } from '../lib/plan';
-import { rangoAntecedentes } from '../lib/antecedentes';
-import { CLAVE_PERFIL, cargarPerfil } from '../lib/perfil-almacen';
 import { fechaColombia } from '../lib/fechas';
 import { formatearNumero } from '../lib/numeros';
 import { enlace } from '../lib/rutas';
-import { CONCURSO } from '@concurso/concurso';
+import { PAQUETE } from '@concurso/paquete';
+import { SeccionTramites } from '@concurso/islas/SeccionTramites';
 import {
   AREA_ACTIVA,
   DOMINIO,
@@ -34,23 +33,12 @@ interface Carga {
   ejesDePregunta: ReadonlyMap<string, readonly string[]>;
   idsTarjetas: readonly string[];
   hoy: string;
-  rangoAntecedentes: { minimo: number; maximo: number } | null;
 }
 
 /** Las rutas de las acciones no llevan el prefijo `base` y pueden traer una consulta. */
 function enlaceDeAccion(ruta: string): string {
   const [camino, consulta] = ruta.split('?');
   return enlace(camino) + (consulta ? `?${consulta}` : '');
-}
-
-function leerRangoAntecedentes(): { minimo: number; maximo: number } | null {
-  try {
-    if (window.localStorage.getItem(CLAVE_PERFIL) === null) return null;
-    const { minimo, maximo } = rangoAntecedentes(cargarPerfil(window.localStorage));
-    return { minimo: minimo.total, maximo: maximo.total };
-  } catch {
-    return null;
-  }
 }
 
 /** Isla de "Mi ruta": plan del día, dominio por componente y por eje, trámites y borrado del progreso. */
@@ -80,7 +68,6 @@ export function MiRuta(): JSX.Element {
           ejesDePregunta,
           idsTarjetas,
           hoy: fechaColombia(ahora),
-          rangoAntecedentes: leerRangoAntecedentes(),
         });
         setIntentos(almacen.intentos());
         setDiagnosticos(almacen.diagnosticos());
@@ -162,7 +149,8 @@ export function MiRuta(): JSX.Element {
     ejeARepasar: ejesPorRepasar[0] ?? null,
     diagnostico,
   });
-  const peso = Math.round(CONCURSO.ponderacionDocente.aptitudes * 100);
+  const { pesoEscrita, examenEstimadoInicio } = PAQUETE.prueba;
+  const peso = pesoEscrita === null ? null : Math.round(pesoEscrita * 100);
   const umbralPct = Math.round(UMBRAL_REPASO_EJE * 100);
 
   return (
@@ -178,13 +166,13 @@ export function MiRuta(): JSX.Element {
             </li>
           ))}
         </ul>
-        <p class="cuenta-regresiva">
-          {textoCuentaRegresiva(carga.hoy, CONCURSO.examenEstimadoInicio)}
-        </p>
+        {examenEstimadoInicio !== null && (
+          <p class="cuenta-regresiva">{textoCuentaRegresiva(carga.hoy, examenEstimadoInicio)}</p>
+        )}
       </section>
 
       <section aria-labelledby="mr-dominio">
-        <h2 id="mr-dominio">Prueba eliminatoria ({peso} %)</h2>
+        <h2 id="mr-dominio">{peso === null ? 'Prueba eliminatoria' : `Prueba eliminatoria (${peso} %)`}</h2>
         <ul class="lista-dominio">
           {COMPONENTES_PRACTICA.map((c: ComponentePractica) => {
             const d = dominio[c];
@@ -231,26 +219,7 @@ export function MiRuta(): JSX.Element {
         )}
       </section>
 
-      <section aria-labelledby="mr-tramites">
-        <h2 id="mr-tramites">Trámites</h2>
-        <ul>
-          <li>
-            <a href={enlace('/ruta/')}>La ruta del concurso</a>
-          </li>
-          <li>
-            <a href={enlace('/entidades/')}>Comparador de entidades</a>
-          </li>
-          <li>
-            <a href={enlace('/herramientas/antecedentes/')}>Calculadora de antecedentes</a>
-          </li>
-        </ul>
-        {carga.rangoAntecedentes && (
-          <p>
-            Antecedentes: entre {formatearNumero(carga.rangoAntecedentes.minimo)} y{' '}
-            {formatearNumero(carga.rangoAntecedentes.maximo)} de 100 según tu calculadora.
-          </p>
-        )}
-      </section>
+      <SeccionTramites />
 
       <section aria-labelledby="mr-progreso">
         <h2 id="mr-progreso">Tu progreso en este dispositivo</h2>

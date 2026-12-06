@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { EJES_REFERENCIA, FORMATO_PRUEBA } from '@concurso/entrenamiento';
-import type { DatosOpec } from '../../src/lib/entidades';
+import type { DatosOpec } from '@concurso/lib/entidades';
 import {
   type ComponentePractica,
   esquemaCaso,
@@ -25,7 +25,7 @@ const tarjetas = leerYaml(`${CONTENIDO}/tarjetas`);
 
 const idsFuentes = new Set(fuentes.map((f) => f.id));
 const casosMap = new Map(casos.map((c) => [c.id, c.datos as Record<string, unknown>]));
-const opec = JSON.parse(readFileSync('src/data/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
+const opec = JSON.parse(readFileSync('concursos/docente-2026/datos/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
 const slugsOpec = new Set(opec.entidades.map((e) => e.slug));
 
 type PiezaSemilla = { componente?: string; dificultad?: number; contextos?: string[]; ejes?: string[] };

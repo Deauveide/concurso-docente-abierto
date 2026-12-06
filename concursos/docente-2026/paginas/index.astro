@@ -1,10 +1,10 @@
 ---
-import Base from '../layouts/Base.astro';
-import AlertaFormacion from '../islands/AlertaFormacion';
-import { PAQUETE } from '@concurso/paquete';
-import { CONCURSO } from '@concurso/concurso';
-import { enlace } from '../lib/rutas';
-import { formatearFecha } from '../lib/fechas';
+import Base from '@motor/layouts/Base.astro';
+import AlertaFormacion from '../islas/AlertaFormacion';
+import { PAQUETE } from '../paquete';
+import { CONCURSO } from '../concurso';
+import { enlace } from '@motor/lib/rutas';
+import { formatearFecha } from '@motor/lib/fechas';
 
 const porcentaje = (peso: number) => `${Math.round(peso * 100)} %`;
 const fecha = (iso: string) => formatearFecha(new Date(iso));

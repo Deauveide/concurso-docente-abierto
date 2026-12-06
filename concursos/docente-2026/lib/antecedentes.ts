@@ -1,3 +1,5 @@
+import { truncar2 } from '@motor/lib/numeros';
+
 export type NivelEducacion = 'licenciatura' | 'especializacion' | 'maestria' | 'doctorado';
 export type NivelOtraArea = 'profesional' | 'especializacion' | 'maestria' | 'doctorado';
 
@@ -52,11 +54,6 @@ export const TABLA_DOCENTE_AULA = {
     tope: 40,
   },
 } as const;
-
-/** Trunca a 2 decimales sin el error de coma flotante (2.35 sigue siendo 2.35). */
-export function truncar2(x: number): number {
-  return Math.trunc(Number((x * 100).toFixed(6))) / 100;
-}
 
 function redondeo2(x: number): number {
   return Math.round(x * 100) / 100;

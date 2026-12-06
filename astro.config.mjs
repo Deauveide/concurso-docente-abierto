@@ -4,6 +4,7 @@ import preact from '@astrojs/preact';
 import { AstroPWAIntegration as AstroPWA } from '@vite-pwa/astro';
 import { fileURLToPath } from 'node:url';
 import { idConcursoActivo, leerPaqueteJson } from './src/motor/elegir-paquete.mjs';
+import { paginasDelPaquete } from './src/motor/paginas-del-paquete.mjs';
 
 // El paquete se elige al compilar: CONCURSO=<id> o el docente si no está.
 const RAIZ = fileURLToPath(new URL('.', import.meta.url));
@@ -25,12 +26,13 @@ export default defineConfig({
   integrations: [
     mdx(),
     preact(),
+    paginasDelPaquete(ID_CONCURSO),
     AstroPWA({
       registerType: 'autoUpdate',
       manifest: {
         name: sitio.nombre,
         short_name: sitio.nombreCorto,
-        lang: 'es-CO',
+        lang: sitio.idioma,
         start_url: `${sitio.base}/`,
         scope: `${sitio.base}/`,
         display: 'standalone',

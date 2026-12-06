@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { fechaColombia, estadoCierre } from '../lib/fechas';
+import { fechaColombia, estadoCierre } from '@motor/lib/fechas';
 import { textoCierre, TEXTO_FECHA_CORTE, TEXTO_REGLA_FORMACION } from '../lib/alerta';
 
 interface Props {

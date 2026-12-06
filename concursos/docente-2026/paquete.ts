@@ -1,5 +1,5 @@
 import { definirPaquete, type PaqueteJson } from '../../src/motor/paquete';
-import paqueteJson from './paquete.json';
+import paqueteJson from './paquete.json' with { type: 'json' };
 
 export const PAQUETE = definirPaquete({
   // El JSON infiere `idioma: string`; el literal 'es-CO' lo fija la interfaz.

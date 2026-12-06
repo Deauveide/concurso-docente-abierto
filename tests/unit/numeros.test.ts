@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatearNumero, leerNumero } from '../../src/lib/numeros';
+import { formatearNumero, leerNumero, truncar2 } from '../../src/lib/numeros';
 
 describe('leerNumero', () => {
   it('vacío es 0', () => expect(leerNumero('')).toBe(0));
@@ -15,4 +15,11 @@ describe('formatearNumero', () => {
   it('usa coma decimal', () => expect(formatearNumero(11.7)).toBe('11,7'));
   it('enteros sin decimales', () => expect(formatearNumero(39)).toBe('39'));
   it('máximo 2 decimales', () => expect(formatearNumero(9.456)).toBe('9,46'));
+});
+
+describe('truncar2', () => {
+  it('no sufre error de coma flotante', () => {
+    expect(truncar2(2.35)).toBe(2.35);
+    expect(truncar2(1.999)).toBe(1.99);
+  });
 });

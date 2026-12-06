@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { PAQUETE } from '@concurso/paquete';
 import { MiRuta } from '../../islands/MiRuta';
 import { AREA_ACTIVA } from '@concurso/entrenamiento';
 import { NOMBRES_AREA } from '../../lib/nombres';
@@ -8,7 +9,7 @@ const area = NOMBRES_AREA[AREA_ACTIVA] ?? AREA_ACTIVA;
 ---
 <Base
   titulo={`Mi ruta · ${area}`}
-  descripcion="Tu plan del día, tu dominio por componente y por eje, y los trámites del concurso docente, con tu progreso guardado solo en este dispositivo."
+  descripcion={`Tu plan del día, tu dominio por componente y por eje, y los trámites del ${PAQUETE.json.sitio.concursoCorto}, con tu progreso guardado solo en este dispositivo.`}
 >
   <p class="antetitulo">Entrenamiento</p>
   <h1>Mi ruta · {area}</h1>

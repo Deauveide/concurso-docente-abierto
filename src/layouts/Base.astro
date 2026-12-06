@@ -13,14 +13,14 @@ const { titulo, descripcion = PAQUETE.json.sitio.descripcion } = Astro.props;
 const tituloCompleto = titulo === PAQUETE.json.sitio.nombre ? titulo : `${titulo} · ${PAQUETE.json.sitio.nombre}`;
 ---
 <!doctype html>
-<html lang="es-CO">
+<html lang={PAQUETE.json.sitio.idioma}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={descripcion} />
     <link rel="icon" href={enlace('/icono.svg')} type="image/svg+xml" />
     <link rel="manifest" href={enlace('/manifest.webmanifest')} />
-    <meta name="theme-color" content="#1d4e89" />
+    <meta name="theme-color" content={PAQUETE.json.sitio.colorTema} />
     <script is:inline defer src={enlace('/registerSW.js')}></script>
     <title>{tituloCompleto}</title>
   </head>
@@ -29,7 +29,7 @@ const tituloCompleto = titulo === PAQUETE.json.sitio.nombre ? titulo : `${titulo
     <header class="cabecera">
       <div class="cabecera-interior">
         <p class="nombre-sitio">{PAQUETE.json.sitio.nombre}</p>
-        <Navegacion />
+        <Navegacion enlaces={PAQUETE.json.navegacion} />
       </div>
     </header>
     <main id="contenido" tabindex="-1">
@@ -38,7 +38,7 @@ const tituloCompleto = titulo === PAQUETE.json.sitio.nombre ? titulo : `${titulo
     <footer class="pie">
       <p>
         Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode.es">CC BY-SA 4.0</a>,
-        con atribución a «Colaboradores de Concurso Docente Abierto» · Código bajo licencia MIT
+        con atribución a «Colaboradores de {PAQUETE.json.sitio.nombre}» · Código bajo licencia MIT
       </p>
     </footer>
   </body>

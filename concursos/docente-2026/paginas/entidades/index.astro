@@ -1,8 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
-import Base from '../../layouts/Base.astro';
-import ComparadorEntidades from '../../islands/ComparadorEntidades';
-import opec from '../../data/opec-lengua-castellana.json';
+import Base from '@motor/layouts/Base.astro';
+import ComparadorEntidades from '../../islas/ComparadorEntidades';
+import opec from '../../datos/opec-lengua-castellana.json';
 import type { DatosOpec } from '../../lib/entidades';
 
 const datos = opec as DatosOpec;

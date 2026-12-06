@@ -11,6 +11,20 @@
     "base": "/concurso-docente-abierto",
     "colorTema": "#1d4e89"
   },
-  "paginas": [],
-  "navegacion": []
+  "paginas": [
+    { "patron": "/", "archivo": "paginas/index.astro" },
+    { "patron": "/acerca/", "archivo": "paginas/acerca.astro" },
+    { "patron": "/herramientas/antecedentes/", "archivo": "paginas/herramientas/antecedentes.astro" },
+    { "patron": "/entidades/", "archivo": "paginas/entidades/index.astro" },
+    { "patron": "/entidades/[slug]/", "archivo": "paginas/entidades/[slug].astro" }
+  ],
+  "navegacion": [
+    { "texto": "Inicio", "ruta": "/" },
+    { "texto": "Entrenar", "ruta": "/entrenar/" },
+    { "texto": "Aprende", "ruta": "/aprende/" },
+    { "texto": "Ruta del concurso", "ruta": "/ruta/" },
+    { "texto": "Antecedentes", "ruta": "/herramientas/antecedentes/" },
+    { "texto": "Entidades", "ruta": "/entidades/" },
+    { "texto": "Acerca", "ruta": "/acerca/" }
+  ]
 }

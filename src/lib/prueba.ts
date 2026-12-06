@@ -1,6 +1,6 @@
 import type { PreguntaPublica } from './banco';
 import type { ComponentePractica } from './esquemas';
-import { truncar2 } from './antecedentes';
+import { truncar2 } from './numeros';
 import { EJES_REFERENCIA, UMBRAL_REPASO_EJE } from '@concurso/entrenamiento';
 
 export type ModoPrueba = 'diagnostico' | 'simulacro' | 'cuestionario';

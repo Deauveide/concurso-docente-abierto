@@ -14,3 +14,8 @@ export function leerNumero(texto: string): number | null {
 export function formatearNumero(x: number): string {
   return new Intl.NumberFormat('es-CO', { maximumFractionDigits: 2 }).format(x);
 }
+
+/** Trunca a 2 decimales sin el error de coma flotante (2.35 sigue siendo 2.35). */
+export function truncar2(x: number): number {
+  return Math.trunc(Number((x * 100).toFixed(6))) / 100;
+}

@@ -3,6 +3,6 @@ import { getViteConfig } from 'astro/config';
 
 export default getViteConfig({
   test: {
-    include: ['tests/unit/**/*.test.ts', 'tests/contenido/**/*.test.ts'],
+    include: ['tests/unit/**/*.test.ts', 'tests/contenido/**/*.test.ts', 'concursos/*/pruebas/**/*.test.ts'],
   },
 });

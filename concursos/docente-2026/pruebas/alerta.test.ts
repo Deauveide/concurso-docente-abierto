@@ -5,7 +5,7 @@ import {
   NOTA_INTENSIDAD_FORMACION,
   TEXTO_REGLA_FORMACION,
   TEXTO_FECHA_CORTE,
-} from '../../src/lib/alerta';
+} from '../lib/alerta';
 
 describe('textoCierre', () => {
   it('redacta cada estado', () => {

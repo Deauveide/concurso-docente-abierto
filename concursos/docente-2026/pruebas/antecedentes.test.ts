@@ -2,11 +2,10 @@ import { describe, expect, it } from 'vitest';
 import {
   calcularAntecedentes,
   rangoAntecedentes,
-  truncar2,
   type PerfilAntecedentes,
   type Supuestos,
-} from '../../src/lib/antecedentes';
-import { PERFIL_VACIO } from '../../src/lib/perfil-almacen';
+} from '../lib/antecedentes';
+import { PERFIL_VACIO } from '../lib/perfil-almacen';
 
 const s: Supuestos = { docenciaUniversitaria: 'relacionada' };
 
@@ -87,12 +86,5 @@ describe('calcularAntecedentes', () => {
 
   it('proyectos educativos suman 1 por año con tope 5', () => {
     expect(calcularAntecedentes({ ...PERFIL_VACIO, aniosProyectosEducativos: 9 }, s).desglose[5].puntos).toBe(5);
-  });
-});
-
-describe('truncar2', () => {
-  it('no sufre error de coma flotante', () => {
-    expect(truncar2(2.35)).toBe(2.35);
-    expect(truncar2(1.999)).toBe(1.99);
   });
 });

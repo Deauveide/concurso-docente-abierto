@@ -1,9 +1,9 @@
 import { readFileSync } from 'node:fs';
 import AxeBuilder from '@axe-core/playwright';
 import { test, expect } from '@playwright/test';
-import { formatearEntero, type DatosOpec } from '../../src/lib/entidades';
+import { formatearEntero, type DatosOpec } from '../../concursos/docente-2026/lib/entidades';
 
-const datos = JSON.parse(readFileSync('src/data/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
+const datos = JSON.parse(readFileSync('concursos/docente-2026/datos/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
 const tulua = datos.entidades.find((e) => e.slug === 'tulua');
 
 test.describe('fichas territoriales', () => {

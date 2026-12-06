@@ -5,7 +5,7 @@ import {
   ordenarEntidades,
   textoConteo,
   type Entidad,
-} from '../../src/lib/entidades';
+} from '../lib/entidades';
 
 const lista: Entidad[] = [
   {
