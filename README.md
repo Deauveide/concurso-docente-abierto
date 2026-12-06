@@ -16,10 +16,12 @@ npm run check      # verificación de tipos y de Astro (debe terminar sin errore
 npm run test:e2e   # pruebas de extremo a extremo (Playwright)
 ```
 
+El motor (`src/`) compila el paquete de un concurso (`concursos/<id>/`), que se elige con la variable `CONCURSO` (por defecto, `docente-2026`). `npm run verificar:paquetes` compila cada paquete y revisa que su sitio sea solo suyo.
+
 ## Licencias
 
 - Código: MIT (`LICENSE`).
-- Contenido (`concursos/docente-2026/contenido/` y `src/data/`): CC BY-SA 4.0 (`LICENSE-CONTENIDO.md`), con atribución a «Colaboradores de Concurso Docente Abierto».
+- Contenido (`concursos/*/contenido/` y `concursos/*/datos/`): CC BY-SA 4.0 (`LICENSE-CONTENIDO.md`), con atribución a «Colaboradores de Concurso Docente Abierto».
 
 ## Cómo aportar
 
