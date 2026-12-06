@@ -1,13 +1,13 @@
 {
   "astro.config.mjs": {
-    "mtime": 1795603671.4460983,
-    "seen": 1795603732.6817746,
+    "mtime": 1795622748.584996,
+    "seen": 1796584217.2719016,
     "ast_hash": "519a25fccfa35ee0303d6a08f8b41c0e",
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1795481773.9957101,
-    "seen": 1795540406.0547707,
+    "mtime": 1795622748.6440704,
+    "seen": 1796584217.271914,
     "ast_hash": "801b8b6b0f433f96d0f3a2aab3ad9bdd",
     "semantic_hash": ""
   },
@@ -24,15 +24,15 @@
     "semantic_hash": ""
   },
   "src/lib/rutas.ts": {
-    "mtime": 1795603259.2103949,
-    "seen": 1795603369.3660488,
+    "mtime": 1795622749.2141886,
+    "seen": 1796584217.2728188,
     "ast_hash": "39869b9588fd66c50cff4bbe3d8c588f",
     "semantic_hash": ""
   },
   "src/pages/index.astro": {
-    "mtime": 1795555044.388062,
-    "seen": 1795555427.3542807,
-    "ast_hash": "2cd4a09513c7d532b9df1275dc1157d7",
+    "mtime": 1795622749.2760637,
+    "seen": 1796584217.2728875,
+    "ast_hash": "13b8562f90d4a5b63e8750f9a7fd712d",
     "semantic_hash": ""
   },
   "tests/e2e/humo.spec.ts": {
@@ -42,8 +42,8 @@
     "semantic_hash": ""
   },
   "tests/unit/rutas.test.ts": {
-    "mtime": 1795603241.7236893,
-    "seen": 1795603369.3661864,
+    "mtime": 1795622749.4236937,
+    "seen": 1796584217.273049,
     "ast_hash": "e9f765f531f01d88d8b10d07cc131f3a",
     "semantic_hash": ""
   },
@@ -72,8 +72,8 @@
     "semantic_hash": ""
   },
   "src/content.config.ts": {
-    "mtime": 1795482153.8128304,
-    "seen": 1795540406.054824,
+    "mtime": 1795622748.652791,
+    "seen": 1796584217.2719693,
     "ast_hash": "6015e4b2813942528f26d0f3d778dca0",
     "semantic_hash": ""
   },
@@ -132,14 +132,14 @@
     "semantic_hash": ""
   },
   "src/lib/esquemas.ts": {
-    "mtime": 1795604471.9241695,
-    "seen": 1795604598.2387698,
+    "mtime": 1795622749.198558,
+    "seen": 1796584217.2727852,
     "ast_hash": "82118fd65b9f2d2228eeab792ee5d0d0",
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1795604471.9302058,
-    "seen": 1795604598.238841,
+    "mtime": 1795622749.2858586,
+    "seen": 1796584217.2729023,
     "ast_hash": "539b76bac9c34a79c9de3ded3f105c7d",
     "semantic_hash": ""
   },
@@ -150,14 +150,14 @@
     "semantic_hash": ""
   },
   "tests/unit/esquemas.test.ts": {
-    "mtime": 1795604450.8265207,
-    "seen": 1795604598.2389066,
+    "mtime": 1795622749.3654504,
+    "seen": 1796584217.2730155,
     "ast_hash": "3c8f363411de80dd1ab24dc15089749e",
     "semantic_hash": ""
   },
   "src/components/AvisoBorrador.astro": {
-    "mtime": 1795482333.6984665,
-    "seen": 1795540406.054778,
+    "mtime": 1795622748.6467392,
+    "seen": 1796584217.271931,
     "ast_hash": "1d39fdf1c7b8ef35ffb825ab49f9cea7",
     "semantic_hash": ""
   },
@@ -174,14 +174,14 @@
     "semantic_hash": ""
   },
   "src/components/Navegacion.astro": {
-    "mtime": 1795555044.3865514,
-    "seen": 1795555427.3538651,
-    "ast_hash": "43911c760b79b6ef8909518a663575a3",
+    "mtime": 1795622748.6467392,
+    "seen": 1796584217.271952,
+    "ast_hash": "3cc1589b912ec0a0a79b01b9b1863a9a",
     "semantic_hash": ""
   },
   "src/components/Procedencia.astro": {
-    "mtime": 1795482339.972677,
-    "seen": 1795540406.054801,
+    "mtime": 1795622748.648751,
+    "seen": 1796584217.2719538,
     "ast_hash": "e1e0e6b6e34094f766b582f55a68c12a",
     "semantic_hash": ""
   },
@@ -240,8 +240,8 @@
     "semantic_hash": ""
   },
   "tests/unit/procedencia.test.ts": {
-    "mtime": 1795482543.378497,
-    "seen": 1795540406.055195,
+    "mtime": 1795622749.372526,
+    "seen": 1796584217.273042,
     "ast_hash": "5ef03a6ce43c9ef4ed316d7b3f40e728",
     "semantic_hash": ""
   },
@@ -252,8 +252,8 @@
     "semantic_hash": ""
   },
   "src/config/concurso.ts": {
-    "mtime": 1795545334.3723428,
-    "seen": 1795545987.6806428,
+    "mtime": 1795622748.6502626,
+    "seen": 1796584217.271956,
     "ast_hash": "9223b72e4e51f6ce3e9bedacf6c71645",
     "semantic_hash": ""
   },
@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/portada.spec.ts": {
-    "mtime": 1795554837.205798,
-    "seen": 1795555427.35436,
-    "ast_hash": "f702f608777a7ae63813a2af7f54935c",
+    "mtime": 1795622749.301691,
+    "seen": 1796584217.2729588,
+    "ast_hash": "bd4fe4d1f5cf50130f086272681efe4d",
     "semantic_hash": ""
   },
   "tests/unit/alerta.test.ts": {
@@ -408,8 +408,8 @@
     "semantic_hash": ""
   },
   "src/content/fuentes/decreto-1075-2015.yaml": {
-    "mtime": 1795585882.2164865,
-    "seen": 1795586245.7123694,
+    "mtime": 1795622748.7402458,
+    "seen": 1796584217.2721248,
     "ast_hash": "5ca554ff54d2a40e84b381bf0d6f9da6",
     "semantic_hash": ""
   },
@@ -570,20 +570,20 @@
     "semantic_hash": ""
   },
   "src/pages/acerca.astro": {
-    "mtime": 1795555044.388062,
-    "seen": 1795555427.3541985,
-    "ast_hash": "b650089bf7e451d0aa5650654186a2f9",
+    "mtime": 1795622749.2187107,
+    "seen": 1796584217.2728333,
+    "ast_hash": "6bc9697ebe943eb80edb6996721eecc5",
     "semantic_hash": ""
   },
   "tests/e2e/accesibilidad.spec.ts": {
-    "mtime": 1795587890.8184602,
-    "seen": 1795600627.3880365,
+    "mtime": 1795622749.2878666,
+    "seen": 1796584217.2729146,
     "ast_hash": "d0b7b688243a21269176f44c5fe8429f",
     "semantic_hash": ""
   },
   "tests/e2e/sin-conexion.spec.ts": {
-    "mtime": 1795603633.1908073,
-    "seen": 1795603732.6831946,
+    "mtime": 1795622749.3374293,
+    "seen": 1796584217.2729764,
     "ast_hash": "9179eab4a993b30f56a4c0220989090f",
     "semantic_hash": ""
   },
@@ -618,1466 +618,1472 @@
     "semantic_hash": ""
   },
   "src/config/entrenamiento.ts": {
-    "mtime": 1795621788.2178092,
-    "seen": 1795622280.070566,
+    "mtime": 1795622748.6502626,
+    "seen": 1796584217.2719648,
     "ast_hash": "06025b6b57d2c30f3c8d7c2a3125246a",
     "semantic_hash": ""
   },
   "src/islands/Practica.tsx": {
-    "mtime": 1795620077.2357037,
-    "seen": 1795620433.363004,
+    "mtime": 1795622749.1627958,
+    "seen": 1796584217.2727213,
     "ast_hash": "0a7675633069cda50de7ecf0d0b681f6",
     "semantic_hash": ""
   },
   "src/islands/partes/AvisoAlmacen.tsx": {
-    "mtime": 1795482797.9114463,
-    "seen": 1795540406.0549555,
+    "mtime": 1795622749.1714098,
+    "seen": 1796584217.2727337,
     "ast_hash": "7761330226fcbce3549758f29dc1f0f0",
     "semantic_hash": ""
   },
   "src/islands/partes/Procedencia.tsx": {
-    "mtime": 1795482387.2545035,
-    "seen": 1795540406.0549638,
+    "mtime": 1795622749.1734257,
+    "seen": 1796584217.2727356,
     "ast_hash": "5317bb5952f03df286b83600858d8cea",
     "semantic_hash": ""
   },
   "src/lib/azar.ts": {
-    "mtime": 1795482354.1570418,
-    "seen": 1795540406.0549898,
+    "mtime": 1795622749.1784546,
+    "seen": 1796584217.2727625,
     "ast_hash": "13c7aef0f3d6cf592fa035ed1901c8ed",
     "semantic_hash": ""
   },
   "src/lib/banco.ts": {
-    "mtime": 1795543456.9953773,
-    "seen": 1795544529.0549514,
+    "mtime": 1795622749.1804626,
+    "seen": 1796584217.2727644,
     "ast_hash": "3d3b2d3e3f8c8e8b6ffb4b44a5476f59",
     "semantic_hash": ""
   },
   "src/lib/nombres.ts": {
-    "mtime": 1795482121.8034346,
-    "seen": 1795540406.0550065,
+    "mtime": 1795622749.198558,
+    "seen": 1796584217.2727892,
     "ast_hash": "0d8e09d610a6357e3c3f09b060fd2429",
     "semantic_hash": ""
   },
   "src/lib/practica.ts": {
-    "mtime": 1795482854.836252,
-    "seen": 1795540406.055019,
+    "mtime": 1795622749.2026203,
+    "seen": 1796584217.2728035,
     "ast_hash": "092db377b4c186f23b4c2b288f748c5a",
     "semantic_hash": ""
   },
   "src/lib/procedencia.ts": {
-    "mtime": 1795482592.804609,
-    "seen": 1795540406.0550208,
+    "mtime": 1795622749.2066429,
+    "seen": 1796584217.2728055,
     "ast_hash": "011d9839e13bf6051faf2e197cbfac4f",
     "semantic_hash": ""
   },
   "src/lib/progreso.ts": {
-    "mtime": 1795620059.5635927,
-    "seen": 1795620433.3630612,
+    "mtime": 1795622749.2076514,
+    "seen": 1796584217.2728071,
     "ast_hash": "180b0fc1331147c0d2b6779ca953f78d",
     "semantic_hash": ""
   },
   "src/lib/seleccion.ts": {
-    "mtime": 1795482380.4324994,
-    "seen": 1795540406.0550332,
+    "mtime": 1795622749.2141886,
+    "seen": 1796584217.2728205,
     "ast_hash": "b2a7353d38cd5edf8323a7eee0159ec1",
     "semantic_hash": ""
   },
   "src/pages/aprende/[...slug].astro": {
-    "mtime": 1795481868.8919303,
-    "seen": 1795540406.055046,
+    "mtime": 1795622749.2207212,
+    "seen": 1796584217.272835,
     "ast_hash": "4e214a78e3ee1a768ed6a81dc399e10e",
     "semantic_hash": ""
   },
   "src/pages/aprende/index.astro": {
-    "mtime": 1795481873.6043851,
-    "seen": 1795540406.055048,
+    "mtime": 1795622749.2227323,
+    "seen": 1796584217.272837,
     "ast_hash": "3107b8f2fb7bc73f6fc1b1ac830d2600",
     "semantic_hash": ""
   },
   "src/pages/entrenar/banco/[componente].json.ts": {
-    "mtime": 1795482396.200066,
-    "seen": 1795540406.0550606,
+    "mtime": 1795622749.224743,
+    "seen": 1796584217.2728493,
     "ast_hash": "92a1663c691fec8332777e36b96e7af9",
     "semantic_hash": ""
   },
   "src/pages/entrenar/practica/[componente].astro": {
-    "mtime": 1795604497.1420586,
-    "seen": 1795604598.2388203,
+    "mtime": 1795622749.2345479,
+    "seen": 1796584217.2728631,
     "ast_hash": "87dc19b309e1d1ecab7a747c8e8d31eb",
     "semantic_hash": ""
   },
   "src/pages/entrenar/practica/index.astro": {
-    "mtime": 1795604497.1400497,
-    "seen": 1795604598.2388222,
+    "mtime": 1795622749.2385714,
+    "seen": 1796584217.272865,
     "ast_hash": "43541e49441ad8fd9e42d1bb5e90f4e2",
     "semantic_hash": ""
   },
   "src/pages/entrenar/tarjetas.json.ts": {
-    "mtime": 1795482401.3279963,
-    "seen": 1795540406.055066,
+    "mtime": 1795622749.2740502,
+    "seen": 1796584217.2728837,
     "ast_hash": "c54a7a863201aa31e70f3471ba9786d4",
     "semantic_hash": ""
   },
   "tests/e2e/aprende.spec.ts": {
-    "mtime": 1795482021.9776704,
-    "seen": 1795540406.0551074,
+    "mtime": 1795622749.2878666,
+    "seen": 1796584217.2729187,
     "ast_hash": "1aaeae1b8c4a69c59b719ecc14c5b2cc",
     "semantic_hash": ""
   },
   "tests/e2e/ayudas.ts": {
-    "mtime": 1795482497.4334314,
-    "seen": 1795540406.0551093,
+    "mtime": 1795622749.2898788,
+    "seen": 1796584217.2729206,
     "ast_hash": "bc2d1776802c64e2ab3eadce42cbe602",
     "semantic_hash": ""
   },
   "tests/e2e/banco.spec.ts": {
-    "mtime": 1795482504.586252,
-    "seen": 1795540406.0551174,
+    "mtime": 1795622749.2918882,
+    "seen": 1796584217.2729294,
     "ast_hash": "ca2c77d940e1e5d56451da31a0011b92",
     "semantic_hash": ""
   },
   "tests/e2e/datos/banco-prueba.ts": {
-    "mtime": 1795543519.0416634,
-    "seen": 1795544529.0551763,
+    "mtime": 1795622749.2976668,
+    "seen": 1796584217.2729394,
     "ast_hash": "7a397de900aaa54ca0c764a9d2e6b48e",
     "semantic_hash": ""
   },
   "tests/e2e/practica.spec.ts": {
-    "mtime": 1795619987.8573675,
-    "seen": 1795620433.3631933,
+    "mtime": 1795622749.3037033,
+    "seen": 1796584217.2729602,
     "ast_hash": "7cacd89e391b652d342bfb7fb0f2c5a4",
     "semantic_hash": ""
   },
   "tests/unit/azar.test.ts": {
-    "mtime": 1795482411.8942301,
-    "seen": 1795540406.0551562,
+    "mtime": 1795622749.356313,
+    "seen": 1796584217.2729912,
     "ast_hash": "8ea62590a886ae92af8ebb7ef2ca3bf7",
     "semantic_hash": ""
   },
   "tests/unit/banco.test.ts": {
-    "mtime": 1795543426.036893,
-    "seen": 1795544529.0552375,
+    "mtime": 1795622749.3583221,
+    "seen": 1796584217.2729933,
     "ast_hash": "1d8ec0f2e3002afe4209e390d22f7c90",
     "semantic_hash": ""
   },
   "tests/unit/entrenamiento.test.ts": {
-    "mtime": 1795621771.4832406,
-    "seen": 1795622280.072507,
+    "mtime": 1795622749.363439,
+    "seen": 1796584217.2730138,
     "ast_hash": "34dc34e5d4b73068af8800fdcae3b5ed",
     "semantic_hash": ""
   },
   "tests/unit/nombres.test.ts": {
-    "mtime": 1795482128.1206264,
-    "seen": 1795540406.0551808,
+    "mtime": 1795622749.3654504,
+    "seen": 1796584217.2730193,
     "ast_hash": "48561153e1dfcbe5cc5578ff67c7050b",
     "semantic_hash": ""
   },
   "tests/unit/practica.test.ts": {
-    "mtime": 1795482866.0031166,
-    "seen": 1795540406.0551932,
+    "mtime": 1795622749.3694754,
+    "seen": 1796584217.2730336,
     "ast_hash": "832d5bdc06e8d131203f6b44e6ad75d5",
     "semantic_hash": ""
   },
   "tests/unit/progreso.test.ts": {
-    "mtime": 1795619840.6791763,
-    "seen": 1795620433.3633506,
+    "mtime": 1795622749.3745394,
+    "seen": 1796584217.2730436,
     "ast_hash": "2749729228b68f5de1fc0d22b9219480",
     "semantic_hash": ""
   },
   "tests/unit/seleccion.test.ts": {
-    "mtime": 1795543519.0416634,
-    "seen": 1795544529.0553012,
+    "mtime": 1795622749.4279432,
+    "seen": 1796584217.2730572,
     "ast_hash": "19aaecbaf9e1b43fb9e142a2578a5dfe",
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/prueba-escrita.mdx": {
-    "mtime": 1795621788.2203329,
-    "seen": 1795622280.072578,
+    "mtime": 1795622748.8053594,
+    "seen": 1796584217.273125,
     "ast_hash": "712fbd7f962fa3fc40bd445d35022bf4",
     "semantic_hash": ""
   },
   "src/islands/Repaso.tsx": {
-    "mtime": 1795541488.6125798,
-    "seen": 1795541598.2424166,
+    "mtime": 1795622749.1668298,
+    "seen": 1796584217.272732,
     "ast_hash": "025d4dac971b8b0072a77e9cd02cdeee",
     "semantic_hash": ""
   },
   "src/lib/repaso.ts": {
-    "mtime": 1795540623.903139,
-    "seen": 1795540885.250504,
+    "mtime": 1795622749.2121618,
+    "seen": 1796584217.272817,
     "ast_hash": "64655ffb036a85b4ad50c709a6a0bff6",
     "semantic_hash": ""
   },
   "src/pages/entrenar/repaso.astro": {
-    "mtime": 1795540689.4651005,
-    "seen": 1795540885.2505827,
+    "mtime": 1795622749.253304,
+    "seen": 1796584217.2728732,
     "ast_hash": "ea44e2a0cd7d540b680e575a7c591819",
     "semantic_hash": ""
   },
   "tests/e2e/repaso.spec.ts": {
-    "mtime": 1795541433.9240663,
-    "seen": 1795541598.2427425,
-    "ast_hash": "02d6337361c8a40648903c4fe6cca14e",
+    "mtime": 1795622749.3077264,
+    "seen": 1796584217.2729704,
+    "ast_hash": "e73f2732e5799954ea1c842bf5639771",
     "semantic_hash": ""
   },
   "tests/unit/repaso.test.ts": {
-    "mtime": 1795541347.317724,
-    "seen": 1795541598.2428093,
-    "ast_hash": "c9cd5c9eda52681095f75b4bb2e330fe",
+    "mtime": 1795622749.4199297,
+    "seen": 1796584217.2730472,
+    "ast_hash": "14b510557ec6618d993c7b845bf3c6a8",
     "semantic_hash": ""
   },
   "src/islands/Prueba.tsx": {
-    "mtime": 1795620059.5600586,
-    "seen": 1795620433.363007,
+    "mtime": 1795622749.1648045,
+    "seen": 1796584217.2727299,
     "ast_hash": "92e5844628c0c44f5faeeebaa0751db2",
     "semantic_hash": ""
   },
   "src/islands/partes/VistaPregunta.tsx": {
-    "mtime": 1795604187.179296,
-    "seen": 1795604288.932172,
+    "mtime": 1795622749.1774435,
+    "seen": 1796584217.2727373,
     "ast_hash": "1fb0f06b694d05a326fc001e71bc149f",
     "semantic_hash": ""
   },
   "src/lib/prueba.ts": {
-    "mtime": 1795604524.8103776,
-    "seen": 1795604598.2387884,
+    "mtime": 1795622749.2096777,
+    "seen": 1796584217.2728088,
     "ast_hash": "acea28bd1c054ae1ea9ed3d960ca3b06",
     "semantic_hash": ""
   },
   "src/lib/sesion-prueba.ts": {
-    "mtime": 1795546203.9228802,
-    "seen": 1795546318.517081,
+    "mtime": 1795622749.2166996,
+    "seen": 1796584217.2728224,
     "ast_hash": "cc21d30516c84cb0fb921a5483be5a21",
     "semantic_hash": ""
   },
   "src/pages/entrenar/diagnostico.astro": {
-    "mtime": 1795543892.5245745,
-    "seen": 1795544529.0550835,
+    "mtime": 1795622749.2287667,
+    "seen": 1796584217.2728596,
     "ast_hash": "c59e30db03f0cd59a56fb30d5b160914",
     "semantic_hash": ""
   },
   "src/pages/entrenar/simulacro.astro": {
-    "mtime": 1795543892.5266294,
-    "seen": 1795544529.0551105,
+    "mtime": 1795622749.2720351,
+    "seen": 1796584217.2728753,
     "ast_hash": "03b76bd9130dbf34e46148513a6fe182",
     "semantic_hash": ""
   },
   "tests/e2e/prueba.spec.ts": {
-    "mtime": 1795544959.3426783,
-    "seen": 1795545083.4453025,
+    "mtime": 1795622749.305714,
+    "seen": 1796584217.272962,
     "ast_hash": "6dbea819227936311ba6d4eb90377b0e",
     "semantic_hash": ""
   },
   "tests/unit/prueba.test.ts": {
-    "mtime": 1795604516.1556935,
-    "seen": 1795604598.2389247,
+    "mtime": 1795622749.4159095,
+    "seen": 1796584217.2730455,
     "ast_hash": "fd446cec832d377157efd331e8fd4cd3",
     "semantic_hash": ""
   },
   "tests/unit/sesion-prueba.test.ts": {
-    "mtime": 1795546204.0728633,
-    "seen": 1795546318.5172546,
-    "ast_hash": "1e88fed0e9009715db8eaeb09920037d",
+    "mtime": 1795622749.431963,
+    "seen": 1796584217.2730594,
+    "ast_hash": "afe81b167517c1709dc99f8f4d44c0e6",
     "semantic_hash": ""
   },
   "src/content/fuentes/conmerito-simulacros-2026.yaml": {
-    "mtime": 1795621788.2223341,
-    "seen": 1795622280.0708246,
+    "mtime": 1795622748.738229,
+    "seen": 1796584217.2721176,
     "ast_hash": "aca0857d67154d8caba0c9b8172dda57",
     "semantic_hash": ""
   },
   "src/islands/Cuestionario.tsx": {
-    "mtime": 1795604533.7825563,
-    "seen": 1795604598.2387304,
+    "mtime": 1795622749.1607869,
+    "seen": 1796584217.2727168,
     "ast_hash": "642018c6eceff6b14e075438ba6ec85c",
     "semantic_hash": ""
   },
   "src/lib/cuestionario.ts": {
-    "mtime": 1795543479.8429687,
-    "seen": 1795544529.054955,
+    "mtime": 1795622749.1824727,
+    "seen": 1796584217.272766,
     "ast_hash": "0a93b695c29601465d4601c21ab4d09e",
     "semantic_hash": ""
   },
   "src/pages/entrenar/cuestionario.astro": {
-    "mtime": 1795543958.6587372,
-    "seen": 1795544529.0550778,
+    "mtime": 1795622749.224743,
+    "seen": 1796584217.2728577,
     "ast_hash": "28af7c6a88b08a98975eb5b8dbf527e4",
     "semantic_hash": ""
   },
   "tests/e2e/cuestionario.spec.ts": {
-    "mtime": 1795604127.6250968,
-    "seen": 1795604288.932521,
+    "mtime": 1795622749.2939003,
+    "seen": 1796584217.2729313,
     "ast_hash": "bd6601c6d45e8ebbd0897c006fde4c17",
     "semantic_hash": ""
   },
   "tests/unit/cuestionario.test.ts": {
-    "mtime": 1795543327.642397,
-    "seen": 1795544529.055241,
+    "mtime": 1795622749.3594115,
+    "seen": 1796584217.2730014,
     "ast_hash": "e97673b64849dac9edc8d396dd7f999f",
     "semantic_hash": ""
   },
   "src/islands/MiRuta.tsx": {
-    "mtime": 1795620059.5584886,
-    "seen": 1795620433.3629992,
+    "mtime": 1795622749.1627958,
+    "seen": 1796584217.2727191,
     "ast_hash": "f4e1f35f55578f945548aef1bb3bf43a",
     "semantic_hash": ""
   },
   "src/lib/dominio.ts": {
-    "mtime": 1795620059.5625837,
-    "seen": 1795620433.3630373,
+    "mtime": 1795622749.1844828,
+    "seen": 1796584217.272768,
     "ast_hash": "7b724ed2a46297b75d0e564b329d6f84",
     "semantic_hash": ""
   },
   "src/lib/plan.ts": {
-    "mtime": 1795603947.3322375,
-    "seen": 1795604071.2438712,
+    "mtime": 1795622749.20057,
+    "seen": 1796584217.2728016,
     "ast_hash": "feec432c5754af67313e136b5b3bdefe",
     "semantic_hash": ""
   },
   "src/pages/entrenar/index.astro": {
-    "mtime": 1795545530.7845435,
-    "seen": 1795545987.6811514,
+    "mtime": 1795622749.2307806,
+    "seen": 1796584217.2728615,
     "ast_hash": "840785db90a62442dd8d627767f6abdd",
     "semantic_hash": ""
   },
   "tests/e2e/mi-ruta.spec.ts": {
-    "mtime": 1795619974.6296604,
-    "seen": 1795620433.363173,
+    "mtime": 1795622749.2976668,
+    "seen": 1796584217.272955,
     "ast_hash": "25e28d29ea80e8bdc4c3538b672f9b15",
     "semantic_hash": ""
   },
   "tests/unit/dominio.test.ts": {
-    "mtime": 1795619806.00082,
-    "seen": 1795620433.3632693,
+    "mtime": 1795622749.3614275,
+    "seen": 1796584217.2730033,
     "ast_hash": "9c1d52d175c74ecf5c5dae96f9b0aa03",
     "semantic_hash": ""
   },
   "tests/unit/plan.test.ts": {
-    "mtime": 1795619815.1373897,
-    "seen": 1795620433.3633273,
+    "mtime": 1795622749.3674636,
+    "seen": 1796584217.2730317,
     "ast_hash": "0fb8fef2eee882c4a189055d82630d7a",
     "semantic_hash": ""
   },
   "src/pages/revision.astro": {
-    "mtime": 1795555044.6415818,
-    "seen": 1795555427.3542867,
+    "mtime": 1795622749.2760637,
+    "seen": 1796584217.2728894,
     "ast_hash": "d78f3c8654080123981dbd5a52e588b3",
     "semantic_hash": ""
   },
   "tests/e2e/navegacion.spec.ts": {
-    "mtime": 1795554836.9019825,
-    "seen": 1795555427.354358,
+    "mtime": 1795622749.2996786,
+    "seen": 1796584217.2729568,
     "ast_hash": "0bbb403e0b06ac55e92dd1683c43bf0c",
     "semantic_hash": ""
   },
   "tests/e2e/revision.spec.ts": {
-    "mtime": 1795554837.0074615,
-    "seen": 1795555427.3543804,
+    "mtime": 1795622749.309736,
+    "seen": 1796584217.2729723,
     "ast_hash": "67700731c139d25b32f2f74e62c037e8",
     "semantic_hash": ""
   },
   "src/content/casos/lectura-critica/aviso-semana-de-la-lectura-accesible.yaml": {
-    "mtime": 1795556420.2225637,
-    "seen": 1795557445.3936229,
+    "mtime": 1795622748.687943,
+    "seen": 1796584217.2720087,
     "ast_hash": "e310f8862d216a69a1b5da131826fe15",
     "semantic_hash": ""
   },
   "src/content/casos/lectura-critica/columna-la-cosecha-tambien-ensena.yaml": {
-    "mtime": 1795556407.1935394,
-    "seen": 1795557445.393627,
+    "mtime": 1795622748.689954,
+    "seen": 1796584217.2720108,
     "ast_hash": "56438498df06f8594b67df2ce6a5945d",
     "semantic_hash": ""
   },
   "src/content/casos/lectura-critica/cuento-los-nombres-del-rio.yaml": {
-    "mtime": 1795556416.0172563,
-    "seen": 1795557445.3936307,
+    "mtime": 1795622748.6939766,
+    "seen": 1796584217.2720127,
     "ast_hash": "901cbab1216bac16c40ece48e20aac7c",
     "semantic_hash": ""
   },
   "src/content/casos/lectura-critica/leer-en-dos-lenguas-en-la-guajira.yaml": {
-    "mtime": 1795560006.1791553,
-    "seen": 1795560158.3055804,
-    "ast_hash": "59afa208654878d7a21fec7a853f487f",
+    "mtime": 1795622748.6939766,
+    "seen": 1796584217.272021,
+    "ast_hash": "280c713b9c0c72a78c2f7c37c348d776",
     "semantic_hash": ""
   },
   "src/content/fuentes/icfes-cuadernillo-lectura-critica-saber-pro-2026.yaml": {
-    "mtime": 1795556317.3457887,
-    "seen": 1795557445.393704,
+    "mtime": 1795622748.7442856,
+    "seen": 1796584217.2721412,
     "ast_hash": "01e540095e280a8e600cd8a6baf3ef3b",
     "semantic_hash": ""
   },
   "src/content/fuentes/icfes-marco-lectura-critica-2021.yaml": {
-    "mtime": 1795556365.188897,
-    "seen": 1795557445.3937066,
+    "mtime": 1795622748.7442856,
+    "seen": 1796584217.2721496,
     "ast_hash": "369cddf2137ac956ff1959dcb147e268",
     "semantic_hash": ""
   },
   "src/content/fuentes/ley-1381-2010.yaml": {
-    "mtime": 1795556317.4149106,
-    "seen": 1795557445.3937106,
+    "mtime": 1795622748.7503176,
+    "seen": 1796584217.2721634,
     "ast_hash": "40aeb7254b9535e2bde5827ed9ef9912",
     "semantic_hash": ""
   },
   "src/content/fuentes/mincultura-caracterizacion-wayuu.yaml": {
-    "mtime": 1795556317.4766946,
-    "seen": 1795557445.3937168,
+    "mtime": 1795622748.7620385,
+    "seen": 1796584217.272198,
     "ast_hash": "d85ec08f7c4c426be987fe0ceada5b08",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/aviso-1-inscripcion-previa.yaml": {
-    "mtime": 1795557233.0494595,
-    "seen": 1795557445.3937619,
+    "mtime": 1795622748.888255,
+    "seen": 1796584217.2723544,
     "ast_hash": "0f9162884e11719e3f6fd973c832c005",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/aviso-2-interpretacion-en-lengua-de-senas.yaml": {
-    "mtime": 1795557233.0494595,
-    "seen": 1795557445.393767,
+    "mtime": 1795622748.8902647,
+    "seen": 1796584217.2723565,
     "ast_hash": "9841058451343260559e578f64848c40",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/aviso-3-la-nota-al-pie.yaml": {
-    "mtime": 1795557233.0494595,
-    "seen": 1795557445.3937726,
+    "mtime": 1795622748.8942971,
+    "seen": 1796584217.2723584,
     "ast_hash": "2abeb6bcab60f62235b2f9922a12f7e5",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/aviso-4-acceso-al-taller.yaml": {
-    "mtime": 1795604875.1212027,
-    "seen": 1795617305.5253916,
+    "mtime": 1795622748.8983288,
+    "seen": 1796584217.2723665,
     "ast_hash": "95ad95b52a51554314b5aa6bf7ae9fee",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/cosecha-1-lo-que-hacen-hoy.yaml": {
-    "mtime": 1795560006.1769743,
-    "seen": 1795560158.3056614,
-    "ast_hash": "a215a34d249a9829dc7b26dcc585d18b",
+    "mtime": 1795622748.90034,
+    "seen": 1796584217.2723684,
+    "ast_hash": "ca0c51021cb31364740ec71e961d3f6e",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/cosecha-2-tesis.yaml": {
-    "mtime": 1795557233.0381577,
-    "seen": 1795557445.393786,
+    "mtime": 1795622748.9020927,
+    "seen": 1796584217.27237,
     "ast_hash": "c8778997c32a2dc9a12cfb69742410b0",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/cosecha-3-funcion-de-la-objecion.yaml": {
-    "mtime": 1795557233.0381577,
-    "seen": 1795557445.3937888,
+    "mtime": 1795622748.9046073,
+    "seen": 1796584217.2723722,
     "ast_hash": "561f84808264ccfadc4e28854c5cb276",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/cosecha-4-vacio-del-argumento.yaml": {
-    "mtime": 1795604912.5898435,
-    "seen": 1795617305.5254173,
+    "mtime": 1795622748.9141786,
+    "seen": 1796584217.2723742,
     "ast_hash": "602e661fbe469c2528f659030e870160",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/guajira-1-quien-decide.yaml": {
-    "mtime": 1795557233.0399103,
-    "seen": 1795557445.393797,
+    "mtime": 1795622748.9245553,
+    "seen": 1796584217.2723827,
     "ast_hash": "d7b0faa87a82c0dcd71020c1af4a935c",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/guajira-2-organizacion-del-texto.yaml": {
-    "mtime": 1795557233.0419211,
-    "seen": 1795557445.3938024,
+    "mtime": 1795622748.9265666,
+    "seen": 1796584217.2723844,
     "ast_hash": "6b037a59c51aaf3ee4a7e90d17dddb6c",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/guajira-3-respuesta-a-una-objecion.yaml": {
-    "mtime": 1795557233.0434315,
-    "seen": 1795557445.393808,
+    "mtime": 1795622748.9285772,
+    "seen": 1796584217.2723863,
     "ast_hash": "361ed0c7819030f0cbd11a34aee1d081",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/rio-1-la-tarea-de-la-grabadora.yaml": {
-    "mtime": 1795557233.0434315,
-    "seen": 1795557445.3938127,
+    "mtime": 1795622748.930589,
+    "seen": 1796584217.272388,
     "ast_hash": "f69ec40338c7eb24c191a5e766d15428",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/rio-2-la-linea-sin-letrero.yaml": {
-    "mtime": 1795557233.045441,
-    "seen": 1795557445.39382,
+    "mtime": 1795622748.9326005,
+    "seen": 1796584217.27239,
     "ast_hash": "10478aa70e0a7d297ac8ec5ab39cffb3",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/rio-3-el-silencio-de-la-abuela.yaml": {
-    "mtime": 1795557233.045441,
-    "seen": 1795557445.3938255,
+    "mtime": 1795622748.9336095,
+    "seen": 1796584217.2723987,
     "ast_hash": "7acd567b1c2d069183364615d10d15a9",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/rio-4-el-gesto-del-padre.yaml": {
-    "mtime": 1795557233.0474505,
-    "seen": 1795557445.393831,
+    "mtime": 1795622748.9356189,
+    "seen": 1796584217.272407,
     "ast_hash": "724d3e921d9c263c4dbb0038e6b9bc01",
     "semantic_hash": ""
   },
   "src/content/preguntas/lectura-critica/rio-5-la-memoria-del-lugar.yaml": {
-    "mtime": 1795557233.0474505,
-    "seen": 1795557445.3938363,
+    "mtime": 1795622748.93952,
+    "seen": 1796584217.2724087,
     "ast_hash": "6f722ed9119bf20d27bd0054ffec0799",
     "semantic_hash": ""
   },
   "src/content/tarjetas/lectura-critica/argumento.yaml": {
-    "mtime": 1795556657.458091,
-    "seen": 1795557445.393842,
+    "mtime": 1795622749.0688252,
+    "seen": 1796584217.2725933,
     "ast_hash": "af192503beaa2e1f4d29c858ce23a4e6",
     "semantic_hash": ""
   },
   "src/content/tarjetas/lectura-critica/inferencia.yaml": {
-    "mtime": 1795556637.4564703,
-    "seen": 1795557445.3938465,
+    "mtime": 1795622749.070837,
+    "seen": 1796584217.272595,
     "ast_hash": "db5e6716f7b15546df9225c01d68b279",
     "semantic_hash": ""
   },
   "src/content/tarjetas/lectura-critica/intencion-comunicativa.yaml": {
-    "mtime": 1795556637.4564703,
-    "seen": 1795557445.3938506,
+    "mtime": 1795622749.0881991,
+    "seen": 1796584217.2725968,
     "ast_hash": "9e46752eadcdc5629b18a58d7094e3e6",
     "semantic_hash": ""
   },
   "src/content/tarjetas/lectura-critica/secuencia-explicativa.yaml": {
-    "mtime": 1795556657.459848,
-    "seen": 1795557445.3938553,
+    "mtime": 1795622749.090209,
+    "seen": 1796584217.2726054,
     "ast_hash": "a5ffcab9ee65451ad7c9429c5e4256cf",
     "semantic_hash": ""
   },
   "src/content/tarjetas/lectura-critica/tesis.yaml": {
-    "mtime": 1795556637.4486814,
-    "seen": 1795557445.3938582,
+    "mtime": 1795622749.0922234,
+    "seen": 1796584217.2726073,
     "ast_hash": "4ab62d54f04643d116ccc1701ab2000d",
     "semantic_hash": ""
   },
   "src/content/tarjetas/lectura-critica/textos-continuos-y-discontinuos.yaml": {
-    "mtime": 1795556637.4584825,
-    "seen": 1795557445.3938637,
+    "mtime": 1795622749.0942338,
+    "seen": 1796584217.272609,
     "ast_hash": "6c588cbf31bbf2d3a59fb779d380be37",
     "semantic_hash": ""
   },
   "src/content/tarjetas/lectura-critica/tipologia-textual.yaml": {
-    "mtime": 1795556637.4604921,
-    "seen": 1795557445.3938687,
+    "mtime": 1795622749.0957434,
+    "seen": 1796584217.272611,
     "ast_hash": "18df0bee7f4a269a9ef84628518bdb79",
     "semantic_hash": ""
   },
   "src/content/tarjetas/lectura-critica/tres-afirmaciones.yaml": {
-    "mtime": 1795556657.4618604,
-    "seen": 1795557445.3938744,
+    "mtime": 1795622749.0957434,
+    "seen": 1796584217.272619,
     "ast_hash": "f499140fad995769994dabddc5d1bd3a",
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/lectura-critica/que-evalua.mdx": {
-    "mtime": 1795560006.180379,
-    "seen": 1795560158.3059933,
-    "ast_hash": "61b25c8ab3c5176d36c7ae5c5f47d581",
+    "mtime": 1795622748.7977583,
+    "seen": 1796584217.2731147,
+    "ast_hash": "8c6abad1ecd729e924cb3f6c04a57d4a",
     "semantic_hash": ""
   },
   "src/content/casos/razonamiento-cuantitativo/asistencia-en-una-semana-de-lluvias.yaml": {
-    "mtime": 1795562754.7844744,
-    "seen": 1795562774.0731633,
+    "mtime": 1795622748.711311,
+    "seen": 1796584217.2720401,
     "ast_hash": "3c4e955d269a866239c29f99f87bda5d",
     "semantic_hash": ""
   },
   "src/content/casos/razonamiento-cuantitativo/el-restaurante-escolar-y-la-pesca.yaml": {
-    "mtime": 1795561090.0634317,
-    "seen": 1795561761.6125617,
+    "mtime": 1795622748.7153327,
+    "seen": 1796584217.272042,
     "ast_hash": "f2266053a42148d99bae4f18f8723f15",
     "semantic_hash": ""
   },
   "src/content/casos/razonamiento-cuantitativo/la-ruta-escolar-de-las-veredas.yaml": {
-    "mtime": 1795561090.1957536,
-    "seen": 1795561761.6125672,
+    "mtime": 1795622748.7193544,
+    "seen": 1796584217.2720437,
     "ast_hash": "2baca4a7130f3bdc82bc9aedca21c7e9",
     "semantic_hash": ""
   },
   "src/content/casos/razonamiento-cuantitativo/matricula-de-cuatro-sedes.yaml": {
-    "mtime": 1795562411.3099697,
-    "seen": 1795562615.1621773,
+    "mtime": 1795622748.7311645,
+    "seen": 1796584217.2720523,
     "ast_hash": "6a3710baba455aa2cd1b0a663876f49c",
     "semantic_hash": ""
   },
   "src/content/casos/razonamiento-cuantitativo/presupuesto-de-una-salida-pedagogica.yaml": {
-    "mtime": 1795561090.133402,
-    "seen": 1795561761.6125817,
+    "mtime": 1795622748.736198,
+    "seen": 1796584217.2720542,
     "ast_hash": "7c5e3c87d40dffae4205b0e962e88307",
     "semantic_hash": ""
   },
   "src/content/fuentes/icfes-marco-razonamiento-cuantitativo-2023.yaml": {
-    "mtime": 1795561059.3640633,
-    "seen": 1795561761.6128883,
+    "mtime": 1795622748.7462974,
+    "seen": 1796584217.2721577,
     "ast_hash": "c6e37b1156543dc827a20ad05c7f208d",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/almuerzos-1-combinaciones.yaml": {
-    "mtime": 1795561251.7995315,
-    "seen": 1795561761.613289,
+    "mtime": 1795622748.9896836,
+    "seen": 1796584217.2724617,
     "ast_hash": "49609bf9da6a55fbaa51855fd41d6bfc",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/asistencia-1-el-jueves.yaml": {
-    "mtime": 1795561274.4832594,
-    "seen": 1795561761.6132956,
+    "mtime": 1795622748.9896836,
+    "seen": 1796584217.27247,
     "ast_hash": "26d9f0a145f632b298051504126bcb56",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/asistencia-2-la-mediana.yaml": {
-    "mtime": 1795561274.6049242,
-    "seen": 1795561761.6133018,
+    "mtime": 1795622748.9937215,
+    "seen": 1796584217.2724721,
     "ast_hash": "eef71cbbac14aecd2b072fd4305eae50",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/asistencia-3-un-numero-representativo.yaml": {
-    "mtime": 1795562674.3030574,
-    "seen": 1795562774.0735023,
+    "mtime": 1795622748.9957345,
+    "seen": 1796584217.272474,
     "ast_hash": "c41e1478d65ed5a5ef3db1ac24016f3e",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/matricula-1-peso-de-la-central.yaml": {
-    "mtime": 1795561121.0723746,
-    "seen": 1795561761.6133156,
+    "mtime": 1795622748.9977489,
+    "seen": 1796584217.2724762,
     "ast_hash": "5d86143d76bf153e7c2c3aada609b1f8",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/matricula-2-mayor-aumento-porcentual.yaml": {
-    "mtime": 1795561274.2049725,
-    "seen": 1795561761.6133223,
+    "mtime": 1795622748.9997609,
+    "seen": 1796584217.2724845,
     "ast_hash": "ba22d5a4504447fd853dec47e5a8ddeb",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/matricula-3-sumar-porcentajes.yaml": {
-    "mtime": 1795562411.310871,
-    "seen": 1795562615.1625903,
+    "mtime": 1795622748.9997609,
+    "seen": 1796584217.2724867,
     "ast_hash": "d5356730e00ce42ade318dceca7e5d49",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/restaurante-1-pescado-para-180.yaml": {
-    "mtime": 1795561218.9618616,
-    "seen": 1795561761.6133344,
+    "mtime": 1795622749.0017748,
+    "seen": 1796584217.272495,
     "ast_hash": "22dce9a4f7bbc622ff603593f38f8f4d",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/restaurante-2-el-porcentaje-del-pescado.yaml": {
-    "mtime": 1795561225.5285878,
-    "seen": 1795561761.6133406,
+    "mtime": 1795622749.0037894,
+    "seen": 1796584217.272497,
     "ast_hash": "df977bb68c93d693a6041c1a49c19932",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/ruta-1-numero-de-viajes.yaml": {
-    "mtime": 1795561241.917311,
-    "seen": 1795561761.6133466,
+    "mtime": 1795622749.0037894,
+    "seen": 1796584217.2724986,
     "ast_hash": "b8ebfdea37125aadd964906dca652b0f",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/ruta-2-hora-del-tercer-viaje.yaml": {
-    "mtime": 1795561246.6677651,
-    "seen": 1795561761.6133516,
+    "mtime": 1795622749.0058036,
+    "seen": 1796584217.272501,
     "ast_hash": "4437bdab661b81b3163c6fa007c6a3c0",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/salida-1-costo-total.yaml": {
-    "mtime": 1795561231.4462872,
-    "seen": 1795561761.6133573,
+    "mtime": 1795622749.0078175,
+    "seen": 1796584217.272509,
     "ast_hash": "572b58ceb9d62dedb4e2817192f5a6c5",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/salida-2-costo-por-estudiante.yaml": {
-    "mtime": 1795561237.331914,
-    "seen": 1795561761.6133628,
+    "mtime": 1795622749.0098338,
+    "seen": 1796584217.2725112,
     "ast_hash": "0a41a6aa3eb41e0b6dc84d1cf1285019",
     "semantic_hash": ""
   },
   "src/content/preguntas/razonamiento-cuantitativo/sorteo-1-taller-de-huerta.yaml": {
-    "mtime": 1795561257.125741,
-    "seen": 1795561761.6133683,
+    "mtime": 1795622749.0115914,
+    "seen": 1796584217.272513,
     "ast_hash": "50f10389fb8eddc8d5eda876e33932ab",
     "semantic_hash": ""
   },
   "src/content/tarjetas/razonamiento-cuantitativo/cambio-porcentual.yaml": {
-    "mtime": 1795561299.8704138,
-    "seen": 1795561761.6134365,
+    "mtime": 1795622749.1433697,
+    "seen": 1796584217.2726734,
     "ast_hash": "cacd3391f241c57b0cbf8e2fd8c8c528",
     "semantic_hash": ""
   },
   "src/content/tarjetas/razonamiento-cuantitativo/costo-fijo-y-costo-variable.yaml": {
-    "mtime": 1795561300.5423784,
-    "seen": 1795561761.613442,
+    "mtime": 1795622749.1453822,
+    "seen": 1796584217.272675,
     "ast_hash": "54e47930b4e3365728bc75301dafc80b",
     "semantic_hash": ""
   },
   "src/content/tarjetas/razonamiento-cuantitativo/media-y-mediana.yaml": {
-    "mtime": 1795561300.1336725,
-    "seen": 1795561761.613448,
+    "mtime": 1795622749.1478944,
+    "seen": 1796584217.2726834,
     "ast_hash": "10c70813f1a43b3815dd53e2a50cdfc1",
     "semantic_hash": ""
   },
   "src/content/tarjetas/razonamiento-cuantitativo/porcentaje-de-un-porcentaje.yaml": {
-    "mtime": 1795561299.7591991,
-    "seen": 1795561761.6134531,
+    "mtime": 1795622749.149918,
+    "seen": 1796584217.272685,
     "ast_hash": "41ed0ff10a5c8cc511910857c969bc48",
     "semantic_hash": ""
   },
   "src/content/tarjetas/razonamiento-cuantitativo/porcentajes-con-bases-distintas.yaml": {
-    "mtime": 1795561300.0101662,
-    "seen": 1795561761.6134598,
+    "mtime": 1795622749.151929,
+    "seen": 1796584217.2726872,
     "ast_hash": "a9617b28fde447dbf34877378b7b7f0c",
     "semantic_hash": ""
   },
   "src/content/tarjetas/razonamiento-cuantitativo/principio-multiplicativo.yaml": {
-    "mtime": 1795561300.3169641,
-    "seen": 1795561761.6134655,
+    "mtime": 1795622749.1544576,
+    "seen": 1796584217.2726889,
     "ast_hash": "6d996d96f400d670c04cde1a61eb248f",
     "semantic_hash": ""
   },
   "src/content/tarjetas/razonamiento-cuantitativo/probabilidad-simple.yaml": {
-    "mtime": 1795561300.441784,
-    "seen": 1795561761.613471,
+    "mtime": 1795622749.1574993,
+    "seen": 1796584217.2726908,
     "ast_hash": "d3bffdac1fa78026b256d59f623b56ac",
     "semantic_hash": ""
   },
   "src/content/tarjetas/razonamiento-cuantitativo/redondear-segun-la-situacion.yaml": {
-    "mtime": 1795561300.6796293,
-    "seen": 1795561761.6134763,
+    "mtime": 1795622749.1574993,
+    "seen": 1796584217.272699,
     "ast_hash": "6adcb743b7a0f1c975bb83ce2dcef72c",
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/razonamiento-cuantitativo/que-evalua.mdx": {
-    "mtime": 1795562674.3050587,
-    "seen": 1795562774.0743654,
+    "mtime": 1795622748.807369,
+    "seen": 1796584217.2731264,
     "ast_hash": "fb783b559b809db399a2ab9f1656effa",
     "semantic_hash": ""
   },
   "src/content/casos/competencias-blandas/el-agua-de-la-quebrada.yaml": {
-    "mtime": 1795563863.8972113,
-    "seen": 1795582024.875521,
+    "mtime": 1795622748.655364,
+    "seen": 1796584217.2719717,
     "ast_hash": "c79c8c100a553b4fb3afbed21e2de3c7",
     "semantic_hash": ""
   },
   "src/content/casos/competencias-blandas/el-apodo-en-el-descanso.yaml": {
-    "mtime": 1795563801.5220666,
-    "seen": 1795582024.875528,
+    "mtime": 1795622748.6715713,
+    "seen": 1796584217.2719798,
     "ast_hash": "1dfdd627ff1231fce39c84104f10fe0b",
     "semantic_hash": ""
   },
   "src/content/casos/competencias-blandas/los-equipos-de-la-clase.yaml": {
-    "mtime": 1795564003.4026258,
-    "seen": 1795582024.875534,
+    "mtime": 1795622748.6766057,
+    "seen": 1796584217.2719822,
     "ast_hash": "592befcb214ee07f72296a6c28d3149a",
     "semantic_hash": ""
   },
   "src/content/casos/competencias-blandas/una-propuesta-para-el-manual.yaml": {
-    "mtime": 1795563924.0989025,
-    "seen": 1795582024.8755403,
+    "mtime": 1795622748.678618,
+    "seen": 1796584217.2719846,
     "ast_hash": "b7baa278d961d69684b9e1edee85976b",
     "semantic_hash": ""
   },
   "src/content/fuentes/ley-1620-2013.yaml": {
-    "mtime": 1795563724.9900916,
-    "seen": 1795582024.8757534,
+    "mtime": 1795622748.7523267,
+    "seen": 1796584217.2721653,
     "ast_hash": "6fd20357ea37c3b792a895553738f140",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/apodo-1-lo-primero.yaml": {
-    "mtime": 1795581636.7503486,
-    "seen": 1795582024.8758264,
+    "mtime": 1795622748.809381,
+    "seen": 1796584217.2722425,
     "ast_hash": "eaca55dbcb70e42fd7a09a5e0a685525",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/apodo-2-por-que-tipo-i.yaml": {
-    "mtime": 1795563814.2846055,
-    "seen": 1795582024.8758323,
+    "mtime": 1795622748.8113945,
+    "seen": 1796584217.2722442,
     "ast_hash": "6075f5acd237a136290c3e901e282ba4",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/apodo-3-los-mediadores.yaml": {
-    "mtime": 1795620490.0407493,
-    "seen": 1795620747.6919348,
+    "mtime": 1795622748.8134067,
+    "seen": 1796584217.2722523,
     "ast_hash": "254625786e769120c63bbef70c4acd76",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/apodo-4-cuando-se-repite.yaml": {
-    "mtime": 1795581636.7822864,
-    "seen": 1795582024.875843,
+    "mtime": 1795622748.815421,
+    "seen": 1796584217.2722545,
     "ast_hash": "e33fd1c975c86b895f5c5e004c15e77a",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/equipos-1-lo-que-cuenta-samuel.yaml": {
-    "mtime": 1795581762.4403684,
-    "seen": 1795582024.8758485,
+    "mtime": 1795622748.8164308,
+    "seen": 1796584217.2722564,
     "ast_hash": "f1b73c256ca5582edd19d87674f295e3",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/equipos-2-con-quien-planear.yaml": {
-    "mtime": 1795581762.4403684,
-    "seen": 1795582024.8758519,
+    "mtime": 1795622748.8184576,
+    "seen": 1796584217.2722583,
     "ast_hash": "14897ef36748072540ea1824de878fc9",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/equipos-3-acuerdos-del-curso.yaml": {
-    "mtime": 1795604957.1893766,
-    "seen": 1795617305.5251906,
+    "mtime": 1795622748.8184576,
+    "seen": 1796584217.2722602,
     "ast_hash": "11787d45b1b0b2433fbaa1e6e584a01c",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/equipos-4-la-peticion-de-la-madre.yaml": {
-    "mtime": 1795581636.7860465,
-    "seen": 1795582024.8758576,
+    "mtime": 1795622748.8204672,
+    "seen": 1796584217.2722688,
     "ast_hash": "2c7799f3387ef8927ce23b0498d7cff5",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/manual-1-la-propuesta.yaml": {
-    "mtime": 1795564252.4197505,
-    "seen": 1795582024.8758607,
+    "mtime": 1795622748.8224769,
+    "seen": 1796584217.2722707,
     "ast_hash": "2bd2a4eeec8a69cf80abda54f2ae83a4",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/manual-2-quien-ajusta-el-manual.yaml": {
-    "mtime": 1795581636.7880564,
-    "seen": 1795582024.8758647,
+    "mtime": 1795622748.8234847,
+    "seen": 1796584217.2722726,
     "ast_hash": "80d8cf34d990268d79bada24171dff5b",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/manual-3-la-peticion-de-coordinacion.yaml": {
-    "mtime": 1795583887.3967664,
-    "seen": 1795584054.87478,
+    "mtime": 1795622748.8254964,
+    "seen": 1796584217.2722747,
     "ast_hash": "f99627d79c0e11e326d0c8872171431b",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/quebrada-1-dos-proyectos.yaml": {
-    "mtime": 1795564236.2905705,
-    "seen": 1795582024.8758764,
+    "mtime": 1795622748.8285165,
+    "seen": 1796584217.2722852,
     "ast_hash": "420e3e13cd940684adbd05d9b603fb8b",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/quebrada-2-la-primera-reunion.yaml": {
-    "mtime": 1795583100.0096328,
-    "seen": 1795583548.488794,
+    "mtime": 1795622748.8300776,
+    "seen": 1796584217.2722936,
     "ast_hash": "6b4767003b4fd2f436c90c78febe6cc5",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/quebrada-3-una-parte-pendiente.yaml": {
-    "mtime": 1795604942.4296868,
-    "seen": 1795617305.5252512,
+    "mtime": 1795622748.8321033,
+    "seen": 1796584217.2722957,
     "ast_hash": "9b3930047ee7513c8bac46045b96a6a3",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/atencion-y-seguimiento.yaml": {
-    "mtime": 1795564101.5353377,
-    "seen": 1795582024.8760924,
+    "mtime": 1795622749.0136058,
+    "seen": 1796584217.272515,
     "ast_hash": "ad9db7b2ed26ca0daf95e1e24a3f0ee0",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/comite-escolar-de-convivencia.yaml": {
-    "mtime": 1795564101.5390465,
-    "seen": 1795582024.8760989,
+    "mtime": 1795622749.0156195,
+    "seen": 1796584217.2725172,
     "ast_hash": "ce4c9fa7655dfb40ad0c0f8960bdfcd5",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/componentes-de-la-ruta.yaml": {
-    "mtime": 1795564101.5289042,
-    "seen": 1795582024.8761044,
+    "mtime": 1795622749.0176284,
+    "seen": 1796584217.2725255,
     "ast_hash": "231f3d04e4cab93672ad01eabb2ebf20",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/comportamentales-del-docente.yaml": {
-    "mtime": 1795564101.5226839,
-    "seen": 1795582024.87611,
+    "mtime": 1795622749.0256727,
+    "seen": 1796584217.2725275,
     "ast_hash": "0ffdd308e46dbbb6fe9bc78cafb576b2",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/comportamentales-en-la-evaluacion.yaml": {
-    "mtime": 1795564101.5226839,
-    "seen": 1795582024.8761156,
+    "mtime": 1795622749.0274296,
+    "seen": 1796584217.2725291,
     "ast_hash": "5f441546227d93c037c672ded129b02a",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/promocion-y-prevencion.yaml": {
-    "mtime": 1795564101.5316904,
-    "seen": 1795582024.876121,
+    "mtime": 1795622749.0294418,
+    "seen": 1796584217.272531,
     "ast_hash": "b4f5b242dcb8f241bd94e4fcc61550eb",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/protocolo-tipo-iii.yaml": {
-    "mtime": 1795564101.5390465,
-    "seen": 1795582024.8761272,
+    "mtime": 1795622749.0294418,
+    "seen": 1796584217.2725327,
     "ast_hash": "6cc7a6f343a582e20570a901cee3192f",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/responsabilidades-del-docente.yaml": {
-    "mtime": 1795564101.5410552,
-    "seen": 1795582024.8761344,
+    "mtime": 1795622749.031453,
+    "seen": 1796584217.272541,
     "ast_hash": "a8b271a7d54b79726ae340cdaa282938",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/tipos-de-situaciones.yaml": {
-    "mtime": 1795564101.5370376,
-    "seen": 1795582024.876142,
+    "mtime": 1795622749.042881,
+    "seen": 1796584217.272543,
     "ast_hash": "10b9c1cb91d5297665fe4affc6d63d91",
     "semantic_hash": ""
   },
   "src/content/tarjetas/competencias-blandas/tres-pruebas-distintas.yaml": {
-    "mtime": 1795564101.5445752,
-    "seen": 1795582024.8761468,
+    "mtime": 1795622749.0448918,
+    "seen": 1796584217.2725449,
     "ast_hash": "919f319fb05c3b85fa5dd7cb57ffcd6d",
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/competencias-blandas/que-evalua.mdx": {
-    "mtime": 1795583100.2984629,
-    "seen": 1795583548.4891653,
+    "mtime": 1795622748.7720928,
+    "seen": 1796584217.2731044,
     "ast_hash": "052d65fe85f138b29b802d847a42e7a7",
     "semantic_hash": ""
   },
   "src/content/fuentes/ley-599-2000.yaml": {
-    "mtime": 1795583067.3434534,
-    "seen": 1795583548.488739,
+    "mtime": 1795622748.7543375,
+    "seen": 1796584217.2721756,
     "ast_hash": "cb72d58cfd17d845be49b00742142edf",
     "semantic_hash": ""
   },
   "src/content/preguntas/competencias-blandas/manual-4-a-la-salida-del-colegio.yaml": {
-    "mtime": 1795583906.0525534,
-    "seen": 1795584054.8747847,
+    "mtime": 1795622748.8275073,
+    "seen": 1796584217.2722766,
     "ast_hash": "1bf5f8b79241f99ad93ea5d0e0eee975",
     "semantic_hash": ""
   },
   "src/content/casos/pedagogico/cronicas-del-regreso.yaml": {
-    "mtime": 1795585350.782517,
-    "seen": 1795586245.712206,
+    "mtime": 1795622748.6977384,
+    "seen": 1796584217.2720234,
     "ast_hash": "bc6b8c9785397a02d3f424c31fdc4bd9",
     "semantic_hash": ""
   },
   "src/content/casos/pedagogico/la-lista-en-el-grupo-de-las-familias.yaml": {
-    "mtime": 1795585343.8164072,
-    "seen": 1795586245.712213,
+    "mtime": 1795622748.6997502,
+    "seen": 1796584217.2720256,
     "ast_hash": "c8e78eaa21ca637e21a01684e4989993",
     "semantic_hash": ""
   },
   "src/content/casos/pedagogico/las-notas-del-primer-periodo.yaml": {
-    "mtime": 1795585322.4970436,
-    "seen": 1795586245.712218,
+    "mtime": 1795622748.7037697,
+    "seen": 1796584217.2720275,
     "ast_hash": "3605aaebb3e7bb0e021a697419d68da2",
     "semantic_hash": ""
   },
   "src/content/casos/pedagogico/una-guia-de-cronicas-para-todo-el-grupo.yaml": {
-    "mtime": 1795585329.442994,
-    "seen": 1795586245.7122235,
+    "mtime": 1795622748.7057784,
+    "seen": 1796584217.2720356,
     "ast_hash": "94af1cdac1d69b1d59486330cc177d5d",
     "semantic_hash": ""
   },
   "src/content/casos/pedagogico/voces-del-manglar.yaml": {
-    "mtime": 1795585336.5125148,
-    "seen": 1795586245.7122285,
+    "mtime": 1795622748.7092998,
+    "seen": 1796584217.2720377,
     "ast_hash": "55d1c200f5408b9b6fe83798c58b6f52",
     "semantic_hash": ""
   },
   "src/content/fuentes/decreto-1290-2009.yaml": {
-    "mtime": 1795585059.6049075,
-    "seen": 1795586245.7123742,
+    "mtime": 1795622748.7402458,
+    "seen": 1796584217.2721329,
     "ast_hash": "0a61a9a41a769a50b93c315b565b4608",
     "semantic_hash": ""
   },
   "src/content/fuentes/decreto-1421-2017.yaml": {
-    "mtime": 1795587291.9524155,
-    "seen": 1795587562.429544,
+    "mtime": 1795622748.7422576,
+    "seen": 1796584217.272135,
     "ast_hash": "e11be983838b57b7a91664dcd5094d98",
     "semantic_hash": ""
   },
   "src/content/fuentes/ley-1098-2006.yaml": {
-    "mtime": 1795585059.4714713,
-    "seen": 1795586245.7124174,
+    "mtime": 1795622748.7483084,
+    "seen": 1796584217.2721596,
     "ast_hash": "9ed3517a9709f97787b268177c0f0a76",
     "semantic_hash": ""
   },
   "src/content/fuentes/ley-115-1994.yaml": {
-    "mtime": 1795585059.3429017,
-    "seen": 1795586245.7124224,
+    "mtime": 1795622748.7503176,
+    "seen": 1796584217.2721612,
     "ast_hash": "63a3ed74e8ac5f7c75ab4f112c5650c3",
     "semantic_hash": ""
   },
   "src/content/fuentes/w3c-wcag-22.yaml": {
-    "mtime": 1795603575.032004,
-    "seen": 1795603608.2707605,
+    "mtime": 1795622748.7640505,
+    "seen": 1796584217.2722385,
     "ast_hash": "b3cd01ffaa6fefe73c10ef9daa31b432",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/cronica-1-planear-para-todos.yaml": {
-    "mtime": 1795587292.007446,
-    "seen": 1795587562.429828,
+    "mtime": 1795622748.9405298,
+    "seen": 1796584217.2724106,
     "ast_hash": "561701585d47092042714704c3385d2d",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/cronica-2-el-piar-de-daniela.yaml": {
-    "mtime": 1795604841.698539,
-    "seen": 1795617305.5254898,
+    "mtime": 1795622748.9425578,
+    "seen": 1796584217.2724128,
     "ast_hash": "f4bd9c9170938477f425422b21f915cf",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/cronica-3-la-guia-digital.yaml": {
-    "mtime": 1795587335.4174266,
-    "seen": 1795587562.4298322,
+    "mtime": 1795622748.946584,
+    "seen": 1796584217.2724144,
     "ast_hash": "c3257e597f58e192693e48094614a995",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/lista-1-el-grupo-de-las-familias.yaml": {
-    "mtime": 1795604841.785788,
-    "seen": 1795617305.525504,
+    "mtime": 1795622748.9485967,
+    "seen": 1796584217.272423,
     "ast_hash": "0ff099398adc0920bf92b6a53d368a5f",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/lista-2-despues-del-diagnostico.yaml": {
-    "mtime": 1795604841.785788,
-    "seen": 1795617305.5255098,
+    "mtime": 1795622748.949612,
+    "seen": 1796584217.2724247,
     "ast_hash": "0677fc691ac7c94efe6e488ead7daaa7",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/lista-3-de-pie-al-fondo.yaml": {
-    "mtime": 1795585540.6665902,
-    "seen": 1795586245.7127419,
+    "mtime": 1795622748.9516282,
+    "seen": 1796584217.2724266,
     "ast_hash": "2e3c91090b5f53f52167c59f08cbe3e6",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/manglar-1-el-papel-de-dona-eusebia.yaml": {
-    "mtime": 1795585520.9545324,
-    "seen": 1795586245.7127469,
+    "mtime": 1795622748.9541533,
+    "seen": 1796584217.2724283,
     "ast_hash": "b4c40db51deb1d7b32ab5fa54e92385e",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/manglar-2-en-el-plan-de-estudios.yaml": {
-    "mtime": 1795604841.7183852,
-    "seen": 1795617305.5255537,
+    "mtime": 1795622748.9558637,
+    "seen": 1796584217.2724302,
     "ast_hash": "8accaac939fcaa25b78ca38ea4d1bc0d",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/manglar-3-diez-tabletas.yaml": {
-    "mtime": 1795604841.7399938,
-    "seen": 1795617305.5255597,
+    "mtime": 1795622748.956893,
+    "seen": 1796584217.2724385,
     "ast_hash": "06ce55f951165a94e3f46f5b596da141",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/notas-1-antes-de-reportar.yaml": {
-    "mtime": 1795604841.7420063,
-    "seen": 1795617305.5255659,
+    "mtime": 1795622748.958925,
+    "seen": 1796584217.2724404,
     "ast_hash": "bb40ac6357de84797faaef0fa59a2e85",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/notas-2-la-hoja-de-calculo.yaml": {
-    "mtime": 1795604841.758109,
-    "seen": 1795617305.525572,
+    "mtime": 1795622748.9609342,
+    "seen": 1796584217.272442,
     "ast_hash": "c35217d8b7204d62e89a6ff2a0a7de69",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/notas-3-la-visita-de-dona-gladys.yaml": {
-    "mtime": 1795585398.2453732,
-    "seen": 1795586245.7127728,
+    "mtime": 1795622748.9629471,
+    "seen": 1796584217.272444,
     "ast_hash": "6974496a56fb7a18e5129fd696207dd7",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/notas-4-al-final-del-ano.yaml": {
-    "mtime": 1795585404.0097742,
-    "seen": 1795586245.7127786,
+    "mtime": 1795622748.9629471,
+    "seen": 1796584217.2724457,
     "ast_hash": "74549644f647b29ae553c11b4acd1372",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/regreso-1-el-orden-de-la-unidad.yaml": {
-    "mtime": 1795587335.4094014,
-    "seen": 1795587562.429877,
+    "mtime": 1795622748.9785883,
+    "seen": 1796584217.2724543,
     "ast_hash": "17f599ff96f22e8dde32a6823014fb88",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/regreso-2-los-borradores.yaml": {
-    "mtime": 1795585593.4466662,
-    "seen": 1795586245.7127888,
+    "mtime": 1795622748.9806008,
+    "seen": 1796584217.272456,
     "ast_hash": "09a8877e8d85d8f0f7ecceb9d51e4761",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/regreso-3-la-abuela-de-keiner.yaml": {
-    "mtime": 1795604841.7601209,
-    "seen": 1795617305.5256064,
+    "mtime": 1795622748.984629,
+    "seen": 1796584217.272458,
     "ast_hash": "ccd87db316e749746dfcd375709cc1ce",
     "semantic_hash": ""
   },
   "src/content/preguntas/pedagogico/taller-un-relato-que-preocupa.yaml": {
-    "mtime": 1795587292.1602447,
-    "seen": 1795587562.4298913,
+    "mtime": 1795622748.9861403,
+    "seen": 1796584217.2724597,
     "ast_hash": "7841bb70f56f37c4da50073310bc5ce7",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/ajustes-razonables.yaml": {
-    "mtime": 1795587292.0114627,
-    "seen": 1795587562.4300473,
+    "mtime": 1795622749.0997639,
+    "seen": 1796584217.2726212,
     "ast_hash": "f147bec15e089644136d75b1cef7b51f",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/competencias-funcionales.yaml": {
-    "mtime": 1795585745.7169225,
-    "seen": 1795586245.7130141,
+    "mtime": 1795622749.101775,
+    "seen": 1796584217.272623,
     "ast_hash": "c3759f19430f66aa4dd8d304cb65f4d4",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/decreto-unico-1075.yaml": {
-    "mtime": 1795587292.0134737,
-    "seen": 1795587562.4300518,
+    "mtime": 1795622749.1037855,
+    "seen": 1796584217.272625,
     "ast_hash": "c0f20b1cb644fc465f528e1b634f9d41",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/derechos-humanos-en-la-escuela.yaml": {
-    "mtime": 1795585745.718932,
-    "seen": 1795586245.7130246,
+    "mtime": 1795622749.1061268,
+    "seen": 1796584217.2726266,
     "ast_hash": "32f91ae99de9195709ea70ec2874b3af",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/dua.yaml": {
-    "mtime": 1795587292.0114627,
-    "seen": 1795587562.430063,
+    "mtime": 1795622749.1061268,
+    "seen": 1796584217.272635,
     "ast_hash": "a1471999cb824830f9c0cb6717b40f9d",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/escala-de-valoracion.yaml": {
-    "mtime": 1795585745.708884,
-    "seen": 1795586245.7130353,
+    "mtime": 1795622749.1081402,
+    "seen": 1796584217.272637,
     "ast_hash": "a0f183345ccaf290cb5508bfb07716aa",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/funcion-docente.yaml": {
-    "mtime": 1795585745.7169225,
-    "seen": 1795586245.7130404,
+    "mtime": 1795622749.1101532,
+    "seen": 1796584217.2726388,
     "ast_hash": "5c83fad5811c8d0271f3cda6b81e265f",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/gobierno-escolar.yaml": {
-    "mtime": 1795585745.7068756,
-    "seen": 1795586245.7130456,
+    "mtime": 1795622749.1121645,
+    "seen": 1796584217.2726405,
     "ast_hash": "5873a696b08feeb70325415d70f4f4d4",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/interes-superior.yaml": {
-    "mtime": 1795585745.714913,
-    "seen": 1795586245.7130506,
+    "mtime": 1795622749.1121645,
+    "seen": 1796584217.2726424,
     "ast_hash": "f375ad386c17cf9fdeb20b2afc5e3de6",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/modificar-el-pei.yaml": {
-    "mtime": 1795585745.6846018,
-    "seen": 1795586245.713056,
+    "mtime": 1795622749.114177,
+    "seen": 1796584217.2726438,
     "ast_hash": "d187f59893ea5e8ae0309c2926df491d",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/pei.yaml": {
-    "mtime": 1795585745.6825776,
-    "seen": 1795586245.713061,
+    "mtime": 1795622749.1161907,
+    "seen": 1796584217.2726524,
     "ast_hash": "164465538a03a4a74021edee05757169",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/piar.yaml": {
-    "mtime": 1795587292.0134737,
-    "seen": 1795587562.430099,
+    "mtime": 1795622749.1182234,
+    "seen": 1796584217.2726538,
     "ast_hash": "d5e0bc28c892696cd0e0587390a7665e",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/promocion.yaml": {
-    "mtime": 1795585745.7108946,
-    "seen": 1795586245.7130718,
+    "mtime": 1795622749.1182234,
+    "seen": 1796584217.272656,
     "ast_hash": "d57ddad3e6f7d8fb4d7b543021280abe",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/propositos-de-la-evaluacion.yaml": {
-    "mtime": 1795585745.7108946,
-    "seen": 1795586245.713077,
+    "mtime": 1795622749.1202374,
+    "seen": 1796584217.2726579,
     "ast_hash": "c69792ddeb9ea4b7663bf6c6987d0010",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/reportar-el-maltrato.yaml": {
-    "mtime": 1795587292.1602447,
-    "seen": 1795587562.4301057,
+    "mtime": 1795622749.1237602,
+    "seen": 1796584217.2726662,
     "ast_hash": "ccb00f55724a6acc2ccdd918be2abd9d",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/ruta-y-otras-entidades.yaml": {
-    "mtime": 1795585745.8805127,
-    "seen": 1795586245.713087,
+    "mtime": 1795622749.1272814,
+    "seen": 1796584217.272668,
     "ast_hash": "0c75bc35cf6c150f25217fb87f32f257",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/sanciones-prohibidas.yaml": {
-    "mtime": 1795585745.714913,
-    "seen": 1795586245.713092,
+    "mtime": 1795622749.1373334,
+    "seen": 1796584217.2726698,
     "ast_hash": "cc0e04107b588487cdd2fd1f58b69ce9",
     "semantic_hash": ""
   },
   "src/content/tarjetas/pedagogico/siee.yaml": {
-    "mtime": 1795587308.1114683,
-    "seen": 1795587562.4301257,
+    "mtime": 1795622749.1413553,
+    "seen": 1796584217.2726715,
     "ast_hash": "e014d2a6bb9879593a52ad40a9d43af6",
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/pedagogico/que-evalua.mdx": {
-    "mtime": 1795587292.007446,
-    "seen": 1795587562.4307106,
+    "mtime": 1795622748.8033469,
+    "seen": 1796584217.2731228,
     "ast_hash": "76d94a2181392c046d50b0f3a6c4b4c9",
     "semantic_hash": ""
   },
   "src/content/fuentes/w3c-wcag2ict-22.yaml": {
-    "mtime": 1795587292.5254054,
-    "seen": 1795587562.429671,
+    "mtime": 1795622748.7660594,
+    "seen": 1796584217.2722406,
     "ast_hash": "9f56a5e9a8edcc74c2b1477dc8dae7a2",
     "semantic_hash": ""
   },
   "src/content/casos/disciplinar/lengua-castellana/dos-titulares-del-mismo-hecho.yaml": {
-    "mtime": 1795599693.2360597,
-    "seen": 1795600627.3862207,
+    "mtime": 1795622748.6806283,
+    "seen": 1796584217.2719872,
     "ast_hash": "9a3683a387642721c566a83fa2151270",
     "semantic_hash": ""
   },
   "src/content/casos/disciplinar/lengua-castellana/la-cancion-del-boga.yaml": {
-    "mtime": 1795601673.2864425,
-    "seen": 1795601829.0472906,
+    "mtime": 1795622748.6819065,
+    "seen": 1796584217.2719963,
     "ast_hash": "675c88b6382c0798c7a6cf44ef866f2b",
     "semantic_hash": ""
   },
   "src/content/casos/disciplinar/lengua-castellana/la-emisora-de-la-vereda.yaml": {
-    "mtime": 1795599693.3806052,
-    "seen": 1795600627.3862345,
+    "mtime": 1795622748.6859303,
+    "seen": 1796584217.2720044,
     "ast_hash": "24b8c25eafb753e5ef3f5c3bdae7d598",
     "semantic_hash": ""
   },
   "src/content/casos/disciplinar/lengua-castellana/relatos-de-la-lluvia.yaml": {
-    "mtime": 1795599693.1332867,
-    "seen": 1795600627.3862412,
+    "mtime": 1795622748.6859303,
+    "seen": 1796584217.2720068,
     "ast_hash": "e4f011ecd2ae88b4eb4e8d97eea6cbb6",
     "semantic_hash": ""
   },
   "src/content/fuentes/banrep-boletin-obeso-1983.yaml": {
-    "mtime": 1795599623.6716602,
-    "seen": 1795600627.3864229,
+    "mtime": 1795622748.738229,
+    "seen": 1796584217.2721064,
     "ast_hash": "511da596280797d07ce12bbdc166c75f",
     "semantic_hash": ""
   },
   "src/content/fuentes/ley-23-1982.yaml": {
-    "mtime": 1795599623.5264826,
-    "seen": 1795600627.3865366,
+    "mtime": 1795622748.7523267,
+    "seen": 1796584217.2721736,
     "ast_hash": "e29db7efbab4e74463384ed82fa31352",
     "semantic_hash": ""
   },
   "src/content/fuentes/men-dba-lenguaje-2016.yaml": {
-    "mtime": 1795599623.4240136,
-    "seen": 1795600627.38655,
+    "mtime": 1795622748.755885,
+    "seen": 1796584217.2721777,
     "ast_hash": "20b44582ffbaf40dbfa5b761f6f3ad1c",
     "semantic_hash": ""
   },
   "src/content/fuentes/men-estandares-lenguaje-2006.yaml": {
-    "mtime": 1795599623.3650827,
-    "seen": 1795600627.386563,
+    "mtime": 1795622748.7580166,
+    "seen": 1796584217.272194,
     "ast_hash": "0c1484d37be8de4a957e1e654579e755",
     "semantic_hash": ""
   },
   "src/content/fuentes/men-lineamientos-lengua-castellana-1998.yaml": {
-    "mtime": 1795599623.4753814,
-    "seen": 1795600627.3865712,
+    "mtime": 1795622748.760028,
+    "seen": 1796584217.272196,
     "ast_hash": "49ad9efb0b7e01f61ab24375fd4904c0",
     "semantic_hash": ""
   },
   "src/content/fuentes/obeso-cantos-populares-1877.yaml": {
-    "mtime": 1795599623.596069,
-    "seen": 1795600627.386593,
+    "mtime": 1795622748.7620385,
+    "seen": 1796584217.2722085,
     "ast_hash": "7f6c73dce48220a8370222206ca5f9be",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/boga-1-por-que-escribe-asi.yaml": {
-    "mtime": 1795601635.1927218,
-    "seen": 1795601829.047628,
+    "mtime": 1795622748.834113,
+    "seen": 1796584217.2722974,
     "ast_hash": "1aa6ad983d675774a7a5ba2f8d5a0451",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/boga-2-errores-o-variante.yaml": {
-    "mtime": 1795605018.5930696,
-    "seen": 1795617305.525266,
+    "mtime": 1795622748.837131,
+    "seen": 1796584217.2722995,
     "ast_hash": "828767081146c60c8bae10bfd6a5b19a",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/boga-3-la-musica-del-poema.yaml": {
-    "mtime": 1795601553.1634753,
-    "seen": 1795601829.047632,
+    "mtime": 1795622748.85827,
+    "seen": 1796584217.2723012,
     "ast_hash": "948dc7a2eb645b95bf7aad7614af83a9",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/el-cuento-y-el-corto.yaml": {
-    "mtime": 1795601699.2373483,
-    "seen": 1795601829.047634,
+    "mtime": 1795622748.8602805,
+    "seen": 1796584217.2723098,
     "ast_hash": "20ccc4cecb058b5bf1c7ab8743633997",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/emisora-1-para-el-oido.yaml": {
-    "mtime": 1795605018.5435762,
-    "seen": 1795617305.5252876,
+    "mtime": 1795622748.8628125,
+    "seen": 1796584217.2723114,
     "ast_hash": "587e546d113884c49382c636833fa7fa",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/emisora-2-gracias-a-la-junta.yaml": {
-    "mtime": 1795601581.1010935,
-    "seen": 1795601829.0476377,
+    "mtime": 1795622748.8628125,
+    "seen": 1796584217.2723136,
     "ast_hash": "742a2e708e872022b4845411cc92565e",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/emisora-3-lo-que-pidio-dona-ermelina.yaml": {
-    "mtime": 1795601589.2125616,
-    "seen": 1795601829.0476398,
+    "mtime": 1795622748.8648393,
+    "seen": 1796584217.2723155,
     "ast_hash": "99adf7e3d3c30e980fee12bce76ab663",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/relatos-1-el-primer-borrador.yaml": {
-    "mtime": 1795605049.0662997,
-    "seen": 1795617305.5253098,
+    "mtime": 1795622748.8668501,
+    "seen": 1796584217.2723172,
     "ast_hash": "2e9aef70ce1a5aa76a714781e382999c",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/relatos-2-las-risas.yaml": {
-    "mtime": 1795601597.0992684,
-    "seen": 1795601829.047644,
+    "mtime": 1795622748.8683605,
+    "seen": 1796584217.272326,
     "ast_hash": "910d46f65f874449d61f85c8ac2d12e0",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/relatos-3-tres-versiones.yaml": {
-    "mtime": 1795601600.912258,
-    "seen": 1795601829.0476458,
+    "mtime": 1795622748.8703709,
+    "seen": 1796584217.2723343,
     "ast_hash": "bd6118dc8e20603a5eea7874b03220cc",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/siglo-de-oro-con-pocos-libros.yaml": {
-    "mtime": 1795600035.8361893,
-    "seen": 1795600627.3868127,
+    "mtime": 1795622748.8723817,
+    "seen": 1796584217.2723365,
     "ast_hash": "bc24fbba3c72e9b39521fe164701ece6",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/titulares-1-lo-que-cambia.yaml": {
-    "mtime": 1795601608.7257288,
-    "seen": 1795601829.0476499,
+    "mtime": 1795622748.875174,
+    "seen": 1796584217.2723382,
     "ast_hash": "bc7d7bf18b6657af35c01fa3b4aba0a7",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/titulares-2-una-semana-de-noticias.yaml": {
-    "mtime": 1795601612.7411356,
-    "seen": 1795601829.0476515,
+    "mtime": 1795622748.875174,
+    "seen": 1796584217.27234,
     "ast_hash": "397db56b82937cdb6f9d2cb0048b988a",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/titulares-3-una-generalizacion.yaml": {
-    "mtime": 1795601616.8184514,
-    "seen": 1795601829.0476534,
+    "mtime": 1795622748.8771863,
+    "seen": 1796584217.272342,
     "ast_hash": "1125780a704af9d74ee09302570fba8f",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/tres-preguntas-sobre-un-relato.yaml": {
-    "mtime": 1795600026.0764327,
-    "seen": 1795600627.386833,
+    "mtime": 1795622748.879199,
+    "seen": 1796584217.2723503,
     "ast_hash": "0ebfc6796e48a57aed6bce5cf25066c8",
     "semantic_hash": ""
   },
   "src/content/preguntas/disciplinar/lengua-castellana/un-parrafo-con-ella.yaml": {
-    "mtime": 1795605018.5415628,
-    "seen": 1795617305.5253649,
+    "mtime": 1795622748.883219,
+    "seen": 1796584217.2723522,
     "ast_hash": "5818ce39bf6614a904b5ac3b00f5f6da",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/bilinguismo-coordinado.yaml": {
-    "mtime": 1795600137.084359,
-    "seen": 1795600627.3872247,
+    "mtime": 1795622749.0469055,
+    "seen": 1796584217.2725463,
     "ast_hash": "07193270b51241f9202d3bfff68b8ab0",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/cinco-ejes-de-los-lineamientos.yaml": {
-    "mtime": 1795600126.9648745,
-    "seen": 1795600627.38723,
+    "mtime": 1795622749.0469055,
+    "seen": 1796584217.2725482,
     "ast_hash": "5744a5f49964f6406d94a31156670887",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/cinco-factores.yaml": {
-    "mtime": 1795600126.9588313,
-    "seen": 1795600627.387235,
+    "mtime": 1795622749.051452,
+    "seen": 1796584217.2725563,
     "ast_hash": "8a63087eeef4f37e937481fccd8ba184",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/coherencia-y-cohesion.yaml": {
-    "mtime": 1795600126.9699073,
-    "seen": 1795600627.3872397,
+    "mtime": 1795622749.051452,
+    "seen": 1796584217.2725585,
     "ast_hash": "af848db6f12a245373446cb1eb38adc0",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/competencias-del-lenguaje.yaml": {
-    "mtime": 1795600126.965885,
-    "seen": 1795600627.387247,
+    "mtime": 1795622749.0534637,
+    "seen": 1796584217.2725604,
     "ast_hash": "af54c36f1684556ec86e4679ebc09eac",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/dba-numerados-y-flexibles.yaml": {
-    "mtime": 1795600126.9628615,
-    "seen": 1795600627.3872538,
+    "mtime": 1795622749.0544739,
+    "seen": 1796584217.2725623,
     "ast_hash": "0f0ee7bc17dd8e8d91d2ecaafd832bfe",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/de-estetica-a-literatura.yaml": {
-    "mtime": 1795600126.960846,
-    "seen": 1795600627.3872614,
+    "mtime": 1795622749.0565028,
+    "seen": 1796584217.272564,
     "ast_hash": "e8989d160342030a19911436f8e238b8",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/estructura-de-los-dba.yaml": {
-    "mtime": 1795600126.9628615,
-    "seen": 1795600627.3872678,
+    "mtime": 1795622749.0570133,
+    "seen": 1796584217.2725723,
     "ast_hash": "f4d7bc28289c456a2872265126f884e0",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/etica-transversal.yaml": {
-    "mtime": 1795600126.960846,
-    "seen": 1795600627.3872738,
+    "mtime": 1795622749.0587673,
+    "seen": 1796584217.2725742,
     "ast_hash": "1adedef02def7dc64868864fdfafefdd",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/intra-inter-extratextual.yaml": {
-    "mtime": 1795600126.9678972,
-    "seen": 1795600627.387279,
+    "mtime": 1795622749.060778,
+    "seen": 1796584217.272576,
     "ast_hash": "fe6fcacd411ac2c4873293427dcbe1b6",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/la-rejilla.yaml": {
-    "mtime": 1795600126.9699073,
-    "seen": 1795600627.3872848,
+    "mtime": 1795622749.060778,
+    "seen": 1796584217.2725778,
     "ast_hash": "ba1f40c871f74218c94f2e31e1983afe",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/niveles-de-lectura.yaml": {
-    "mtime": 1795600126.965885,
-    "seen": 1795600627.3872905,
+    "mtime": 1795622749.0627892,
+    "seen": 1796584217.2725797,
     "ast_hash": "74f95bc38e4bde527f7db5d96c1edcb6",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/secuencialidad.yaml": {
-    "mtime": 1795600126.9628615,
-    "seen": 1795600627.3873084,
+    "mtime": 1795622749.064802,
+    "seen": 1796584217.2725878,
     "ast_hash": "8f496eb7ec8a47ae85c1bd914db01610",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/superestructura.yaml": {
-    "mtime": 1795600126.9678972,
-    "seen": 1795600627.3873148,
+    "mtime": 1795622749.0668128,
+    "seen": 1796584217.27259,
     "ast_hash": "4a8569217511f7c46765aa64235b1947",
     "semantic_hash": ""
   },
   "src/content/tarjetas/disciplinar/lengua-castellana/tradicion-oral.yaml": {
-    "mtime": 1795600126.9719193,
-    "seen": 1795600627.3873205,
+    "mtime": 1795622749.0668128,
+    "seen": 1796584217.2725914,
     "ast_hash": "adea2037a6b695803eb2ca78418b38af",
     "semantic_hash": ""
   },
   "src/content/lecciones/aprende/disciplinar/que-evalua.mdx": {
-    "mtime": 1795601647.2541285,
-    "seen": 1795601829.0481257,
+    "mtime": 1795622748.774104,
+    "seen": 1796584217.273106,
     "ast_hash": "6d8308bef1a950ca706b3fcc8cd76d18",
     "semantic_hash": ""
   },
+  "scripts/texto-paginas.mjs": {
+    "mtime": 1796584000.2859156,
+    "seen": 1796584217.2719278,
+    "ast_hash": "32511e836153c795fe5c3b0d1eaefcc7",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
-    "mtime": 1795481774.2363524,
-    "seen": 1795540406.0552952,
+    "mtime": 1795622748.642058,
+    "seen": 1796584217.27317,
     "ast_hash": "7d524fa0725308f21f188ff95128d2bb",
     "semantic_hash": ""
   }
