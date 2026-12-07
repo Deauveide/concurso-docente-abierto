@@ -11,6 +11,7 @@ elaborado_con: ia
 import { enlace } from '@motor/lib/rutas';
 import DatoCar from '../../../componentes/DatoCar.astro';
 import RecuadroCorporacion from '../../../componentes/RecuadroCorporacion.astro';
+import TablaPlegable from '../../../componentes/TablaPlegable.astro';
 import TablaPruebas from '../../../componentes/TablaPruebas.astro';
 import { HECHOS_CAR } from '../../../hechos';
 
@@ -34,27 +35,41 @@ Las pruebas escritas comparan tu desempeño con el del grupo de admitidos a tu m
 
 El artículo 16 de cada acuerdo trae las tablas de pruebas. Cuál se te aplica depende del empleo: si exige experiencia, si no la exige, si tiene prueba de ejecución o si la vacante está reservada para personas con discapacidad.
 
-Estas son las tablas generales, que se repiten en los acuerdos:
+La tabla general, que se repite en los acuerdos, es la de los empleos que exigen experiencia:
 
 <TablaPruebas
   hecho={HECHOS_CAR.pruebasPorGrupo['con-experiencia']}
   titulo="Empleos que exigen experiencia (ascenso y abierto, sin reserva)"
 />
 
+Las demás tablas se aplican a casos particulares. Abre la que corresponda a tu empleo:
+
+<TablaPlegable resumen="Si tu empleo no exige experiencia">
+
 <TablaPruebas
   hecho={HECHOS_CAR.pruebasPorGrupo['sin-experiencia']}
   titulo="Empleos que no exigen experiencia"
 />
+
+</TablaPlegable>
+
+<TablaPlegable resumen="Si tu empleo tiene prueba de ejecución">
 
 <TablaPruebas
   hecho={HECHOS_CAR.pruebasPorGrupo['con-ejecucion']}
   titulo="Empleos con prueba de ejecución"
 />
 
+</TablaPlegable>
+
+<TablaPlegable resumen="Si te inscribes en una vacante reservada para personas con discapacidad">
+
 <TablaPruebas
   hecho={HECHOS_CAR.pruebasReservaDiscapacidad}
   titulo="Vacantes reservadas para personas con discapacidad"
 />
+
+</TablaPlegable>
 
 Algunas corporaciones tienen además una tabla para empleos que combinan funciones administrativas con la conducción de vehículos. Esos empleos presentan prueba de ejecución y valoración de antecedentes (art. 17, parágrafo 3, y art. 19, parágrafo 2). Revisa siempre el artículo 16 del acuerdo de tu corporación.
 

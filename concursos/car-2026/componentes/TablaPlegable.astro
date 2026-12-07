@@ -1,0 +1,42 @@
+---
+interface Props {
+  /** A quién se aplica la tabla, dicho como condición: «Si tu empleo tiene prueba de ejecución». */
+  resumen: string;
+}
+
+const { resumen } = Astro.props;
+---
+<details class="tabla-plegable">
+  <summary>{resumen}</summary>
+  <slot />
+</details>
+
+<style>
+  .tabla-plegable {
+    margin: 1rem 0;
+    border: 1px solid var(--borde);
+    border-radius: 0.25rem;
+    padding: 0 0.75rem;
+  }
+  .tabla-plegable summary {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--enlace);
+  }
+  .tabla-plegable summary::before {
+    content: '▸' / '';
+    margin-right: 0.5rem;
+  }
+  .tabla-plegable[open] summary::before {
+    content: '▾' / '';
+  }
+  .tabla-plegable summary::-webkit-details-marker {
+    display: none;
+  }
+  .tabla-plegable[open] {
+    padding-bottom: 0.5rem;
+  }
+</style>

@@ -12,6 +12,7 @@ import { enlace } from '@motor/lib/rutas';
 import DatoCar from '../../../componentes/DatoCar.astro';
 import RecuadroCorporacion from '../../../componentes/RecuadroCorporacion.astro';
 import { HECHOS_CAR } from '../../../hechos';
+import { pesoDe } from '../../../lib/hechos-vista';
 
 export const grupos = HECHOS_CAR.gruposExperiencia.valor.map((g) => `grupo ${g.grupo}, ${g.mesesHasta === null ? `requisito de ${g.mesesDesde} meses o más` : g.mesesDesde === 0 ? `requisito de hasta ${g.mesesHasta} meses` : `requisito de ${g.mesesDesde} a ${g.mesesHasta} meses`}, hasta ${g.diasMaximos} días`).join('; ');
 
@@ -28,7 +29,7 @@ Los empleos que combinan otras funciones con la conducción de vehículos sí la
 
 <DatoCar
   hecho={HECHOS_CAR.pruebasPorGrupo['con-experiencia']}
-  texto={`En los empleos que exigen experiencia, la valoración de antecedentes pesa ${HECHOS_CAR.pruebasPorGrupo['con-experiencia'].valor[2].peso} % del puntaje total. Es clasificatoria: no te saca del concurso, pero te ordena en la lista.`}
+  texto={`En los empleos que exigen experiencia, la valoración de antecedentes pesa ${pesoDe(HECHOS_CAR.pruebasPorGrupo['con-experiencia'], 'antecedentes')} % del puntaje total. Es clasificatoria: no te saca del concurso, pero te ordena en la lista.`}
 />
 
 Las alternativas y equivalencias del manual de funciones no se usan en esta prueba. Cada documento adicional puntúa en su propio factor (Anexo, 6).
@@ -85,7 +86,7 @@ Otras reglas de la experiencia (Anexo, 6.5):
 
 <DatoCar
   hecho={HECHOS_CAR.pruebasReservaDiscapacidad}
-  texto={`En las vacantes reservadas para personas con discapacidad no se puntúa la experiencia: solo la educación adicional al mínimo, que pesa ${HECHOS_CAR.pruebasReservaDiscapacidad.valor[2].peso} % del puntaje total.`}
+  texto={`En las vacantes reservadas para personas con discapacidad no se puntúa la experiencia: solo la educación adicional al mínimo, que pesa ${pesoDe(HECHOS_CAR.pruebasReservaDiscapacidad, 'antecedentes')} % del puntaje total.`}
 />
 
 ## Resultados y reclamaciones
@@ -108,7 +109,7 @@ Las reglas de arriba valen igual en la CVC. Lo propio está en los empleos de co
 
 <DatoCar
   hecho={HECHOS_CAR.porCorporacion.cvc.pruebasEjecucionConAntecedentes}
-  texto={`En ese empleo, la valoración de antecedentes pesa ${HECHOS_CAR.porCorporacion.cvc.pruebasEjecucionConAntecedentes.valor.pruebas[3].peso} % del puntaje total.`}
+  texto={`En ese empleo, la valoración de antecedentes pesa ${pesoDe(HECHOS_CAR.porCorporacion.cvc.pruebasEjecucionConAntecedentes, 'antecedentes')} % del puntaje total.`}
 />
 
 <DatoCar

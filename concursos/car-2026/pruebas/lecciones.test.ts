@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { parse } from 'yaml';
 import { HECHOS_CAR } from '../hechos';
 import { hechosDelTexto } from '../lib/hechos-en-lecciones';
+import { pesoDe } from '../lib/hechos-vista';
 
 const DIR_RUTA = join('concursos', 'car-2026', 'contenido', 'lecciones', 'ruta');
 const DIR_FUENTES = join('concursos', 'car-2026', 'contenido', 'fuentes');
@@ -119,6 +120,22 @@ describe('lecciones de la Ruta del concurso (car-2026)', () => {
     expect(cvc.pruebasSinExperiencia.valor).toEqual(HECHOS_CAR.pruebasPorGrupo['sin-experiencia'].valor);
     expect(cvc.pruebasEjecucion.valor.pruebas).toEqual(HECHOS_CAR.pruebasPorGrupo['con-ejecucion'].valor);
     expect(cvc.pruebasReservaDiscapacidad.valor).toEqual(HECHOS_CAR.pruebasReservaDiscapacidad.valor);
+  });
+
+  it('ninguna lee HECHOS_CAR por posición (Ruling T8-3): un reordenamiento en hechos.ts no debe cambiar la cifra', () => {
+    const porPosicion = /HECHOS_CAR(?:\.[\w$]+|\[\s*['"][^'"]+['"]\s*\])*(?:\.[\w$]+)*\[\s*\d+\s*\]/;
+    for (const l of lecciones()) expect(l.cuerpo.match(porPosicion)?.[0] ?? null, l.slug).toBeNull();
+  });
+
+  it('cada pesoDe de las lecciones encuentra una sola prueba con su id', () => {
+    const llamada = /pesoDe\(\s*(HECHOS_CAR[^,]+),\s*['"](\w+)['"]\s*\)/g;
+    const llamadas = lecciones().flatMap((l) => [...l.cuerpo.matchAll(llamada)].map((m) => ({ slug: l.slug, ruta: m[1], id: m[2] })));
+    expect(llamadas.length).toBeGreaterThan(0);
+    for (const { slug, ruta, id } of llamadas) {
+      const [resuelto] = hechosDelTexto(HECHOS_CAR, ruta).resueltos;
+      expect(resuelto, `${slug}: ${ruta}`).toBeDefined();
+      expect(() => pesoDe(resuelto.hecho as Parameters<typeof pesoDe>[0], id as Parameters<typeof pesoDe>[1]), `${slug}: ${ruta} → ${id}`).not.toThrow();
+    }
   });
 
   it('la de pruebas dice que los ejes temáticos no están publicados, con su hecho', () => {

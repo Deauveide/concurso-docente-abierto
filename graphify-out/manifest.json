@@ -2610,9 +2610,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/hechos-vista.ts": {
-    "mtime": 1796617683.227008,
-    "seen": 1796618091.6198676,
-    "ast_hash": "8d58c7cc09f7e6fbe6faf1570d30325b",
+    "mtime": 1796652640.6760142,
+    "seen": 1796653090.2332747,
+    "ast_hash": "83fc294f95e5a2ab3f7bfb81081312bb",
     "semantic_hash": ""
   },
   "concursos/car-2026/paginas/acerca.astro": {
@@ -2640,9 +2640,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/hechos-vista.test.ts": {
-    "mtime": 1796617648.8259516,
-    "seen": 1796618091.6198928,
-    "ast_hash": "8372c692883e3419c9ddd89e34db66da",
+    "mtime": 1796652670.4726977,
+    "seen": 1796653090.237236,
+    "ast_hash": "446a723ba1dcb6d1ad3252594d5df469",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/paquete.test.ts": {
@@ -2814,21 +2814,21 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/lecciones.test.ts": {
-    "mtime": 1796650892.8602571,
-    "seen": 1796652453.8346586,
-    "ast_hash": "22d8807f5274eab434a9a1a9677ff8f5",
+    "mtime": 1796652670.473698,
+    "seen": 1796653090.2375107,
+    "ast_hash": "cb3cd3570ff85eb012211b0ac224c073",
     "semantic_hash": ""
   },
   "tests/e2e-paquetes/ruta.spec.ts": {
-    "mtime": 1796650381.5820775,
-    "seen": 1796652453.9654493,
-    "ast_hash": "ec5cac046706b6d4a1ff5648b80b3402",
+    "mtime": 1796652743.9297285,
+    "seen": 1796653090.3331254,
+    "ast_hash": "12e3be64e2e4818880fa1bfa3ef9be00",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/antecedentes.mdx": {
-    "mtime": 1796651633.0888278,
-    "seen": 1796652453.9858942,
-    "ast_hash": "795808f554ca465462a80ec21d1b5bc7",
+    "mtime": 1796652714.0202343,
+    "seen": 1796653090.3541448,
+    "ast_hash": "87e1dfe22a8593ad8c705f7aac9e9dc7",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/etapas.mdx": {
@@ -2844,9 +2844,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/pruebas.mdx": {
-    "mtime": 1796651558.5800202,
-    "seen": 1796652453.985912,
-    "ast_hash": "e4ce7b6c013bf902aa308fba569d01b6",
+    "mtime": 1796652729.2322052,
+    "seen": 1796653090.3551137,
+    "ast_hash": "6aed83174b3d635e228c01d4d6297250",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/reclamaciones-y-elegibles.mdx": {
@@ -2859,6 +2859,12 @@
     "mtime": 1796651492.246861,
     "seen": 1796652453.985924,
     "ast_hash": "7e96f4f2293b3c8f30c1d04c1b8b35f6",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/componentes/TablaPlegable.astro": {
+    "mtime": 1796652743.5945528,
+    "seen": 1796653090.209303,
+    "ast_hash": "5e2e117d29946c18c37e2bafba2dcef5",
     "semantic_hash": ""
   },
   "package-lock.json": {

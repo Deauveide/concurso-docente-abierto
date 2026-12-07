@@ -87,6 +87,20 @@ test.describe('Ruta del concurso CAR', () => {
     await expect(page.getByText(/^Provisional:/)).toBeVisible();
   });
 
+  test('en pruebas la tabla general se ve y las variantes van plegadas con su fuente (Ruling T8-1)', async ({ page }) => {
+    await page.goto(`${RUTA}pruebas/`);
+    await expect(page.getByRole('table', { name: /exigen experiencia \(ascenso/ })).toBeVisible();
+    const plegables = page.locator('main details');
+    await expect(plegables).toHaveCount(3);
+    for (const d of await plegables.all()) await expect(d).not.toHaveAttribute('open', '');
+    const ejecucion = page.locator('main details', { has: page.getByText('Si tu empleo tiene prueba de ejecución') });
+    await expect(ejecucion.getByRole('table')).toBeHidden();
+    await ejecucion.getByText('Si tu empleo tiene prueba de ejecución').click();
+    await expect(ejecucion.getByRole('table', { name: 'Empleos con prueba de ejecución' })).toBeVisible();
+    await expect(ejecucion.getByText(/^Fuente:/)).toBeVisible();
+    await sinViolaciones(page);
+  });
+
   test('la lección de antecedentes trae lo propio de la CVC', async ({ page }) => {
     await page.goto(`${RUTA}antecedentes/`);
     await expect(page.getByRole('region', { name: /CVC/ })).toBeVisible();
