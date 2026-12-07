@@ -291,7 +291,13 @@ function avisoEjecucion(empleo: EmpleoParaCalculo): string {
   const conAntecedentes = hechosCorporacion(empleo.corporacion)?.pruebasEjecucionConAntecedentes ?? varianteDe(acuerdo);
   if (conAntecedentes) {
     const t = conAntecedentes.valor;
-    return `El Acuerdo ${n}, en la ${t.tabla} del art. 16, da prueba de ejecución y valoración de antecedentes a ${t.empleos}. La OPEC no dice si es este empleo. Si lo es, los antecedentes pesan igual, ${pesoDe(conAntecedentes, 'antecedentes')} %, y este cálculo vale.`;
+    const base = `El Acuerdo ${n}, en la ${t.tabla} del art. 16, da prueba de ejecución y valoración de antecedentes a ${t.empleos}. La OPEC no dice si es este empleo.`;
+    // Esa tabla es de la modalidad abierta sin reserva; el peso de las reservadas lo fija su propia tabla del art. 16
+    // (Acuerdo 198, Tabla No. 12; Acuerdo 197, Tabla No. 7), que no trae prueba de ejecución.
+    if (empleo.reservaDiscapacidad) {
+      return `${base} Esta vacante está reservada para personas con discapacidad: la tabla de las vacantes reservadas del mismo artículo no trae prueba de ejecución y da a los antecedentes el ${pesoAntecedentes(empleo).peso} %, solo por educación. Este cálculo usa ese peso.`;
+    }
+    return `${base} Si lo es, los antecedentes pesan igual, ${pesoDe(conAntecedentes, 'antecedentes')} %, y este cálculo vale.`;
   }
   return `El Acuerdo ${n} (art. 16) tiene una tabla para empleos con prueba de ejecución, y la OPEC no dice a cuáles se aplica. El Anexo (5) la da a los conductores y a los empleos cuyo propósito principal es conducir vehículos. Si este empleo la presenta, no tiene valoración de antecedentes: confírmalo en el art. 8 del acuerdo.`;
 }
@@ -304,10 +310,16 @@ const provisionalDe = (h: Hecho<unknown>, que: string) => `${que} está provisio
  */
 export function calcularAntecedentesCar(empleo: EmpleoParaCalculo, perfil: PerfilCar, tablas: TablasCar = TABLAS_CAR): ResultadoCar {
   if (empleo.tipoExperiencia === 'no-requiere') {
+    // «Solo de las pruebas escritas» únicamente si se sabe que no hay prueba de ejecución (Anexo, 5).
+    const puntaje =
+      empleo.pruebaEjecucion === false
+        ? 'Su puntaje sale solo de las pruebas escritas.'
+        : empleo.pruebaEjecucion === true
+          ? 'Su puntaje sale de las pruebas escritas y de la prueba de ejecución, que presentan quienes superen la prueba funcional (Anexo, 5).'
+          : 'Su puntaje sale de las pruebas escritas y, si el empleo presenta prueba de ejecución, también de ella (Anexo, 5): confírmalo en el art. 8 del acuerdo de tu corporación.';
     return {
       aplica: false,
-      motivo:
-        'Este empleo no requiere experiencia en su requisito mínimo, así que no tiene valoración de antecedentes (Anexo, 6, y art. 19 de los acuerdos). Su puntaje sale solo de las pruebas escritas.',
+      motivo: `Este empleo no requiere experiencia en su requisito mínimo, así que no tiene valoración de antecedentes (Anexo, 6, y art. 19 de los acuerdos). ${puntaje}`,
     };
   }
   if (empleo.pruebaEjecucion === true) {
@@ -327,11 +339,13 @@ export function calcularAntecedentesCar(empleo: EmpleoParaCalculo, perfil: Perfi
   };
   const profesional = esProfesional(empleo.nivel);
   const nivel = profesional ? 'profesional' : 'tecnicoAsistencial';
-  const noFinalizada = `La calculadora no suma la educación formal no finalizada, que en los niveles técnico y asistencial también puntúa por semestre aprobado en los últimos ${HECHOS_CAR.educacionFormalNoFinalizada.valor.aniosAtras} años (Anexo, 6.2 y 6.4).`;
+  // El 6.2 la puntúa en el caso general; el 6.4, en las vacantes reservadas.
+  const noFinalizada = (numeral: '6.2' | '6.4') =>
+    `La calculadora no suma la educación formal no finalizada, que en los niveles técnico y asistencial también puntúa por semestre aprobado en los últimos ${HECHOS_CAR.educacionFormalNoFinalizada.valor.aniosAtras} años (Anexo, ${numeral}).`;
 
   if (empleo.coincidePorAlternativa) {
     avisos.push(
-      'Llegaste a este empleo por una alternativa, no por el requisito principal. La valoración de antecedentes se calcula siempre con el requisito principal (Anexo, 6 y 6.5): solo suma lo que pase de él.',
+      'Llegaste a este empleo por una alternativa, no por el requisito principal. Las alternativas solo valen en la verificación de requisitos mínimos: en la valoración de antecedentes, el grupo y los máximos se fijan con el requisito principal (Anexo, 6 y 6.5).',
     );
   }
   if (empleo.pruebaEjecucion === null) avisos.push(avisoEjecucion(empleo));
@@ -345,7 +359,7 @@ export function calcularAntecedentesCar(empleo: EmpleoParaCalculo, perfil: Perfi
     avisos.unshift(
       `Esta vacante está reservada para personas con discapacidad: la experiencia no puntúa y solo cuenta la educación adicional al requisito mínimo, con los máximos del Anexo, 6.3 y 6.3.1 (formal ${r.maximos.educacionFormal}, informal ${r.maximos.educacionInformal}, formación académica ${r.maximos.etdhAcademica} y formación laboral ${r.maximos.etdhLaboral}).`,
     );
-    if (!profesional) avisos.push(noFinalizada);
+    if (!profesional) avisos.push(noFinalizada('6.4'));
     principal = escenario('6.3.1', factoresEducacion(perfil, r[nivel] as TablaEducacion<string>, r.maximos, '6.3.1 (tope) y 6.4'));
   } else {
     usar(tablas.maximos, 'La tabla de máximos (Anexo, 6.1)');
@@ -368,7 +382,7 @@ export function calcularAntecedentesCar(empleo: EmpleoParaCalculo, perfil: Perfi
       const tipoTabla = tipo === 'profesional-relacionada' || tipo === 'relacionada' ? 'relacionada' : 'profesionalOLaboral';
       principal = escenarioConExperiencia(empleo, perfil, tablas, tipoTabla, grupo);
     }
-    if (!profesional) avisos.push(noFinalizada);
+    if (!profesional) avisos.push(noFinalizada('6.2'));
   }
 
   return { aplica: true, total: principal.total, desglose: principal.desglose, tabla: principal.tabla, alterno, provisional, avisos };
