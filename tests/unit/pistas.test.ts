@@ -23,6 +23,20 @@ describe('medirPistas', () => {
     expect(medirPistas([pregunta([20, 20, 10], 'a')]).proporcionMasLarga).toBe(0);
   });
 
+  it('1 de 4 preguntas con la correcta más corta da una proporción de 0,25', () => {
+    const medida = medirPistas([
+      pregunta([10, 30, 30], 'a'),
+      pregunta([30, 10, 30], 'a'),
+      pregunta([30, 30, 30], 'c'),
+      pregunta([30, 20, 10], 'b'),
+    ]);
+    expect(medida.proporcionMasCorta).toBe(0.25);
+  });
+
+  it('un empate de largo no cuenta como «más corta»', () => {
+    expect(medirPistas([pregunta([10, 10, 20], 'a')]).proporcionMasCorta).toBe(0);
+  });
+
   it('opciones de 10, 10 y 20 caracteres con la correcta en 20 dan un largo relativo de 2', () => {
     expect(medirPistas([pregunta([10, 10, 20], 'c')]).mediaLargoRelativo).toBe(2);
   });
@@ -50,6 +64,11 @@ describe('medirPistas', () => {
   });
 
   it('los umbrales son los acordados', () => {
-    expect(UMBRALES_PISTAS).toEqual({ proporcionMasLarga: 0.4, mediaLargoRelativo: 1.15, repartoClaveMax: 0.5 });
+    expect(UMBRALES_PISTAS).toEqual({
+      proporcionMasLarga: 0.4,
+      proporcionMasCorta: 0.4,
+      mediaLargoRelativo: 1.15,
+      repartoClaveMax: 0.5,
+    });
   });
 });

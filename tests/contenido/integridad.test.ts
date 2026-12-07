@@ -11,7 +11,7 @@ import {
 import type { EntrenamientoPaquete } from '../../src/motor/entrenamiento';
 import type { Paquete } from '../../src/motor/paquete';
 import { contenidoDe, leerFrontmatter, leerYaml, paquetesConContenido, type Registro } from './leer-contenido';
-import { correctaEsLaMasLarga, medirPistas, UMBRALES_PISTAS } from './pistas';
+import { correctaEsLaMasCorta, correctaEsLaMasLarga, medirPistas, UMBRALES_PISTAS } from './pistas';
 
 /** Con menos preguntas que estas, un componente no da para medir las pistas de forma. */
 const MINIMO_PARA_MEDIR_PISTAS = 6;
@@ -197,6 +197,11 @@ describe.each(PAQUETES)('integridad del contenido de $id', ({ id: idPaquete, PAQ
       const masLargas = propias.filter((p) => correctaEsLaMasLarga(p.datos)).map((p) => p.id);
       const detalle = `${componente}: la correcta es la más larga en ${masLargas.length} de ${propias.length} (${masLargas.join(', ')})`;
       expect(medida.proporcionMasLarga, `${detalle}; proporción`).toBeLessThan(UMBRALES_PISTAS.proporcionMasLarga);
+      const masCortas = propias.filter((p) => correctaEsLaMasCorta(p.datos)).map((p) => p.id);
+      expect(
+        medida.proporcionMasCorta,
+        `${componente}: la correcta es la más corta en ${masCortas.length} de ${propias.length} (${masCortas.join(', ')})`,
+      ).toBeLessThan(UMBRALES_PISTAS.proporcionMasCorta);
       expect(medida.mediaLargoRelativo, `${detalle}; largo relativo medio`).toBeLessThan(UMBRALES_PISTAS.mediaLargoRelativo);
       for (const [letra, fraccion] of Object.entries(medida.repartoClave)) {
         expect(fraccion, `${componente}: la clave «${letra}» se repite demasiado`).toBeLessThan(UMBRALES_PISTAS.repartoClaveMax);
