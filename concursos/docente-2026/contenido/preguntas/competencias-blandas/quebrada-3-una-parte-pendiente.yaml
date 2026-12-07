@@ -7,7 +7,7 @@ elaborado_con: ia
 ejes: [trabajo-en-equipo]
 contextos: [rural, etnico-indigena, ambiental]
 caso: competencias-blandas/el-agua-de-la-quebrada
-dificultad: 3
+dificultad: 2
 enunciado: "Hernán se sumó al proyecto y se comprometió a hacer con sus estudiantes el mapa de la cuenca. A dos meses de la muestra en la que la comunidad verá los resultados, el mapa no ha avanzado y los estudiantes están preocupados. ¿Qué es lo más adecuado que puede hacer Óscar?"
 opciones:
   - id: a

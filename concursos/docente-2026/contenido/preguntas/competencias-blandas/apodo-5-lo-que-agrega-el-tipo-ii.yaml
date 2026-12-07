@@ -1,0 +1,22 @@
+titulo: "Lo que agrega el protocolo tipo II"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [rural, etnico-afro]
+caso: competencias-blandas/el-apodo-en-el-descanso
+dificultad: 3
+enunciado: "Cuando el caso llega al comité como situación tipo II, la profesora Nelly repasa los protocolos del Decreto 1075 de 2015. ¿Cuál de estas actuaciones está entre los pasos mínimos del protocolo tipo II, pero no entre los del protocolo tipo I?"
+opciones:
+  - id: a
+    texto: "Reunir a Dairon y a los tres compañeros con dos mediadores de 9.° para que expongan sus puntos de vista y se reconcilien."
+    justificacion: "Es el procedimiento del tipo I: reunir a las partes y mediar para que expongan sus puntos de vista y busquen la reparación y la reconciliación (Decreto 1075 de 2015, art. 2.3.5.4.2.8, num. 1), con la participación de los mediadores escolares en los términos del manual (parágrafo). Como ya está en el tipo I, no es lo que el tipo II agrega; además, el decreto no menciona a los mediadores en el protocolo tipo II (art. 2.3.5.4.2.9)."
+  - id: b
+    texto: "Informar de manera inmediata a los padres, madres o acudientes de todos los estudiantes involucrados."
+    justificacion: "Es el numeral 4 del protocolo tipo II (Decreto 1075 de 2015, art. 2.3.5.4.2.9), y el protocolo tipo III también lo exige (art. 2.3.5.4.2.10, num. 2). Los pasos mínimos del tipo I no lo incluyen: reunir a las partes y mediar, fijar la solución con constancia y hacer seguimiento (art. 2.3.5.4.2.8, nums. 1 a 3)."
+  - id: c
+    texto: "Dejar constancia de la solución acordada y hacer seguimiento para verificar si fue efectiva o si hace falta otro protocolo."
+    justificacion: "Está en los dos protocolos. En el tipo I se deja constancia de la solución y se hace seguimiento para verificar si fue efectiva o si hay que acudir a otro protocolo (Decreto 1075 de 2015, art. 2.3.5.4.2.8, nums. 2 y 3); en el tipo II, el comité hace el análisis y el seguimiento y deja constancia en acta (art. 2.3.5.4.2.9, nums. 7 y 8)."
+clave: b

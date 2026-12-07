@@ -2,7 +2,7 @@ titulo: "La propuesta de los estudiantes"
 componente: competencias-blandas
 fuentes: [ley-1620-2013, decreto-1075-2015]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-07
 elaborado_con: ia
 ejes: [ciudadania]
 contextos: [urbano, frontera, migracion]
@@ -17,6 +17,6 @@ opciones:
     texto: "Ayudarles a afinar los argumentos y a presentar la propuesta en la revisión del manual, que coordina el comité escolar de convivencia."
     justificacion: "El manual se construye, evalúa y ajusta con la comunidad educativa bajo la coordinación del comité escolar de convivencia (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2), y el personero estudiantil y el presidente del consejo de estudiantes integran ese comité (Ley 1620 de 2013, art. 12). Además, une la ciudadanía con el aprendizaje del texto argumentativo."
   - id: c
-    texto: "Reescribir ella misma la propuesta en un lenguaje más formal y enviarla a rectoría a nombre del curso, para que la tomen en serio."
-    justificacion: "Ayudar a mejorar un texto es parte de su trabajo; reemplazar la voz de los estudiantes, no. La ley pide que el manual les conceda a los estudiantes un rol activo para participar en la definición de acciones para el manejo de las situaciones de convivencia (Ley 1620 de 2013, art. 21)."
+    texto: "Organizar con el curso una votación en todo el colegio y, si la propuesta gana, pedir que se incluya de una vez en el manual."
+    justificacion: "Parece la opción más democrática, pero se salta el procedimiento. El manual lo construyen, evalúan y ajustan estudiantes, familias, docentes y directivos bajo la coordinación del comité escolar de convivencia (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2), y adoptarlo es función del consejo directivo (art. 2.3.3.1.5.6, lit. c). Una votación organizada por un curso no reemplaza ese proceso."
 clave: b
