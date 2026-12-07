@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1796606421.756085,
-    "seen": 1796606782.1850705,
-    "ast_hash": "f90f29c9d0b8061d74d5773bd50a4822",
+    "mtime": 1796617886.4811883,
+    "seen": 1796618091.625167,
+    "ast_hash": "d196907613afb5ddb4ef0369ce06fcbb",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
@@ -2322,9 +2322,9 @@
     "semantic_hash": ""
   },
   "concursos/README.md": {
-    "mtime": 1796606519.4104378,
-    "seen": 1796606782.1856542,
-    "ast_hash": "b1ff313c19e3d2368c4dfaa27595aaa5",
+    "mtime": 1796617886.4791913,
+    "seen": 1796618091.6260028,
+    "ast_hash": "85c4a6b3adb9c901a5d8b4dfdcdd63e4",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/acuerdo-181-2026-corpoboyaca.yaml": {
@@ -2583,6 +2583,72 @@
     "mtime": 1796616947.358699,
     "seen": 1796617242.3676999,
     "ast_hash": "f862424c899d4af9dc51d01dfc4808ef",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/componentes/DatoCar.astro": {
+    "mtime": 1796617750.9732184,
+    "seen": 1796618091.6195667,
+    "ast_hash": "1d8844318c60bdaed9a64d2d5f2285bb",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contrato.check.ts": {
+    "mtime": 1796617683.0803194,
+    "seen": 1796618091.6198435,
+    "ast_hash": "3ce3c48150af707067c84f8b0756531e",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/entrenamiento.ts": {
+    "mtime": 1796617683.003889,
+    "seen": 1796618091.6198497,
+    "ast_hash": "b8a61dde3fec447a3e8ab3bbf9f1b740",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/islas/SeccionTramites.tsx": {
+    "mtime": 1796617683.1567392,
+    "seen": 1796618091.619862,
+    "ast_hash": "01c873912db4e9f58922da418e3584cf",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/lib/hechos-vista.ts": {
+    "mtime": 1796617683.227008,
+    "seen": 1796618091.6198676,
+    "ast_hash": "8d58c7cc09f7e6fbe6faf1570d30325b",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/paginas/acerca.astro": {
+    "mtime": 1796617751.191473,
+    "seen": 1796618091.6198726,
+    "ast_hash": "30e16a763fd9bf19c0a061a4f113de3e",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/paginas/index.astro": {
+    "mtime": 1796617998.5719824,
+    "seen": 1796618091.6198776,
+    "ast_hash": "7fe1008197249ff60bdfef4ab101abbf",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/paquete.json": {
+    "mtime": 1796617682.8145492,
+    "seen": 1796618091.6198823,
+    "ast_hash": "2ce4d906d0c431efa3b3800f32419035",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/paquete.ts": {
+    "mtime": 1796617682.9149432,
+    "seen": 1796618091.6198878,
+    "ast_hash": "033533f4a60c9fa81df62457071d4b29",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/pruebas/hechos-vista.test.ts": {
+    "mtime": 1796617648.8259516,
+    "seen": 1796618091.6198928,
+    "ast_hash": "8372c692883e3419c9ddd89e34db66da",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/pruebas/paquete.test.ts": {
+    "mtime": 1796617648.7336187,
+    "seen": 1796618091.6199057,
+    "ast_hash": "f502972d9ccd98f72d312ba49ff2c759",
     "semantic_hash": ""
   },
   "package-lock.json": {

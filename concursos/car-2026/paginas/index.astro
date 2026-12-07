@@ -1,0 +1,43 @@
+---
+import Base from '@motor/layouts/Base.astro';
+import { enlace } from '@motor/lib/rutas';
+import DatoCar from '../componentes/DatoCar.astro';
+import { HECHOS_CAR } from '../hechos';
+import { PAQUETE } from '../paquete';
+
+const { procesos, corporaciones, inscripciones, opec } = HECHOS_CAR;
+const miles = (n: number) => n.toLocaleString('es-CO');
+---
+<Base titulo={PAQUETE.json.sitio.nombre}>
+  <h1>{PAQUETE.json.sitio.nombre}</h1>
+  <p>
+    Preparación gratuita y abierta para el {PAQUETE.json.sitio.concursoLargo} de la Comisión Nacional del Servicio Civil
+    (CNSC). Cada dato lleva su fuente oficial.
+  </p>
+
+  <h2>El concurso</h2>
+  <DatoCar
+    hecho={corporaciones}
+    texto={`El concurso reúne a las ${corporaciones.valor} Corporaciones Autónomas Regionales.`}
+  />
+  <DatoCar
+    hecho={procesos}
+    texto={`Son los Procesos de Selección ${procesos.valor.desde} a ${procesos.valor.hasta}, uno por corporación.`}
+  />
+  <DatoCar
+    hecho={opec}
+    texto={`La oferta es de ${miles(opec.valor.empleos)} empleos y ${miles(opec.valor.vacantes)} vacantes.`}
+  />
+
+  <p>El sitio sirve para preparar el concurso en cualquiera de las {corporaciones.valor} corporaciones.</p>
+
+  <h2>Estado de las inscripciones</h2>
+  <DatoCar hecho={inscripciones} texto={inscripciones.valor.texto} />
+
+  <h2>Lo que hay por ahora</h2>
+  <p>
+    El sitio está empezando. Por ahora reúne los datos verificados del concurso; llegarán herramientas para buscar
+    empleos y entender cada etapa. En <a href={enlace('/acerca/')}>Acerca de este sitio</a> se explica de dónde salen
+    los datos, con qué licencia se comparten y qué guarda el sitio en tu dispositivo.
+  </p>
+</Base>

@@ -1,0 +1,25 @@
+{
+  "sitio": {
+    "id": "car-2026",
+    "nombre": "Concurso CAR Abierto",
+    "nombreCorto": "Concurso CAR",
+    "descripcion": "Preparación gratuita y abierta para el proceso de selección de las Corporaciones Autónomas Regionales (CAR) de la CNSC",
+    "concursoCorto": "concurso de las CAR",
+    "concursoLargo": "proceso de selección de las Corporaciones Autónomas Regionales (CAR)",
+    "revisor": "especialista",
+    "idioma": "es-CO",
+    "repo": { "owner": "Deauveide", "nombre": "concurso-docente-abierto" },
+    "urlBase": "https://deauveide.github.io/concurso-docente-abierto/car",
+    "base": "/concurso-docente-abierto/car",
+    "colorTema": "#2e6b3f"
+  },
+  "capacidades": { "entrenamiento": false },
+  "paginas": [
+    { "patron": "/", "archivo": "paginas/index.astro" },
+    { "patron": "/acerca/", "archivo": "paginas/acerca.astro" }
+  ],
+  "navegacion": [
+    { "texto": "Inicio", "ruta": "/" },
+    { "texto": "Acerca", "ruta": "/acerca/" }
+  ]
+}

@@ -1,0 +1,19 @@
+---
+import type { Hecho } from '../hechos';
+import { textoDato } from '../lib/hechos-vista';
+
+interface Props {
+  /** El hecho de `HECHOS_CAR` que respalda el texto. */
+  hecho: Hecho<unknown>;
+  /** Lo que la página dice del hecho, en una frase. */
+  texto: string;
+}
+
+const { hecho, texto } = Astro.props;
+const dato = textoDato(hecho, texto);
+---
+<div class="dato-car">
+  <p>{dato.texto}</p>
+  {dato.provisional && <p class="confirmacion"><strong>{dato.provisional}</strong></p>}
+  <p class="fuente-bloque">Fuente: {hecho.cita}</p>
+</div>

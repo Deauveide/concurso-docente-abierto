@@ -15,7 +15,7 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "test:e2e:paquetes": "playwright test --config playwright.paquetes.config.ts",
-    "verificar:paquetes": "node scripts/verificar-paquete.mjs prueba && node scripts/verificar-paquete.mjs docente-2026"
+    "verificar:paquetes": "node scripts/verificar-paquete.mjs prueba && node scripts/verificar-paquete.mjs docente-2026 && node scripts/verificar-paquete.mjs car-2026"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.6",

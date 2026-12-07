@@ -5,12 +5,20 @@ El motor (`src/`) no sabe de ningún concurso. Cada concurso es un paquete en `c
 ```bash
 CONCURSO=<id> npm run build                 # compila el paquete en dist/
 node scripts/verificar-paquete.mjs <id>     # lo compila en dist-<id>/ y revisa que el sitio sea solo suyo
-npm run verificar:paquetes                  # lo mismo para prueba y docente-2026
+npm run verificar:paquetes                  # lo mismo para prueba, docente-2026 y car-2026
 ```
 
 Sin `CONCURSO` se compila `docente-2026`. Si el id no es válido o su `paquete.json` no existe, el build falla: nunca cae en silencio al docente.
 
 Este archivo es el contrato completo de un paquete. `concursos/prueba/` es el ejemplo mínimo: un paquete inventado con dos componentes que cumple todo lo que sigue.
+
+## Los paquetes
+
+| Paquete | Qué es | Entrenamiento |
+|---|---|---|
+| `docente-2026` | el concurso de méritos docente de la CNSC (Procesos de Selección 2917 a 3006 de 2026); el que se compila por defecto | sí |
+| `car-2026` | el proceso de selección de las 33 Corporaciones Autónomas Regionales (Procesos de Selección 2884 a 2916 de 2026) | no, todavía |
+| `prueba` | el ejemplo mínimo e inventado que comprueba que el motor compila cualquier concurso | sí |
 
 ## La carpeta
 
