@@ -31,5 +31,9 @@
     "relacionadaOLaboral": "Doce(12) meses de EXPERIENCIA RELACIONADA, <br/> <b>O</b>, Doce(12) meses de EXPERIENCIA LABORAL",
     "laboralYRelacionada": "Doce(12) meses de EXPERIENCIA LABORAL, <br/> <b>Y</b>, Doce(12) meses de EXPERIENCIA RELACIONADA",
     "mesesDistintos": "Seis(6) meses de EXPERIENCIA RELACIONADA, <br/> <b>O</b>, Seis(6) años de EXPERIENCIA LABORAL"
+  },
+  "opec251159": {
+    "principal": "Título de TECNOLOGICA en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES Disciplina Académica: TECNOLOGIA DE PROGRAMACION DE SISTEMAS INFORMATICOS , TECNOLOGIA DE SISTEMAS.\n\n",
+    "alternativa1": "Aprobación de Tres(3) Años  de PROFESIONAL en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES\n ,O, Aprobación de Tres(3) Años  de TECNOLOGICA en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES.\n\n"
   }
 }

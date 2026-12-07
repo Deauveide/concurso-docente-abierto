@@ -74,23 +74,35 @@ function pasaFiltro(e: EmpleoIndice, f: FiltroEmpleos): boolean {
   );
 }
 
-export interface Coincidencia {
-  empleo: EmpleoIndice;
-  /** La primera opción (la principal antes que las alternativas) que admite el NBC. */
+/** Una manera de cumplir el requisito con el NBC buscado: un par opción × NBC leído. */
+export interface RutaNbc {
+  /** La opción del requisito (principal o alternativa, con su índice) que nombra el NBC. */
   opcion: OpcionRequisito;
-  /** El NBC de esa opción con el que coincide, con su nivel y su forma (título, años aprobados o pensum terminado). */
+  /**
+   * El NBC tal como lo nombra esa opción: nivel, forma (título, años aprobados o pensum terminado), años y
+   * disciplinas, tal cual (vacías = esa ruta no restringe disciplinas).
+   */
   nbc: NbcLeido;
-  /** Las disciplinas que esa opción nombra para el NBC, tal cual; vacío = la OPEC no restringe. */
-  disciplinas: string[];
   /** Lo que la opción pide además (un posgrado, cursos), literal: para mostrar «Requiere además: …». */
   requisitoAdicional: string | null;
 }
 
+/** Un empleo que admite el NBC, una sola vez, con todas sus rutas. */
+export interface Coincidencia {
+  empleo: EmpleoIndice;
+  /**
+   * Todas las rutas al NBC, en el orden de SIMO (la principal, luego las alternativas; dentro de una opción, en el
+   * orden de sus segmentos). Hay que mostrarlas todas: una ruta puede restringir disciplinas y otra no.
+   */
+  rutas: RutaNbc[];
+}
+
 /**
  * Los empleos que admiten un NBC, entre los que pasan el filtro. Un empleo coincide si alguna de sus opciones quedó
- * `leido` y nombra ese NBC con la misma `clave`, aunque pida además algo (`requisitoAdicional`, que la coincidencia
- * expone): nada de coincidencias parciales, por sinónimo o por título. Un empleo
- * sin coincidencia que tenga alguna opción `revisar-en-simo` va a `porRevisar`. Las equivalencias no se usan.
+ * `leido` y nombra ese NBC con la misma `clave`, aunque pida además algo (`requisitoAdicional`): nada de
+ * coincidencias parciales, por sinónimo o por título. Cada coincidencia trae todas las rutas (opción × NBC leído)
+ * que llevan a ese NBC; las opciones `revisar-en-simo` no aportan rutas. Un empleo sin coincidencia que tenga
+ * alguna opción `revisar-en-simo` va a `porRevisar`. Las equivalencias no se usan.
  */
 export function buscarPorNbc(
   empleos: EmpleoIndice[],
@@ -102,16 +114,14 @@ export function buscarPorNbc(
   const porRevisar: EmpleoIndice[] = [];
   for (const e of empleos) {
     if (!pasaFiltro(e, filtro)) continue;
-    let hallada: Coincidencia | null = null;
+    const rutas: RutaNbc[] = [];
     for (const o of e.opciones) {
       if (o.lectura.estado !== 'leido') continue;
-      const n = o.lectura.nbc.find((x) => x.clave === k);
-      if (n) {
-        hallada = { empleo: e, opcion: o, nbc: n, disciplinas: n.disciplinas, requisitoAdicional: o.lectura.requisitoAdicional };
-        break;
+      for (const n of o.lectura.nbc) {
+        if (n.clave === k) rutas.push({ opcion: o, nbc: n, requisitoAdicional: o.lectura.requisitoAdicional });
       }
     }
-    if (hallada) coincidencias.push(hallada);
+    if (rutas.length > 0) coincidencias.push({ empleo: e, rutas });
     else if (e.opciones.some((o) => o.lectura.estado === 'revisar-en-simo')) porRevisar.push(e);
   }
   return { coincidencias, porRevisar };

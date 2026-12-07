@@ -2670,9 +2670,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/buscador.ts": {
-    "mtime": 1796634477.5849128,
-    "seen": 1796634729.3945084,
-    "ast_hash": "c4762127cca7e2f685b29e546531b4c4",
+    "mtime": 1796635481.6911218,
+    "seen": 1796635672.4783325,
+    "ast_hash": "81832fcde2eb0e7bd357167b42a86485",
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/opec.ts": {
@@ -2682,15 +2682,15 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/buscador.test.ts": {
-    "mtime": 1796634298.8334944,
-    "seen": 1796634729.3957877,
-    "ast_hash": "b7924416c2bf10bb2b0329525f65006e",
+    "mtime": 1796635443.0101306,
+    "seen": 1796635672.4820807,
+    "ast_hash": "8e0a3ff26157236e1e3a3be79a36b4e2",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/datos/requisitos-simo.json": {
-    "mtime": 1796634178.1464305,
-    "seen": 1796634729.3957908,
-    "ast_hash": "b487bd0f732e1e515bd8a369a96580cc",
+    "mtime": 1796635420.3411622,
+    "seen": 1796635672.4820855,
+    "ast_hash": "886e1f9adccf28b4ae42642ebb0999f3",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/leer-requisito.test.ts": {

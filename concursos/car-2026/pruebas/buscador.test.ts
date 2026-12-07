@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { leerEstudio } from '../../../scripts/opec-car/leer-requisito.mjs';
+import textos from './datos/requisitos-simo.json';
 import { avisoFrescura, buscarPorNbc, enlaceSimo, nbcDisponibles, sugerir, type FiltroEmpleos } from '../lib/buscador';
 import { slugCorporacion, type EmpleoIndice, type LecturaEstudio, type NbcLeido, type OpcionRequisito } from '../lib/opec';
 
@@ -93,7 +95,7 @@ describe('buscarPorNbc', () => {
   it('coincide con la clave exacta del NBC y devuelve sus disciplinas', () => {
     const e = empleo([opcion(leido(ARQ, AMB))]);
     const r = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO);
-    expect(r.coincidencias).toEqual([{ empleo: e, opcion: e.opciones[0], nbc: ARQ, disciplinas: ['ARQUITECTURA'], requisitoAdicional: null }]);
+    expect(r.coincidencias).toEqual([{ empleo: e, rutas: [{ opcion: e.opciones[0], nbc: ARQ, requisitoAdicional: null }] }]);
     expect(r.porRevisar).toEqual([]);
   });
 
@@ -101,7 +103,7 @@ describe('buscarPorNbc', () => {
     const e = empleo([opcion({ estado: 'leido', bachillerato: null, nbc: [ARQ], requisitoAdicional: POSGRADO })]);
     const r = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO);
     expect(r.coincidencias).toHaveLength(1);
-    expect(r.coincidencias[0]!.requisitoAdicional).toBe(POSGRADO);
+    expect(r.coincidencias[0]!.rutas[0]!.requisitoAdicional).toBe(POSGRADO);
     expect(r.porRevisar).toEqual([]);
   });
 
@@ -109,7 +111,7 @@ describe('buscarPorNbc', () => {
     const aprob: NbcLeido = { ...nbc('ARQUITECTURA'), forma: 'aprobacion-anios', anios: 2 };
     const e = empleo([opcion(leido(aprob))], { nivel: 'Técnico' });
     const [c] = buscarPorNbc([e], 'ARQUITECTURA', SIN_FILTRO).coincidencias;
-    expect(c!.nbc).toEqual(aprob);
+    expect(c!.rutas.map((x) => x.nbc)).toEqual([aprob]);
   });
 
   it('sin coincidencias parciales: ARQUITECTURA no es ARQUITECTURA Y AFINES', () => {
@@ -119,7 +121,7 @@ describe('buscarPorNbc', () => {
 
   it('las disciplinas vacías se devuelven vacías: la OPEC no restringe', () => {
     const e = empleo([opcion(leido(CON))]);
-    expect(buscarPorNbc([e], 'CONTADURIA PUBLICA', SIN_FILTRO).coincidencias[0]!.disciplinas).toEqual([]);
+    expect(buscarPorNbc([e], 'CONTADURIA PUBLICA', SIN_FILTRO).coincidencias[0]!.rutas[0]!.nbc.disciplinas).toEqual([]);
   });
 
   // Review Focus 5
@@ -130,8 +132,37 @@ describe('buscarPorNbc', () => {
       opcion(leido(ARQ), 'alternativa', 2),
     ]);
     const [c] = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO).coincidencias;
-    expect(c!.opcion.origen).toBe('alternativa');
-    expect(c!.opcion.indice).toBe(2);
+    expect(c!.rutas.map((x) => [x.opcion.origen, x.opcion.indice])).toEqual([['alternativa', 2]]);
+  });
+
+  // Important 1 (revisión de la Task 6): todas las rutas, no solo la primera.
+  it('OPEC 251159 (texto real): devuelve todas las rutas al NBC, y una no restringe disciplinas', () => {
+    const SIS = 'INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES';
+    const op = (texto: string, origen: OpcionRequisito['origen'], indice: number) => ({ ...opcion(leerEstudio(texto), origen, indice), estudio: texto });
+    const e = empleo([op(textos.opec251159.principal, 'principal', 0), op(textos.opec251159.alternativa1, 'alternativa', 1)], { opec: 251159, nivel: 'Técnico' });
+    const r = buscarPorNbc([e], SIS, SIN_FILTRO);
+    expect(r.coincidencias).toHaveLength(1);
+    expect(r.porRevisar).toEqual([]);
+    const rutas = r.coincidencias[0]!.rutas.map((x) => ({ origen: x.opcion.origen, indice: x.opcion.indice, nivel: x.nbc.nivel, forma: x.nbc.forma, anios: x.nbc.anios, disciplinas: x.nbc.disciplinas }));
+    expect(rutas).toEqual([
+      { origen: 'principal', indice: 0, nivel: 'tecnologico', forma: 'titulo', anios: undefined, disciplinas: ['TECNOLOGIA DE PROGRAMACION DE SISTEMAS INFORMATICOS', 'TECNOLOGIA DE SISTEMAS'] },
+      { origen: 'alternativa', indice: 1, nivel: 'profesional', forma: 'aprobacion-anios', anios: 3, disciplinas: [] },
+      { origen: 'alternativa', indice: 1, nivel: 'tecnologico', forma: 'aprobacion-anios', anios: 3, disciplinas: [] },
+    ]);
+    expect(rutas.some((x) => x.disciplinas.length === 0)).toBe(true);
+  });
+
+  it('un empleo sale una sola vez aunque varias opciones nombren el NBC', () => {
+    const e = empleo([opcion(leido(ARQ)), opcion(leido(nbc('ARQUITECTURA Y AFINES')), 'alternativa', 1)]);
+    const r = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO);
+    expect(r.coincidencias).toHaveLength(1);
+    expect(r.coincidencias[0]!.rutas.map((x) => x.nbc.disciplinas)).toEqual([['ARQUITECTURA'], []]);
+  });
+
+  it('las rutas solo salen de opciones leídas: una opción por revisar no aporta ruta', () => {
+    const e = empleo([opcion(revisar), opcion(leido(ARQ), 'alternativa', 1)]);
+    const [c] = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO).coincidencias;
+    expect(c!.rutas.map((x) => x.opcion.indice)).toEqual([1]);
   });
 
   // Review Focus 3
