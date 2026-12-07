@@ -1,0 +1,87 @@
+---
+import Base from '@motor/layouts/Base.astro';
+import { formatearFecha } from '@motor/lib/fechas';
+import { enlace } from '@motor/lib/rutas';
+import { DATOS_OPEC_CAR } from '../lib/datos-opec';
+import { PAQUETE } from '../paquete';
+
+const { sitio } = PAQUETE.json;
+const urlRepo = `https://github.com/${sitio.repo.owner}/${sitio.repo.nombre}`;
+const consultaOpec = formatearFecha(new Date(DATOS_OPEC_CAR.consultado_en));
+---
+<Base
+  titulo="Acerca de este sitio"
+  descripcion="Licencias, de dónde salen los datos, transparencia sobre el uso de IA, cómo aportar y qué datos guarda el sitio."
+>
+  <h1>Acerca de este sitio</h1>
+  <p>
+    {sitio.nombre} es un sitio gratuito y abierto para preparar el {sitio.concursoLargo}. No cobra, no pide cuentas y
+    funciona también sin conexión.
+  </p>
+  <p>
+    <strong>Este sitio no es de la CNSC</strong> ni de ninguna corporación autónoma regional. Es un proyecto
+    independiente. La información oficial del concurso está en el sitio de la Comisión Nacional del Servicio Civil y en
+    SIMO, y ante cualquier diferencia vale lo que digan ellos.
+  </p>
+
+  <h2 id="datos">De dónde salen los datos</h2>
+  <ul>
+    <li>
+      Las reglas del concurso (pruebas, pesos, puntajes mínimos y etapas) se leen en las fuentes primarias: los acuerdos
+      de convocatoria de cada corporación, sus modificatorios, el Anexo Técnico y las resoluciones y avisos de la CNSC.
+      Cada dato cita su fuente.
+    </li>
+    <li>
+      Los datos de los empleos (la Oferta Pública de Empleos de Carrera, OPEC) se consultan en SIMO, el sistema de la CNSC.
+      Los que usa el <a href={enlace('/empleos/')}>buscador de empleos</a> se consultaron el {consultaOpec}, y el
+      buscador muestra esa fecha: la oferta puede cambiar después con modificatorios.
+    </li>
+    <li>
+      Un dato que no se ha podido confirmar en la fuente primaria se muestra marcado como <strong>provisional</strong>,
+      con lo que falta para confirmarlo.
+    </li>
+  </ul>
+  <p>
+    La <a href={enlace('/revision/')}>cola de revisión</a> muestra cuántas piezas de contenido hay en cada estado y
+    cuáles siguen en borrador.
+  </p>
+
+  <h2 id="licencias">Licencias</h2>
+  <ul>
+    <li>
+      <strong>Contenido</strong> (textos y datos): licencia Creative Commons Atribución-CompartirIgual 4.0
+      (CC BY-SA 4.0). Puedes copiarlo, compartirlo y adaptarlo, incluso con fines comerciales, si reconoces la autoría y
+      compartes tus adaptaciones con la misma licencia. Texto legal:
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode.es">legalcode de CC BY-SA 4.0</a>.
+    </li>
+    <li>
+      <strong>Código</strong>: licencia MIT. Puedes leer el
+      <a href={`${urlRepo}/blob/main/LICENSE`}>texto de la licencia MIT en el repositorio</a>.
+    </li>
+    <li>
+      El material de terceros solo se incorpora si su licencia es compatible con CC BY-SA. Si no lo es, se enlaza y se
+      cita, pero no se copia.
+    </li>
+  </ul>
+
+  <h2 id="transparencia">Transparencia</h2>
+  <p>
+    Buena parte del contenido lo redacta una inteligencia artificial (IA), que luego lo contrasta con las fuentes
+    primarias. Aun así, puede haber errores o cambios posteriores en las normas. Antes de decidir algo importante,
+    confirma el dato en la fuente oficial que se cita.
+  </p>
+
+  <h2 id="aportar">Cómo aportar</h2>
+  <p>
+    Las correcciones y los aportes se reciben como <em>issues</em> en el
+    <a href={`${urlRepo}/issues`}>repositorio del proyecto en GitHub</a>. Necesitas una cuenta de GitHub para enviarlo.
+  </p>
+
+  <h2 id="privacidad">Privacidad</h2>
+  <p>
+    No hay cuentas ni servidor. Lo que escribas en las herramientas del sitio se guarda solo en tu dispositivo y no se
+    envía a ninguna parte: el <a href={enlace('/empleos/')}>buscador de empleos</a> guarda tu búsqueda, y la
+    <a href={enlace('/herramientas/antecedentes/')}>calculadora de antecedentes</a>, el último empleo que elegiste y lo
+    que escribes de tu educación y tu experiencia. Puedes borrarlo borrando los datos del navegador.
+  </p>
+</Base>

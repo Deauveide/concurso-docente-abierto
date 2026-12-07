@@ -1,0 +1,100 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '@motor/layouts/Base.astro';
+import ListaFuentes from '@motor/components/ListaFuentes.astro';
+import { enlace } from '@motor/lib/rutas';
+import CalculadoraAntecedentesCar from '../../islas/CalculadoraAntecedentesCar';
+
+const fuentes = await Promise.all(
+  ['anexo-tecnico-car-2026', 'acuerdo-198-2026-cvc'].map(async (id) => {
+    const entrada = await getEntry('fuentes', id);
+    if (!entrada) throw new Error(`Fuente inexistente: ${id}`);
+    return { id: entrada.id, ...entrada.data };
+  }),
+);
+---
+<Base
+  titulo="Calculadora de antecedentes"
+  descripcion="Elige un empleo de la OPEC y calcula cuántos puntos te darían tu educación y tu experiencia en la valoración de antecedentes."
+>
+  <h1>Calculadora de antecedentes</h1>
+  <p>
+    Calcula cuántos puntos te darían tu educación y tu experiencia en la valoración de antecedentes de un empleo. Solo
+    cuenta lo que tengas además del requisito mínimo y que se relacione con las funciones del empleo. Tus datos se
+    guardan solo en este navegador.
+  </p>
+  <p>
+    La lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a> explica cada factor. El resultado
+    es una estimación: el puntaje oficial lo da la valoración de tus documentos en SIMO.
+  </p>
+  <noscript>
+    <p class="aviso-sin-js">
+      La calculadora necesita JavaScript. Actívalo en tu navegador para usarla. Mientras tanto, la lección
+      <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a> explica las tablas de puntajes.
+    </p>
+  </noscript>
+  <CalculadoraAntecedentesCar client:load />
+  <p class="fuente-bloque">
+    Reglas que aplica la calculadora: Anexo Técnico, numerales 6 (requisito principal y alternativas), 6.1.1 y 6.1.2
+    (máximos), 6.2 (educación), 6.3, 6.3.1 y 6.4 (vacantes reservadas para personas con discapacidad) y 6.5 (experiencia
+    por grupos, con dos decimales truncados); art. 16 de cada acuerdo (peso de la prueba). Verificado el 7 de diciembre
+    de 2026.
+  </p>
+  <ListaFuentes fuentes={fuentes} />
+</Base>
+
+<style is:global>
+  .calculadora-car .empleo-elegido,
+  .calculadora-car .resultados,
+  .calculadora-car .sin-empleo {
+    overflow-wrap: anywhere;
+  }
+  /* Las cifras y los encabezados de columna no se parten a 375 px («Punt-os»); los nombres de factor sí. */
+  .calculadora-car table {
+    overflow-wrap: normal;
+  }
+  .calculadora-car td {
+    white-space: nowrap;
+  }
+  .calculadora-car .requisito-literal dt {
+    font-weight: 700;
+  }
+  .calculadora-car .requisito-literal dd {
+    margin: 0 0 0.5rem;
+    white-space: pre-line;
+  }
+  .calculadora-car .marca-reserva,
+  .calculadora-car .marca-provisional {
+    display: inline-block;
+    margin: 0.25rem 0;
+    padding: 0.125rem 0.5rem;
+    border: 2px solid var(--aviso-borde);
+    border-radius: 0.25rem;
+    background: var(--aviso-fondo);
+    color: var(--aviso-texto);
+  }
+  .calculadora-car .motivo,
+  .calculadora-car .avisos-calculo {
+    border-left: 6px solid var(--aviso-borde);
+    background: var(--aviso-fondo);
+    color: var(--aviso-texto);
+    padding: 0.5rem 1rem 0.5rem 2rem;
+    margin: 1rem 0;
+  }
+  .calculadora-car .motivo {
+    padding-left: 1rem;
+  }
+  .calculadora-car .avisos-calculo li + li {
+    margin-top: 0.5rem;
+  }
+  .calculadora-car details summary {
+    min-height: 44px;
+    padding: 0.5rem 0;
+    cursor: pointer;
+  }
+  .calculadora-car .empleo-elegido a,
+  .calculadora-car .sin-empleo a {
+    display: inline-block;
+    min-height: 24px;
+  }
+</style>

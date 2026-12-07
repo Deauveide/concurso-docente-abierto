@@ -8,3 +8,5 @@ playwright-report/
 graphify-out/cache/
 graphify-out/.graphify_build_state.json
 dist-*/
+# PDF y textos de fuentes descargados para investigar; no se versionan
+.cache/

@@ -1,0 +1,31 @@
+---
+import Base from '@motor/layouts/Base.astro';
+import { PAQUETE } from '@concurso/paquete';
+import { MiRuta } from '@motor/islands/MiRuta';
+import { AREA_ACTIVA } from '@concurso/entrenamiento';
+import { NOMBRES_AREA } from '@motor/lib/nombres';
+
+// Un concurso sin áreas (areaActiva null) titula solo "Mi ruta".
+const areaActiva: string | null = AREA_ACTIVA;
+const area = areaActiva === null ? null : (NOMBRES_AREA[areaActiva] ?? areaActiva);
+const titulo = area === null ? 'Mi ruta' : `Mi ruta · ${area}`;
+// Los trámites solo se nombran si el paquete los tiene como componente.
+const otros: readonly string[] = PAQUETE.otrosComponentes;
+const descripcion = otros.includes('tramite')
+  ? `Tu plan del día, tu dominio por componente y por eje, y los trámites del ${PAQUETE.json.sitio.concursoCorto}, con tu progreso guardado solo en este dispositivo.`
+  : 'Tu plan del día y tu dominio por componente y por eje, con tu progreso guardado solo en este dispositivo.';
+---
+<Base
+  titulo={titulo}
+  descripcion={descripcion}
+>
+  <p class="antetitulo">Entrenamiento</p>
+  <h1>{titulo}</h1>
+
+  <noscript>
+    <p class="aviso-sin-js">
+      Mi ruta necesita JavaScript para mostrar tu progreso. Actívalo en tu navegador para usarla.
+    </p>
+  </noscript>
+  <MiRuta client:load />
+</Base>

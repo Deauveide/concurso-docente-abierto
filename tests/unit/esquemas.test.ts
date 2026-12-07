@@ -155,15 +155,24 @@ describe('esquemas de contenido', () => {
   it('una pieza disciplinar sin área explícita no pasa: el esquema le pondría "comun" y saldría del banco', () => {
     const sinArea = { componente: 'disciplinar' };
     expect(validarCarpetaPieza('disciplinar/lengua-castellana/x', sinArea)).not.toEqual([]);
-    // Ya validada por el esquema, el área por omisión es "comun", que tampoco es un área disciplinar.
-    const parseada = esquemaPregunta.parse({ ...preguntaBase, componente: 'disciplinar' });
-    expect(parseada.area).toBe('comun');
-    expect(validarCarpetaPieza('disciplinar/lengua-castellana/x', parseada)).not.toEqual([]);
+    // El esquema ya la rechaza: el área por omisión, "comun", no es un área del paquete.
+    const resultado = esquemaPregunta.safeParse({ ...preguntaBase, componente: 'disciplinar' });
+    expect(resultado.success).toBe(false);
+    expect(resultado.error?.message).toContain('debe declarar su área');
+    expect(validarCarpetaPieza('disciplinar/lengua-castellana/x', { componente: 'disciplinar', area: 'comun' })).not.toEqual(
+      []
+    );
     expect(
       validarCarpetaPieza('disciplinar/lengua-castellana/x', { componente: 'disciplinar', area: 'lengua-castellana' })
     ).toEqual([]);
     expect(validarCarpetaPieza('pedagogico/x', { componente: 'pedagogico' })).toEqual([]);
     expect(validarCarpetaPieza('pedagogico/x', { componente: 'lectura-critica' })).not.toEqual([]);
+  });
+
+  it('la carpeta por área sale de los componentes porArea que se le pasen, no de un nombre fijo', () => {
+    expect(validarCarpetaPieza('funcional/x', { componente: 'funcional' }, ['funcional'])).not.toEqual([]);
+    expect(validarCarpetaPieza('funcional/arq/x', { componente: 'funcional', area: 'arq' }, ['funcional'])).toEqual([]);
+    expect(validarCarpetaPieza('disciplinar/x', { componente: 'disciplinar' }, [])).toEqual([]);
   });
 });
 
@@ -172,6 +181,7 @@ describe('esquemas construidos desde un paquete', () => {
     componentes: [{ id: 'funcional', nombre: 'Funcional' }],
     otrosComponentes: ['tramite'],
     contextos: [],
+    areas: {},
   } as const;
 
   it('una pregunta solo admite los componentes de práctica del paquete', () => {
@@ -197,7 +207,46 @@ describe('esquemas construidos desde un paquete', () => {
     const ids = PAQUETE.componentes.map((c) => c.id);
     expect([...COMPONENTES_PRACTICA]).toEqual(ids);
     for (const componente of ids) {
-      expect(esquemaPregunta.safeParse({ ...preguntaBase, componente }).success, componente).toBe(true);
+      const pregunta = { ...preguntaBase, componente, area: 'lengua-castellana' };
+      expect(esquemaPregunta.safeParse(pregunta).success, componente).toBe(true);
     }
+  });
+});
+
+describe('componentes por área', () => {
+  const falso = {
+    componentes: [
+      { id: 'funcional', nombre: 'Funcional', porArea: true },
+      { id: 'general', nombre: 'General' },
+    ],
+    otrosComponentes: [],
+    contextos: [],
+    areas: { arq: 'Arq' },
+  } as const;
+  const { esquemaPregunta: pregunta, esquemaCaso: caso, esquemaTarjeta: tarjeta } = crearEsquemas(falso);
+  const base = { ...preguntaBase, componente: 'funcional' };
+
+  it('una pregunta de un componente porArea sin área se rechaza y lo dice', () => {
+    const resultado = pregunta.safeParse(base);
+    expect(resultado.success).toBe(false);
+    expect(resultado.error?.message).toContain('área');
+  });
+
+  it('con un área del paquete se acepta; con una ajena, no', () => {
+    expect(pregunta.safeParse({ ...base, area: 'arq' }).success).toBe(true);
+    expect(pregunta.safeParse({ ...base, area: 'otra' }).success).toBe(false);
+  });
+
+  it('un componente sin porArea no exige área', () => {
+    expect(pregunta.safeParse({ ...preguntaBase, componente: 'general' }).success).toBe(true);
+  });
+
+  it('la regla vale también para casos y tarjetas', () => {
+    const comunes = { fuentes: ['f'], estado: 'borrador', elaborado_con: 'ia', componente: 'funcional' };
+    const textoCaso = 'Un caso de aula lo bastante largo para pasar el mínimo de ochenta caracteres del esquema.';
+    expect(caso.safeParse({ ...comunes, titulo: 'Caso', texto: textoCaso }).success).toBe(false);
+    expect(caso.safeParse({ ...comunes, titulo: 'Caso', texto: textoCaso, area: 'arq' }).success).toBe(true);
+    expect(tarjeta.safeParse({ ...comunes, anverso: 'Pregunta', reverso: 'Respuesta' }).success).toBe(false);
+    expect(tarjeta.safeParse({ ...comunes, anverso: 'Pregunta', reverso: 'Respuesta', area: 'arq' }).success).toBe(true);
   });
 });

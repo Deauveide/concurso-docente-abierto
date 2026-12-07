@@ -2,8 +2,22 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parse } from 'yaml';
 
-/** Carpeta del contenido del paquete docente, que es el que leen las pruebas. */
-export const CONTENIDO = 'concursos/docente-2026/contenido';
+/** Carpeta del contenido de un paquete de `concursos/`, relativa a la raíz del proyecto. */
+export function contenidoDe(id: string): string {
+  return `concursos/${id}/contenido`;
+}
+
+/** Los paquetes de `concursos/` que tienen `paquete.ts` y `contenido/`, en orden alfabético. */
+export function paquetesConContenido(): string[] {
+  return readdirSync('concursos', { withFileTypes: true })
+    .filter((e) => e.isDirectory())
+    .map((e) => e.name)
+    .filter((id) => existsSync(join('concursos', id, 'paquete.ts')) && existsSync(contenidoDe(id)))
+    .sort();
+}
+
+/** Carpeta del contenido del paquete docente, que es el que leen las pruebas del motor. */
+export const CONTENIDO = contenidoDe('docente-2026');
 
 export type Registro = { id: string; datos: unknown };
 

@@ -1,0 +1,29 @@
+---
+interface Props {
+  /** Id del título, único en la página. */
+  id: string;
+  /** El título del recuadro: la corporación y lo que tiene de propio. */
+  titulo: string;
+}
+
+const { id, titulo } = Astro.props;
+---
+<section class="recuadro-corporacion" aria-labelledby={id}>
+  <h3 id={id}>{titulo}</h3>
+  <slot />
+</section>
+
+<style>
+  .recuadro-corporacion {
+    border: 1px solid var(--borde);
+    border-left: 6px solid var(--acento);
+    border-radius: 0.25rem;
+    padding: 0.25rem 1rem 0.5rem;
+    margin: 1.5rem 0;
+  }
+  @media (max-width: 30rem) {
+    .recuadro-corporacion {
+      padding: 0.25rem 0.5rem 0.5rem 0.75rem;
+    }
+  }
+</style>

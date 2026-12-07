@@ -1,0 +1,14 @@
+titulo: "SIMO, oferta pública de empleos de carrera (OPEC), Proceso de Selección Corporaciones Autónomas Regionales - CAR"
+tipo: sitio-oficial
+emisor: CNSC
+anio: 2026
+url: https://simo.cnsc.gov.co/
+consultado_en: 2026-12-06
+notas: >-
+  Sondas del 2026-12-06 a la API pública de la oferta de empleos (empleos/ofertaPublica), con el proceso «PROCESO DE
+  SELECCION CORPORACIONES AUTÓNOMAS REGIONALES CAR» (search_convocatoria=1769658648): 1.383 empleos, que coinciden con
+  el aviso de la CNSC del 8 de septiembre de 2026 (958 Profesional, 231 Técnico y 194 Asistencial, según
+  empleos/opecvisible/generales/convocatorias). Cada empleo trae su convocatoria por corporación y modalidad, con
+  tipoProceso CONCURSO_ABIERTO, CONCURSO_ABIERTO_DISCAPACIDAD, CONCURSO_CERRADO_ASCENSOS o
+  CONCURSO_CERRADO_ASCENSOS_DISCAPACIDAD. La consulta en el navegador está en https://simo.cnsc.gov.co/#ofertaEmpleo;
+  no tiene enlace directo a una OPEC.

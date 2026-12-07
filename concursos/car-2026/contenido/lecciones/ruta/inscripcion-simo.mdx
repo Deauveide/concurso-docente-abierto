@@ -1,0 +1,107 @@
+---
+titulo: "La inscripción en SIMO"
+resumen: "Cómo se inscribe un aspirante en SIMO: registro, documentos, elección del empleo, pago de derechos y formalización, con lo que ya no se puede cambiar después."
+orden: 2
+componente: tramite
+fuentes: [anexo-tecnico-car-2026, acuerdo-198-2026-cvc, resolucion-10567-2026, avisos-car-cnsc]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+---
+import { enlace } from '@motor/lib/rutas';
+import DatoCar from '../../../componentes/DatoCar.astro';
+import { HECHOS_CAR } from '../../../hechos';
+
+## Antes de empezar
+
+SIMO es el sistema de la CNSC para el concurso. La inscripción se hace solo allí, de forma virtual (Anexo, 1.1, literal b).
+
+<DatoCar hecho={HECHOS_CAR.inscripciones} texto={HECHOS_CAR.inscripciones.valor.texto} />
+
+Mientras tanto, puedes adelantar todo lo que no depende de las fechas: registrarte, cargar tus documentos y revisar la oferta de empleos.
+
+Ten en cuenta estas reglas (Anexo, 1.1):
+
+- Revisar la oferta en SIMO es responsabilidad tuya (literal a).
+- Primero se inscriben los de ascenso y después los de la modalidad abierta (literal c).
+- El ascenso es solo para servidores con derechos de carrera en la misma corporación. Verifica tu estado en el Registro Público de Carrera Administrativa (RPCA); si no apareces o tu registro está desactualizado, pide a tu corporación que lo tramite ante la CNSC. Ese trámite pendiente no te impide inscribirte (literal d).
+- Quien se inscribe en ascenso no puede inscribirse también en la modalidad abierta (literal e).
+- Al inscribirte aceptas las reglas del concurso (literal f).
+- Inscribirte no significa que hayas pasado nada: solo las pruebas definen el mérito (literal h).
+
+## Los pasos en SIMO
+
+### Registro
+
+El registro se hace una sola vez. SIMO valida tu nombre, tu fecha de nacimiento y tu documento con la Registraduría (Anexo, 1.2.1).
+
+Usa un correo personal, no uno institucional. Por ese correo, por mensajes de texto y por las alertas de SIMO llegan las comunicaciones del concurso (Anexo, 1.1, literal g).
+
+### Documentos
+
+Carga en SIMO tu formación, tu experiencia y los demás documentos que pida el empleo. Con ellos se hacen la VRM y la valoración de antecedentes (Anexo, 1.2.1).
+
+<DatoCar
+  hecho={HECHOS_CAR.documentosSimo}
+  texto={`Cada documento debe estar en PDF, ser legible, pesar como máximo ${HECHOS_CAR.documentosSimo.valor.tamanoMaximoMb} MB y tener una resolución entre ${HECHOS_CAR.documentosSimo.valor.dpiDesde} y ${HECHOS_CAR.documentosSimo.valor.dpiHasta} dpi.`}
+/>
+
+Revisa que cada documento haya quedado bien cargado y se pueda abrir. Esa verificación es responsabilidad tuya (Anexo, 1.2.1).
+
+Si vas a un empleo reservado para personas con discapacidad, debes cargar el certificado de discapacidad. Sin él, quedas fuera del concurso en cualquier etapa (Anexo, 1.2.1).
+
+### Consulta de la oferta
+
+En SIMO revisas los empleos y compruebas para cuáles cumples los requisitos. Esos requisitos vienen del manual de funciones de la corporación, transcrito en la OPEC (Anexo, 1.2.2).
+
+Si no cumples los requisitos de ningún empleo, o alguno de los requisitos generales del artículo 7, no te inscribas (Anexo, 1.2.2).
+
+### Elección del empleo
+
+Puedes marcar varios empleos como «Favoritos», pero te inscribes en uno solo.
+
+<DatoCar
+  hecho={HECHOS_CAR.inscripcionUnSoloEmpleo}
+  texto="Solo puedes inscribirte en un empleo de todo el proceso de selección, porque las pruebas de todos los empleos se aplican el mismo día y a la misma hora."
+/>
+
+Al confirmar los datos escoges la ciudad donde presentarás las pruebas. Después de confirmar, la ciudad ya no se puede cambiar (Anexo, 1.2.4).
+
+### Pago de los derechos de participación
+
+Pagas solo por el empleo en el que vas a concursar, en línea por PSE o en ventanilla del banco que indique la CNSC. El dinero no se devuelve por ningún motivo (Anexo, 1.2.5).
+
+<DatoCar
+  hecho={HECHOS_CAR.derechosParticipacion}
+  texto={`El valor es de ${HECHOS_CAR.derechosParticipacion.valor.profesionalSmdlv.toLocaleString('es-CO')} salarios mínimos diarios legales vigentes (SMDLV) para el nivel profesional y de ${HECHOS_CAR.derechosParticipacion.valor.tecnicoAsistencialSmdlv.toLocaleString('es-CO')} SMDLV para los niveles técnico y asistencial. Quien se inscribe en un empleo reservado para personas con discapacidad no paga.`}
+/>
+
+Pagar no te inscribe. Después del pago falta formalizar la inscripción (Anexo, 1.2.5).
+
+El pago por PSE puede tardar en verse en SIMO. Paga con tiempo, para que quede registrado antes del cierre (Anexo, 1.2.5, literal a).
+
+### Formalización
+
+Con el pago hecho y antes de formalizar, puedes cambiar de empleo por otro del mismo proceso y del mismo valor.
+
+<DatoCar
+  hecho={HECHOS_CAR.cambioDeEmpleo}
+  texto={`Ese cambio solo se permite hasta antes de los últimos ${HECHOS_CAR.cambioDeEmpleo.valor.diasCalendarioFinales} días calendario de la etapa de inscripciones. Si pagas dentro de esos días, ya no puedes cambiar de empleo con ese pago.`}
+/>
+
+Para formalizar, revisa tus documentos y elige la opción «INSCRIPCIÓN». SIMO genera una constancia de inscripción (Anexo, 1.2.6).
+
+## Lo que ya no se puede cambiar
+
+- **El empleo.** Formalizada la inscripción, no puedes anularla ni cambiar de empleo (Anexo, 1.2.6).
+- **Los documentos.** Solo puedes cambiarlos si **no** has formalizado la inscripción, y hasta el cierre de inscripciones de tu modalidad (Anexo, 1.2.6 y 4.2). Por eso, carga y revisa todo antes de formalizar. Después del cierre concursas solo con lo que tengas cargado; lo que subas luego sirve únicamente para concursos futuros (Anexo, 1.2.6).
+- **La ciudad de las pruebas.** Queda fija al confirmar los datos (Anexo, 1.2.4).
+
+Si pagaste y no formalizaste, al cierre SIMO te inscribe de forma automática en el último empleo que seleccionaste (Anexo, 1.2.6).
+
+## Qué hacer ahora
+
+- Busca en el <a href={enlace('/empleos/')}>buscador de empleos</a> los empleos que aceptan tu título y revisa sus requisitos en SIMO.
+- Si te interesa la CVC, mira sus <a href={`${enlace('/empleos/')}#corporacion=cvc`}>empleos en el Valle del Cauca</a>.
+- Prepara desde ya tus certificados en PDF.
+- Sigue con la siguiente lección: <a href={enlace('/ruta/requisitos-minimos/')}>los requisitos mínimos</a>.

@@ -1,0 +1,78 @@
+---
+titulo: "Las etapas del concurso"
+resumen: "Qué normas rigen el concurso de las CAR, sus etapas en orden y en qué van las inscripciones. Los requisitos mínimos se revisan antes de las pruebas."
+orden: 1
+componente: tramite
+fuentes: [acuerdo-198-2026-cvc, anexo-tecnico-car-2026, resolucion-10567-2026, avisos-car-cnsc, modificatorio-219-2026-cvc, micrositio-car-cnsc]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+---
+import { enlace } from '@motor/lib/rutas';
+import DatoCar from '../../../componentes/DatoCar.astro';
+import { HECHOS_CAR } from '../../../hechos';
+
+## Qué normas rigen el concurso
+
+La Comisión Nacional del Servicio Civil (CNSC) convocó un proceso de selección por cada corporación autónoma regional.
+
+<DatoCar
+  hecho={HECHOS_CAR.corporaciones}
+  texto={`El concurso reúne a las ${HECHOS_CAR.corporaciones.valor} Corporaciones Autónomas Regionales (CAR).`}
+/>
+
+<DatoCar
+  hecho={HECHOS_CAR.procesos}
+  texto={`Son los Procesos de Selección ${HECHOS_CAR.procesos.valor.desde} a ${HECHOS_CAR.procesos.valor.hasta}, uno por corporación.`}
+/>
+
+Cada proceso tiene su propio acuerdo de convocatoria. Todos comparten un mismo Anexo Técnico, que hace parte del acuerdo (art. 1, parágrafo 1).
+
+El acuerdo y el Anexo son las normas del concurso: obligan a la corporación, a la CNSC, a la universidad que lo ejecute y a quienes se inscriban (art. 1, parágrafo 1).
+
+En esta ruta los artículos se citan por el Acuerdo 198 de 2026, el de la CVC. Los acuerdos de las demás corporaciones siguen la misma numeración. Lo que cambia de una a otra es, sobre todo, la oferta de empleos (art. 8) y las tablas de pruebas (art. 16).
+
+## Las etapas, en orden
+
+El artículo 3 del acuerdo ordena el concurso así:
+
+1. **Convocatoria y divulgación.**
+2. **Adquisición de derechos de participación e inscripciones.** Va por turnos: primero el ascenso, luego las vacantes reservadas para personas con discapacidad en la modalidad abierta y al final la modalidad abierta (art. 3, numerales 2.1 a 2.6).
+3. **Verificación de Requisitos Mínimos (VRM)** de todos los inscritos.
+4. **Pruebas** para quienes la VRM admite: competencias funcionales, competencias comportamentales, prueba de ejecución (solo en algunos empleos) y valoración de antecedentes.
+5. **Listas de elegibles.**
+
+Después viene el nombramiento en período de prueba. Esa parte ya no la maneja la CNSC sino la corporación, como entidad nominadora (art. 4).
+
+## Lo que cambia frente a otros concursos
+
+**Los requisitos se revisan antes de las pruebas.** La VRM va antes de cualquier prueba. Quien no cumple los requisitos mínimos del empleo queda inadmitido y no llega a presentar pruebas (art. 13).
+
+**La VRM no es una prueba.** No da puntos: es una condición para seguir en el concurso. Se hace solo con los documentos que hayas cargado en SIMO hasta el cierre de inscripciones (art. 13).
+
+**Hay dos modalidades.** El ascenso es solo para servidores con derechos de carrera en la misma corporación. La modalidad abierta es para quien cumpla los requisitos generales del concurso (art. 7) y los del empleo. Las vacantes de ascenso que queden desiertas pasan a la modalidad abierta (art. 3, numerales 2.2 y 2.3).
+
+## En qué van las inscripciones
+
+<DatoCar hecho={HECHOS_CAR.inscripciones} texto={HECHOS_CAR.inscripciones.valor.texto} />
+
+Mientras la etapa siga aplazada, nadie puede inscribirse. Cuando la CNSC fije fechas nuevas, las anunciará en su sitio web con anticipación (art. 12).
+
+Antes de las inscripciones, la CNSC puede corregir o modificar la convocatoria. Una vez empiezan, solo puede cambiar las fechas de inscripción y las fechas, horas y lugares de las pruebas, y nunca para adelantarlas (art. 10).
+
+## Los modificatorios
+
+La CNSC ya expidió acuerdos modificatorios que cambian la oferta de empleos de varias corporaciones. Antes de decidir, revisa siempre la versión vigente del acuerdo de tu corporación en el micrositio del concurso.
+
+En la CVC, por ejemplo, el modificatorio cambió la oferta de empleos y dejó igual el resto del acuerdo:
+
+<DatoCar
+  hecho={HECHOS_CAR.porCorporacion.cvc.modificatorio}
+  texto={`El Acuerdo ${HECHOS_CAR.porCorporacion.cvc.modificatorio.valor.numero} modificó el artículo ${HECHOS_CAR.porCorporacion.cvc.modificatorio.valor.articulos.join(', ')} del Acuerdo 198, que es la oferta de empleos; los demás artículos siguen vigentes.`}
+/>
+
+## Qué hacer ahora
+
+- Busca en el <a href={enlace('/empleos/')}>buscador de empleos</a> los empleos que aceptan tu título y anota el de tu interés.
+- Si te interesa la CVC, mira sus <a href={`${enlace('/empleos/')}#corporacion=cvc`}>empleos en el Valle del Cauca</a>.
+- Sigue con la siguiente lección: <a href={enlace('/ruta/inscripcion-simo/')}>la inscripción en SIMO</a>.

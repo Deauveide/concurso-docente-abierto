@@ -1,0 +1,19 @@
+{
+  "sitio": {
+    "id": "url",
+    "nombre": "Paquete con urlBase ajena",
+    "nombreCorto": "Url",
+    "descripcion": "Fixture: sitio.urlBase no termina en sitio.base",
+    "concursoCorto": "concurso url",
+    "concursoLargo": "concurso url",
+    "revisor": "especialista",
+    "idioma": "es-CO",
+    "repo": { "owner": "ejemplo", "nombre": "ejemplo" },
+    "urlBase": "https://ejemplo.org/otra-cosa",
+    "base": "/url",
+    "colorTema": "#123456"
+  },
+  "capacidades": { "entrenamiento": true },
+  "paginas": [{ "patron": "/", "archivo": "paginas/index.astro" }],
+  "navegacion": [{ "texto": "Inicio", "ruta": "/" }]
+}

@@ -1,0 +1,93 @@
+---
+titulo: "Los requisitos mínimos"
+resumen: "Qué revisa la Verificación de Requisitos Mínimos, qué documentos cuentan, cómo se clasifica la experiencia y cómo se reclama si quedas inadmitido."
+orden: 3
+componente: tramite
+fuentes: [acuerdo-198-2026-cvc, anexo-tecnico-car-2026, simo-opec-car-2026]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+---
+import { enlace } from '@motor/lib/rutas';
+import DatoCar from '../../../componentes/DatoCar.astro';
+import { HECHOS_CAR } from '../../../hechos';
+
+## Qué es la VRM
+
+La Verificación de Requisitos Mínimos (VRM) revisa si cumples los estudios y la experiencia que exige el empleo en el que te inscribiste (art. 13).
+
+- **Va antes de las pruebas.** Solo quienes la VRM admite presentan pruebas (art. 3, numeral 4).
+- **No es una prueba.** No da puntos. Si no cumples, quedas inadmitido y sales del concurso (art. 13).
+- **Se hace con lo que cargaste.** Solo cuentan los documentos que tengas en SIMO al cierre de inscripciones (art. 13).
+
+## De dónde salen los requisitos
+
+Cada corporación tiene un manual de funciones y competencias laborales. La OPEC de SIMO transcribe de ese manual los requisitos de cada empleo (art. 13).
+
+Si la OPEC y el manual no coinciden, vale el manual (Anexo, 4.1). Por eso conviene leer los dos antes de inscribirte.
+
+### Las alternativas y equivalencias
+
+Muchos manuales permiten cumplir el requisito de otra forma, con alternativas y equivalencias entre estudios y experiencia. Esas alternativas y equivalencias solo se usan en la VRM, cuando no cumples el requisito de forma directa (Anexo, 4.1).
+
+En la valoración de antecedentes ya no se usan: allí cada documento puntúa en su propio factor (Anexo, 6).
+
+## Los estudios
+
+Los empleos profesionales piden un título de ciertos Núcleos Básicos del Conocimiento (NBC). Un NBC agrupa profesiones afines dentro de un área del conocimiento, según la clasificación del SNIES (Anexo, 4.1.1, literal f).
+
+Tu título sirve si su programa pertenece a uno de los NBC que pide el empleo. El <a href={enlace('/empleos/')}>buscador de empleos</a> hace esa comparación a partir de la OPEC.
+
+Para las profesiones de salud e ingeniería, y otras cuya experiencia se cuenta desde la tarjeta o matrícula, debes cargar la tarjeta profesional o la constancia de que está en trámite (Anexo, 4.2, literal c).
+
+## La experiencia
+
+El Anexo clasifica la experiencia así (Anexo, 4.1.1, literales h a l):
+
+- **Laboral:** la de cualquier empleo, ocupación, arte u oficio.
+- **Relacionada:** la de empleos o actividades con funciones parecidas a las del empleo al que aspiras.
+- **Profesional:** la que se adquiere después de terminar y aprobar todas las materias de una carrera profesional, ejerciendo esa profesión. La que se gana después de un título técnico o tecnológico no es profesional.
+- **Profesional relacionada:** la profesional en funciones parecidas a las del empleo.
+
+Lee bien cuál de ellas pide tu empleo. No es lo mismo pedir experiencia profesional que experiencia profesional relacionada.
+
+### Cómo debe estar certificada
+
+Cada certificación de experiencia debe decir (Anexo, 4.1.2.2):
+
+- el nombre de la entidad o empresa que la expide;
+- el empleo o los empleos, con fecha de inicio y de terminación en día, mes y año;
+- las funciones de cada empleo, salvo que la ley las fije o el requisito sea solo experiencia laboral o profesional.
+
+Los contratos de prestación de servicios se acreditan con la certificación de ejecución o con el acta de liquidación o terminación (Anexo, 4.1.2.2).
+
+## Los documentos que se cargan
+
+El Anexo lista los documentos para la VRM y la valoración de antecedentes (Anexo, 4.2). Entre ellos:
+
+- la cédula por ambas caras;
+- los títulos o actas de grado;
+- la tarjeta profesional, cuando aplica;
+- las certificaciones de educación para el trabajo y de educación informal, de la más reciente a la más antigua;
+- las certificaciones de experiencia, también de la más reciente a la más antigua;
+- la licencia de conducción vigente, si el empleo la exige.
+
+Lo que envíes por fuera de SIMO, o cargues después del cierre, no se revisa. Si no cargas los documentos que acreditan los requisitos, se entiende que desistes del concurso (Anexo, 4.2).
+
+## Si quedas inadmitido
+
+Los resultados de la VRM se publican en SIMO (Anexo, 4.3).
+
+<DatoCar
+  hecho={HECHOS_CAR.reclamaciones}
+  texto={`Contra los resultados de la VRM puedes reclamar solo por SIMO, dentro de los ${HECHOS_CAR.reclamaciones.valor.vrm} días hábiles siguientes a su publicación.`}
+/>
+
+La reclamación no sirve para cargar documentos nuevos ni para corregir los que subiste: los que llegan con ella no se tienen en cuenta. Contra la decisión que la resuelve no procede ningún recurso (Anexo, 4.4).
+
+## Qué hacer ahora
+
+- En el <a href={enlace('/empleos/')}>buscador de empleos</a>, busca tu título y anota los empleos cuyo NBC lo acepta.
+- Si te interesa la CVC, mira sus <a href={`${enlace('/empleos/')}#corporacion=cvc`}>empleos en el Valle del Cauca</a>.
+- Revisa que cada certificación de experiencia tenga fechas completas y funciones.
+- Sigue con la siguiente lección: <a href={enlace('/ruta/pruebas/')}>las pruebas</a>.

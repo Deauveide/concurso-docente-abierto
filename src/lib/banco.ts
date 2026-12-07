@@ -1,16 +1,16 @@
-import type {
-  ComponentePractica,
-  Estado,
-  ElaboradoCon,
-  Contexto,
-  Pregunta,
-  Caso,
-  Tarjeta,
-  Fuente,
+import {
+  COMPONENTES_POR_AREA,
+  type ComponentePractica,
+  type Estado,
+  type ElaboradoCon,
+  type Contexto,
+  type Pregunta,
+  type Caso,
+  type Tarjeta,
+  type Fuente,
 } from './esquemas';
 import { crearAzar, barajar, hashTexto } from './azar';
 import { enlace } from './rutas';
-import { PAQUETE } from '@concurso/paquete';
 
 export interface FuentePublica {
   titulo: string;
@@ -57,7 +57,8 @@ export interface CasoPublico {
 
 export interface BancoComponente {
   componente: ComponentePractica;
-  area: string;
+  /** El área del banco si el componente es `porArea`; null si el paquete no tiene área activa. */
+  area: string | null;
   preguntas: PreguntaPublica[];
   casos: Record<string, CasoPublico>;
 }
@@ -86,15 +87,13 @@ export function parrafos(texto: string): string[] {
 
 export function construirBanco(
   componente: ComponentePractica,
-  area: string,
+  area: string | null,
   e: EntradasBanco
 ): BancoComponente {
   const preguntasFiltradas = e.preguntas
     .filter((p) => {
       if (p.data.componente !== componente) return false;
-      if (componente === 'disciplinar') {
-        return (p.data.area ?? PAQUETE.areaActiva) === area;
-      }
+      if (COMPONENTES_POR_AREA.includes(componente)) return p.data.area === area;
       return true;
     })
     .sort((a, b) => a.id.localeCompare(b.id));
@@ -182,17 +181,12 @@ export function construirBanco(
 export function construirTarjetas(
   tarjetas: { id: string; data: Tarjeta }[],
   fuentes: EntradasBanco['fuentes'],
-  area: string
+  area: string | null
 ): TarjetaPublica[] {
   const fuentesMap = new Map(fuentes.map((f) => [f.id, f.data]));
 
   return tarjetas
-    .filter((t) => {
-      if (t.data.componente === 'disciplinar') {
-        return (t.data.area ?? PAQUETE.areaActiva) === area;
-      }
-      return true;
-    })
+    .filter((t) => (COMPONENTES_POR_AREA.includes(t.data.componente) ? t.data.area === area : true))
     .sort((a, b) => a.id.localeCompare(b.id))
     .map((t) => {
       const fuentesPublicas = t.data.fuentes.map((fId) => {

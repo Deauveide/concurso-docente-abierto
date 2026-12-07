@@ -13,6 +13,7 @@
     "base": "/concurso-docente-abierto",
     "colorTema": "#1d4e89"
   },
+  "capacidades": { "entrenamiento": true },
   "paginas": [
     { "patron": "/", "archivo": "paginas/index.astro" },
     { "patron": "/acerca/", "archivo": "paginas/acerca.astro" },

@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@motor/layouts/Base.astro';
+import { Cuestionario } from '@motor/islands/Cuestionario';
+import { unirRuta } from '@motor/lib/rutas';
+import { PAQUETE } from '@concurso/paquete';
+import { COMPONENTES_PRACTICA } from '@motor/lib/esquemas';
+
+const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/entrenar/', 'cuestionario/')}`;
+const lecciones = await getCollection('lecciones');
+const componentesConLeccion = COMPONENTES_PRACTICA.filter((c) =>
+  lecciones.some((l) => l.id === `aprende/${c}/que-evalua`)
+);
+---
+<Base
+  titulo="Cuestionario a medida"
+  descripcion="Arma un cuestionario con los componentes y ejes que quieres estudiar, con retroalimentación inmediata o como prueba escrita con tiempo."
+>
+  <p class="antetitulo">Entrenamiento</p>
+  <h1>Cuestionario a medida</h1>
+  <p>
+    Elige cómo responder, qué componentes y ejes estudiar y cuántas preguntas quieres. Las
+    preguntas salen en orden aleatorio.
+  </p>
+
+  <noscript>
+    <p class="aviso-sin-js">
+      El cuestionario necesita JavaScript. Actívalo en tu navegador para usarlo.
+    </p>
+  </noscript>
+  <Cuestionario client:load urlPagina={urlPagina} componentesConLeccion={componentesConLeccion} />
+</Base>

@@ -1,0 +1,204 @@
+---
+import Base from '@motor/layouts/Base.astro';
+import { enlace } from '@motor/lib/rutas';
+import BuscadorEmpleos from '../../islas/BuscadorEmpleos';
+---
+<Base
+  titulo="Buscador de empleos"
+  descripcion="Escribe tu título y mira en qué empleos de las Corporaciones Autónomas Regionales lo acepta la OPEC."
+>
+  <h1>Buscador de empleos</h1>
+  <p>
+    Escribe tu título o el núcleo básico del conocimiento (NBC) y elige uno de la lista. Verás los empleos de las
+    corporaciones cuya OPEC acepta ese núcleo, en el requisito principal o en una alternativa. Incluye los empleos de la
+    modalidad abierta; los que tienen vacantes reservadas para personas con discapacidad llevan esa marca.
+  </p>
+  <p>Tu búsqueda se guarda solo en este navegador.</p>
+  <noscript>
+    <p class="aviso-sin-js">
+      El buscador necesita JavaScript. Actívalo en tu navegador para usarlo. Mientras tanto, puedes consultar la oferta
+      en <a href="https://simo.cnsc.gov.co/#ofertaEmpleo">SIMO</a>; en <a href={enlace('/acerca/')}>Acerca</a> se
+      explica de dónde salen los datos.
+    </p>
+  </noscript>
+  <BuscadorEmpleos client:load />
+</Base>
+
+<style is:global>
+  .buscador-empleos .campo input[type='text'],
+  .buscador-empleos .campo input[type='number'] {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.5rem;
+    font: inherit;
+    border: 2px solid var(--texto);
+    border-radius: 0.25rem;
+    background: var(--fondo);
+    color: var(--texto);
+  }
+  .buscador-empleos .sugerencias {
+    list-style: none;
+    margin: 0.25rem 0 0;
+    padding: 0;
+    border: 2px solid var(--texto);
+    border-radius: 0.25rem;
+  }
+  .buscador-empleos .sugerencias li {
+    min-height: 44px;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+  }
+  .buscador-empleos .sugerencias li + li {
+    border-top: 1px solid var(--borde);
+  }
+  .buscador-empleos .sugerencias li:hover,
+  .buscador-empleos .sugerencias li.activa {
+    background: var(--fondo-suave);
+    outline: 3px solid var(--foco);
+    outline-offset: -3px;
+  }
+  .buscador-empleos .marca-reserva {
+    display: inline-block;
+    margin: 0.25rem 0;
+    padding: 0.125rem 0.5rem;
+    border: 2px solid var(--aviso-borde);
+    border-radius: 0.25rem;
+    background: var(--aviso-fondo);
+    color: var(--aviso-texto);
+    font-weight: 700;
+  }
+  .buscador-empleos div.marca-reserva {
+    display: block;
+    padding: 0.5rem 1rem;
+    font-weight: 400;
+  }
+  .buscador-empleos div.marca-reserva p {
+    margin: 0.25rem 0;
+  }
+  .buscador-empleos div.marca-reserva a {
+    color: var(--aviso-texto);
+  }
+  .buscador-empleos .nombre-nbc {
+    font-weight: 600;
+  }
+  .buscador-empleos .nota-hermanas,
+  .buscador-empleos .sin-sugerencias,
+  .buscador-empleos .aviso-opec {
+    border-left: 6px solid var(--aviso-borde);
+    background: var(--aviso-fondo);
+    color: var(--aviso-texto);
+    padding: 0.5rem 1rem;
+    margin: 0.75rem 0;
+  }
+  .buscador-empleos .nota-hermanas p,
+  .buscador-empleos .sin-sugerencias p {
+    margin: 0.25rem 0;
+  }
+  .buscador-empleos .sin-sugerencias a,
+  .buscador-empleos .aviso-opec a {
+    color: var(--aviso-texto);
+  }
+  .buscador-empleos .grupo-filtros {
+    border: 1px solid var(--borde);
+    border-radius: 0.25rem;
+    margin: 1rem 0;
+    padding: 0.25rem 1rem 1rem;
+  }
+  .buscador-empleos .grupo-filtros legend {
+    font-weight: 700;
+    padding: 0 0.25rem;
+  }
+  .buscador-empleos .boton-secundario {
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    font: inherit;
+    font-weight: 600;
+    color: var(--acento);
+    background: var(--fondo);
+    border: 2px solid var(--acento);
+    border-radius: 0.25rem;
+    cursor: pointer;
+  }
+  .buscador-empleos .boton-secundario:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  .buscador-empleos .lista-empleos {
+    list-style: none;
+    margin: 1rem 0;
+    padding: 0;
+  }
+  .buscador-empleos .empleo {
+    border: 1px solid var(--borde);
+    border-radius: 0.25rem;
+    padding: 0.75rem 1rem;
+    margin: 0 0 1rem;
+    overflow-wrap: anywhere;
+  }
+  .buscador-empleos .empleo h3 {
+    margin: 0 0 0.25rem;
+  }
+  .buscador-empleos .datos-empleo {
+    margin: 0.25rem 0;
+    font-size: 0.95rem;
+  }
+  .buscador-empleos .coincide {
+    margin: 0.75rem 0;
+    padding-left: 0.75rem;
+    border-left: 4px solid var(--acento);
+  }
+  .buscador-empleos .coincide-por {
+    margin: 0;
+    font-weight: 700;
+  }
+  .buscador-empleos .coincide ul {
+    margin: 0.25rem 0;
+    padding-left: 1.25rem;
+  }
+  .buscador-empleos .requiere-ademas {
+    margin: 0.25rem 0;
+  }
+  .buscador-empleos .empleo > a {
+    display: inline-block;
+    min-height: 44px;
+    padding: 0.5rem 0;
+  }
+  .buscador-empleos details summary {
+    min-height: 44px;
+    padding: 0.5rem 0;
+    cursor: pointer;
+  }
+  .buscador-empleos .ficha-empleo {
+    overflow-wrap: anywhere;
+  }
+  .buscador-empleos .ficha-empleo h2:focus {
+    outline: 3px solid var(--foco);
+    outline-offset: 2px;
+  }
+  .buscador-empleos .opcion-requisito dl {
+    margin: 0.25rem 0 1rem;
+  }
+  .buscador-empleos .opcion-requisito dt {
+    font-weight: 700;
+  }
+  .buscador-empleos .opcion-requisito dd {
+    margin: 0 0 0.5rem;
+  }
+  /* Las funciones ya vienen numeradas desde SIMO («1. …»). */
+  .buscador-empleos .funciones {
+    list-style: none;
+    padding-left: 0;
+  }
+  .buscador-empleos .funciones li {
+    margin: 0 0 0.5rem;
+  }
+  @media (min-width: 40rem) {
+    .buscador-empleos .grupo-filtros {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 1rem;
+      align-items: end;
+    }
+  }
+</style>

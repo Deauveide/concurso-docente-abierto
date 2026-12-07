@@ -1,0 +1,73 @@
+---
+import type { Hecho, PruebaCar, TablaPruebasAcuerdo } from '../hechos';
+import { textoDato } from '../lib/hechos-vista';
+
+interface Props {
+  /** Una lista de pruebas de `HECHOS_CAR`, o la tabla propia de un acuerdo con los empleos a los que se aplica. */
+  hecho: Hecho<readonly PruebaCar[]> | Hecho<TablaPruebasAcuerdo>;
+  /** El título de la tabla: a quién se aplica. */
+  titulo: string;
+}
+
+const { hecho, titulo } = Astro.props;
+const valor = hecho.valor;
+const pruebas: readonly PruebaCar[] = Array.isArray(valor) ? valor : (valor as TablaPruebasAcuerdo).pruebas;
+const empleos = Array.isArray(valor) ? null : (valor as TablaPruebasAcuerdo).empleos;
+const { provisional } = textoDato(hecho, titulo);
+const minimo = (m: number | null) =>
+  m === null ? 'No aplica' : m.toLocaleString('es-CO', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+---
+<div class="tabla-pruebas">
+  <table>
+    <caption>{titulo}</caption>
+    <thead>
+      <tr>
+        <th scope="col">Prueba</th>
+        <th scope="col">Carácter</th>
+        <th scope="col" class="cifra">Peso</th>
+        <th scope="col">Mínimo aprobatorio</th>
+      </tr>
+    </thead>
+    <tbody>
+      {pruebas.map((p) => (
+        <tr>
+          <th scope="row">{p.nombre}</th>
+          <td>{p.caracter === 'eliminatoria' ? 'Eliminatoria' : 'Clasificatoria'}</td>
+          <td class="cifra">{p.peso === null ? 'Sin dato' : `${p.peso} %`}</td>
+          <td>{minimo(p.minimo)}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  {empleos && <p>Se aplica a: {empleos}.</p>}
+  {provisional && <p class="confirmacion"><strong>{provisional}</strong></p>}
+  <p class="fuente-bloque">Fuente: {hecho.cita}</p>
+</div>
+
+<style>
+  .tabla-pruebas caption {
+    text-align: left;
+    font-weight: 700;
+    padding-bottom: 0.25rem;
+  }
+  .tabla-pruebas table {
+    margin-top: 1rem;
+  }
+  .tabla-pruebas th,
+  .tabla-pruebas td {
+    hyphens: auto;
+  }
+  .tabla-pruebas .cifra {
+    white-space: nowrap;
+  }
+  /* En pantallas angostas la letra baja un poco para que las palabras no se partan a la fuerza. */
+  @media (max-width: 30rem) {
+    .tabla-pruebas table {
+      font-size: 0.875rem;
+    }
+    .tabla-pruebas th,
+    .tabla-pruebas td {
+      padding: 0.375rem;
+    }
+  }
+</style>

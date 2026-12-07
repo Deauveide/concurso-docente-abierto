@@ -1,0 +1,37 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@motor/layouts/Base.astro';
+import { Prueba } from '@motor/islands/Prueba';
+import { unirRuta } from '@motor/lib/rutas';
+import { PAQUETE } from '@concurso/paquete';
+import { COMPONENTES_PRACTICA } from '@motor/lib/esquemas';
+
+const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/entrenar/', 'diagnostico/')}`;
+const lecciones = await getCollection('lecciones');
+const componentesConLeccion = COMPONENTES_PRACTICA.filter((c) =>
+  lecciones.some((l) => l.id === `aprende/${c}/que-evalua`)
+);
+---
+<Base
+  titulo="Diagnóstico"
+  descripcion={`Diagnóstico sin tiempo límite con preguntas de los cinco componentes de la prueba escrita del ${PAQUETE.json.sitio.concursoCorto}.`}
+>
+  <p class="antetitulo">Entrenamiento</p>
+  <h1>Diagnóstico</h1>
+  <p>
+    Responde unas pocas preguntas de cada componente para saber desde dónde empiezas. Puedes
+    cambiar tus respuestas antes de terminar.
+  </p>
+
+  <noscript>
+    <p class="aviso-sin-js">
+      El diagnóstico necesita JavaScript. Actívalo en tu navegador para usarlo.
+    </p>
+  </noscript>
+  <Prueba
+    client:load
+    modo="diagnostico"
+    urlPagina={urlPagina}
+    componentesConLeccion={componentesConLeccion}
+  />
+</Base>

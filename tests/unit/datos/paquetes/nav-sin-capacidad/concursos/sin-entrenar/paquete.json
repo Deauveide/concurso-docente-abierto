@@ -1,0 +1,22 @@
+{
+  "sitio": {
+    "id": "sin-entrenar",
+    "nombre": "Paquete sin entrenamiento",
+    "nombreCorto": "Sin entrenar",
+    "descripcion": "Fixture: sin la capacidad de entrenamiento, pero la navegación enlaza a /entrenar/",
+    "concursoCorto": "concurso sin entrenar",
+    "concursoLargo": "concurso sin entrenar",
+    "revisor": "especialista",
+    "idioma": "es-CO",
+    "repo": { "owner": "ejemplo", "nombre": "ejemplo" },
+    "urlBase": "https://ejemplo.org/sin-entrenar",
+    "base": "/sin-entrenar",
+    "colorTema": "#123456"
+  },
+  "capacidades": { "entrenamiento": false },
+  "paginas": [{ "patron": "/", "archivo": "paginas/index.astro" }],
+  "navegacion": [
+    { "texto": "Inicio", "ruta": "/" },
+    { "texto": "Entrenar", "ruta": "/entrenar/" }
+  ]
+}

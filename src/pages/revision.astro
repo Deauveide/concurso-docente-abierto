@@ -22,18 +22,21 @@ const colecciones = {
   tarjetas: await getCollection('tarjetas'),
 };
 
-const filas = (Object.keys(NOMBRES) as (keyof typeof NOMBRES)[]).map((clave) => {
-  const piezas = colecciones[clave] as { id: string; data: { estado: (typeof ESTADOS)[number] } }[];
-  const cuenta = (estado: (typeof ESTADOS)[number]) => piezas.filter((p) => p.data.estado === estado).length;
-  return {
-    clave,
-    nombre: NOMBRES[clave],
-    borrador: cuenta('borrador'),
-    verificado: cuenta('verificado-contra-fuente'),
-    revisado: cuenta('revisado-por-docente'),
-    idsBorrador: piezas.filter((p) => p.data.estado === 'borrador').map((p) => p.id).sort(),
-  };
-});
+// Solo las colecciones que tienen piezas: un paquete sin fichas no lista "Fichas de entidades".
+const filas = (Object.keys(NOMBRES) as (keyof typeof NOMBRES)[])
+  .filter((clave) => colecciones[clave].length > 0)
+  .map((clave) => {
+    const piezas = colecciones[clave] as { id: string; data: { estado: (typeof ESTADOS)[number] } }[];
+    const cuenta = (estado: (typeof ESTADOS)[number]) => piezas.filter((p) => p.data.estado === estado).length;
+    return {
+      clave,
+      nombre: NOMBRES[clave],
+      borrador: cuenta('borrador'),
+      verificado: cuenta('verificado-contra-fuente'),
+      revisado: cuenta('revisado-por-docente'),
+      idsBorrador: piezas.filter((p) => p.data.estado === 'borrador').map((p) => p.id).sort(),
+    };
+  });
 ---
 <Base
   titulo="Cola de revisión"

@@ -1,0 +1,10 @@
+titulo: "MEN_PROGRAMAS_DE_EDUCACIÓN_SUPERIOR (datos abiertos del SNIES)"
+tipo: datos-abiertos
+emisor: Ministerio de Educación Nacional
+anio: 2025
+url: https://www.datos.gov.co/Educaci-n/MEN_PROGRAMAS_DE_EDUCACI-N_SUPERIOR/upr9-nkiz
+consultado_en: 2026-12-06
+notas: >-
+  Conjunto upr9-nkiz de datos.gov.co, con API en https://www.datos.gov.co/resource/upr9-nkiz.json. Cada programa trae
+  nombretituloobtenido, codigonbc y nombrenbc, además de institución, nivel y estado. El catálogo indica como última
+  actualización de datos el 14 de enero de 2025.

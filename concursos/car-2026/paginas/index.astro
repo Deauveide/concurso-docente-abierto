@@ -1,0 +1,68 @@
+---
+import Base from '@motor/layouts/Base.astro';
+import { enlace } from '@motor/lib/rutas';
+import DatoCar from '../componentes/DatoCar.astro';
+import { HECHOS_CAR } from '../hechos';
+import { PAQUETE } from '../paquete';
+
+const { procesos, corporaciones, inscripciones, opec } = HECHOS_CAR;
+const miles = (n: number) => n.toLocaleString('es-CO');
+---
+<Base titulo={PAQUETE.json.sitio.nombre}>
+  <h1>{PAQUETE.json.sitio.nombre}</h1>
+  <p>
+    Preparación gratuita y abierta para el {PAQUETE.json.sitio.concursoLargo} de la Comisión Nacional del Servicio Civil
+    (CNSC). Cada dato lleva su fuente oficial.
+  </p>
+
+  <h2>El concurso</h2>
+  <DatoCar
+    hecho={corporaciones}
+    texto={`El concurso reúne a las ${corporaciones.valor} Corporaciones Autónomas Regionales.`}
+  />
+  <DatoCar
+    hecho={procesos}
+    texto={`Son los Procesos de Selección ${procesos.valor.desde} a ${procesos.valor.hasta}, uno por corporación.`}
+  />
+  <DatoCar
+    hecho={opec}
+    texto={`La oferta es de ${miles(opec.valor.empleos)} empleos y ${miles(opec.valor.vacantes)} vacantes.`}
+  />
+
+  <p>El sitio sirve para preparar el concurso en cualquiera de las {corporaciones.valor} corporaciones.</p>
+
+  <h2>Estado de las inscripciones</h2>
+  <DatoCar hecho={inscripciones} texto={inscripciones.valor.texto} />
+
+  <h2>Entiende el concurso paso a paso</h2>
+  <p>
+    La <a href={enlace('/ruta/')}>Ruta del concurso</a> explica en lecciones cortas las etapas, la inscripción en
+    SIMO, los requisitos mínimos, las pruebas, la valoración de antecedentes y las listas de elegibles, con la fuente de
+    cada regla.
+  </p>
+
+  <h2>Busca los empleos que aceptan tu título</h2>
+  <p>
+    En el <a href={enlace('/empleos/')}>buscador de empleos</a> escribes tu título o tu núcleo básico del conocimiento
+    y ves los empleos cuya OPEC lo acepta, con la corporación, el nivel, las vacantes y el requisito por el que
+    coincide.
+  </p>
+  <ul>
+    <li><a href={`${enlace('/empleos/')}#corporacion=cvc`}>Empleos de la CVC</a> (Valle del Cauca)</li>
+    <li><a href={`${enlace('/empleos/')}#corporacion=todas`}>Empleos de todas las corporaciones</a></li>
+  </ul>
+
+  <h2>Calcula tus puntos de antecedentes</h2>
+  <p>
+    Con un empleo elegido, la <a href={enlace('/herramientas/antecedentes/')}>calculadora de antecedentes</a> te
+    muestra el requisito mínimo y calcula cuántos puntos te darían tu educación y tu experiencia adicionales, con las
+    tablas del Anexo.
+  </p>
+
+  <h2>Lo que hay por ahora</h2>
+  <p>
+    El sitio está empezando. Por ahora reúne los datos verificados del concurso, la Ruta del concurso, el buscador de
+    empleos y la calculadora de antecedentes; llegarán más herramientas. En
+    <a href={enlace('/acerca/')}>Acerca de este sitio</a> se explica de dónde salen los datos, con qué licencia se comparten y qué guarda el sitio en tu dispositivo.
+  </p>
+</Base>

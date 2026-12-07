@@ -1,16 +1,8 @@
 import type { ComponentePractica } from '@motor/lib/esquemas';
+import type { EntrenamientoPaquete, FormatoPrueba } from '@motor/motor/entrenamiento';
 import { PAQUETE } from './paquete';
 
-export interface FormatoPrueba {
-  oficial: boolean;
-  etiqueta: string;
-  opcionesPorPregunta: 3 | 4;
-  /** Cuántas preguntas trae cada caso: regla editorial de la plataforma, no un dato oficial. */
-  preguntasPorCaso: { min: number; max: number } | null;
-  soloConCaso: boolean;
-  notaCalificacion: string;
-  fuentes: string[];
-}
+type Entrenamiento = EntrenamientoPaquete<ComponentePractica>;
 
 /** Una sola fuente: el área activa la declara el paquete. */
 export const AREA_ACTIVA = PAQUETE.areaActiva;
@@ -28,11 +20,7 @@ export const FORMATO_PRUEBA: FormatoPrueba = {
   fuentes: ['anexo-tecnico-2026', 'acuerdo-270-2026-bogota', 'conmerito-simulacros-2026'],
 };
 
-export const FORMATO_SIMULACRO: {
-  preguntasPorComponente: Record<ComponentePractica, number>;
-  minutos: number;
-  pesos: Partial<Record<ComponentePractica, number>> | null;
-} = {
+export const FORMATO_SIMULACRO: Entrenamiento['FORMATO_SIMULACRO'] = {
   preguntasPorComponente: {
     'lectura-critica': 8,
     'razonamiento-cuantitativo': 8,
@@ -44,31 +32,18 @@ export const FORMATO_SIMULACRO: {
   pesos: null,
 };
 
-export const FORMATO_DIAGNOSTICO: {
-  preguntasPorComponente: number;
-} = {
+export const FORMATO_DIAGNOSTICO: Entrenamiento['FORMATO_DIAGNOSTICO'] = {
   preguntasPorComponente: 4,
 };
 
 /** Tarjetas nuevas que se introducen por día en el repaso espaciado. */
 export const NUEVAS_POR_DIA = 10;
 
-/** Eje de la prueba: `id` en kebab-case, único dentro de su componente. */
-export interface EjeReferencia {
-  id: string;
-  nombre: string;
-}
-
 /**
  * Ejes de la prueba escrita repartidos entre los componentes de la práctica (Decisión 17).
  * Mientras una fuente primaria no los confirme, `oficial` es false y la etiqueta empieza por "Ejes provisionales".
  */
-export const EJES_REFERENCIA: {
-  oficial: boolean;
-  etiqueta: string;
-  fuentes: string[];
-  porComponente: Record<ComponentePractica, EjeReferencia[]>;
-} = {
+export const EJES_REFERENCIA: Entrenamiento['EJES_REFERENCIA'] = {
   oficial: false,
   etiqueta:
     'Ejes provisionales: los de competencias blandas vienen del Anexo Técnico de 2026 (numeral 2.1); los demás están reconstruidos por fuentes secundarias a partir de la prueba de 2022.',

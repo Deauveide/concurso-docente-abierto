@@ -1,64 +1,53 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { EJES_REFERENCIA, FORMATO_PRUEBA } from '@concurso/entrenamiento';
-import type { DatosOpec } from '@concurso/lib/entidades';
+import type { DatosOpec } from '../../concursos/docente-2026/lib/entidades';
 import {
-  type ComponentePractica,
-  esquemaCaso,
-  esquemaFicha,
+  crearEsquemas,
   esquemaFuente,
-  esquemaLeccion,
-  esquemaPregunta,
-  esquemaTarjeta,
   validarCarpetaPieza,
   validarReglasPieza,
   validarReglasPregunta,
 } from '../../src/lib/esquemas';
-import { CONTENIDO, leerFrontmatter, leerYaml } from './leer-contenido';
+import type { EntrenamientoPaquete } from '../../src/motor/entrenamiento';
+import type { Paquete } from '../../src/motor/paquete';
+import { contenidoDe, leerFrontmatter, leerYaml, paquetesConContenido, type Registro } from './leer-contenido';
 
-const fuentes = leerYaml(`${CONTENIDO}/fuentes`);
-const lecciones = leerFrontmatter(`${CONTENIDO}/lecciones`);
-const fichas = leerFrontmatter(`${CONTENIDO}/fichas`);
-const preguntas = leerYaml(`${CONTENIDO}/preguntas`);
-const casos = leerYaml(`${CONTENIDO}/casos`);
-const tarjetas = leerYaml(`${CONTENIDO}/tarjetas`);
+type EntrenamientoDelPaquete = Pick<EntrenamientoPaquete<string>, 'EJES_REFERENCIA' | 'FORMATO_PRUEBA'>;
+type PaqueteConContenido = { id: string; PAQUETE: Paquete; entrenamiento: EntrenamientoDelPaquete };
 
-const idsFuentes = new Set(fuentes.map((f) => f.id));
-const casosMap = new Map(casos.map((c) => [c.id, c.datos as Record<string, unknown>]));
-const opec = JSON.parse(readFileSync('concursos/docente-2026/datos/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
-const slugsOpec = new Set(opec.entidades.map((e) => e.slug));
+/**
+ * Cada paquete se importa por su ruta, no con `@concurso`, que en vitest siempre apunta al docente:
+ * así cada uno se revisa con sus propios componentes, contextos, ejes y formato.
+ */
+const PAQUETES: PaqueteConContenido[] = await Promise.all(
+  paquetesConContenido().map(async (id) => ({
+    id,
+    PAQUETE: (await import(`../../concursos/${id}/paquete.ts`)).PAQUETE as Paquete,
+    entrenamiento: (await import(`../../concursos/${id}/entrenamiento.ts`)) as EntrenamientoDelPaquete,
+  }))
+);
 
-type PiezaSemilla = { componente?: string; dificultad?: number; contextos?: string[]; ejes?: string[] };
-
-/** Mínimos del contenido semilla de un componente (proceso común de las Tasks 10 a 14). */
-function metaSemilla(
-  componente: ComponentePractica,
-  meta: { preguntas: number; tarjetas: number; contextos: number }
-): void {
-  it(`semilla de ${componente}`, () => {
-    const delComponente = (registros: { datos: unknown }[]) =>
-      registros.map((r) => r.datos as PiezaSemilla).filter((d) => d.componente === componente);
-    const propias = delComponente(preguntas);
-    expect(propias.length, `${componente}: preguntas`).toBeGreaterThanOrEqual(meta.preguntas);
-    for (const nivel of [1, 2, 3]) {
-      const n = propias.filter((p) => p.dificultad === nivel).length;
-      expect(n, `${componente}: preguntas de dificultad ${nivel}`).toBeGreaterThanOrEqual(3);
-    }
-    expect(delComponente(tarjetas).length, `${componente}: tarjetas`).toBeGreaterThanOrEqual(meta.tarjetas);
-    const contextos = new Set([...propias, ...delComponente(casos)].flatMap((p) => p.contextos ?? []));
-    expect(contextos.size, `${componente}: contextos distintos`).toBeGreaterThanOrEqual(meta.contextos);
-    const ejesCubiertos = new Set(propias.flatMap((p) => p.ejes ?? []));
-    for (const eje of EJES_REFERENCIA.porComponente[componente]) {
-      expect(ejesCubiertos.has(eje.id), `${componente}: ninguna pregunta cubre el eje "${eje.id}"`).toBe(true);
-    }
-    expect(
-      existsSync(`${CONTENIDO}/lecciones/aprende/${componente}/que-evalua.mdx`),
-      `${componente}: falta la lección aprende/${componente}/que-evalua.mdx`
-    ).toBe(true);
-  });
+/** Las piezas de contenido de un paquete, por colección. */
+function piezasDe(id: string) {
+  const contenido = contenidoDe(id);
+  return {
+    fuentes: leerYaml(`${contenido}/fuentes`),
+    lecciones: leerFrontmatter(`${contenido}/lecciones`),
+    fichas: leerFrontmatter(`${contenido}/fichas`),
+    preguntas: leerYaml(`${contenido}/preguntas`),
+    casos: leerYaml(`${contenido}/casos`),
+    tarjetas: leerYaml(`${contenido}/tarjetas`),
+  };
 }
 
-describe('integridad del contenido', () => {
+describe.each(PAQUETES)('integridad del contenido de $id', ({ id: idPaquete, PAQUETE, entrenamiento }) => {
+  const { EJES_REFERENCIA, FORMATO_PRUEBA } = entrenamiento;
+  const { esquemaLeccion, esquemaFicha, esquemaPregunta, esquemaCaso, esquemaTarjeta } = crearEsquemas(PAQUETE);
+  const porArea = PAQUETE.componentes.filter((c) => c.porArea).map((c) => c.id);
+  const { fuentes, lecciones, fichas, preguntas, casos, tarjetas } = piezasDe(idPaquete);
+  const idsFuentes = new Set(fuentes.map((f) => f.id));
+  const casosMap = new Map(casos.map((c) => [c.id, c.datos as Record<string, unknown>]));
+
   it('toda fuente cumple el esquema', () => {
     expect(fuentes.length).toBeGreaterThan(0);
     for (const { id, datos } of fuentes) {
@@ -174,9 +163,9 @@ describe('integridad del contenido', () => {
     }
   });
 
-  it('la carpeta de cada pieza coincide con su componente y las disciplinares declaran su área', () => {
+  it('la carpeta de cada pieza coincide con su componente y las de un componente por área declaran su área', () => {
     for (const { id, datos } of [...preguntas, ...casos, ...tarjetas]) {
-      expect(validarCarpetaPieza(id, datos as { componente: string; area?: unknown })).toEqual([]);
+      expect(validarCarpetaPieza(id, datos as { componente: string; area?: unknown }, porArea)).toEqual([]);
     }
   });
 
@@ -190,6 +179,45 @@ describe('integridad del contenido', () => {
       }
     }
   });
+});
+
+// Solo del docente: sus fichas de entidades salen de la OPEC de Lengua Castellana y su contenido semilla
+// tiene mínimos por componente (proceso común de las Tasks 10 a 14).
+describe('docente-2026: OPEC y contenido semilla', () => {
+  const docente = PAQUETES.find((p) => p.id === 'docente-2026');
+  if (!docente) throw new Error('falta el paquete docente-2026 en concursos/');
+  const CONTENIDO = contenidoDe('docente-2026');
+  const { EJES_REFERENCIA } = docente.entrenamiento;
+  const { fichas, preguntas, casos, tarjetas } = piezasDe('docente-2026');
+  const opec = JSON.parse(readFileSync('concursos/docente-2026/datos/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
+  const slugsOpec = new Set(opec.entidades.map((e) => e.slug));
+
+  type PiezaSemilla = { componente?: string; dificultad?: number; contextos?: string[]; ejes?: string[] };
+
+  /** Mínimos del contenido semilla de un componente. */
+  function metaSemilla(componente: string, meta: { preguntas: number; tarjetas: number; contextos: number }): void {
+    it(`semilla de ${componente}`, () => {
+      const delComponente = (registros: Registro[]) =>
+        registros.map((r) => r.datos as PiezaSemilla).filter((d) => d.componente === componente);
+      const propias = delComponente(preguntas);
+      expect(propias.length, `${componente}: preguntas`).toBeGreaterThanOrEqual(meta.preguntas);
+      for (const nivel of [1, 2, 3]) {
+        const n = propias.filter((p) => p.dificultad === nivel).length;
+        expect(n, `${componente}: preguntas de dificultad ${nivel}`).toBeGreaterThanOrEqual(3);
+      }
+      expect(delComponente(tarjetas).length, `${componente}: tarjetas`).toBeGreaterThanOrEqual(meta.tarjetas);
+      const contextos = new Set([...propias, ...delComponente(casos)].flatMap((p) => p.contextos ?? []));
+      expect(contextos.size, `${componente}: contextos distintos`).toBeGreaterThanOrEqual(meta.contextos);
+      const ejesCubiertos = new Set(propias.flatMap((p) => p.ejes ?? []));
+      for (const eje of EJES_REFERENCIA.porComponente[componente]) {
+        expect(ejesCubiertos.has(eje.id), `${componente}: ninguna pregunta cubre el eje "${eje.id}"`).toBe(true);
+      }
+      expect(
+        existsSync(`${CONTENIDO}/lecciones/aprende/${componente}/que-evalua.mdx`),
+        `${componente}: falta la lección aprende/${componente}/que-evalua.mdx`
+      ).toBe(true);
+    });
+  }
 
   it('todo slug de ficha existe en los datos de la OPEC', () => {
     for (const { id, datos } of fichas) {
@@ -197,9 +225,7 @@ describe('integridad del contenido', () => {
       expect(slugsOpec.has(slug ?? ''), `ficha ${id}: el slug "${slug}" no está en opec-lengua-castellana.json`).toBe(true);
     }
   });
-});
 
-describe('contenido semilla', () => {
   metaSemilla('lectura-critica', { preguntas: 12, tarjetas: 5, contextos: 3 });
   metaSemilla('razonamiento-cuantitativo', { preguntas: 12, tarjetas: 5, contextos: 4 });
   metaSemilla('competencias-blandas', { preguntas: 12, tarjetas: 5, contextos: 5 });
