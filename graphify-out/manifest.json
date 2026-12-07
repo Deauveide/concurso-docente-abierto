@@ -2670,39 +2670,39 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/buscador.ts": {
-    "mtime": 1796633473.8920016,
-    "seen": 1796633902.0266752,
-    "ast_hash": "8974d73bf777e94fc73c8a7e227243eb",
+    "mtime": 1796634477.5849128,
+    "seen": 1796634729.3945084,
+    "ast_hash": "c4762127cca7e2f685b29e546531b4c4",
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/opec.ts": {
-    "mtime": 1796633445.9165013,
-    "seen": 1796633902.0269454,
-    "ast_hash": "a1f8d41fa5ca55bcd813789789298e3b",
+    "mtime": 1796634477.5839107,
+    "seen": 1796634729.39478,
+    "ast_hash": "696c8baee5a60a5d9b0c0e9a8a883c4a",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/buscador.test.ts": {
-    "mtime": 1796633321.0348606,
-    "seen": 1796633902.0279741,
-    "ast_hash": "0f8792602779ccb25b77a32adb83af60",
+    "mtime": 1796634298.8334944,
+    "seen": 1796634729.3957877,
+    "ast_hash": "b7924416c2bf10bb2b0329525f65006e",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/datos/requisitos-simo.json": {
-    "mtime": 1796633514.0909185,
-    "seen": 1796633902.0279772,
-    "ast_hash": "06b96fe8ca3e9529db0d2195a961cb8e",
+    "mtime": 1796634178.1464305,
+    "seen": 1796634729.3957908,
+    "ast_hash": "b487bd0f732e1e515bd8a369a96580cc",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/leer-requisito.test.ts": {
-    "mtime": 1796633277.0818102,
-    "seen": 1796633902.0285652,
-    "ast_hash": "3b0d4b300133d764858ed8b933c7d699",
+    "mtime": 1796634445.6602454,
+    "seen": 1796634729.3962998,
+    "ast_hash": "89771347c4708733f377928e0a1f46af",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/opec-car.test.ts": {
-    "mtime": 1796633340.7347956,
-    "seen": 1796633902.0286012,
-    "ast_hash": "02688cb7c4c7c72ce31106e27289d890",
+    "mtime": 1796634501.4094882,
+    "seen": 1796634729.3963027,
+    "ast_hash": "91922a24c369d533f42888c70bd3d8a3",
     "semantic_hash": ""
   },
   "scripts/opec-car/descargar.mjs": {
@@ -2718,9 +2718,9 @@
     "semantic_hash": ""
   },
   "scripts/opec-car/leer-requisito.mjs": {
-    "mtime": 1796633393.659616,
-    "seen": 1796633902.1548216,
-    "ast_hash": "c47b5efb61d75ee87603aecadf8709d5",
+    "mtime": 1796634501.408486,
+    "seen": 1796634729.511912,
+    "ast_hash": "de1c0d8d654bfc9cffc702e76db926a5",
     "semantic_hash": ""
   },
   "package-lock.json": {

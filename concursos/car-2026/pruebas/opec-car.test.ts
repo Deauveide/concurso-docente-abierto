@@ -48,6 +48,18 @@ describe('opec-car.json', () => {
     expect(datos.empleos.filter((e) => slugCorporacion(e.corporacion) === 'cvc').length).toBeGreaterThan(0);
   });
 
+  it('cada opción leída pide o el bachillerato o algún NBC, no las dos cosas', () => {
+    for (const e of datos.empleos)
+      for (const o of e.opciones)
+        if (o.lectura.estado === 'leido') expect(o.lectura.bachillerato === null, String(e.opec)).toBe(o.lectura.nbc.length > 0);
+  });
+
+  it('los años aprobados solo van con la forma aprobacion-anios', () => {
+    for (const e of datos.empleos)
+      for (const o of e.opciones)
+        if (o.lectura.estado === 'leido') for (const n of o.lectura.nbc) expect(n.anios !== undefined, String(e.opec)).toBe(n.forma === 'aprobacion-anios');
+  });
+
   it('algún NBC es de arquitectura', () => {
     const claves = datos.empleos.flatMap((e) => e.opciones.flatMap((o) => (o.lectura.estado === 'leido' ? o.lectura.nbc.map((n) => n.clave) : [])));
     expect(claves.some((c) => c.includes('ARQUITECTURA'))).toBe(true);

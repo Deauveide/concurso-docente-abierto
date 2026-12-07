@@ -1,14 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import { avisoFrescura, buscarPorNbc, enlaceSimo, nbcDisponibles, sugerir, type FiltroEmpleos } from '../lib/buscador';
-import { slugCorporacion, type EmpleoIndice, type LecturaEstudio, type OpcionRequisito } from '../lib/opec';
+import { slugCorporacion, type EmpleoIndice, type LecturaEstudio, type NbcLeido, type OpcionRequisito } from '../lib/opec';
 
-const nbc = (nombre: string, disciplinas: string[] = []) => ({ nombre, clave: nombre, disciplinas });
+const nbc = (nombre: string, disciplinas: string[] = []): NbcLeido => ({ nombre, clave: nombre, disciplinas, nivel: 'profesional', forma: 'titulo' });
 
 function opcion(lectura: LecturaEstudio, origen: OpcionRequisito['origen'] = 'principal', indice = 0): OpcionRequisito {
   return { origen, indice, estudio: 'texto de SIMO', experiencia: 'NO REQUIERE EXPERIENCIA', otros: null, lectura, experienciaMeses: 0, tipoExperiencia: 'no-requiere' };
 }
 
-const leido = (...nbcs: ReturnType<typeof nbc>[]): LecturaEstudio => ({ estado: 'leido', nivelTitulo: 'profesional', nbc: nbcs });
+const leido = (...nbcs: NbcLeido[]): LecturaEstudio => ({ estado: 'leido', bachillerato: null, nbc: nbcs, requisitoAdicional: null });
+const POSGRADO = 'Titulo de postgrado en la modalidad de ESPECIALIZACION EN AREAS RELACIONADAS CON LAS FUNCIONES DEL EMPLEO.';
 const revisar: LecturaEstudio = { estado: 'revisar-en-simo', motivo: 'trae requisitos adicionales' };
 
 let siguiente = 1000;
@@ -92,8 +93,23 @@ describe('buscarPorNbc', () => {
   it('coincide con la clave exacta del NBC y devuelve sus disciplinas', () => {
     const e = empleo([opcion(leido(ARQ, AMB))]);
     const r = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO);
-    expect(r.coincidencias).toEqual([{ empleo: e, opcion: e.opciones[0], disciplinas: ['ARQUITECTURA'] }]);
+    expect(r.coincidencias).toEqual([{ empleo: e, opcion: e.opciones[0], nbc: ARQ, disciplinas: ['ARQUITECTURA'], requisitoAdicional: null }]);
     expect(r.porRevisar).toEqual([]);
+  });
+
+  it('un NBC leído con requisito adicional coincide y expone el texto literal', () => {
+    const e = empleo([opcion({ estado: 'leido', bachillerato: null, nbc: [ARQ], requisitoAdicional: POSGRADO })]);
+    const r = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO);
+    expect(r.coincidencias).toHaveLength(1);
+    expect(r.coincidencias[0]!.requisitoAdicional).toBe(POSGRADO);
+    expect(r.porRevisar).toEqual([]);
+  });
+
+  it('devuelve la forma del NBC con el que coincide: aprobación de años', () => {
+    const aprob: NbcLeido = { ...nbc('ARQUITECTURA'), forma: 'aprobacion-anios', anios: 2 };
+    const e = empleo([opcion(leido(aprob))], { nivel: 'Técnico' });
+    const [c] = buscarPorNbc([e], 'ARQUITECTURA', SIN_FILTRO).coincidencias;
+    expect(c!.nbc).toEqual(aprob);
   });
 
   it('sin coincidencias parciales: ARQUITECTURA no es ARQUITECTURA Y AFINES', () => {

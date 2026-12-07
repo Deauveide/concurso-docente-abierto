@@ -1,5 +1,5 @@
 import { clave } from '../../../scripts/opec-car/leer-requisito.mjs';
-import { slugCorporacion, type EmpleoIndice, type OpcionRequisito } from './opec';
+import { slugCorporacion, type EmpleoIndice, type NbcLeido, type OpcionRequisito } from './opec';
 
 /** Los filtros del buscador. `corporacion` es el slug de `slugCorporacion` (el de `#corporacion=cvc`). */
 export interface FiltroEmpleos {
@@ -78,13 +78,18 @@ export interface Coincidencia {
   empleo: EmpleoIndice;
   /** La primera opción (la principal antes que las alternativas) que admite el NBC. */
   opcion: OpcionRequisito;
+  /** El NBC de esa opción con el que coincide, con su nivel y su forma (título, años aprobados o pensum terminado). */
+  nbc: NbcLeido;
   /** Las disciplinas que esa opción nombra para el NBC, tal cual; vacío = la OPEC no restringe. */
   disciplinas: string[];
+  /** Lo que la opción pide además (un posgrado, cursos), literal: para mostrar «Requiere además: …». */
+  requisitoAdicional: string | null;
 }
 
 /**
  * Los empleos que admiten un NBC, entre los que pasan el filtro. Un empleo coincide si alguna de sus opciones quedó
- * `leido` y nombra ese NBC con la misma `clave`: nada de coincidencias parciales, por sinónimo o por título. Un empleo
+ * `leido` y nombra ese NBC con la misma `clave`, aunque pida además algo (`requisitoAdicional`, que la coincidencia
+ * expone): nada de coincidencias parciales, por sinónimo o por título. Un empleo
  * sin coincidencia que tenga alguna opción `revisar-en-simo` va a `porRevisar`. Las equivalencias no se usan.
  */
 export function buscarPorNbc(
@@ -102,7 +107,7 @@ export function buscarPorNbc(
       if (o.lectura.estado !== 'leido') continue;
       const n = o.lectura.nbc.find((x) => x.clave === k);
       if (n) {
-        hallada = { empleo: e, opcion: o, disciplinas: n.disciplinas };
+        hallada = { empleo: e, opcion: o, nbc: n, disciplinas: n.disciplinas, requisitoAdicional: o.lectura.requisitoAdicional };
         break;
       }
     }

@@ -5,8 +5,27 @@ import { clave } from '../../../scripts/opec-car/leer-requisito.mjs';
 
 export type TipoExperiencia = 'profesional-relacionada' | 'profesional' | 'relacionada' | 'laboral' | 'no-requiere';
 
+export type NivelEstudio = 'profesional' | 'tecnologico' | 'tecnico-profesional' | 'otro';
+/** «Título de …», «Aprobación de N Años de …» o «Terminación y aprobación del pensum académico … de …». */
+export type FormaEstudio = 'titulo' | 'aprobacion-anios' | 'terminacion-pensum';
+
+/** Un NBC que admite la opción, con el nivel y la forma de su segmento en SIMO; `anios` solo con `aprobacion-anios`. */
+export interface NbcLeido {
+  nombre: string;
+  clave: string;
+  disciplinas: string[];
+  nivel: NivelEstudio;
+  forma: FormaEstudio;
+  anios?: number;
+}
+
+/**
+ * Lo que `leerEstudio` (scripts/opec-car/leer-requisito.mjs) entiende del texto de estudio. Leída, la opción pide o el
+ * bachillerato (con `nbc` vacío) o alguno de los NBC de `nbc` (con `bachillerato` nulo); `requisitoAdicional` es el
+ * texto literal de lo que se suma (un posgrado, cursos), sin interpretar.
+ */
 export type LecturaEstudio =
-  | { estado: 'leido'; nivelTitulo: 'profesional' | 'tecnologico' | 'tecnico-profesional' | 'bachiller' | 'otro'; nbc: { nombre: string; clave: string; disciplinas: string[] }[] }
+  | { estado: 'leido'; bachillerato: { forma: 'titulo' | 'aprobacion-anios'; anios?: number } | null; nbc: NbcLeido[]; requisitoAdicional: string | null }
   | { estado: 'revisar-en-simo'; motivo: string };
 
 /** Una manera de cumplir el requisito mínimo: el principal (`indice` 0) o una alternativa (`indice` desde 1, en el orden de SIMO). */
@@ -59,8 +78,18 @@ const tipoExperiencia = z.enum(['profesional-relacionada', 'profesional', 'relac
 const lecturaEstudio = z.discriminatedUnion('estado', [
   z.strictObject({
     estado: z.literal('leido'),
-    nivelTitulo: z.enum(['profesional', 'tecnologico', 'tecnico-profesional', 'bachiller', 'otro']),
-    nbc: z.array(z.strictObject({ nombre: texto, clave: texto, disciplinas: z.array(texto) })),
+    bachillerato: z.strictObject({ forma: z.enum(['titulo', 'aprobacion-anios']), anios: z.int().positive().optional() }).nullable(),
+    nbc: z.array(
+      z.strictObject({
+        nombre: texto,
+        clave: texto,
+        disciplinas: z.array(texto),
+        nivel: z.enum(['profesional', 'tecnologico', 'tecnico-profesional', 'otro']),
+        forma: z.enum(['titulo', 'aprobacion-anios', 'terminacion-pensum']),
+        anios: z.int().positive().optional(),
+      }),
+    ),
+    requisitoAdicional: texto.nullable(),
   }),
   z.strictObject({ estado: z.literal('revisar-en-simo'), motivo: texto }),
 ]);
