@@ -83,7 +83,10 @@ const ACUERDOS = [
   'acuerdo-230-2026-cdmb',
 ] as const;
 
-/** Los acuerdos cuyo art. 16 trae la tabla de empleos con prueba de ejecución. */
+/**
+ * Los 14 acuerdos cuyo art. 16 trae la tabla 30/25/45 de los empleos con prueba de ejecución. CODECHOCÓ (197) no está:
+ * su única tabla de ejecución es la variante con antecedentes (ver `variantesEjecucion`).
+ */
 const ACUERDOS_CON_EJECUCION = [
   'acuerdo-182-2026-corpocaldas',
   'acuerdo-184-2026-corponor',
@@ -92,7 +95,6 @@ const ACUERDOS_CON_EJECUCION = [
   'acuerdo-191-2026-corpouraba',
   'acuerdo-194-2026-crq',
   'acuerdo-195-2026-cormacarena',
-  'acuerdo-197-2026-codechoco',
   'acuerdo-198-2026-cvc',
   'acuerdo-199-2026-csb',
   'acuerdo-200-2026-cormagdalena',
@@ -108,6 +110,44 @@ const ANTECEDENTES = 'Prueba de Valoración de Antecedentes';
 
 type Maximos = Record<'profesional' | 'tecnicoAsistencial', MaximosAntecedentes>;
 
+/** Una tabla de pruebas propia de un acuerdo, con los empleos a los que se aplica. */
+export interface TablaPruebasAcuerdo {
+  /** Tabla del art. 16 del acuerdo, p. ej. «Tabla No. 11». */
+  tabla: string;
+  /** A qué empleos se aplica, según el art. 8 del acuerdo. */
+  empleos: string;
+  pruebas: readonly PruebaCar[];
+}
+
+/** Empleos y vacantes de una modalidad o grupo del art. 8. */
+export interface Cupo {
+  empleos: number;
+  vacantes: number;
+}
+
+export interface OpecCorporacion {
+  total: Cupo;
+  ascenso: Cupo;
+  /** Incluye los reservados para personas con discapacidad y los que no requieren experiencia. */
+  abierto: Cupo;
+  reservaDiscapacidad: { abierto: Cupo; ascenso: Cupo };
+  sinExperiencia: { abierto: Cupo; ascenso: Cupo };
+}
+
+/** Lo que el sitio sabe de una corporación, verificado contra su acuerdo y sus modificatorios. */
+export interface HechosCorporacion {
+  proceso: Hecho<number>;
+  pruebasGeneral: Hecho<readonly PruebaCar[]>;
+  pruebasSinExperiencia: Hecho<readonly PruebaCar[]>;
+  pruebasEjecucion: Hecho<TablaPruebasAcuerdo>;
+  pruebasEjecucionConAntecedentes: Hecho<TablaPruebasAcuerdo>;
+  pruebasReservaDiscapacidad: Hecho<readonly PruebaCar[]>;
+  /** La OPEC vigente del art. 8, tal como la deja el modificatorio. */
+  opec: Hecho<OpecCorporacion>;
+  /** Qué cambió el modificatorio: el art. 8, de estas cifras a las de `opec`. */
+  modificatorio: Hecho<{ numero: number; articulos: readonly number[]; antes: { total: Cupo; ascenso: Cupo; abierto: Cupo; sinExperiencia: { abierto: Cupo; ascenso: Cupo } } }>;
+}
+
 export interface HechosCar {
   procesos: Hecho<{ desde: number; hasta: number }>;
   corporaciones: Hecho<number>;
@@ -121,6 +161,10 @@ export interface HechosCar {
   maximosAntecedentes: Hecho<{ relacionada: Maximos; profesionalOLaboral: Maximos }>;
   gruposExperiencia: Hecho<readonly GrupoExperiencia[]>;
   ejesTematicos: Hecho<{ publicados: boolean }>;
+  /** Tablas de ejecución con valoración de antecedentes (Anexo, 5, nota 1), por acuerdo. */
+  variantesEjecucion: Record<'codechoco' | 'cvc', Hecho<TablaPruebasAcuerdo>>;
+  /** Las corporaciones verificadas una a una; la CVC es la prioritaria. */
+  porCorporacion: { cvc: HechosCorporacion };
 }
 
 export const HECHOS_CAR: HechosCar = {
@@ -188,10 +232,10 @@ export const HECHOS_CAR: HechosCar = {
         { id: 'comportamental', nombre: COMPORTAMENTAL, caracter: 'clasificatoria', peso: 25, minimo: null },
         { id: 'ejecucion', nombre: 'Prueba de Ejecución', caracter: 'clasificatoria', peso: 45, minimo: null },
       ],
-      cita: 'Art. 16, tabla de los empleos «que requieren prueba de ejecución»: funcionales eliminatoria 30 % con 65.00; comportamentales 25 %; ejecución 45 %. Anexo, 5: se aplica a los empleos de conductor o conductor mecánico, u otros cuyo propósito principal sea conducir vehículos.',
+      cita: 'Art. 16 de 14 acuerdos, tabla de los empleos «que requieren prueba de ejecución»: funcionales eliminatoria 30 % con 65.00; comportamentales 25 %; ejecución 45 %. Anexo, 5: se aplica a los empleos de conductor o conductor mecánico, u otros cuyo propósito principal sea conducir vehículos.',
       fuentes: ACUERDOS_CON_EJECUCION,
       verificado: true,
-      nota: 'Variantes con valoración de antecedentes (Anexo, 5, nota 1): CODECHOCÓ (Acuerdo 197) pondera funcionales 30, comportamentales 20, ejecución terrestre 15, ejecución fluvial 15 y antecedentes 20; la CVC (Acuerdo 198) suma una tabla con funcionales 30, comportamentales 20, ejecución terrestre 30 y antecedentes 20.',
+      nota: 'No aplica en CODECHOCÓ (Acuerdo 197): su única tabla de ejecución es la variante con antecedentes. La CVC (Acuerdo 198) tiene las dos tablas: esta para sus conductores mecánicos y la variante para su técnico administrativo. Las variantes están en variantesEjecucion.',
     },
   },
   pruebasReservaDiscapacidad: {
@@ -245,5 +289,136 @@ export const HECHOS_CAR: HechosCar = {
     fuentes: ['anexo-tecnico-car-2026', 'micrositio-car-cnsc', 'simo-opec-car-2026'],
     verificado: false,
     nota: 'Al 2026-12-06 ni el Anexo, ni los acuerdos, ni la OPEC de SIMO, ni la sección Guías del micrositio publican ejes temáticos por empleo. El Anexo (5.1) anuncia una Guía de orientación para los citados a pruebas, que aún no se publica.',
+  },
+  variantesEjecucion: {
+    codechoco: {
+      valor: {
+        tabla: 'Tabla No. 8',
+        empleos: 'Técnico Operativo – Lancha y Automóvil (1 empleo en ascenso y 1 en abierto; art. 8, Tabla No. 5)',
+        pruebas: [
+          { id: 'funcional', nombre: FUNCIONAL, caracter: 'eliminatoria', peso: 30, minimo: 65 },
+          { id: 'comportamental', nombre: COMPORTAMENTAL, caracter: 'clasificatoria', peso: 20, minimo: null },
+          { id: 'ejecucion', nombre: 'Prueba de Ejecución (Terrestre)', caracter: 'clasificatoria', peso: 15, minimo: null },
+          { id: 'ejecucion', nombre: 'Prueba de Ejecución (Fluvial)', caracter: 'clasificatoria', peso: 15, minimo: null },
+          { id: 'antecedentes', nombre: ANTECEDENTES, caracter: 'clasificatoria', peso: 20, minimo: null },
+        ],
+      },
+      cita: 'Acuerdo 197, art. 16, Tabla No. 8 (pp. 19-20), «empleos que requieren prueba de ejecución y valoración de antecedentes»: funcionales eliminatoria 30 % con 65.00; comportamentales 20 %; ejecución terrestre 15 %; ejecución fluvial 15 %; antecedentes 20 %.',
+      fuentes: ['acuerdo-197-2026-codechoco', 'anexo-tecnico-car-2026'],
+      verificado: true,
+      nota: 'Es la única tabla de ejecución de CODECHOCÓ: el 30/25/45 no aplica allí. El art. 16 del Acuerdo 197 tampoco trae tabla de empleos sin experiencia.',
+    },
+    cvc: {
+      valor: {
+        tabla: 'Tabla No. 11',
+        empleos: 'Técnico Administrativo – Automóvil (1 empleo y 1 vacante en abierto; art. 8, Tabla No. 7)',
+        pruebas: [
+          { id: 'funcional', nombre: FUNCIONAL, caracter: 'eliminatoria', peso: 30, minimo: 65 },
+          { id: 'comportamental', nombre: COMPORTAMENTAL, caracter: 'clasificatoria', peso: 20, minimo: null },
+          { id: 'ejecucion', nombre: 'Prueba de Ejecución terrestre', caracter: 'clasificatoria', peso: 30, minimo: null },
+          { id: 'antecedentes', nombre: ANTECEDENTES, caracter: 'clasificatoria', peso: 20, minimo: null },
+        ],
+      },
+      cita: 'Acuerdo 198, art. 16, Tabla No. 11 (p. 18), «modalidad de abierto de empleos que requieren prueba de ejecución y valoración de antecedentes»: funcionales eliminatoria 30 % con 65.00; comportamentales 20 %; ejecución terrestre 30 %; antecedentes 20 %.',
+      fuentes: ['acuerdo-198-2026-cvc', 'modificatorio-219-2026-cvc', 'anexo-tecnico-car-2026'],
+      verificado: true,
+      nota: 'La CVC tiene además la tabla general de ejecución 30/25/45 (Tabla No. 10) para sus conductores mecánicos. El modificatorio 219 deja igual la Tabla No. 7 del art. 8.',
+    },
+  },
+  porCorporacion: {
+    cvc: {
+      proceso: {
+        valor: 2909,
+        cita: 'Acuerdo 198, art. 1: «Proceso de Selección 2909 – Corporaciones Autonomas Regionales -CAR-».',
+        fuentes: ['acuerdo-198-2026-cvc'],
+        verificado: true,
+      },
+      pruebasGeneral: {
+        valor: [
+          { id: 'funcional', nombre: FUNCIONAL, caracter: 'eliminatoria', peso: 60, minimo: 65 },
+          { id: 'comportamental', nombre: COMPORTAMENTAL, caracter: 'clasificatoria', peso: 20, minimo: null },
+          { id: 'antecedentes', nombre: ANTECEDENTES, caracter: 'clasificatoria', peso: 20, minimo: null },
+        ],
+        cita: 'Acuerdo 198, art. 16, Tabla No. 8 (pp. 17-18), «modalidades de ascenso y abierto (sin reserva para personas con discapacidad)»: funcionales eliminatoria 60 % con 65.00; comportamentales 20 %; antecedentes 20 %.',
+        fuentes: ['acuerdo-198-2026-cvc'],
+        verificado: true,
+      },
+      pruebasSinExperiencia: {
+        valor: [
+          { id: 'funcional', nombre: FUNCIONAL, caracter: 'eliminatoria', peso: 75, minimo: 65 },
+          { id: 'comportamental', nombre: COMPORTAMENTAL, caracter: 'clasificatoria', peso: 25, minimo: null },
+        ],
+        cita: 'Acuerdo 198, art. 16, Tabla No. 9 (p. 18), «modalidades de ascenso y abierto, para los empleos que no requieren experiencia en su requisito mínimo (incluidas las vacantes reservadas para personas con discapacidad en dichas modalidades)»: funcionales eliminatoria 75 % con 65.00; comportamentales 25 %.',
+        fuentes: ['acuerdo-198-2026-cvc'],
+        verificado: true,
+      },
+      pruebasEjecucion: {
+        valor: {
+          tabla: 'Tabla No. 10',
+          empleos: 'Conductor Mecánico – Automóvil (1 empleo, 1 vacante) y Conductor Mecánico – Lancha (1 empleo, 6 vacantes), en abierto (art. 8, Tabla No. 6)',
+          pruebas: [
+            { id: 'funcional', nombre: FUNCIONAL, caracter: 'eliminatoria', peso: 30, minimo: 65 },
+            { id: 'comportamental', nombre: COMPORTAMENTAL, caracter: 'clasificatoria', peso: 25, minimo: null },
+            { id: 'ejecucion', nombre: 'Prueba de Ejecución', caracter: 'clasificatoria', peso: 45, minimo: null },
+          ],
+        },
+        cita: 'Acuerdo 198, art. 16, Tabla No. 10 (p. 18), «modalidad de abierto, para los empleos que requieren prueba de ejecución»: funcionales eliminatoria 30 % con 65.00; comportamentales 25 %; ejecución 45 %.',
+        fuentes: ['acuerdo-198-2026-cvc', 'modificatorio-219-2026-cvc'],
+        verificado: true,
+      },
+      pruebasEjecucionConAntecedentes: {
+        valor: {
+          tabla: 'Tabla No. 11',
+          empleos: 'Técnico Administrativo – Automóvil (1 empleo y 1 vacante en abierto; art. 8, Tabla No. 7)',
+          pruebas: [
+            { id: 'funcional', nombre: FUNCIONAL, caracter: 'eliminatoria', peso: 30, minimo: 65 },
+            { id: 'comportamental', nombre: COMPORTAMENTAL, caracter: 'clasificatoria', peso: 20, minimo: null },
+            { id: 'ejecucion', nombre: 'Prueba de Ejecución terrestre', caracter: 'clasificatoria', peso: 30, minimo: null },
+            { id: 'antecedentes', nombre: ANTECEDENTES, caracter: 'clasificatoria', peso: 20, minimo: null },
+          ],
+        },
+        cita: 'Acuerdo 198, art. 16, Tabla No. 11 (p. 18): funcionales eliminatoria 30 % con 65.00; comportamentales 20 %; ejecución terrestre 30 %; antecedentes 20 %.',
+        fuentes: ['acuerdo-198-2026-cvc', 'modificatorio-219-2026-cvc'],
+        verificado: true,
+      },
+      pruebasReservaDiscapacidad: {
+        valor: [
+          { id: 'funcional', nombre: FUNCIONAL, caracter: 'eliminatoria', peso: 60, minimo: 65 },
+          { id: 'comportamental', nombre: COMPORTAMENTAL, caracter: 'clasificatoria', peso: 30, minimo: null },
+          { id: 'antecedentes', nombre: `${ANTECEDENTES} (factor de educación)`, caracter: 'clasificatoria', peso: 10, minimo: null },
+        ],
+        cita: 'Acuerdo 198, art. 16, Tabla No. 12 (p. 18), «modalidades de abierto y ascenso de las vacantes reservadas para personas con discapacidad»: funcionales eliminatoria 60 % con 65.00; comportamentales 30 %; antecedentes (factor de educación) 10 %.',
+        fuentes: ['acuerdo-198-2026-cvc'],
+        verificado: true,
+      },
+      opec: {
+        valor: {
+          total: { empleos: 100, vacantes: 173 },
+          ascenso: { empleos: 43, vacantes: 51 },
+          abierto: { empleos: 57, vacantes: 122 },
+          reservaDiscapacidad: { abierto: { empleos: 7, vacantes: 9 }, ascenso: { empleos: 4, vacantes: 4 } },
+          sinExperiencia: { abierto: { empleos: 11, vacantes: 32 }, ascenso: { empleos: 3, vacantes: 6 } },
+        },
+        cita: 'Modificatorio 219, art. 1, que sustituye el art. 8 del Acuerdo 198: Tabla No. 1, «Total General 100 173»; Tabla No. 2 (ascenso), 43 y 51; Tabla No. 3 (abierto), 57 y 122; Tabla No. 4 (reserva), 7 y 9 en abierto, 4 y 4 en ascenso; Tabla No. 5 (sin experiencia), 11 y 32 en abierto, 3 y 6 en ascenso.',
+        fuentes: ['modificatorio-219-2026-cvc'],
+        verificado: true,
+      },
+      modificatorio: {
+        valor: {
+          numero: 219,
+          articulos: [8],
+          antes: {
+            total: { empleos: 96, vacantes: 164 },
+            ascenso: { empleos: 42, vacantes: 49 },
+            abierto: { empleos: 54, vacantes: 115 },
+            sinExperiencia: { abierto: { empleos: 10, vacantes: 29 }, ascenso: { empleos: 3, vacantes: 6 } },
+          },
+        },
+        cita: 'Modificatorio 219 del 4 de septiembre de 2026, art. 1: «Modificar el artículo 8 del Acuerdo CNSC No. 198»; art. 2: los demás artículos «quedarán incólumes y vigentes». Cifras anteriores: Acuerdo 198, art. 8, Tablas No. 1, 2, 3 y 5 (pp. 13-14).',
+        fuentes: ['modificatorio-219-2026-cvc', 'acuerdo-198-2026-cvc'],
+        verificado: true,
+        nota: 'Suma 4 empleos y 9 vacantes: 1 empleo y 2 vacantes en ascenso (nivel profesional) y 3 empleos y 7 vacantes en abierto, de los que 1 empleo y 3 vacantes son sin experiencia. Las tablas de reserva (No. 4) y de ejecución (No. 6 y 7) no cambian. El art. 16 sigue igual.',
+      },
+    },
   },
 };

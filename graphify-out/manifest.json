@@ -2430,9 +2430,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/acuerdo-198-2026-cvc.yaml": {
-    "mtime": 1796615321.8275495,
-    "seen": 1796615793.9006398,
-    "ast_hash": "083aa56b53e46ba6f9bb8399d55e6f1a",
+    "mtime": 1796616933.9245753,
+    "seen": 1796617242.3676543,
+    "ast_hash": "61e1542d03eef0c8da788797df5a16a7",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/acuerdo-199-2026-csb.yaml": {
@@ -2568,15 +2568,21 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/hechos.ts": {
-    "mtime": 1796615620.0198004,
-    "seen": 1796615793.9006789,
-    "ast_hash": "c9492573c6ad3268d70fa9ef64c05665",
+    "mtime": 1796617111.966793,
+    "seen": 1796617242.3677096,
+    "ast_hash": "3bfd72edf4ba476c8dbf70928ad35a54",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/hechos.test.ts": {
-    "mtime": 1796613735.9756157,
-    "seen": 1796615793.9006805,
-    "ast_hash": "6ec3fc22648d0c01f9303f92cf84c6b7",
+    "mtime": 1796616888.1986258,
+    "seen": 1796617242.3677115,
+    "ast_hash": "2f53bd829284d68fcc26271767db38eb",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/modificatorio-219-2026-cvc.yaml": {
+    "mtime": 1796616947.358699,
+    "seen": 1796617242.3676999,
+    "ast_hash": "f862424c899d4af9dc51d01dfc4808ef",
     "semantic_hash": ""
   },
   "package-lock.json": {

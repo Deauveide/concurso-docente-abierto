@@ -88,4 +88,50 @@ describe('HECHOS_CAR', () => {
       expect(HECHOS_CAR.pruebasPorGrupo[grupo].valor.length, grupo).toBeGreaterThan(0);
     }
   });
+
+  it('toda lista de pruebas suma 100 %', () => {
+    for (const [ruta, h] of hechos) {
+      const v = h.valor as unknown;
+      const lista = Array.isArray(v) ? v : (v as { pruebas?: unknown })?.pruebas;
+      if (!Array.isArray(lista) || !lista.every((p) => typeof p?.peso === 'number' && typeof p?.caracter === 'string')) continue;
+      expect(lista.reduce((s, p: { peso: number }) => s + p.peso, 0), ruta).toBe(100);
+    }
+  });
+
+  it('el 30/25/45 de ejecución cita solo los 14 acuerdos que lo traen: sin CODECHOCÓ', () => {
+    const f = HECHOS_CAR.pruebasPorGrupo['con-ejecucion'].fuentes;
+    expect(f).toHaveLength(14);
+    expect(f).not.toContain('acuerdo-197-2026-codechoco');
+    expect(f).toContain('acuerdo-198-2026-cvc');
+  });
+
+  it('las variantes de ejecución con antecedentes van por acuerdo: CODECHOCÓ y CVC', () => {
+    expect(Object.keys(HECHOS_CAR.variantesEjecucion).sort()).toEqual(['codechoco', 'cvc']);
+    expect(HECHOS_CAR.variantesEjecucion.codechoco.fuentes).toContain('acuerdo-197-2026-codechoco');
+    expect(HECHOS_CAR.variantesEjecucion.cvc.fuentes).toContain('acuerdo-198-2026-cvc');
+  });
+});
+
+describe('HECHOS_CAR.porCorporacion.cvc (corporación prioritaria)', () => {
+  const cvc = hechosDe(HECHOS_CAR.porCorporacion.cvc, 'cvc');
+
+  it('existe y tiene hechos', () => {
+    expect(cvc.length).toBeGreaterThan(0);
+  });
+
+  it('todos sus hechos están verificados y citan el Acuerdo 198 o el modificatorio 219', () => {
+    expect(fuentes.has('modificatorio-219-2026-cvc')).toBe(true);
+    for (const [ruta, h] of cvc) {
+      expect(h.verificado, ruta).toBe(true);
+      expect(h.cita.trim().length, ruta).toBeGreaterThan(0);
+      expect(
+        h.fuentes.some((f) => f === 'acuerdo-198-2026-cvc' || f === 'modificatorio-219-2026-cvc'),
+        ruta,
+      ).toBe(true);
+    }
+  });
+
+  it('es el Proceso de Selección 2909', () => {
+    expect(HECHOS_CAR.porCorporacion.cvc.proceso.valor).toBe(2909);
+  });
 });
