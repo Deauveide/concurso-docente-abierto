@@ -12,8 +12,8 @@ import {
   type FiltroEmpleos,
   type NbcIndice,
 } from '../lib/buscador';
-import { agruparRutas, etiquetaCorporacion, etiquetaOpcion, textoDisciplinas, textoRuta } from '../lib/buscador-vista';
-import { cargarBusqueda, guardarBusqueda } from '../lib/busqueda-almacen';
+import { agruparRutas, etiquetaCorporacion, etiquetaOpcion, textoConteo, textoDisciplinas, textoReserva, textoRuta } from '../lib/buscador-vista';
+import { almacenLocal, cargarBusqueda, guardarBusqueda } from '../lib/busqueda-almacen';
 import { slugCorporacion, type EmpleoIndice, type IndiceEmpleos } from '../lib/opec';
 import FichaEmpleo from './FichaEmpleo';
 
@@ -42,7 +42,6 @@ const empleoDelAncla = (hash: string) => {
 };
 
 const plural = (n: number, uno: string, varios: string) => `${n.toLocaleString('es-CO')} ${n === 1 ? uno : varios}`;
-const sumaVacantes = (empleos: EmpleoIndice[]) => empleos.reduce((s, e) => s + e.vacantes, 0);
 const ordenadas = (valores: Iterable<string>) => [...new Set(valores)].sort((a, b) => a.localeCompare(b, 'es'));
 
 /** Pares de sugerencias que nombran el mismo núcleo con dos claves (SIMO usa «ARQUITECTURA Y AFINES» y «ARQUITECTURA»). */
@@ -52,6 +51,12 @@ function paresHermanos(sugerencias: NbcIndice[]): [NbcIndice, NbcIndice][] {
     for (const b of clavesHermanas(a.clave, sugerencias.slice(i + 1))) pares.push([a, b]);
   });
   return pares;
+}
+
+/** La marca de las vacantes reservadas para personas con discapacidad: sin ella se leerían como abiertas a todos. */
+function MarcaReserva({ empleo }: { empleo: EmpleoIndice }) {
+  const texto = textoReserva(empleo);
+  return texto ? <p class="marca-reserva">{texto}</p> : null;
 }
 
 type Carga = { tipo: 'cargando' } | { tipo: 'listo'; indice: IndiceEmpleos } | { tipo: 'error' };
@@ -70,7 +75,8 @@ export default function BuscadorEmpleos() {
 
   // Al montar: la búsqueda guardada, el filtro del ancla y el índice (del precaché si no hay conexión).
   useEffect(() => {
-    const guardada = cargarBusqueda(localStorage);
+    // Sin almacenamiento (bloqueado o en modo privado) se empieza vacío: `almacenLocal` no lanza.
+    const guardada = cargarBusqueda(almacenLocal() ?? { getItem: () => null });
     const desdeAncla = corporacionDelAncla(location.hash);
     setNbc(guardada.nbc);
     setFiltro({ ...guardada.filtro, corporacion: desdeAncla === undefined ? guardada.filtro.corporacion : desdeAncla });
@@ -123,7 +129,8 @@ export default function BuscadorEmpleos() {
   }, [indice, restaurado]);
 
   useEffect(() => {
-    if (restaurado) guardarBusqueda(localStorage, { nbc, filtro });
+    const almacen = restaurado ? almacenLocal() : null;
+    if (almacen) guardarBusqueda(almacen, { nbc, filtro });
   }, [restaurado, nbc, filtro]);
 
   useEffect(() => setVisibles(POR_PAGINA), [nbc, filtro]);
@@ -404,17 +411,14 @@ export default function BuscadorEmpleos() {
             ? ''
             : !elegido
               ? 'Elige un núcleo de la lista para ver los empleos.'
-              : `${plural(coincidencias.length, 'empleo', 'empleos')} con ${plural(
-                  sumaVacantes(coincidencias.map((c) => c.empleo)),
-                  'vacante',
-                  'vacantes',
-                )}.${porRevisar.length > 0 ? ` Además, ${plural(porRevisar.length, 'empleo', 'empleos')} para revisar en SIMO.` : ''}`}
+              : `${textoConteo(coincidencias.map((c) => c.empleo))}${porRevisar.length > 0 ? ` Además, ${plural(porRevisar.length, 'empleo', 'empleos')} para revisar en SIMO.` : ''}`}
         </p>
         {coincidencias.length > 0 && (
           <ol class="lista-empleos">
             {coincidencias.slice(0, visibles).map(({ empleo: e, rutas }) => (
               <li key={e.opec} id={`empleo-${e.opec}`} class="empleo" data-opec={e.opec} data-vacantes={e.vacantes}>
                 <h3>{e.denominacion}</h3>
+                <MarcaReserva empleo={e} />
                 <p class="datos-empleo">
                   OPEC {e.opec} · Código {e.codigo}, grado {e.grado} · Nivel {e.nivel} · {plural(e.vacantes, 'vacante', 'vacantes')}
                 </p>
@@ -459,6 +463,7 @@ export default function BuscadorEmpleos() {
             {porRevisar.map((e) => (
               <li key={e.opec} id={`empleo-${e.opec}`} class="empleo">
                 <h3>{e.denominacion}</h3>
+                <MarcaReserva empleo={e} />
                 <p class="datos-empleo">
                   OPEC {e.opec} · {e.corporacion} · {plural(e.vacantes, 'vacante', 'vacantes')}
                 </p>

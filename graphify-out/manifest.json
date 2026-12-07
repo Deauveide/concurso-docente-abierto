@@ -2724,27 +2724,27 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/islas/BuscadorEmpleos.tsx": {
-    "mtime": 1796637921.3785813,
-    "seen": 1796638363.3942666,
-    "ast_hash": "a34a4558e653143bc869573e04ffe625",
+    "mtime": 1796649308.454757,
+    "seen": 1796649546.7720282,
+    "ast_hash": "91a8ed395f416fb5f54f13eb98066c28",
     "semantic_hash": ""
   },
   "concursos/car-2026/islas/FichaEmpleo.tsx": {
-    "mtime": 1796637693.9890735,
-    "seen": 1796638363.394271,
-    "ast_hash": "ae625569cf5cf935e049fa12c6d8557c",
+    "mtime": 1796649308.4557588,
+    "seen": 1796649546.7720323,
+    "ast_hash": "5b768c7b105ca3abf6f198d18130e1c9",
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/buscador-vista.ts": {
-    "mtime": 1796637579.1577587,
-    "seen": 1796638363.3945982,
-    "ast_hash": "91efb4e3359bfd9e3d9b2a103f389842",
+    "mtime": 1796649292.3020413,
+    "seen": 1796649546.7723057,
+    "ast_hash": "226e6701d924d53603c9ea43dd6218a8",
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/busqueda-almacen.ts": {
-    "mtime": 1796636532.0310922,
-    "seen": 1796638363.3946052,
-    "ast_hash": "7655a870b3f398dd148d6fb1696e303b",
+    "mtime": 1796649292.3070402,
+    "seen": 1796649546.7725625,
+    "ast_hash": "3e2b5104c637617d11e7a549921aed23",
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/datos-opec.ts": {
@@ -2760,9 +2760,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/paginas/empleos/index.astro": {
-    "mtime": 1796637693.9920745,
-    "seen": 1796638363.3949137,
-    "ast_hash": "d12fb4bdfc02c9a68309a78c606a1dc4",
+    "mtime": 1796649308.4567568,
+    "seen": 1796649546.773873,
+    "ast_hash": "6f5c1bbc396ef8e729a6750802663920",
     "semantic_hash": ""
   },
   "concursos/car-2026/paginas/empleos/indice.json.ts": {
@@ -2772,9 +2772,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/buscador-vista.test.ts": {
-    "mtime": 1796637544.5042815,
-    "seen": 1796638363.3951967,
-    "ast_hash": "36d0fcd898675c197f1e16e60aebc7d7",
+    "mtime": 1796649171.324597,
+    "seen": 1796649546.7749083,
+    "ast_hash": "9b65d703157609e92c6e52c246f366ea",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/busqueda-almacen.test.ts": {
@@ -2790,9 +2790,9 @@
     "semantic_hash": ""
   },
   "tests/e2e-paquetes/buscador.spec.ts": {
-    "mtime": 1796637921.3821006,
-    "seen": 1796638363.5978892,
-    "ast_hash": "94a9c2a3198cbb60e4c758f7fef4f2d8",
+    "mtime": 1796649171.3264558,
+    "seen": 1796649546.89136,
+    "ast_hash": "ec96a6affe47c283673befd40ae2fab2",
     "semantic_hash": ""
   },
   "package-lock.json": {

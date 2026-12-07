@@ -25,6 +25,18 @@ function busquedaVacia(): BusquedaGuardada {
   return { nbc: null, filtro: { nivel: null, corporacion: null, departamento: null, vacantesMin: 0 } };
 }
 
+/**
+ * El `localStorage` del navegador, o `null` si leerlo lanza (cookies bloqueadas, algunos modos privados): sin
+ * almacenamiento el buscador funciona igual y solo no recuerda la búsqueda.
+ */
+export function almacenLocal(): Storage | null {
+  try {
+    return localStorage;
+  } catch {
+    return null;
+  }
+}
+
 /** Lee la búsqueda guardada. Si falta, está dañada, tiene otra forma o el almacén está bloqueado, devuelve una vacía nueva. */
 export function cargarBusqueda(almacen: Pick<Storage, 'getItem'>): BusquedaGuardada {
   try {

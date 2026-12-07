@@ -1,5 +1,5 @@
 import type { RutaNbc } from './buscador';
-import { slugCorporacion, type NbcLeido, type NivelEstudio, type OpcionRequisito } from './opec';
+import { slugCorporacion, type EmpleoIndice, type NbcLeido, type NivelEstudio, type OpcionRequisito } from './opec';
 
 /** Lo que el buscador dice de cada ruta, en lenguaje claro. Los textos de SIMO se muestran aparte, literales. */
 
@@ -74,4 +74,25 @@ export function etiquetaCorporacion(nombre: string): string {
     .replace(/^CORPORACIÓN (AUTÓNOMA REGIONAL|PARA EL DESARROLLO SOSTENIBLE) /, '')
     .replace(/^(DEL|DE) /, '');
   return `${slugCorporacion(nombre).toUpperCase()} — ${resto}`;
+}
+
+type Cupo = Pick<EmpleoIndice, 'modalidad' | 'vacantes'>;
+const miles = (n: number) => n.toLocaleString('es-CO');
+
+/**
+ * La marca de un empleo cuyas vacantes están reservadas para personas con discapacidad (acuerdos, art. 16: «vacantes
+ * reservadas para personas con discapacidad»), o `null` si es abierto sin reserva. Sin ella se leería como abierto a todos.
+ */
+export function textoReserva(e: Cupo): string | null {
+  if (e.modalidad !== 'abierto-discapacidad') return null;
+  return e.vacantes === 1 ? 'Vacante reservada para personas con discapacidad' : 'Vacantes reservadas para personas con discapacidad';
+}
+
+/** «9 empleos con 16 vacantes (2 reservados para personas con discapacidad).»: el conteo distingue los reservados. */
+export function textoConteo(empleos: Cupo[]): string {
+  const vacantes = empleos.reduce((s, e) => s + e.vacantes, 0);
+  const reservados = empleos.filter((e) => e.modalidad === 'abierto-discapacidad').length;
+  const base = `${miles(empleos.length)} ${empleos.length === 1 ? 'empleo' : 'empleos'} con ${miles(vacantes)} ${vacantes === 1 ? 'vacante' : 'vacantes'}`;
+  if (reservados === 0) return `${base}.`;
+  return `${base} (${miles(reservados)} ${reservados === 1 ? 'reservado' : 'reservados'} para personas con discapacidad).`;
 }

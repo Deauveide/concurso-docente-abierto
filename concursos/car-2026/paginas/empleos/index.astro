@@ -11,7 +11,7 @@ import BuscadorEmpleos from '../../islas/BuscadorEmpleos';
   <p>
     Escribe tu título o el núcleo básico del conocimiento (NBC) y elige uno de la lista. Verás los empleos de las
     corporaciones cuya OPEC acepta ese núcleo, en el requisito principal o en una alternativa. Incluye los empleos de la
-    modalidad abierta.
+    modalidad abierta; los que tienen vacantes reservadas para personas con discapacidad llevan esa marca.
   </p>
   <p>Tu búsqueda se guarda solo en este navegador.</p>
   <noscript>
@@ -57,6 +57,27 @@ import BuscadorEmpleos from '../../islas/BuscadorEmpleos';
     background: var(--fondo-suave);
     outline: 3px solid var(--foco);
     outline-offset: -3px;
+  }
+  .buscador-empleos .marca-reserva {
+    display: inline-block;
+    margin: 0.25rem 0;
+    padding: 0.125rem 0.5rem;
+    border: 2px solid var(--aviso-borde);
+    border-radius: 0.25rem;
+    background: var(--aviso-fondo);
+    color: var(--aviso-texto);
+    font-weight: 700;
+  }
+  .buscador-empleos div.marca-reserva {
+    display: block;
+    padding: 0.5rem 1rem;
+    font-weight: 400;
+  }
+  .buscador-empleos div.marca-reserva p {
+    margin: 0.25rem 0;
+  }
+  .buscador-empleos div.marca-reserva a {
+    color: var(--aviso-texto);
   }
   .buscador-empleos .nombre-nbc {
     font-weight: 600;

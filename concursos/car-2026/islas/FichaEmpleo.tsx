@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { formatearFecha } from '@motor/lib/fechas';
 import { enlace } from '@motor/lib/rutas';
 import { enlaceSimo } from '../lib/buscador';
-import { etiquetaOpcion } from '../lib/buscador-vista';
+import { etiquetaOpcion, textoReserva } from '../lib/buscador-vista';
+import { HECHOS_CAR } from '../hechos';
 import { slugCorporacion, type DetalleEmpleo, type EmpleoIndice } from '../lib/opec';
 
 interface Props {
@@ -34,6 +35,7 @@ const plural = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno
 export default function FichaEmpleo({ empleo, consultadoEn }: Props) {
   const [estado, setEstado] = useState<EstadoDetalle>({ tipo: 'cargando' });
   const titulo = useRef<HTMLHeadingElement>(null);
+  const reserva = textoReserva(empleo);
 
   useEffect(() => {
     titulo.current?.focus();
@@ -55,6 +57,16 @@ export default function FichaEmpleo({ empleo, consultadoEn }: Props) {
       <h2 id="ficha-titulo" tabIndex={-1} ref={titulo}>
         OPEC {empleo.opec}: {empleo.denominacion}
       </h2>
+      {reserva && (
+        <div class="marca-reserva">
+          <p>
+            <strong>{reserva}.</strong> {HECHOS_CAR.inscripcionUnSoloEmpleo.nota}
+          </p>
+          <p>
+            Antes de inscribirte, confirma en <a href={enlaceSimo(empleo.opec)}>SIMO</a> las condiciones de esta modalidad.
+          </p>
+        </div>
+      )}
       <dl class="datos-ficha">
         <dt>Corporación</dt>
         <dd>{empleo.corporacion}</dd>
@@ -62,6 +74,8 @@ export default function FichaEmpleo({ empleo, consultadoEn }: Props) {
         <dd>
           Código {empleo.codigo}, grado {empleo.grado}
         </dd>
+        <dt>Modalidad</dt>
+        <dd>{reserva ? `Abierto, ${reserva.charAt(0).toLowerCase()}${reserva.slice(1)}` : 'Abierto'}</dd>
         <dt>Nivel</dt>
         <dd>{empleo.nivel}</dd>
         <dt>Vacantes</dt>

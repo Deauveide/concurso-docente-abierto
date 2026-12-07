@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { buscarPorNbc, clavesHermanas, nbcDisponibles, sugerir, type FiltroEmpleos } from '../lib/buscador';
-import { agruparRutas, etiquetaCorporacion, etiquetaOpcion, textoDisciplinas, textoRuta } from '../lib/buscador-vista';
+import { agruparRutas, etiquetaCorporacion, etiquetaOpcion, textoConteo, textoDisciplinas, textoReserva, textoRuta } from '../lib/buscador-vista';
 import { esquemaDatosOpecCar, type NbcLeido } from '../lib/opec';
 
 // Datos reales de SIMO: los mismos que sirve el buscador.
@@ -124,5 +124,25 @@ describe('etiquetaCorporacion: corta, para que se lea en el celular', () => {
   it('las 33 etiquetas son distintas', () => {
     const etiquetas = new Set(datos.empleos.map((e) => etiquetaCorporacion(e.corporacion)));
     expect(etiquetas.size).toBe(new Set(datos.empleos.map((e) => e.corporacion)).size);
+  });
+});
+
+describe('vacantes reservadas para personas con discapacidad (I-1)', () => {
+  const cvc = { ...SIN_FILTRO, corporacion: 'cvc' };
+  const deSistemas = buscarPorNbc(datos.empleos, SIS, cvc).coincidencias.map((c) => c.empleo);
+  const opec = (n: number) => datos.empleos.find((e) => e.opec === n)!;
+
+  it('la OPEC 251067 es reservada y lleva la marca; una abierta no', () => {
+    expect(opec(251067).modalidad).toBe('abierto-discapacidad');
+    expect(textoReserva(opec(251067))).toBe('Vacante reservada para personas con discapacidad');
+    expect(textoReserva(opec(251075))).toBeNull();
+    expect(textoReserva({ modalidad: 'abierto-discapacidad', vacantes: 3 })).toBe('Vacantes reservadas para personas con discapacidad');
+  });
+
+  it('el conteo distingue los reservados: CVC con INGENIERIA DE SISTEMAS', () => {
+    expect(deSistemas.map((e) => e.opec)).toContain(251067);
+    expect(textoConteo(deSistemas)).toBe('9 empleos con 16 vacantes (2 reservados para personas con discapacidad).');
+    expect(textoConteo([opec(251067)])).toBe('1 empleo con 1 vacante (1 reservado para personas con discapacidad).');
+    expect(textoConteo([opec(251075)])).toBe('1 empleo con 6 vacantes.');
   });
 });

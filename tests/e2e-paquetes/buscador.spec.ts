@@ -146,6 +146,22 @@ test.describe('buscador de empleos CAR', () => {
       await expect(empleo).toContainText('Aprobación de 3 años de carrera profesional');
     });
 
+    test('los empleos reservados para personas con discapacidad llevan marca y el conteo los distingue (OPEC 251067)', async ({ page }) => {
+      await page.goto(`${EMPLEOS}#corporacion=cvc`);
+      await listo(page);
+      await elegirNbc(page, 'ingeniero de sistemas', 'INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES');
+      await expect(page.locator('[data-opec="251067"]')).toContainText('Vacante reservada para personas con discapacidad');
+      await expect(page.locator('[data-opec="255256"]')).toContainText('Vacante reservada para personas con discapacidad');
+      await expect(page.locator('[data-opec="251075"]')).not.toContainText('reservada');
+      await expect(page.getByRole('status').filter({ hasText: '9 empleos' })).toContainText('(2 reservados para personas con discapacidad)');
+
+      await page.locator('[data-opec="251067"]').getByRole('link', { name: /Ver la ficha/ }).click();
+      const ficha = page.getByRole('region', { name: /OPEC 251067/ });
+      await expect(ficha).toContainText('Vacante reservada para personas con discapacidad');
+      await expect(ficha).toContainText('se puede optar por varios y decidir antes del cierre de esa modalidad (Anexo, 1.2.3)');
+      await sinViolaciones(page);
+    });
+
     test('«zzzz» muestra el aviso con SNIES y SIMO, y ningún resultado', async ({ page }) => {
       await page.goto(EMPLEOS);
       await listo(page);
@@ -222,6 +238,25 @@ test.describe('buscador de empleos CAR', () => {
       await page.locator('[data-opec="251159"]').getByRole('link', { name: /Ver la ficha/ }).click();
       await expect(page.getByRole('region', { name: /OPEC 251159/ })).toBeVisible();
       expect(await ancho()).toBeLessThanOrEqual(375);
+    });
+  });
+
+  test.describe('con el almacenamiento bloqueado', () => {
+    test.use({ serviceWorkers: 'block' });
+
+    test('el buscador funciona aunque leer localStorage lance; solo no recuerda la búsqueda', async ({ page }) => {
+      await page.addInitScript(() => {
+        Object.defineProperty(window, 'localStorage', {
+          configurable: true,
+          get() {
+            throw new DOMException('El almacenamiento está bloqueado', 'SecurityError');
+          },
+        });
+      });
+      await page.goto(EMPLEOS);
+      await listo(page);
+      await elegirNbc(page, 'Arquitecto', 'ARQUITECTURA Y AFINES');
+      expect(await resultados(page).count()).toBeGreaterThan(0);
     });
   });
 
