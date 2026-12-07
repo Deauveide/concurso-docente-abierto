@@ -123,7 +123,9 @@ function formasEnPrecache(archivo) {
 
 /**
  * Los `.html` y `.json` de `archivos` que no están en el precaché. Workbox omite en silencio lo que
- * pasa de 2 MiB, y una página que no está ahí no abre sin conexión.
+ * pasa de 2 MiB, y una página que no está ahí no abre sin conexión. No exige el `404.html` de la raíz:
+ * astro.config.mjs lo deja fuera del precaché porque GitHub Pages responde 404 a `404/` y, con él dentro,
+ * el service worker no se instala.
  * @param {string[]} archivos
  * @param {Set<string>} precache
  * @returns {string[]}
@@ -131,5 +133,6 @@ function formasEnPrecache(archivo) {
 export function faltanEnPrecache(archivos, precache) {
   return archivos
     .filter((a) => a.endsWith('.html') || a.endsWith('.json'))
+    .filter((a) => a !== '404.html')
     .filter((a) => !formasEnPrecache(a).some((forma) => precache.has(forma)));
 }

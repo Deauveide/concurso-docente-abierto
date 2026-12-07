@@ -124,4 +124,9 @@ describe('faltanEnPrecache', () => {
   it('solo revisa .html y .json', () => {
     expect(faltanEnPrecache(['_astro/otro.js', 'icono.svg'], precache)).toEqual([]);
   });
+
+  it('no exige 404.html: se deja fuera del precaché a propósito', () => {
+    expect(faltanEnPrecache(['404.html', 'index.html'], new Set(['']))).toEqual([]);
+    expect(faltanEnPrecache(['entrenar/404.html'], new Set())).toEqual(['entrenar/404.html']);
+  });
 });

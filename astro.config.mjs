@@ -48,6 +48,12 @@ export default defineConfig({
       includeManifestIcons: false,
       generateSW: {
         globPatterns: ['**/*.{html,css,js,svg,png,json}'],
+        // La integración precachea 404.html como "404/", y GitHub Pages responde 404 a esa dirección (no hay
+        // 404/index.html). Workbox rechaza toda respuesta que no sea 200, la instalación falla y el worker
+        // nunca se activa: nada abre sin conexión. Se deja fuera; sin red, una URL inexistente da el error
+        // del navegador. Lo protege la prueba 1 de tests/e2e-paquetes/dos-sitios.spec.ts. El primer patrón es
+        // el valor por defecto de Workbox, que se pierde al dar globIgnores.
+        globIgnores: ['**/node_modules/**/*', '404.html'],
         // Sin respaldo de navegación: si no, el worker sirve la portada en cualquier URL fuera del precaché
         // (una dirección sin barra final, con parámetros o inexistente). Esas navegaciones van a la red.
         navigateFallback: null,
