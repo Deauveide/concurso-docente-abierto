@@ -1,7 +1,7 @@
 {
   "astro.config.mjs": {
-    "mtime": 1796631149.6520073,
-    "seen": 1796631564.4205773,
+    "mtime": 1796632090.5139456,
+    "seen": 1796632619.4448433,
     "ast_hash": "8377ba76c8e5b87769d54d9343bb0a69",
     "semantic_hash": ""
   },
@@ -2136,9 +2136,9 @@
     "semantic_hash": ""
   },
   "scripts/verificar-paquete.mjs": {
-    "mtime": 1796606149.9700446,
-    "seen": 1796606782.1850965,
-    "ast_hash": "dbea2cbd4ea67f34c66a3892b59ba774",
+    "mtime": 1796632013.3751156,
+    "seen": 1796632619.4456446,
+    "ast_hash": "4a85f301bb89a899022f267d34195970",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/lecciones/aprende/basico/que-evalua.mdx": {
@@ -2292,9 +2292,9 @@
     "semantic_hash": ""
   },
   "scripts/lib/verificaciones.mjs": {
-    "mtime": 1796619740.413697,
-    "seen": 1796631564.4247978,
-    "ast_hash": "52796367fdb3aec93dcaf068e022b075",
+    "mtime": 1796631991.050946,
+    "seen": 1796632619.445638,
+    "ast_hash": "c1b0e525030f7110d79daeabb1cf87ee",
     "semantic_hash": ""
   },
   "scripts/servir-estatico.mjs": {
@@ -2316,15 +2316,15 @@
     "semantic_hash": ""
   },
   "tests/unit/verificaciones.test.ts": {
-    "mtime": 1796619700.549453,
-    "seen": 1796631564.4252794,
-    "ast_hash": "3d44f8dcb288776abe4d9800de013cfa",
+    "mtime": 1796631965.6048124,
+    "seen": 1796632619.445877,
+    "ast_hash": "90f8d643aeb44f5a39a7c53badfb9be9",
     "semantic_hash": ""
   },
   "concursos/README.md": {
-    "mtime": 1796617886.4791913,
-    "seen": 1796618091.6260028,
-    "ast_hash": "85c4a6b3adb9c901a5d8b4dfdcdd63e4",
+    "mtime": 1796632648.6924481,
+    "seen": 1796632680.8960505,
+    "ast_hash": "7099ad5a75e0164cc6fe2ff9dafb2f3e",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/acuerdo-181-2026-corpoboyaca.yaml": {
@@ -2622,8 +2622,8 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/paginas/index.astro": {
-    "mtime": 1796617998.5719824,
-    "seen": 1796618091.6198776,
+    "mtime": 1796632377.5601041,
+    "seen": 1796632619.4449925,
     "ast_hash": "7fe1008197249ff60bdfef4ab101abbf",
     "semantic_hash": ""
   },
@@ -2658,9 +2658,9 @@
     "semantic_hash": ""
   },
   "tests/e2e-paquetes/dos-sitios.spec.ts": {
-    "mtime": 1796618664.1928484,
-    "seen": 1796619540.6533988,
-    "ast_hash": "cf56bea76359830306f63be8963cad9b",
+    "mtime": 1796632143.7850835,
+    "seen": 1796632619.4457698,
+    "ast_hash": "ee4b445a614d3117578af06242614a40",
     "semantic_hash": ""
   },
   "tests/unit/construir-publicacion.test.ts": {

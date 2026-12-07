@@ -113,6 +113,27 @@ export function urlsDelPrecache(sw, base) {
   return urls;
 }
 
+/**
+ * Las URL del precaché (relativas a la base, como las da `urlsDelPrecache`) que no corresponden a un archivo
+ * servible de la salida. Una URL que termina en "/" es servible solo si existe su `index.html` (la portada,
+ * `''`, si existe `index.html`); `404/` nunca lo es, porque GitHub Pages lo responde con 404. Cualquier otra
+ * URL debe existir tal cual. Basta una no servible para que Workbox no instale el service worker: el sitio no
+ * abriría sin conexión. La portada se nombra "(portada)".
+ * @param {Set<string>} precache
+ * @param {Iterable<string>} archivos rutas relativas de la salida
+ * @returns {string[]}
+ */
+export function noServiblesEnPrecache(precache, archivos) {
+  const existen = new Set(archivos);
+  return [...precache]
+    .filter((url) => {
+      if (url === '404/') return true;
+      if (url === '' || url.endsWith('/')) return !existen.has(`${url}index.html`);
+      return !existen.has(url);
+    })
+    .map((url) => (url === '' ? '(portada)' : url));
+}
+
 /** Las formas en que Workbox puede precachear un archivo: su ruta y, si es una página, su carpeta. */
 function formasEnPrecache(archivo) {
   if (archivo === 'index.html') return [archivo, ''];

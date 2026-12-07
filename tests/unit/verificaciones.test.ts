@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   enlacesRotos,
   faltanEnPrecache,
+  noServiblesEnPrecache,
   resolverEnlace,
   textosAjenosEnJson,
   urlsDelPrecache,
@@ -128,5 +129,29 @@ describe('faltanEnPrecache', () => {
   it('no exige 404.html: se deja fuera del precaché a propósito', () => {
     expect(faltanEnPrecache(['404.html', 'index.html'], new Set(['']))).toEqual([]);
     expect(faltanEnPrecache(['entrenar/404.html'], new Set())).toEqual(['entrenar/404.html']);
+  });
+});
+
+describe('noServiblesEnPrecache', () => {
+  const precache = urlsDelPrecache(SW, BASE);
+
+  it('nombra 404/: GitHub Pages lo responde con 404 y el worker no se instala', () => {
+    const archivos = ['_astro/Base.css', '404.html', 'entrenar/banco/basico.json', 'entrenar/index.html', 'index.html', 'manifest.webmanifest'];
+    expect(noServiblesEnPrecache(precache, archivos)).toEqual(['404/']);
+  });
+
+  it('404/ no es servible aunque exista 404/index.html', () => {
+    expect(noServiblesEnPrecache(new Set(['404/']), ['404/index.html'])).toEqual(['404/']);
+  });
+
+  it('una carpeta X/ es servible solo si existe X/index.html; la portada, si existe index.html', () => {
+    expect(noServiblesEnPrecache(new Set(['', 'entrenar/', 'aprende/']), ['index.html', 'entrenar/index.html', 'aprende.html'])).toEqual([
+      'aprende/',
+    ]);
+    expect(noServiblesEnPrecache(new Set(['']), [])).toEqual(['(portada)']);
+  });
+
+  it('un archivo es servible solo si existe tal cual', () => {
+    expect(noServiblesEnPrecache(new Set(['icono.svg', 'falta.js']), ['icono.svg'])).toEqual(['falta.js']);
   });
 });

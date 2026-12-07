@@ -132,6 +132,7 @@ La única excepción es `docente-2026`, que conserva `cd-progreso` y `cd` para n
 6. El manifiesto no tiene `start_url` y `scope` iguales a `<base>/`.
 7. Algún enlace interno (`href` o `src`) no empieza por la base o no lleva a nada de la salida: debe existir `<ruta>` o `<ruta>index.html`.
 8. Fuera del docente, alguna página dice "docente" o "Lengua Castellana", o lo dice algún valor de los `.json` de `entrenar/`.
-9. Algún `.html` o `.json` no está en el precaché de `sw.js`. Workbox omite en silencio lo que pasa de 2 MiB, y lo que no está ahí no abre sin conexión.
+9. Algún `.html` o `.json` no está en el precaché de `sw.js`. Workbox omite en silencio lo que pasa de 2 MiB, y lo que no está ahí no abre sin conexión. Se exceptúa el `404.html` de la raíz, que se deja fuera a propósito.
+10. Alguna URL del precaché no es un archivo servible: `404/`, o una carpeta `X/` sin `X/index.html`. GitHub Pages la responde con 404, Workbox no instala el service worker y nada abre sin conexión.
 
-`npm run test:e2e:paquetes` compila `prueba` con el verificador, lo sirve bajo su base y comprueba en el navegador que su progreso queda en `prueba-progreso` y no en el del docente.
+`npm run test:e2e:paquetes` compila `prueba` con el verificador, lo sirve bajo su base y comprueba en el navegador que su progreso queda en `prueba-progreso` y no en el del docente. También construye la publicación combinada (`npm run construir:publicacion`: el docente en la raíz y el CAR en `car/`) y comprueba que los dos service workers, manifiestos y almacenes no se estorban.

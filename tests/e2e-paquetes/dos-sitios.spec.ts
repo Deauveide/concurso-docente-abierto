@@ -73,13 +73,39 @@ test.describe('dos sitios en una publicación', () => {
     expect(car.start_url).toBe(CAR);
   });
 
-  test('las claves de localStorage que crea el CAR empiezan por car-2026:', async ({ page }) => {
+  test('el CAR no toca el progreso docente y sus claves llevan el prefijo car-2026:', async ({ page }) => {
+    // Progreso docente sembrado con valores sintéticos conocidos, en el mismo origen que el CAR.
+    const sembradas: Record<string, string> = {
+      'cd:perfil-antecedentes:v1': JSON.stringify({ sintetico: true, anios: 3 }),
+      'cd:sesion-simulacro:v1': JSON.stringify({ modo: 'simulacro', id: 'sembrada', actual: 2 }),
+    };
     await page.goto(DOCENTE);
-    const antes = new Set(await page.evaluate(() => Object.keys(localStorage)));
+    await page.evaluate((claves) => {
+      for (const [clave, valor] of Object.entries(claves)) localStorage.setItem(clave, valor);
+    }, sembradas);
+    const leerAlmacenes = () =>
+      page.evaluate(async () => ({
+        claves: Object.fromEntries(Object.entries(localStorage)),
+        bases: (await indexedDB.databases()).map((bd) => `${bd.name}@${bd.version}`).sort(),
+      }));
+    const antes = await leerAlmacenes();
 
     await page.goto(CAR);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Concurso CAR Abierto');
     await page.goto(`${CAR}acerca/`);
-    const nuevas = (await page.evaluate(() => Object.keys(localStorage))).filter((c) => !antes.has(c));
+    const despues = await leerAlmacenes();
+
+    for (const [clave, valor] of Object.entries(sembradas)) {
+      expect(despues.claves[clave], `clave docente "${clave}"`).toBe(valor);
+    }
+    for (const [clave, valor] of Object.entries(antes.claves)) {
+      expect(despues.claves[clave], `clave previa "${clave}"`).toBe(valor);
+    }
+    const nuevas = Object.keys(despues.claves).filter((c) => !(c in antes.claves));
     for (const clave of nuevas) expect(clave, `clave de localStorage "${clave}"`).toMatch(/^car-2026:/);
+
+    // IndexedDB: el CAR no crea ni actualiza bases ajenas (cd-progreso incluida); las suyas empiezan por car-2026.
+    const ajenas = (bases: string[]) => bases.filter((b) => !b.startsWith('car-2026'));
+    expect(ajenas(despues.bases)).toEqual(ajenas(antes.bases));
   });
 });

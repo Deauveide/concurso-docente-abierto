@@ -18,7 +18,9 @@
 //   - algún enlace interno (href o src) no empieza por la base o no lleva a nada de la salida;
 //   - para un id distinto de docente-2026, alguna página muestra "docente" o "Lengua Castellana",
 //     o algún .json de entrenar/ lo dice en un valor;
-//   - algún .html o .json no está en el precaché de sw.js (Workbox omite en silencio lo que pasa de 2 MiB).
+//   - algún .html o .json no está en el precaché de sw.js (Workbox omite en silencio lo que pasa de 2 MiB);
+//   - alguna URL del precaché no es un archivo servible (`404/`, o una carpeta `X/` sin `X/index.html`):
+//     GitHub Pages la responde con 404 y el service worker no se instala.
 
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, rmSync } from 'node:fs';
@@ -27,7 +29,13 @@ import { fileURLToPath } from 'node:url';
 import { runnerImport } from 'vite';
 import { idConcursoActivo, leerPaqueteJson } from '../src/motor/elegir-paquete.mjs';
 import { extraerPagina } from './lib/paginas-html.mjs';
-import { enlacesRotos, faltanEnPrecache, textosAjenosEnJson, urlsDelPrecache } from './lib/verificaciones.mjs';
+import {
+  enlacesRotos,
+  faltanEnPrecache,
+  noServiblesEnPrecache,
+  textosAjenosEnJson,
+  urlsDelPrecache,
+} from './lib/verificaciones.mjs';
 
 const RAIZ = fileURLToPath(new URL('..', import.meta.url));
 const ID_DOCENTE = 'docente-2026';
@@ -214,6 +222,9 @@ async function verificar(id) {
     const precache = urlsDelPrecache(readFileSync(join(carpeta, 'sw.js'), 'utf8'), base);
     for (const ruta of faltanEnPrecache(archivos, precache)) {
       motivos.push(`${ruta} no está en el precaché de sw.js (¿pasa de 2 MiB?): no abrirá sin conexión`);
+    }
+    for (const url of noServiblesEnPrecache(precache, archivos)) {
+      motivos.push(`sw.js precachea "${url}", que no es un archivo servible (en GitHub Pages da 404): el service worker no se instalará`);
     }
   }
 
