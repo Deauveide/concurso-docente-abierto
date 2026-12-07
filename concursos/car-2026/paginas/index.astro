@@ -3,6 +3,7 @@ import Base from '@motor/layouts/Base.astro';
 import { enlace } from '@motor/lib/rutas';
 import DatoCar from '../componentes/DatoCar.astro';
 import { HECHOS_CAR } from '../hechos';
+import { textoInscripciones } from '../lib/hechos-vista';
 import { PAQUETE } from '../paquete';
 
 const { procesos, corporaciones, inscripciones, opec } = HECHOS_CAR;
@@ -36,7 +37,7 @@ const miles = (n: number) => n.toLocaleString('es-CO');
   </p>
 
   <h2>Estado de las inscripciones</h2>
-  <DatoCar hecho={inscripciones} texto={inscripciones.valor.texto} />
+  <DatoCar hecho={inscripciones} texto={textoInscripciones(inscripciones)} />
 
   <h2>Entiende el concurso paso a paso</h2>
   <p>

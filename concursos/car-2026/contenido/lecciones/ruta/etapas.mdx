@@ -11,6 +11,7 @@ elaborado_con: ia
 import { enlace } from '@motor/lib/rutas';
 import DatoCar from '../../../componentes/DatoCar.astro';
 import { HECHOS_CAR } from '../../../hechos';
+import { textoInscripciones } from '../../../lib/hechos-vista';
 
 ## Qué normas rigen el concurso
 
@@ -54,7 +55,7 @@ Después viene el nombramiento en período de prueba. Esa parte ya no la maneja 
 
 ## En qué van las inscripciones
 
-<DatoCar hecho={HECHOS_CAR.inscripciones} texto={HECHOS_CAR.inscripciones.valor.texto} />
+<DatoCar hecho={HECHOS_CAR.inscripciones} texto={textoInscripciones(HECHOS_CAR.inscripciones)} />
 
 Mientras la etapa siga aplazada, nadie puede inscribirse. Cuando la CNSC fije fechas nuevas, las anunciará en su sitio web con anticipación (art. 12).
 

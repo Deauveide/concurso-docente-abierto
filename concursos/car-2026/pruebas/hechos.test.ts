@@ -135,3 +135,18 @@ describe('HECHOS_CAR.porCorporacion.cvc (corporación prioritaria)', () => {
     expect(HECHOS_CAR.porCorporacion.cvc.proceso.valor).toBe(2909);
   });
 });
+
+describe('HECHOS_CAR.inscripciones muestra cuándo se consultó (F-5)', () => {
+  const { valor } = HECHOS_CAR.inscripciones;
+
+  it('la fecha de consulta es la de la fuente de los avisos', () => {
+    const avisos = fuentes.get('avisos-car-cnsc') as { consultado_en: string | Date };
+    const consultado = avisos.consultado_en instanceof Date ? avisos.consultado_en.toISOString().slice(0, 10) : avisos.consultado_en;
+    expect(valor.consultadoEn).toBe(consultado);
+  });
+
+  it('el texto no da por vigente una fecha que va a pasar sin decir de dónde sale', () => {
+    expect(valor.texto).not.toMatch(/vigentes hasta/);
+    expect(valor.texto).toMatch(/aviso del 16 de septiembre de 2026/);
+  });
+});

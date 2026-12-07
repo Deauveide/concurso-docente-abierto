@@ -11,12 +11,13 @@ elaborado_con: ia
 import { enlace } from '@motor/lib/rutas';
 import DatoCar from '../../../componentes/DatoCar.astro';
 import { HECHOS_CAR } from '../../../hechos';
+import { textoInscripciones } from '../../../lib/hechos-vista';
 
 ## Antes de empezar
 
 SIMO es el sistema de la CNSC para el concurso. La inscripción se hace solo allí, de forma virtual (Anexo, 1.1, literal b).
 
-<DatoCar hecho={HECHOS_CAR.inscripciones} texto={HECHOS_CAR.inscripciones.valor.texto} />
+<DatoCar hecho={HECHOS_CAR.inscripciones} texto={textoInscripciones(HECHOS_CAR.inscripciones)} />
 
 Mientras tanto, puedes adelantar todo lo que no depende de las fechas: registrarte, cargar tus documentos y revisar la oferta de empleos.
 

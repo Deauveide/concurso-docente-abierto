@@ -1,4 +1,5 @@
-import type { Hecho, PruebaCar, TablaPruebasAcuerdo } from '../hechos';
+import { formatearFecha } from '@motor/lib/fechas';
+import type { HechosCar, Hecho, PruebaCar, TablaPruebasAcuerdo } from '../hechos';
 
 /** Lo que se pinta de un hecho: su texto y, si no está verificado, la marca de provisional con lo que falta. */
 export interface DatoVista {
@@ -25,4 +26,12 @@ export function pesoDe(hecho: Hecho<readonly PruebaCar[]> | Hecho<TablaPruebasAc
   const { peso } = halladas[0];
   if (peso === null) throw new Error(`pesoDe: la prueba «${id}» no tiene peso.`);
   return peso;
+}
+
+/**
+ * El estado de las inscripciones con la fecha en que se consultaron los avisos de la CNSC: sin ella, el texto
+ * parecería vigente aunque haya pasado tiempo.
+ */
+export function textoInscripciones(hecho: HechosCar['inscripciones']): string {
+  return `${hecho.valor.texto} Así consta en los avisos de la CNSC consultados el ${formatearFecha(new Date(hecho.valor.consultadoEn))}.`;
 }
