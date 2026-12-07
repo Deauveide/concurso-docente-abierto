@@ -1,4 +1,4 @@
-import type { RutaNbc } from './buscador';
+import { CLAVE_BACHILLERATO, type RutaNbc } from './buscador';
 import { slugCorporacion, type EmpleoIndice, type NbcLeido, type NivelEstudio, type OpcionRequisito } from './opec';
 
 /** Lo que el buscador dice de cada ruta, en lenguaje claro. Los textos de SIMO se muestran aparte, literales. */
@@ -18,15 +18,21 @@ const NIVEL_CARRERA: Record<NivelEstudio, string> = {
   otro: '',
 };
 
-/** El nivel y la forma de una ruta: «Título profesional», «Aprobación de 2 años de carrera profesional»… */
+const anios = (n: number) => `${n} ${n === 1 ? 'año' : 'años'}`;
+
+/**
+ * El nivel y la forma de una ruta: «Título profesional», «Aprobación de 2 años de carrera profesional»… La ruta del
+ * bachillerato dice «Título de bachillerato» o «Aprobación de 4 años de bachillerato», como SIMO.
+ */
 export function textoRuta(nbc: NbcLeido): string {
+  if (nbc.clave === CLAVE_BACHILLERATO) {
+    return nbc.forma === 'aprobacion-anios' ? `Aprobación de ${anios(nbc.anios ?? 0)} de bachillerato` : 'Título de bachillerato';
+  }
   switch (nbc.forma) {
     case 'titulo':
       return `Título${NIVEL_TITULO[nbc.nivel]}`;
-    case 'aprobacion-anios': {
-      const anios = nbc.anios ?? 0;
-      return `Aprobación de ${anios} ${anios === 1 ? 'año' : 'años'} de carrera${NIVEL_CARRERA[nbc.nivel]}`;
-    }
+    case 'aprobacion-anios':
+      return `Aprobación de ${anios(nbc.anios ?? 0)} de carrera${NIVEL_CARRERA[nbc.nivel]}`;
     case 'terminacion-pensum':
       return `Terminación y aprobación del pensum de la carrera${NIVEL_CARRERA[nbc.nivel]}`;
   }
@@ -34,9 +40,11 @@ export function textoRuta(nbc: NbcLeido): string {
 
 /**
  * Las disciplinas de una ruta. Vacías quiere decir que esa ruta no las restringe; hay que decirlo, porque otra
- * ruta del mismo empleo puede restringirlas y el aspirante descartaría un empleo al que sí puede aplicar.
+ * ruta del mismo empleo puede restringirlas y el aspirante descartaría un empleo al que sí puede aplicar. El
+ * bachillerato no tiene disciplinas: `null`.
  */
-export function textoDisciplinas(nbc: NbcLeido): string {
+export function textoDisciplinas(nbc: NbcLeido): string | null {
+  if (nbc.clave === CLAVE_BACHILLERATO) return null;
   return nbc.disciplinas.length > 0 ? `Disciplinas que admite: ${nbc.disciplinas.join(', ')}.` : 'No restringe disciplinas.';
 }
 

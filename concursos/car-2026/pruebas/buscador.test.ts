@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { leerEstudio } from '../../../scripts/opec-car/leer-requisito.mjs';
 import textos from './datos/requisitos-simo.json';
-import { avisoFrescura, buscarPorNbc, enlaceSimo, nbcDisponibles, sugerir, type FiltroEmpleos } from '../lib/buscador';
+import { avisoFrescura, buscarPorNbc, CLAVE_BACHILLERATO, enlaceSimo, entradasBusqueda, nbcDisponibles, sugerir, type FiltroEmpleos } from '../lib/buscador';
 import { slugCorporacion, type EmpleoIndice, type LecturaEstudio, type NbcLeido, type OpcionRequisito } from '../lib/opec';
 
 const nbc = (nombre: string, disciplinas: string[] = []): NbcLeido => ({ nombre, clave: nombre, disciplinas, nivel: 'profesional', forma: 'titulo' });
@@ -248,5 +248,54 @@ describe('slugCorporacion', () => {
   });
   it('un nombre que no conoce da un slug legible', () => {
     expect(slugCorporacion('Corporación Nueva del Río')).toBe('corporacion-nueva-del-rio');
+  });
+});
+
+describe('la entrada «Bachillerato» (F-3)', () => {
+  const bachiller = (forma: 'titulo' | 'aprobacion-anios', anios?: number, requisitoAdicional: string | null = null): LecturaEstudio => ({
+    estado: 'leido',
+    bachillerato: anios === undefined ? { forma } : { forma, anios },
+    nbc: [],
+    requisitoAdicional,
+  });
+
+  it('entradasBusqueda suma a los NBC una entrada «BACHILLERATO» con los empleos que lo piden', () => {
+    const empleos = [
+      empleo([opcion(bachiller('aprobacion-anios', 4))]),
+      empleo([opcion(leido(ARQ)), opcion(bachiller('titulo'), 'alternativa', 1)]),
+      empleo([opcion(leido(ARQ))]),
+    ];
+    const entradas = entradasBusqueda(empleos);
+    expect(entradas.find((n) => n.clave === CLAVE_BACHILLERATO)).toEqual({ clave: CLAVE_BACHILLERATO, nombre: 'BACHILLERATO', disciplinas: [], empleos: 2 });
+    expect(entradas.find((n) => n.clave === 'ARQUITECTURA Y AFINES')?.empleos).toBe(2);
+    expect(entradasBusqueda([empleo([opcion(leido(ARQ))])]).some((n) => n.clave === CLAVE_BACHILLERATO)).toBe(false);
+  });
+
+  it('«Bachiller» la sugiere', () => {
+    const entradas = entradasBusqueda([empleo([opcion(bachiller('titulo'))]), empleo([opcion(leido(ARQ))])]);
+    expect(sugerir('Bachiller', entradas).map((n) => n.clave)).toEqual([CLAVE_BACHILLERATO]);
+  });
+
+  it('buscarPorNbc con la clave «BACHILLERATO» da las rutas con forma, años y lo que piden además', () => {
+    const a = empleo([opcion(bachiller('aprobacion-anios', 4))]);
+    const b = empleo([opcion(leido(ARQ)), opcion(bachiller('titulo', undefined, 'Curso de 40 horas'), 'alternativa', 2)]);
+    const c = empleo([opcion(leido(ARQ))]);
+    const { coincidencias } = buscarPorNbc([a, b, c], CLAVE_BACHILLERATO, SIN_FILTRO);
+    expect(coincidencias.map((x) => x.empleo.opec)).toEqual([a.opec, b.opec]);
+    const [ra] = coincidencias[0]!.rutas;
+    expect(ra!.nbc).toMatchObject({ clave: CLAVE_BACHILLERATO, forma: 'aprobacion-anios', anios: 4, disciplinas: [] });
+    expect(ra!.opcion.origen).toBe('principal');
+    const [rb] = coincidencias[1]!.rutas;
+    expect(rb!.nbc).toMatchObject({ clave: CLAVE_BACHILLERATO, forma: 'titulo' });
+    expect(rb!.nbc.anios).toBeUndefined();
+    expect(rb!.opcion).toMatchObject({ origen: 'alternativa', indice: 2 });
+    expect(rb!.requisitoAdicional).toBe('Curso de 40 horas');
+  });
+
+  it('un NBC no trae las rutas de bachillerato', () => {
+    const e = empleo([opcion(leido(ARQ)), opcion(bachiller('titulo'), 'alternativa', 1)]);
+    const [c] = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO).coincidencias;
+    expect(c!.rutas).toHaveLength(1);
+    expect(c!.rutas[0]!.nbc.clave).toBe('ARQUITECTURA Y AFINES');
   });
 });
