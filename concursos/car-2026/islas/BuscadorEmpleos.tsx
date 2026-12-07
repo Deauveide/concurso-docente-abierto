@@ -7,7 +7,7 @@ import {
   buscarPorNbc,
   clavesHermanas,
   enlaceSimo,
-  nbcDisponibles,
+  entradasBusqueda,
   sugerir,
   type FiltroEmpleos,
   type NbcIndice,
@@ -102,7 +102,7 @@ export default function BuscadorEmpleos() {
 
   const indice = carga.tipo === 'listo' ? carga.indice : null;
   const empleos = indice?.empleos ?? [];
-  const disponibles = useMemo(() => nbcDisponibles(empleos), [indice]);
+  const disponibles = useMemo(() => entradasBusqueda(empleos), [indice]);
   const opciones = useMemo(
     () => ({
       niveles: ordenadas(empleos.map((e) => e.nivel)),
@@ -261,7 +261,7 @@ export default function BuscadorEmpleos() {
         <div class="campo campo-nbc">
           <label for="nbc-entrada">Tu título o núcleo básico del conocimiento (NBC)</label>
           <p class="ayuda" id="nbc-ayuda">
-            Escribe una palabra, como «Arquitecto» o «Contador», y elige un núcleo de la lista.
+            Escribe una palabra de tu título, como «Arquitecto», «Contador» o «Bachiller», y elige una opción de la lista.
           </p>
           <input
             id="nbc-entrada"
@@ -405,12 +405,12 @@ export default function BuscadorEmpleos() {
       {avisos}
 
       <section class="resultados" aria-labelledby="titulo-resultados">
-        <h2 id="titulo-resultados">{elegido ? `Empleos que aceptan «${elegido.nombre}»` : 'Resultados'}</h2>
+        <h2 id="titulo-resultados">{elegido ? `Empleos cuya OPEC pide «${elegido.nombre}»` : 'Resultados'}</h2>
         <p role="status" class="conteo">
           {!listo
             ? ''
             : !elegido
-              ? 'Elige un núcleo de la lista para ver los empleos.'
+              ? 'Escribe tu título y elige una opción de la lista para ver los empleos.'
               : `${textoConteo(coincidencias.map((c) => c.empleo))}${porRevisar.length > 0 ? ` Además, ${plural(porRevisar.length, 'empleo', 'empleos')} para revisar en SIMO.` : ''}`}
         </p>
         {coincidencias.length > 0 && (
@@ -429,11 +429,14 @@ export default function BuscadorEmpleos() {
                   <div class="coincide" key={g.clave}>
                     <p class="coincide-por">Coincide por: {g.etiqueta}</p>
                     <ul>
-                      {g.rutas.map((r, i) => (
-                        <li class="ruta-nbc" key={i}>
-                          {textoRuta(r.nbc)}. <span>{textoDisciplinas(r.nbc)}</span>
-                        </li>
-                      ))}
+                      {g.rutas.map((r, i) => {
+                        const disciplinas = textoDisciplinas(r.nbc);
+                        return (
+                          <li class="ruta-nbc" key={i}>
+                            {textoRuta(r.nbc)}.{disciplinas && <> <span>{disciplinas}</span></>}
+                          </li>
+                        );
+                      })}
                     </ul>
                     {g.requisitoAdicional && <p class="requiere-ademas">Requiere además: {g.requisitoAdicional}</p>}
                   </div>
@@ -457,7 +460,7 @@ export default function BuscadorEmpleos() {
           <h2 id="titulo-revisar">Revisa en SIMO</h2>
           <p>
             El buscador no pudo leer el requisito de estudio de {porRevisar.length === 1 ? 'este empleo' : `estos ${porRevisar.length} empleos`}.
-            Puede que acepten tu núcleo: lee el requisito y búscalo en SIMO con su número.
+            Puede que pidan tu título o tu núcleo: lee el requisito y búscalo en SIMO con su número.
           </p>
           <ul class="lista-empleos">
             {porRevisar.map((e) => (

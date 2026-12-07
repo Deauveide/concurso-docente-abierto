@@ -11,12 +11,13 @@ elaborado_con: ia
 import { enlace } from '@motor/lib/rutas';
 import DatoCar from '../../../componentes/DatoCar.astro';
 import { HECHOS_CAR } from '../../../hechos';
+import { textoInscripciones } from '../../../lib/hechos-vista';
 
 ## Antes de empezar
 
 SIMO es el sistema de la CNSC para el concurso. La inscripción se hace solo allí, de forma virtual (Anexo, 1.1, literal b).
 
-<DatoCar hecho={HECHOS_CAR.inscripciones} texto={HECHOS_CAR.inscripciones.valor.texto} />
+<DatoCar hecho={HECHOS_CAR.inscripciones} texto={textoInscripciones(HECHOS_CAR.inscripciones)} />
 
 Mientras tanto, puedes adelantar todo lo que no depende de las fechas: registrarte, cargar tus documentos y revisar la oferta de empleos.
 
@@ -62,7 +63,7 @@ Puedes marcar varios empleos como «Favoritos», pero te inscribes en uno solo.
 
 <DatoCar
   hecho={HECHOS_CAR.inscripcionUnSoloEmpleo}
-  texto="Solo puedes inscribirte en un empleo de todo el proceso de selección, porque las pruebas de todos los empleos se aplican el mismo día y a la misma hora."
+  texto="Solo puedes inscribirte en un empleo de todo el proceso de selección, porque las pruebas de todos los empleos se aplican el mismo día y a la misma hora. Si conviene al proceso, la CNSC puede programarlas en fechas distintas."
 />
 
 Al confirmar los datos escoges la ciudad donde presentarás las pruebas. Después de confirmar, la ciudad ya no se puede cambiar (Anexo, 1.2.4).
@@ -101,7 +102,7 @@ Si pagaste y no formalizaste, al cierre SIMO te inscribe de forma automática en
 
 ## Qué hacer ahora
 
-- Busca en el <a href={enlace('/empleos/')}>buscador de empleos</a> los empleos que aceptan tu título y revisa sus requisitos en SIMO.
-- Si te interesa la CVC, mira sus <a href={`${enlace('/empleos/')}#corporacion=cvc`}>empleos en el Valle del Cauca</a>.
+- Busca en el <a href={enlace('/empleos/')}>buscador de empleos</a> los empleos que piden tu título y revisa sus requisitos en SIMO.
+- Si te interesa la CVC, busca tu título entre sus <a href={`${enlace('/empleos/')}#corporacion=cvc`}>empleos en el Valle del Cauca</a>.
 - Prepara desde ya tus certificados en PDF.
 - Sigue con la siguiente lección: <a href={enlace('/ruta/requisitos-minimos/')}>los requisitos mínimos</a>.

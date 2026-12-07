@@ -37,6 +37,9 @@ const CAMPOS: Campo[] = [
 const DIAS = new Set<Campo>(['profesionalRelacionada', 'profesional', 'relacionada', 'laboral']);
 const TEXTOS_VACIOS = Object.fromEntries(CAMPOS.map((c) => [c, ''])) as Textos;
 const MENSAJE_ERROR = 'Escribe un número mayor o igual a 0 (puedes usar coma decimal).';
+/** Cuántos títulos de un mismo nivel se pueden escribir: de 0 a 9 (el tope del factor los limita mucho antes). */
+const MAXIMO_TITULOS = 9;
+const MENSAJE_ERROR_TITULOS = `Escribe un número entero de 0 a ${MAXIMO_TITULOS}.`;
 const SIN_FILTRO = { nivel: null, corporacion: null, departamento: null, vacantesMin: 0 };
 
 const TITULOS_PROFESIONAL: { valor: TituloCar; texto: string }[] = [
@@ -82,9 +85,28 @@ function textosDesde(p: PerfilCar): Textos {
   return Object.fromEntries(CAMPOS.map((c) => [c, leer(p, c) === 0 ? '' : f(leer(p, c))])) as Textos;
 }
 
-function alternar<T>(lista: readonly T[], valor: T, marcado: boolean): T[] {
-  const sin = lista.filter((x) => x !== valor);
-  return marcado ? [...sin, valor] : sin;
+type TextosTitulos = Partial<Record<TituloCar, string>>;
+
+const cuantos = (titulos: readonly TituloCar[], t: TituloCar) => titulos.filter((x) => x === t).length;
+
+/** Los títulos con `n` del nivel `t`: el Anexo (6.2 y 6.4) suma un puntaje por cada título, hasta el tope del factor. */
+function conCantidad(titulos: readonly TituloCar[], t: TituloCar, n: number): TituloCar[] {
+  return [...titulos.filter((x) => x !== t), ...Array.from({ length: n }, () => t)];
+}
+
+/** Un entero de 0 a `MAXIMO_TITULOS`; vacío es 0. `null` si no lo es. */
+function leerCantidad(texto: string): number | null {
+  const limpio = texto.trim();
+  if (limpio === '') return 0;
+  if (!/^\d+$/.test(limpio)) return null;
+  const n = Number(limpio);
+  return n <= MAXIMO_TITULOS ? n : null;
+}
+
+function textosTitulosDesde(p: PerfilCar): TextosTitulos {
+  const t: TextosTitulos = {};
+  for (const titulo of new Set(p.titulos)) t[titulo] = String(cuantos(p.titulos, titulo));
+  return t;
 }
 
 function perfilVacio(): PerfilCar {
@@ -101,16 +123,18 @@ function textoExperiencia(e: EmpleoParaCalculo): string {
 }
 
 interface CampoProps {
-  campo: Campo;
+  campo: string;
   etiqueta: string;
   ayuda?: string;
   texto: string;
   invalido: boolean;
   deshabilitado: boolean;
-  alCambiar: (campo: Campo, texto: string) => void;
+  alCambiar: (texto: string) => void;
+  /** Para las cantidades de títulos: solo enteros. */
+  entero?: boolean;
 }
 
-function CampoNumero({ campo, etiqueta, ayuda, texto, invalido, deshabilitado, alCambiar }: CampoProps) {
+function CampoNumero({ campo, etiqueta, ayuda, texto, invalido, deshabilitado, alCambiar, entero = false }: CampoProps) {
   const id = `campo-${campo}`;
   const ids = [ayuda ? `${id}-ayuda` : null, invalido ? `${id}-error` : null].filter(Boolean).join(' ');
   return (
@@ -124,17 +148,17 @@ function CampoNumero({ campo, etiqueta, ayuda, texto, invalido, deshabilitado, a
       <input
         id={id}
         type="text"
-        inputmode="decimal"
+        inputmode={entero ? 'numeric' : 'decimal'}
         autocomplete="off"
         value={texto}
         disabled={deshabilitado}
         aria-invalid={invalido ? 'true' : undefined}
         aria-describedby={ids || undefined}
-        onInput={(e) => alCambiar(campo, (e.currentTarget as HTMLInputElement).value)}
+        onInput={(e) => alCambiar((e.currentTarget as HTMLInputElement).value)}
       />
       {invalido && (
         <p class="error" id={`${id}-error`}>
-          {MENSAJE_ERROR}
+          {entero ? MENSAJE_ERROR_TITULOS : MENSAJE_ERROR}
         </p>
       )}
     </div>
@@ -253,6 +277,8 @@ export default function CalculadoraAntecedentesCar() {
   const [perfil, setPerfil] = useState<PerfilCar>(perfilVacio);
   const [textos, setTextos] = useState<Textos>(TEXTOS_VACIOS);
   const [invalidos, setInvalidos] = useState<Partial<Record<Campo, boolean>>>({});
+  const [textosTitulos, setTextosTitulos] = useState<TextosTitulos>({});
+  const [titulosInvalidos, setTitulosInvalidos] = useState<Partial<Record<TituloCar, boolean>>>({});
   const [restaurado, setRestaurado] = useState(false);
 
   // Se carga después del primer render para que el HTML estático y el cliente coincidan.
@@ -262,6 +288,7 @@ export default function CalculadoraAntecedentesCar() {
       const guardado = cargarPerfilCar(almacen);
       setPerfil(guardado);
       setTextos(textosDesde(guardado));
+      setTextosTitulos(textosTitulosDesde(guardado));
       setNbcBuscado(cargarBusqueda(almacen).nbc);
     }
     setOpec(opecDelAncla(location.hash) ?? (almacen ? cargarEmpleoElegido(almacen) : null));
@@ -312,6 +339,13 @@ export default function CalculadoraAntecedentesCar() {
     if (restaurado && n !== null) actualizar(poner(perfil, campo, n));
   }
 
+  function cambiarTitulo(t: TituloCar, texto: string) {
+    setTextosTitulos((x) => ({ ...x, [t]: texto }));
+    const n = leerCantidad(texto);
+    setTitulosInvalidos((i) => ({ ...i, [t]: n === null }));
+    if (restaurado && n !== null) actualizar({ ...perfil, titulos: conCantidad(perfil.titulos, t, n) });
+  }
+
   const campo = (c: Campo, etiqueta: string, ayuda?: string) => (
     <CampoNumero
       campo={c}
@@ -320,7 +354,7 @@ export default function CalculadoraAntecedentesCar() {
       texto={textos[c]}
       invalido={invalidos[c] === true}
       deshabilitado={!restaurado}
-      alCambiar={cambiarNumero}
+      alCambiar={(texto) => cambiarNumero(c, texto)}
     />
   );
 
@@ -375,26 +409,27 @@ export default function CalculadoraAntecedentesCar() {
             }`;
       const ayudaDias = `${minimo}. Escribe solo los días que pasan de ese mínimo${
         grupo ? `: se valoran hasta ${f(grupo.diasMaximos)} días (grupo ${grupo.grupo} del Anexo, 6.5)` : ''
-      }. ${AYUDA_JORNADA}`;
+      }. ${AYUDA_JORNADA} Estos días se guardan para todos los empleos: si cambias de empleo, revísalos, porque dependen del mínimo de cada uno.`;
 
       cuerpo = (
         <>
           <form onSubmit={(e) => e.preventDefault()} noValidate>
             <Grupo legend="Títulos adicionales al requisito mínimo">
               <p class="ayuda">
-                Marca solo los títulos que tengas además del que pide el requisito mínimo y que se relacionen con las funciones
-                del empleo. Si tienes dos del mismo nivel, la calculadora cuenta uno.
+                Escribe cuántos títulos tienes de cada nivel, además del que pide el requisito mínimo, que se relacionen con
+                las funciones del empleo. Cada título suma su puntaje, hasta el tope del factor (Anexo, 6.2).
               </p>
               {titulos.map((t) => (
-                <label class="casilla" key={t.valor}>
-                  <input
-                    type="checkbox"
-                    checked={perfil.titulos.includes(t.valor)}
-                    disabled={!restaurado}
-                    onChange={(e) => actualizar({ ...perfil, titulos: alternar(perfil.titulos, t.valor, e.currentTarget.checked) })}
-                  />
-                  {t.texto}
-                </label>
+                <CampoNumero
+                  key={t.valor}
+                  campo={`titulo-${t.valor}`}
+                  etiqueta={t.texto}
+                  texto={textosTitulos[t.valor] ?? ''}
+                  invalido={titulosInvalidos[t.valor] === true}
+                  deshabilitado={!restaurado}
+                  alCambiar={(texto) => cambiarTitulo(t.valor, texto)}
+                  entero
+                />
               ))}
             </Grupo>
 

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { HECHOS_CAR, type Hecho } from '../hechos';
-import { pesoDe, textoDato } from '../lib/hechos-vista';
+import { pesoDe, textoDato, textoInscripciones } from '../lib/hechos-vista';
 
 const base = { valor: 1, cita: 'cita', fuentes: ['f'] } as const;
 
@@ -42,5 +42,12 @@ describe('pesoDe', () => {
   it('lanza si la prueba no tiene peso', () => {
     const hecho = { valor: [{ id: 'funcional', nombre: 'F', caracter: 'eliminatoria', peso: null, minimo: 65 }], cita: 'c', fuentes: ['f'], verificado: true } as const;
     expect(() => pesoDe(hecho, 'funcional')).toThrow(/peso/);
+  });
+});
+
+describe('textoInscripciones (F-5)', () => {
+  it('pone junto al estado la fecha en que se consultaron los avisos de la CNSC', () => {
+    const hecho = { ...HECHOS_CAR.inscripciones, valor: { ...HECHOS_CAR.inscripciones.valor, texto: 'Están aplazadas.', consultadoEn: '2026-12-07' } };
+    expect(textoInscripciones(hecho)).toBe('Están aplazadas. Así consta en los avisos de la CNSC consultados el 7 de diciembre de 2026.');
   });
 });

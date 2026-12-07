@@ -40,6 +40,41 @@ export function nbcDisponibles(empleos: EmpleoIndice[]): NbcIndice[] {
     .sort((a, b) => b.empleos - a.empleos || a.clave.localeCompare(b.clave));
 }
 
+/**
+ * La clave de la entrada «Bachillerato». No es un NBC, pero 150 empleos solo piden bachillerato y sin ella no se
+ * podrían encontrar. Ningún NBC de SIMO usa esta clave.
+ */
+export const CLAVE_BACHILLERATO = 'BACHILLERATO';
+
+const pideBachillerato = (o: OpcionRequisito) => o.lectura.estado === 'leido' && o.lectura.bachillerato !== null;
+
+/**
+ * Lo que el buscador ofrece para elegir: los NBC de `nbcDisponibles` y, si algún empleo lo pide en una opción leída
+ * (`lectura.bachillerato`), la entrada «BACHILLERATO». Mismo orden: por empleos y nombre.
+ */
+export function entradasBusqueda(empleos: EmpleoIndice[]): NbcIndice[] {
+  const entradas = nbcDisponibles(empleos);
+  const conBachillerato = empleos.filter((e) => e.opciones.some(pideBachillerato)).length;
+  if (conBachillerato === 0) return entradas;
+  return [...entradas, { clave: CLAVE_BACHILLERATO, nombre: 'BACHILLERATO', disciplinas: [], empleos: conBachillerato }].sort(
+    (a, b) => b.empleos - a.empleos || a.clave.localeCompare(b.clave),
+  );
+}
+
+/**
+ * Las rutas de una opción para la clave buscada. Con «BACHILLERATO», la opción que pide bachillerato da una ruta con
+ * su forma y sus años, sin disciplinas ni nivel (`otro`); con un NBC, cada NBC leído de la misma clave.
+ */
+function nbcDeLaOpcion(o: OpcionRequisito, k: string): NbcLeido[] {
+  if (o.lectura.estado !== 'leido') return [];
+  if (k === CLAVE_BACHILLERATO) {
+    const b = o.lectura.bachillerato;
+    if (!b) return [];
+    return [{ nombre: 'BACHILLERATO', clave: CLAVE_BACHILLERATO, disciplinas: [], nivel: 'otro', forma: b.forma, ...(b.anios === undefined ? {} : { anios: b.anios }) }];
+  }
+  return o.lectura.nbc.filter((n) => n.clave === k);
+}
+
 /** Palabras que no sirven para buscar. */
 const VACIAS = new Set(['A', 'AL', 'CON', 'DE', 'DEL', 'E', 'EL', 'EN', 'LA', 'LAS', 'LO', 'LOS', 'O', 'PARA', 'POR', 'U', 'UN', 'UNA', 'Y']);
 const LETRAS_RAIZ = 6;
@@ -126,7 +161,8 @@ export interface Coincidencia {
  * `leido` y nombra ese NBC con la misma `clave`, aunque pida además algo (`requisitoAdicional`): nada de
  * coincidencias parciales, por sinónimo o por título. Cada coincidencia trae todas las rutas (opción × NBC leído)
  * que llevan a ese NBC; las opciones `revisar-en-simo` no aportan rutas. Un empleo sin coincidencia que tenga
- * alguna opción `revisar-en-simo` va a `porRevisar`. Las equivalencias no se usan.
+ * alguna opción `revisar-en-simo` va a `porRevisar`. Las equivalencias no se usan. Con `CLAVE_BACHILLERATO`, coincide
+ * la opción leída que pide bachillerato, con las mismas reglas.
  */
 export function buscarPorNbc(
   empleos: EmpleoIndice[],
@@ -141,9 +177,7 @@ export function buscarPorNbc(
     const rutas: RutaNbc[] = [];
     for (const o of e.opciones) {
       if (o.lectura.estado !== 'leido') continue;
-      for (const n of o.lectura.nbc) {
-        if (n.clave === k) rutas.push({ opcion: o, nbc: n, requisitoAdicional: o.lectura.requisitoAdicional });
-      }
+      for (const n of nbcDeLaOpcion(o, k)) rutas.push({ opcion: o, nbc: n, requisitoAdicional: o.lectura.requisitoAdicional });
     }
     if (rutas.length > 0) coincidencias.push({ empleo: e, rutas });
     else if (e.opciones.some((o) => o.lectura.estado === 'revisar-en-simo')) porRevisar.push(e);

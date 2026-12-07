@@ -123,7 +123,7 @@ test.describe('buscador de empleos CAR', () => {
 
     test('la portada lleva a la CVC y a todas las corporaciones, que quita el filtro guardado', async ({ page }) => {
       await page.goto(CAR);
-      await page.getByRole('link', { name: 'Empleos de la CVC' }).click();
+      await page.getByRole('link', { name: 'Busca tu título entre los empleos de la CVC' }).click();
       await listo(page);
       await expect(page.getByLabel('Corporación')).toHaveValue('cvc');
 
@@ -131,6 +131,21 @@ test.describe('buscador de empleos CAR', () => {
       await page.getByRole('link', { name: 'Empleos de todas las corporaciones' }).click();
       await listo(page);
       await expect(page.getByLabel('Corporación')).toHaveValue('');
+    });
+
+    test('«Bachiller» en la CVC: salen los 6 empleos que solo piden bachillerato y el 251115 por su alternativa', async ({ page }) => {
+      await page.goto(`${EMPLEOS}#corporacion=cvc`);
+      await listo(page);
+      await elegirNbc(page, 'Bachiller', 'BACHILLERATO');
+      await expect(page.getByRole('heading', { name: 'Empleos cuya OPEC pide «BACHILLERATO»' })).toBeVisible();
+      await expect(resultados(page)).toHaveCount(7);
+      expect((await opecs(page)).sort()).toEqual([251064, 251083, 251115, 253357, 253361, 255250, 255255]);
+      const conductor = page.locator('[data-opec="253361"]');
+      await expect(conductor).toContainText('Coincide por: requisito principal');
+      await expect(conductor.locator('.ruta-nbc')).toHaveText('Aprobación de 4 años de bachillerato.');
+      await expect(page.locator('[data-opec="251115"]')).toContainText('Coincide por: alternativa 1');
+      await expect(page.locator('[data-opec="251115"] .ruta-nbc')).toHaveText('Título de bachillerato.');
+      await sinViolaciones(page);
     });
 
     test('la OPEC 251159 muestra sus tres rutas y solo una restringe disciplinas', async ({ page }) => {

@@ -63,6 +63,10 @@ describe('calcularAntecedentesCar — nivel profesional (Anexo, 6.1.1, 6.2 y 6.5
     expect(puntos(calcularAntecedentesCar(BASE, perfil({ titulos: ['maestria', 'especializacion'] })), /^Educación formal/)).toMatchObject({ puntos: 25, tope: 25 });
   });
 
+  it('dos títulos del mismo nivel se suman: dos especializaciones dan 20 (Anexo, 6.2, «acumulables»)', () => {
+    expect(puntos(calcularAntecedentesCar(BASE, perfil({ titulos: ['especializacion', 'especializacion'] })), /^Educación formal/).puntos).toBe(20);
+  });
+
   it('80 horas de educación informal dan 2,5', () => {
     expect(puntos(calcularAntecedentesCar(BASE, perfil({ horasEducacionInformal: 80 })), /informal/i).puntos).toBe(2.5);
   });
@@ -149,6 +153,11 @@ describe('calcularAntecedentesCar — niveles técnico y asistencial', () => {
     expect(puntos(r, /^Experiencia laboral$/i)).toMatchObject({ puntos: 2.5, tope: 10 });
   });
 
+  it('dos especializaciones tecnológicas dan 10 + 10', () => {
+    const r = calcularAntecedentesCar(TECNICO, perfil({ titulos: ['especializacion-tecnologica', 'especializacion-tecnologica'] }));
+    expect(puntos(r, /^Educación formal/).puntos).toBe(20);
+  });
+
   it('avisa que no suma la educación formal no finalizada', () => {
     expect(aplica(calcularAntecedentesCar(TECNICO, perfil())).avisos.join(' ')).toMatch(/no finalizada/);
   });
@@ -163,6 +172,36 @@ describe('calcularAntecedentesCar — bordes', () => {
     const r = calcularAntecedentesCar({ ...BASE, tipoExperiencia: 'no-requiere', experienciaMeses: 0 }, perfil());
     expect(r.aplica).toBe(false);
     if (!r.aplica) expect(r.motivo).toMatch(/no requiere experiencia/);
+  });
+
+  it("'no-requiere': «solo de las pruebas escritas» solo si no hay prueba de ejecución; si no se sabe, la nombra", () => {
+    const sinExp = { ...BASE, tipoExperiencia: 'no-requiere' as const, experienciaMeses: 0 };
+    const motivo = (pruebaEjecucion: boolean | null) => {
+      const r = calcularAntecedentesCar({ ...sinExp, pruebaEjecucion }, perfil());
+      if (r.aplica) throw new Error('Se esperaba que no aplicara');
+      return r.motivo;
+    };
+    expect(motivo(false)).toMatch(/solo de las pruebas escritas/);
+    expect(motivo(true)).not.toMatch(/solo de las pruebas escritas/);
+    expect(motivo(true)).toMatch(/prueba de ejecución/);
+    expect(motivo(null)).not.toMatch(/solo de las pruebas escritas/);
+    expect(motivo(null)).toMatch(/prueba de ejecución/);
+  });
+
+  it('el aviso de la educación no finalizada cita solo el 6.2 en el caso general y el 6.4 en las reservadas', () => {
+    const tec: EmpleoParaCalculo = { ...BASE, nivel: 'tecnico', tipoExperiencia: 'relacionada', experienciaMeses: 6 };
+    const general = aplica(calcularAntecedentesCar(tec, perfil())).avisos.find((a) => /no finalizada/.test(a));
+    expect(general).toMatch(/Anexo, 6\.2\)/);
+    expect(general).not.toMatch(/6\.4/);
+    const reservada = aplica(calcularAntecedentesCar({ ...tec, reservaDiscapacidad: true }, perfil())).avisos.find((a) => /no finalizada/.test(a));
+    expect(reservada).toMatch(/6\.4/);
+  });
+
+  it('el aviso de la alternativa dice que el grupo y los máximos se fijan con el requisito principal', () => {
+    const r = aplica(calcularAntecedentesCar({ ...BASE, coincidePorAlternativa: true }, perfil()));
+    const aviso = r.avisos.find((a) => /alternativa/.test(a));
+    expect(aviso).toMatch(/el grupo y los máximos se fijan con el requisito principal/);
+    expect(aviso).not.toMatch(/solo suma lo que pase/);
   });
 
   it('prueba de ejecución → no aplica', () => {
@@ -198,6 +237,11 @@ describe('calcularAntecedentesCar — bordes', () => {
     expect(r.total).toBe(82.5);
     expect(r.provisional).toBe(false);
     expect(r.avisos.join(' ')).toMatch(/6\.3/);
+  });
+
+  it('vacante reservada: dos especializaciones dan 15 + 15, con tope de 25 (Anexo, 6.4)', () => {
+    const r = calcularAntecedentesCar({ ...BASE, reservaDiscapacidad: true }, perfil({ titulos: ['especializacion', 'especializacion'] }));
+    expect(puntos(r, /^Educación formal/)).toMatchObject({ puntos: 25, tope: 25 });
   });
 
   it('vacante reservada técnica: 25, 20, 15 y 10 por título; 1 certificado laboral da 10', () => {
@@ -303,6 +347,30 @@ describe('empleoParaCalculo con la OPEC real', () => {
     expect(e.pruebaEjecucion).toBeNull();
     const r = aplica(calcularAntecedentesCar(e, perfil()));
     expect(r.avisos.join(' ')).toMatch(/Acuerdo 198.*Tabla No\. 11/);
+  });
+
+  it('OPEC 253361 (CVC, Conductor Mecánico sin experiencia): el motivo nombra la prueba de ejecución, no «solo las pruebas escritas»', () => {
+    const e = empleoParaCalculo(empleoReal(253361));
+    expect(e).toMatchObject({ tipoExperiencia: 'no-requiere', pruebaEjecucion: true });
+    const r = calcularAntecedentesCar(e, perfil());
+    expect(r.aplica).toBe(false);
+    if (r.aplica) return;
+    expect(r.motivo).not.toMatch(/solo de las pruebas escritas/);
+    expect(r.motivo).toMatch(/prueba de ejecución/);
+    expect(r.motivo).toMatch(/no requiere experiencia/);
+  });
+
+  it('OPEC 251067 (CVC, Técnico Administrativo reservado): el aviso no afirma el peso de la Tabla No. 11; el peso es el 10 % de la Tabla No. 12', () => {
+    const e = empleoParaCalculo(empleoReal(251067));
+    expect(e.reservaDiscapacidad).toBe(true);
+    expect(pesoAntecedentes(e).peso).toBe(10);
+    const r = aplica(calcularAntecedentesCar(e, perfil()));
+    const aviso = r.avisos.find((a) => /Tabla No\. 11/.test(a));
+    expect(aviso).toBeDefined();
+    expect(aviso).not.toMatch(/pesan igual/);
+    expect(aviso).not.toMatch(/20 %/);
+    expect(aviso).toMatch(/reservada/);
+    expect(aviso).toMatch(/10 %/);
   });
 
   it('los conductores mecánicos de la CVC presentan prueba de ejecución', () => {

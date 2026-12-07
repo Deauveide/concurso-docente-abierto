@@ -11,6 +11,7 @@ elaborado_con: ia
 import { enlace } from '@motor/lib/rutas';
 import DatoCar from '../../../componentes/DatoCar.astro';
 import { HECHOS_CAR } from '../../../hechos';
+import { textoInscripciones } from '../../../lib/hechos-vista';
 
 ## Qué normas rigen el concurso
 
@@ -44,9 +45,9 @@ El artículo 3 del acuerdo ordena el concurso así:
 
 Después viene el nombramiento en período de prueba. Esa parte ya no la maneja la CNSC sino la corporación, como entidad nominadora (art. 4).
 
-## Lo que cambia frente a otros concursos
+## Lo que conviene saber
 
-**Los requisitos se revisan antes de las pruebas.** La VRM va antes de cualquier prueba. Quien no cumple los requisitos mínimos del empleo queda inadmitido y no llega a presentar pruebas (art. 13).
+**Los requisitos se revisan antes de las pruebas.** La VRM va antes de cualquier prueba. Quien no cumple los requisitos mínimos del empleo queda inadmitido y no llega a presentar pruebas (art. 13). La salvedad son ciertos provisionales en servicio activo de los niveles técnico y asistencial, vinculados antes del Decreto Ley 770 de 2005 y sin cambiar de empleo desde entonces, que se inscriban en ese mismo empleo: si la corporación los certifica, son admitidos (art. 13, parágrafo, y Decreto 498 de 2020).
 
 **La VRM no es una prueba.** No da puntos: es una condición para seguir en el concurso. Se hace solo con los documentos que hayas cargado en SIMO hasta el cierre de inscripciones (art. 13).
 
@@ -54,11 +55,11 @@ Después viene el nombramiento en período de prueba. Esa parte ya no la maneja 
 
 ## En qué van las inscripciones
 
-<DatoCar hecho={HECHOS_CAR.inscripciones} texto={HECHOS_CAR.inscripciones.valor.texto} />
+<DatoCar hecho={HECHOS_CAR.inscripciones} texto={textoInscripciones(HECHOS_CAR.inscripciones)} />
 
 Mientras la etapa siga aplazada, nadie puede inscribirse. Cuando la CNSC fije fechas nuevas, las anunciará en su sitio web con anticipación (art. 12).
 
-Antes de las inscripciones, la CNSC puede corregir o modificar la convocatoria. Una vez empiezan, solo puede cambiar las fechas de inscripción y las fechas, horas y lugares de las pruebas, y nunca para adelantarlas (art. 10).
+Antes de las inscripciones, la CNSC puede corregir o modificar la convocatoria. Una vez empiezan, solo puede cambiar las fechas de inscripción y las fechas, horas y lugares de las pruebas, y nunca para adelantarlas (art. 10). Los errores formales sí se pueden corregir en cualquier tiempo (art. 10, parágrafo 1).
 
 ## Los modificatorios
 
@@ -73,6 +74,6 @@ En la CVC, por ejemplo, el modificatorio cambió la oferta de empleos y dejó ig
 
 ## Qué hacer ahora
 
-- Busca en el <a href={enlace('/empleos/')}>buscador de empleos</a> los empleos que aceptan tu título y anota el de tu interés.
-- Si te interesa la CVC, mira sus <a href={`${enlace('/empleos/')}#corporacion=cvc`}>empleos en el Valle del Cauca</a>.
+- Busca en el <a href={enlace('/empleos/')}>buscador de empleos</a> los empleos que piden tu título y anota el de tu interés.
+- Si te interesa la CVC, busca tu título entre sus <a href={`${enlace('/empleos/')}#corporacion=cvc`}>empleos en el Valle del Cauca</a>.
 - Sigue con la siguiente lección: <a href={enlace('/ruta/inscripcion-simo/')}>la inscripción en SIMO</a>.

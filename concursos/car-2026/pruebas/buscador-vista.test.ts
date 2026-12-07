@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { buscarPorNbc, clavesHermanas, nbcDisponibles, sugerir, type FiltroEmpleos } from '../lib/buscador';
+import { buscarPorNbc, CLAVE_BACHILLERATO, clavesHermanas, entradasBusqueda, nbcDisponibles, sugerir, type FiltroEmpleos } from '../lib/buscador';
 import { agruparRutas, etiquetaCorporacion, etiquetaOpcion, textoConteo, textoDisciplinas, textoReserva, textoRuta } from '../lib/buscador-vista';
 import { esquemaDatosOpecCar, type NbcLeido } from '../lib/opec';
 
@@ -144,5 +144,42 @@ describe('vacantes reservadas para personas con discapacidad (I-1)', () => {
     expect(textoConteo(deSistemas)).toBe('9 empleos con 16 vacantes (2 reservados para personas con discapacidad).');
     expect(textoConteo([opec(251067)])).toBe('1 empleo con 1 vacante (1 reservado para personas con discapacidad).');
     expect(textoConteo([opec(251075)])).toBe('1 empleo con 6 vacantes.');
+  });
+});
+
+describe('«Bachillerato» con datos reales (F-3)', () => {
+  const cvc = { ...SIN_FILTRO, corporacion: 'cvc' };
+  const bachiller = (extra: Partial<NbcLeido>) => nbc({ nombre: 'BACHILLERATO', clave: CLAVE_BACHILLERATO, nivel: 'otro', ...extra });
+
+  it('textoRuta y textoDisciplinas hablan de bachillerato, no de carrera ni de disciplinas', () => {
+    expect(textoRuta(bachiller({ forma: 'titulo' }))).toBe('Título de bachillerato');
+    expect(textoRuta(bachiller({ forma: 'aprobacion-anios', anios: 4 }))).toBe('Aprobación de 4 años de bachillerato');
+    expect(textoRuta(bachiller({ forma: 'aprobacion-anios', anios: 1 }))).toBe('Aprobación de 1 año de bachillerato');
+    expect(textoDisciplinas(bachiller({ forma: 'titulo' }))).toBeNull();
+  });
+
+  it('las sugerencias de «Bachiller» traen la entrada, que cuenta todos los empleos que lo piden', () => {
+    const [b] = sugerir('Bachiller', entradasBusqueda(datos.empleos));
+    expect(b?.clave).toBe(CLAVE_BACHILLERATO);
+    const conBachillerato = datos.empleos.filter((e) => e.opciones.some((o) => o.lectura.estado === 'leido' && o.lectura.bachillerato !== null));
+    expect(b?.empleos).toBe(conBachillerato.length);
+  });
+
+  it('los 150 empleos que solo piden bachillerato, antes invisibles, ahora salen', () => {
+    const soloBachillerato = datos.empleos.filter((e) => e.opciones.every((o) => o.lectura.estado === 'leido' && o.lectura.nbc.length === 0));
+    expect(soloBachillerato).toHaveLength(150);
+    expect(soloBachillerato.reduce((s, e) => s + e.vacantes, 0)).toBe(242);
+    const halladas = new Set(buscarPorNbc(datos.empleos, CLAVE_BACHILLERATO, SIN_FILTRO).coincidencias.map((c) => c.empleo.opec));
+    for (const e of soloBachillerato) expect(halladas.has(e.opec), `OPEC ${e.opec}`).toBe(true);
+  });
+
+  it('con la CVC: los 6 que solo piden bachillerato y el Secretario Ejecutivo 251115, por su alternativa 1', () => {
+    const { coincidencias } = buscarPorNbc(datos.empleos, CLAVE_BACHILLERATO, cvc);
+    expect(coincidencias.map((c) => c.empleo.opec).sort()).toEqual([251064, 251083, 251115, 253357, 253361, 255250, 255255]);
+    const secretario = coincidencias.find((c) => c.empleo.opec === 251115)!;
+    expect(agruparRutas(secretario.rutas).map((g) => g.etiqueta)).toEqual(['alternativa 1']);
+    expect(textoRuta(secretario.rutas[0]!.nbc)).toBe('Título de bachillerato');
+    const conductor = coincidencias.find((c) => c.empleo.opec === 253361)!;
+    expect(textoRuta(conductor.rutas[0]!.nbc)).toBe('Aprobación de 4 años de bachillerato');
   });
 });
