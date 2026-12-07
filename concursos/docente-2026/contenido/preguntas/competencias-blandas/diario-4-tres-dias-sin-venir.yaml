@@ -1,0 +1,22 @@
+titulo: "Tres días sin venir"
+componente: competencias-blandas
+fuentes: [ley-1098-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [urbano]
+caso: competencias-blandas/el-diario-de-yuliana
+dificultad: 2
+enunciado: "Una semana después del reporte, Yuliana falta tres días seguidos al colegio y no responde los mensajes del grupo del curso. ¿Qué es lo más adecuado que puede hacer Wilson?"
+opciones:
+  - id: a
+    texto: "Ir a la casa de Yuliana al terminar la jornada, para ver cómo está y mostrarle a la familia que el colegio se preocupa por ella."
+    justificacion: "Es un gesto de cuidado, pero puede exponerla ante quien la maltrata, y verificar el estado de sus derechos le corresponde a la autoridad administrativa que conoce el caso (Ley 1098 de 2006, art. 52). Lo que la ley les pide a los docentes son mecanismos de detección oportuna y de reporte (art. 44, nums. 2 y 9), no una visita de verificación por su cuenta."
+  - id: b
+    texto: "Registrar las ausencias como de costumbre y esperar a que vuelva, porque el caso ya está en manos de la autoridad y el colegio no tiene más que hacer."
+    justificacion: "El reporte no cierra el papel del colegio: los directivos y docentes deben poner en marcha mecanismos de detección oportuna, apoyo y orientación en los casos de maltrato (Ley 1098 de 2006, art. 44, num. 2). Tres días de ausencia de una estudiante con un caso abierto es un hecho que la autoridad necesita conocer."
+  - id: c
+    texto: "Informar de inmediato las ausencias al rector y a la orientadora, para que se las comuniquen a la autoridad que lleva el caso."
+    justificacion: "Sigue los mecanismos de detección oportuna y de apoyo que la ley le pide al colegio (Ley 1098 de 2006, art. 44, num. 2) y deja la verificación de la situación en manos de la autoridad administrativa competente (art. 52), que necesita conocer los hechos nuevos para proteger a Yuliana."
+clave: c

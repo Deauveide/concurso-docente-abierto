@@ -1,0 +1,22 @@
+titulo: "Lo que pide Yuliana"
+componente: competencias-blandas
+fuentes: [ley-1098-2006, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+ejes: [etica]
+contextos: [urbano]
+caso: competencias-blandas/el-diario-de-yuliana
+dificultad: 2
+enunciado: "¿Qué es lo más adecuado que puede responderle Wilson a Yuliana?"
+opciones:
+  - id: a
+    texto: "Prometerle que no contará nada sin su permiso, para no romper la confianza que ella le tuvo, y ofrecerle hablar con él cuando lo necesite."
+    justificacion: "Es cálida, pero deja a Yuliana sin protección. Los niños, niñas y adolescentes tienen derecho a ser protegidos contra el maltrato por parte de sus padres y de las personas responsables de su cuidado (Ley 1098 de 2006, art. 18), y los directivos y docentes deben poner en marcha mecanismos para reportar a las autoridades competentes las situaciones de maltrato que detecten (art. 44, num. 9). Ese deber no depende del permiso de la estudiante."
+  - id: b
+    texto: "Pedirle que le cuente con detalle qué pasa en su casa y desde cuándo, para tener pruebas suficientes antes de informar a alguien."
+    justificacion: "El colegio no tiene que probar el maltrato antes de reportarlo: lo que la ley le pide es poner en marcha mecanismos de detección oportuna y de reporte a las autoridades competentes (Ley 1098 de 2006, art. 44, nums. 2 y 9). Verificar la situación le corresponde a la autoridad administrativa, que ordena a su equipo técnico interdisciplinario la verificación de la garantía de los derechos (art. 52). Interrogarla la obliga a repetir lo que vive."
+  - id: c
+    texto: "Decirle que no puede guardarle ese secreto y, ese mismo día, informar al rector y a la orientadora para que el caso llegue a la autoridad competente."
+    justificacion: "Le habla con honestidad a Yuliana y cumple el deber de reportar a las autoridades competentes las situaciones de maltrato detectadas (Ley 1098 de 2006, art. 44, num. 9). Lo que ella escribió es maltrato en el sentido del Código, que incluye todo castigo o abuso físico por parte de los padres o de cualquier otra persona (art. 18). Los protocolos del colegio deben tener a la mano los teléfonos de la defensoría de familia, la comisaría de familia y el ICBF (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 7)."
+clave: c

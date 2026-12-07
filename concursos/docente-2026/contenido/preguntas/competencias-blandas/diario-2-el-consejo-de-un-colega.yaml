@@ -1,0 +1,22 @@
+titulo: "El consejo de un colega"
+componente: competencias-blandas
+fuentes: [ley-1098-2006, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+ejes: [etica, ciudadania]
+contextos: [urbano]
+caso: competencias-blandas/el-diario-de-yuliana
+dificultad: 3
+enunciado: "Antes de que Wilson llegue a rectoría, un colega le aconseja: «No lo vuelvas un problema legal. Cita a la mamá y al padrastro, habla con ellos con calma y dales la oportunidad de corregirse». ¿Qué debe hacer Wilson?"
+opciones:
+  - id: a
+    texto: "Citar a la mamá y al padrastro a una conversación en el colegio para acordar una crianza sin castigos físicos, y reportar el caso solo si se repite."
+    justificacion: "Parece conciliadora, pero deja sin reporte un maltrato ya detectado y le avisa al padrastro que Yuliana habló. El deber es reportar a las autoridades competentes las situaciones de maltrato detectadas (Ley 1098 de 2006, art. 44, num. 9), no esperar a que se repitan. Verificar los derechos de la niña le corresponde a la autoridad administrativa competente (art. 52), y restablecerlos, al Estado a través de las autoridades públicas (art. 51), no a un acuerdo entre el docente y la familia."
+  - id: b
+    texto: "Seguir con lo previsto: informar al rector para que el caso se ponga en conocimiento de la defensoría o de la comisaría de familia."
+    justificacion: "Las autoridades públicas deben informar o conducir ante la policía, las defensorías o las comisarías de familia a los niños que estén en riesgo (Ley 1098 de 2006, art. 51), y la autoridad administrativa competente verifica la garantía de sus derechos con su equipo interdisciplinario (art. 52). Al colegio le toca reportar (art. 44, num. 9), y sus protocolos se aplican sin perjuicio de las competencias de esas autoridades frente al restablecimiento de derechos (Decreto 1075 de 2015, art. 2.3.5.4.2.12)."
+  - id: c
+    texto: "Esperar a que la orientadora estudie el caso con calma y decida si es maltrato, porque ese juicio técnico le corresponde a orientación escolar."
+    justificacion: "La ley les pide a los directivos y docentes, no solo a orientación, poner en marcha mecanismos de detección oportuna y de reporte (Ley 1098 de 2006, art. 44, nums. 2 y 9), y verificar si hubo vulneración de derechos le corresponde a la autoridad administrativa que recibe el caso (art. 52), no al colegio. Esperar demora la protección de Yuliana."
+clave: b

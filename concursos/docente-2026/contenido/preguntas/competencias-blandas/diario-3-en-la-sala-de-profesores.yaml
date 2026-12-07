@@ -1,0 +1,22 @@
+titulo: "En la sala de profesores"
+componente: competencias-blandas
+fuentes: [ley-1098-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+ejes: [etica]
+contextos: [urbano]
+caso: competencias-blandas/el-diario-de-yuliana
+dificultad: 2
+enunciado: "El caso ya está reportado. En la sala de profesores, dos colegas le preguntan a Wilson qué le pasa a Yuliana, porque la ven triste y quieren apoyarla. ¿Qué debe hacer Wilson?"
+opciones:
+  - id: a
+    texto: "No contarles lo que sabe, y pedirles que, si notan algo que les preocupe, se lo informen al rector o a la orientadora."
+    justificacion: "Protege la intimidad de Yuliana y de su familia: los niños, niñas y adolescentes tienen derecho a la protección contra toda injerencia arbitraria en su vida privada y en la de su familia (Ley 1098 de 2006, art. 33). Al mismo tiempo, aprovecha la preocupación de los colegas para la detección oportuna, uno de los mecanismos que los directivos y docentes deben poner en marcha (art. 44, num. 2)."
+  - id: b
+    texto: "Contarles lo que pasa en la casa de Yuliana, para que todos sus profesores la traten con más cuidado y le tengan paciencia con las tareas."
+    justificacion: "La intención es buena, pero divulga sin necesidad la vida privada de Yuliana y de su familia (Ley 1098 de 2006, art. 33). Quienes debían conocer el caso ya lo conocen por el reporte (art. 44, num. 9); para tratarla con cuidado en clase, los colegas no necesitan saber qué pasa en su casa."
+  - id: c
+    texto: "Sugerirles que hablen ellos mismos con Yuliana y le pregunten qué le pasa, para que ella sienta que varios adultos la acompañan."
+    justificacion: "Multiplica las veces que Yuliana tendría que contar lo que vive, y la verificación de su situación ya está en manos de la autoridad administrativa competente (Ley 1098 de 2006, art. 52). La ley le pide al colegio mecanismos de apoyo y orientación (art. 44, num. 2), no las preguntas de varios adultos."
+clave: a
