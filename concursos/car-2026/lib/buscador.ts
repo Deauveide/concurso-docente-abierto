@@ -1,0 +1,136 @@
+import { clave } from '../../../scripts/opec-car/leer-requisito.mjs';
+import { slugCorporacion, type EmpleoIndice, type OpcionRequisito } from './opec';
+
+/** Los filtros del buscador. `corporacion` es el slug de `slugCorporacion` (el de `#corporacion=cvc`). */
+export interface FiltroEmpleos {
+  nivel: string | null;
+  corporacion: string | null;
+  departamento: string | null;
+  vacantesMin: number;
+}
+
+export interface NbcIndice {
+  clave: string;
+  nombre: string;
+  /** Las disciplinas que la OPEC nombra para este NBC en algún empleo; vacío si ninguna las restringe. */
+  disciplinas: string[];
+  /** Cuántos empleos lo nombran en alguna opción leída. */
+  empleos: number;
+}
+
+/** El índice por NBC: cada NBC que alguna opción leída nombra, con sus disciplinas. Ordenado por empleos y nombre. */
+export function nbcDisponibles(empleos: EmpleoIndice[]): NbcIndice[] {
+  const indice = new Map<string, { nombre: string; disciplinas: Set<string>; empleos: Set<number> }>();
+  for (const e of empleos) {
+    for (const o of e.opciones) {
+      if (o.lectura.estado !== 'leido') continue;
+      for (const n of o.lectura.nbc) {
+        let item = indice.get(n.clave);
+        if (!item) {
+          item = { nombre: n.nombre, disciplinas: new Set(), empleos: new Set() };
+          indice.set(n.clave, item);
+        }
+        for (const d of n.disciplinas) item.disciplinas.add(d);
+        item.empleos.add(e.opec);
+      }
+    }
+  }
+  return [...indice]
+    .map(([k, v]) => ({ clave: k, nombre: v.nombre, disciplinas: [...v.disciplinas].sort(), empleos: v.empleos.size }))
+    .sort((a, b) => b.empleos - a.empleos || a.clave.localeCompare(b.clave));
+}
+
+/** Palabras que no sirven para buscar. */
+const VACIAS = new Set(['A', 'AL', 'CON', 'DE', 'DEL', 'E', 'EL', 'EN', 'LA', 'LAS', 'LO', 'LOS', 'O', 'PARA', 'POR', 'U', 'UN', 'UNA', 'Y']);
+const LETRAS_RAIZ = 6;
+
+const palabras = (texto: string) => clave(texto).split(/[^A-Z0-9]+/).filter(Boolean);
+
+/**
+ * Sugiere NBC para lo que la persona escribe. Cada palabra (pasada por `clave`, sin palabras vacías) se recorta a
+ * sus primeras 6 letras y debe ser el inicio de alguna palabra del nombre del NBC o de una de sus disciplinas.
+ * Así «Arquitecto» llega a ARQUITECTURA Y AFINES y «Contador» a CONTADURIA PUBLICA. No hay búsqueda difusa,
+ * sinónimos ni tablas de títulos: solo sugiere y la persona elige. Conserva el orden de `nbcs`.
+ */
+export function sugerir<T extends { clave: string; nombre: string; disciplinas: string[] }>(texto: string, nbcs: T[], max = 8): T[] {
+  const raices = palabras(texto)
+    .filter((p) => !VACIAS.has(p))
+    .map((p) => p.slice(0, LETRAS_RAIZ));
+  if (raices.length === 0) return [];
+  return nbcs
+    .filter((n) => {
+      const suyas = [n.nombre, ...n.disciplinas].flatMap(palabras);
+      return raices.every((r) => suyas.some((p) => p.startsWith(r)));
+    })
+    .slice(0, max);
+}
+
+function pasaFiltro(e: EmpleoIndice, f: FiltroEmpleos): boolean {
+  return (
+    (f.nivel === null || e.nivel === f.nivel) &&
+    (f.corporacion === null || slugCorporacion(e.corporacion) === f.corporacion) &&
+    (f.departamento === null || e.departamentos.includes(f.departamento)) &&
+    e.vacantes >= f.vacantesMin
+  );
+}
+
+export interface Coincidencia {
+  empleo: EmpleoIndice;
+  /** La primera opción (la principal antes que las alternativas) que admite el NBC. */
+  opcion: OpcionRequisito;
+  /** Las disciplinas que esa opción nombra para el NBC, tal cual; vacío = la OPEC no restringe. */
+  disciplinas: string[];
+}
+
+/**
+ * Los empleos que admiten un NBC, entre los que pasan el filtro. Un empleo coincide si alguna de sus opciones quedó
+ * `leido` y nombra ese NBC con la misma `clave`: nada de coincidencias parciales, por sinónimo o por título. Un empleo
+ * sin coincidencia que tenga alguna opción `revisar-en-simo` va a `porRevisar`. Las equivalencias no se usan.
+ */
+export function buscarPorNbc(
+  empleos: EmpleoIndice[],
+  claveNbc: string,
+  filtro: FiltroEmpleos,
+): { coincidencias: Coincidencia[]; porRevisar: EmpleoIndice[] } {
+  const k = clave(claveNbc);
+  const coincidencias: Coincidencia[] = [];
+  const porRevisar: EmpleoIndice[] = [];
+  for (const e of empleos) {
+    if (!pasaFiltro(e, filtro)) continue;
+    let hallada: Coincidencia | null = null;
+    for (const o of e.opciones) {
+      if (o.lectura.estado !== 'leido') continue;
+      const n = o.lectura.nbc.find((x) => x.clave === k);
+      if (n) {
+        hallada = { empleo: e, opcion: o, disciplinas: n.disciplinas };
+        break;
+      }
+    }
+    if (hallada) coincidencias.push(hallada);
+    else if (e.opciones.some((o) => o.lectura.estado === 'revisar-en-simo')) porRevisar.push(e);
+  }
+  return { coincidencias, porRevisar };
+}
+
+const UMBRAL_DIAS = 30;
+const DIA_MS = 86_400_000;
+
+/**
+ * Cuántos días lleva la consulta a SIMO (`consultadoEn`, AAAA-MM-DD) el día de `hoy` (su fecha local), y si pasa
+ * de 30: la OPEC puede cambiar con modificatorios y conviene confirmarla en SIMO.
+ */
+export function avisoFrescura(consultadoEn: string, hoy: Date): { dias: number; desactualizado: boolean } {
+  const [a, m, d] = consultadoEn.split('-').map(Number) as [number, number, number];
+  const dias = Math.round((Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate()) - Date.UTC(a, m - 1, d)) / DIA_MS);
+  return { dias, desactualizado: dias > UMBRAL_DIAS };
+}
+
+/**
+ * Dónde consultar una OPEC en SIMO. SIMO no tiene enlace directo a un empleo: es una aplicación Dojo que navega con
+ * `transitionToView` y solo lee de la URL el código de verificación de las cuentas, sin hash ni parámetro por empleo
+ * (datos verificados de la Task 3, 2026-12-06). Por eso se enlaza la oferta de empleos y la interfaz muestra el
+ * número `opec` para escribirlo en el campo «Número OPEC».
+ */
+export function enlaceSimo(_opec: number): string {
+  return 'https://simo.cnsc.gov.co/#ofertaEmpleo';
+}

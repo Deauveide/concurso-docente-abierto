@@ -1,0 +1,199 @@
+import { describe, expect, it } from 'vitest';
+import { avisoFrescura, buscarPorNbc, enlaceSimo, nbcDisponibles, sugerir, type FiltroEmpleos } from '../lib/buscador';
+import { slugCorporacion, type EmpleoIndice, type LecturaEstudio, type OpcionRequisito } from '../lib/opec';
+
+const nbc = (nombre: string, disciplinas: string[] = []) => ({ nombre, clave: nombre, disciplinas });
+
+function opcion(lectura: LecturaEstudio, origen: OpcionRequisito['origen'] = 'principal', indice = 0): OpcionRequisito {
+  return { origen, indice, estudio: 'texto de SIMO', experiencia: 'NO REQUIERE EXPERIENCIA', otros: null, lectura, experienciaMeses: 0, tipoExperiencia: 'no-requiere' };
+}
+
+const leido = (...nbcs: ReturnType<typeof nbc>[]): LecturaEstudio => ({ estado: 'leido', nivelTitulo: 'profesional', nbc: nbcs });
+const revisar: LecturaEstudio = { estado: 'revisar-en-simo', motivo: 'trae requisitos adicionales' };
+
+let siguiente = 1000;
+function empleo(opciones: OpcionRequisito[], extra: Partial<EmpleoIndice> = {}): EmpleoIndice {
+  return {
+    opec: siguiente++,
+    corporacion: 'CORPORACIÓN AUTÓNOMA REGIONAL DEL VALLE DEL CAUCA',
+    departamentos: ['Valle del Cauca'],
+    municipios: ['Cali'],
+    denominacion: 'PROFESIONAL ESPECIALIZADO',
+    codigo: '2028',
+    grado: '16',
+    nivel: 'Profesional',
+    vacantes: 1,
+    modalidad: 'abierto',
+    opciones,
+    equivalencias: [],
+    ...extra,
+  };
+}
+
+const ARQ = nbc('ARQUITECTURA Y AFINES', ['ARQUITECTURA']);
+const AMB = nbc('INGENIERIA AMBIENTAL, SANITARIA Y AFINES', ['INGENIERIA AMBIENTAL']);
+const DER = nbc('DERECHO Y AFINES', ['DERECHO']);
+const CON = nbc('CONTADURIA PUBLICA');
+
+const SIN_FILTRO: FiltroEmpleos = { nivel: null, corporacion: null, departamento: null, vacantesMin: 0 };
+
+describe('nbcDisponibles', () => {
+  it('indexa los NBC leídos con sus disciplinas y cuántos empleos los nombran', () => {
+    const empleos = [
+      empleo([opcion(leido(ARQ, AMB))]),
+      empleo([opcion(leido(nbc('ARQUITECTURA Y AFINES', ['URBANISMO'])))]),
+      empleo([opcion(revisar)]),
+    ];
+    const indice = nbcDisponibles(empleos);
+    const arq = indice.find((n) => n.clave === 'ARQUITECTURA Y AFINES');
+    expect(arq).toEqual({ clave: 'ARQUITECTURA Y AFINES', nombre: 'ARQUITECTURA Y AFINES', disciplinas: ['ARQUITECTURA', 'URBANISMO'], empleos: 2 });
+    expect(indice.find((n) => n.clave === AMB.clave)?.empleos).toBe(1);
+    expect(indice).toHaveLength(2);
+  });
+});
+
+describe('sugerir (Review Focus 2)', () => {
+  const nbcs = [ARQ, AMB, DER, CON, nbc('INGENIERIA CIVIL Y AFINES')];
+
+  it('«Arquitecto» y «arquitec» llegan a ARQUITECTURA Y AFINES', () => {
+    expect(sugerir('Arquitecto', nbcs).map((n) => n.nombre)).toContain('ARQUITECTURA Y AFINES');
+    expect(sugerir('arquitec', nbcs).map((n) => n.nombre)).toContain('ARQUITECTURA Y AFINES');
+  });
+
+  it('«ingeniero ambiental» llega a INGENIERIA AMBIENTAL, SANITARIA Y AFINES y no a la civil', () => {
+    const r = sugerir('ingeniero ambiental', nbcs).map((n) => n.nombre);
+    expect(r).toContain('INGENIERIA AMBIENTAL, SANITARIA Y AFINES');
+    expect(r).not.toContain('INGENIERIA CIVIL Y AFINES');
+  });
+
+  it('«Contador» llega a CONTADURIA PUBLICA; las palabras vacías no cuentan', () => {
+    expect(sugerir('Contador', nbcs).map((n) => n.nombre)).toEqual(['CONTADURIA PUBLICA']);
+    expect(sugerir('contador de la', nbcs).map((n) => n.nombre)).toEqual(['CONTADURIA PUBLICA']);
+  });
+
+  it('sin sinónimos: «abogado» no llega a DERECHO Y AFINES', () => {
+    expect(sugerir('abogado', [DER])).toEqual([]);
+  });
+
+  it('lo que no coincide, o no tiene palabras, no sugiere nada', () => {
+    expect(sugerir('zzzz', nbcs)).toEqual([]);
+    expect(sugerir('   ', nbcs)).toEqual([]);
+    expect(sugerir('de en', nbcs)).toEqual([]);
+  });
+
+  it('no pasa de max', () => {
+    const muchos = Array.from({ length: 12 }, (_, i) => nbc(`INGENIERIA ${String.fromCharCode(65 + i)}`));
+    expect(sugerir('ingenieria', muchos)).toHaveLength(8);
+    expect(sugerir('ingenieria', muchos, 3)).toHaveLength(3);
+  });
+});
+
+describe('buscarPorNbc', () => {
+  it('coincide con la clave exacta del NBC y devuelve sus disciplinas', () => {
+    const e = empleo([opcion(leido(ARQ, AMB))]);
+    const r = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO);
+    expect(r.coincidencias).toEqual([{ empleo: e, opcion: e.opciones[0], disciplinas: ['ARQUITECTURA'] }]);
+    expect(r.porRevisar).toEqual([]);
+  });
+
+  it('sin coincidencias parciales: ARQUITECTURA no es ARQUITECTURA Y AFINES', () => {
+    const e = empleo([opcion(leido(nbc('ARQUITECTURA')))]);
+    expect(buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO).coincidencias).toEqual([]);
+  });
+
+  it('las disciplinas vacías se devuelven vacías: la OPEC no restringe', () => {
+    const e = empleo([opcion(leido(CON))]);
+    expect(buscarPorNbc([e], 'CONTADURIA PUBLICA', SIN_FILTRO).coincidencias[0]!.disciplinas).toEqual([]);
+  });
+
+  // Review Focus 5
+  it('un empleo cuya alternativa 2 admite el NBC coincide por esa alternativa', () => {
+    const e = empleo([
+      opcion(leido(DER)),
+      opcion(leido(CON), 'alternativa', 1),
+      opcion(leido(ARQ), 'alternativa', 2),
+    ]);
+    const [c] = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO).coincidencias;
+    expect(c!.opcion.origen).toBe('alternativa');
+    expect(c!.opcion.indice).toBe(2);
+  });
+
+  // Review Focus 3
+  it('un empleo sin coincidencia con una opción por revisar va a porRevisar, nunca a coincidencias', () => {
+    const e = empleo([opcion(revisar), opcion(leido(DER), 'alternativa', 1)]);
+    const r = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO);
+    expect(r.coincidencias).toEqual([]);
+    expect(r.porRevisar).toEqual([e]);
+  });
+
+  it('un empleo leído entero y sin el NBC no sale en ninguna lista', () => {
+    const r = buscarPorNbc([empleo([opcion(leido(DER))])], 'ARQUITECTURA Y AFINES', SIN_FILTRO);
+    expect(r).toEqual({ coincidencias: [], porRevisar: [] });
+  });
+
+  it('si coincide por una opción leída, no va a porRevisar aunque otra esté por revisar', () => {
+    const e = empleo([opcion(revisar), opcion(leido(ARQ), 'alternativa', 1)]);
+    const r = buscarPorNbc([e], 'ARQUITECTURA Y AFINES', SIN_FILTRO);
+    expect(r.coincidencias).toHaveLength(1);
+    expect(r.porRevisar).toEqual([]);
+  });
+
+  describe('filtros', () => {
+    const cvc = empleo([opcion(leido(ARQ))], { nivel: 'Profesional', vacantes: 3 });
+    const cra = empleo([opcion(leido(ARQ))], {
+      corporacion: 'CORPORACIÓN AUTÓNOMA REGIONAL DEL ATLÁNTICO',
+      departamentos: ['Atlántico'],
+      nivel: 'Técnico',
+      vacantes: 1,
+    });
+    const porRevisarCra = empleo([opcion(revisar)], { corporacion: 'CORPORACIÓN AUTÓNOMA REGIONAL DEL ATLÁNTICO', departamentos: ['Atlántico'] });
+    const todos = [cvc, cra, porRevisarCra];
+    const opecs = (f: Partial<FiltroEmpleos>) => {
+      const r = buscarPorNbc(todos, 'ARQUITECTURA Y AFINES', { ...SIN_FILTRO, ...f });
+      return { coincidencias: r.coincidencias.map((c) => c.empleo.opec), porRevisar: r.porRevisar.map((e) => e.opec) };
+    };
+
+    it('nivel', () => {
+      expect(opecs({ nivel: 'Técnico' }).coincidencias).toEqual([cra.opec]);
+    });
+    it('corporación, por su slug', () => {
+      expect(opecs({ corporacion: 'cvc' })).toEqual({ coincidencias: [cvc.opec], porRevisar: [] });
+      expect(opecs({ corporacion: 'cra' })).toEqual({ coincidencias: [cra.opec], porRevisar: [porRevisarCra.opec] });
+    });
+    it('departamento', () => {
+      expect(opecs({ departamento: 'Valle del Cauca' }).coincidencias).toEqual([cvc.opec]);
+    });
+    it('vacantes mínimas', () => {
+      expect(opecs({ vacantesMin: 2 })).toEqual({ coincidencias: [cvc.opec], porRevisar: [] });
+    });
+    it('la clave del NBC se normaliza', () => {
+      expect(buscarPorNbc(todos, 'Arquitectura y afines', SIN_FILTRO).coincidencias).toHaveLength(2);
+    });
+  });
+});
+
+// Review Focus 4
+describe('avisoFrescura', () => {
+  it('pasados 30 días, los datos están desactualizados', () => {
+    expect(avisoFrescura('2026-12-01', new Date(2027, 0, 5))).toEqual({ dias: 35, desactualizado: true });
+    expect(avisoFrescura('2026-12-01', new Date(2026, 11, 20))).toEqual({ dias: 19, desactualizado: false });
+    expect(avisoFrescura('2026-12-01', new Date(2026, 11, 31))).toEqual({ dias: 30, desactualizado: false });
+  });
+});
+
+describe('enlaceSimo', () => {
+  it('SIMO no tiene enlace directo a una OPEC: lleva a la oferta de empleos', () => {
+    expect(enlaceSimo(246054)).toBe('https://simo.cnsc.gov.co/#ofertaEmpleo');
+  });
+});
+
+describe('slugCorporacion', () => {
+  it('da la sigla del acuerdo de la corporación', () => {
+    expect(slugCorporacion('CORPORACIÓN AUTÓNOMA REGIONAL DEL VALLE DEL CAUCA')).toBe('cvc');
+    expect(slugCorporacion('CORPORACIÓN AUTÓNOMA REGIONAL DE CUNDINAMARCA')).toBe('car');
+    expect(slugCorporacion('CORPORACIÓN AUTÓNOMA REGIONAL DE NARIÑO')).toBe('corponarino');
+  });
+  it('un nombre que no conoce da un slug legible', () => {
+    expect(slugCorporacion('Corporación Nueva del Río')).toBe('corporacion-nueva-del-rio');
+  });
+});
