@@ -1,13 +1,13 @@
 titulo: "La petición de la madre de Samuel"
 componente: competencias-blandas
-fuentes: [decreto-1075-2015]
+fuentes: [decreto-1075-2015, ley-1620-2013]
 estado: verificado-contra-fuente
 verificado_en: 2026-12-07
 elaborado_con: ia
 ejes: [etica]
 contextos: [urbano, discapacidad-inclusion]
 caso: competencias-blandas/los-equipos-de-la-clase
-dificultad: 3
+dificultad: 2
 enunciado: "Como prevé el protocolo, el colegio informó a las familias de todos los estudiantes involucrados. Días después, la mamá de Samuel busca a la profesora y le pide los nombres de los compañeros y los teléfonos de sus familias para hablar directamente con ellas. ¿Qué debe responder la profesora?"
 opciones:
   - id: a
@@ -17,6 +17,6 @@ opciones:
     texto: "Explicarle que no puede dar datos de otros estudiantes, y contarle qué espacios prevé el protocolo y cómo quejarse si el colegio no actúa."
     justificacion: "Protege la confidencialidad que exigen los protocolos (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 2) y le muestra a la madre sus caminos: los espacios en que las partes y sus familias exponen lo ocurrido preservando la intimidad (art. 2.3.5.4.2.9, num. 5) y la queja ante la secretaría de educación si el colegio no actúa o aplica un protocolo equivocado (art. 2.3.5.4.2.13)."
   - id: c
-    texto: "Ofrecerse a reunir ella misma a la madre con las familias de los compañeros, para que conversen con calma y lleguen a una reconciliación."
-    justificacion: "Busca la reconciliación, pero por fuera del protocolo y a costa de la confidencialidad: revela quiénes son los otros estudiantes y sus familias, cuando los protocolos deben garantizar la intimidad y la confidencialidad de la información (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 2). Los espacios en que las partes y sus familias exponen lo ocurrido los genera el protocolo tipo II, preservando esos derechos (art. 2.3.5.4.2.9, num. 5), y el comité hace el análisis y el seguimiento del caso (num. 7)."
+    texto: "Ofrecerle hablar ella misma con las otras familias, sin darle sus datos, y convocar por su cuenta un encuentro para que se reconcilien."
+    justificacion: "No revela datos, pero actúa fuera del comité. Convocar un espacio de conciliación cuando lo pide cualquier miembro de la comunidad educativa es función del comité escolar de convivencia (Ley 1620 de 2013, art. 13, num. 4), y en el tipo II los espacios en que las partes y sus familias exponen lo ocurrido y las acciones restaurativas se dan dentro del protocolo (Decreto 1075 de 2015, art. 2.3.5.4.2.9, nums. 5 y 6), con el análisis y el seguimiento del comité (num. 7). La profesora puede llevarle al comité la petición de la madre; no armar por su cuenta un proceso paralelo."
 clave: b

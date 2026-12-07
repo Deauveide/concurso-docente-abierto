@@ -1,0 +1,22 @@
+titulo: "Una discusión en la salida"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015, ley-1620-2013]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+ejes: [trabajo-en-equipo, ciudadania]
+contextos: [rural, etnico-indigena, ambiental]
+caso: competencias-blandas/el-agua-de-la-quebrada
+dificultad: 2
+enunciado: "En una salida para medir el caudal, dos estudiantes de 9.° discuten por quién lleva el medidor, se gritan y se insultan una vez. Nadie resulta lastimado y es la primera vez que pasa entre ellos. Rosalba le dice a Óscar: «Atendámoslo aquí, con los dos; no hace falta mandarlo al comité». ¿Qué debe hacer Óscar?"
+opciones:
+  - id: a
+    texto: "Suspender la salida y remitir el caso al comité escolar de convivencia, porque los insultos entre estudiantes son asunto del comité."
+    justificacion: "Escala una situación tipo I: un conflicto manejado inadecuadamente, esporádico y sin daño al cuerpo ni a la salud (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 1). Su protocolo empieza por reunir inmediatamente a las partes y mediar (art. 2.3.5.4.2.8, num. 1), y la ley le concede al educador el rol de orientador y mediador en estas situaciones (Ley 1620 de 2013, art. 21). Al comité se acude si el seguimiento muestra que hace falta otro protocolo (art. 2.3.5.4.2.8, num. 3)."
+  - id: b
+    texto: "Seguir la propuesta de Rosalba: reunir a los dos, escuchar a cada uno, acordar cómo reparar lo ocurrido y dejar constancia para el seguimiento."
+    justificacion: "Rosalba tiene razón. Es una situación tipo I (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 1), y su protocolo pide reunir inmediatamente a las partes, mediar para que expongan sus puntos de vista y busquen la reparación, dejar constancia de la solución y hacer seguimiento (art. 2.3.5.4.2.8, nums. 1 a 3). Atenderla los dos docentes en el lugar es trabajar en equipo dentro de lo que la ley le concede al educador (Ley 1620 de 2013, art. 21)."
+  - id: c
+    texto: "Pedirles que se den la mano frente al grupo y seguir con la medición, para no frenar el trabajo con los mayores que los acompañan."
+    justificacion: "Un saludo frente al grupo no es una mediación. El protocolo tipo I pide que las partes expongan sus puntos de vista y busquen la reparación (Decreto 1075 de 2015, art. 2.3.5.4.2.8, num. 1), que se deje constancia de la solución (num. 2) y que se haga seguimiento a los compromisos (num. 3)."
+clave: b

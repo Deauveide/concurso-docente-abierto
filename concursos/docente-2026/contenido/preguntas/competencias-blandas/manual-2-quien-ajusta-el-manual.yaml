@@ -14,9 +14,9 @@ opciones:
     texto: "Una asamblea de toda la comunidad educativa, porque el manual lo construyen y ajustan juntos estudiantes, familias, docentes y directivos."
     justificacion: "La premisa es cierta: el manual lo construyen, evalúan y ajustan estudiantes, familias, docentes y directivos (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2; Ley 1620 de 2013, art. 21). Pero la norma no crea una asamblea que lo apruebe: adoptarlo es función del consejo directivo (Decreto 1075 de 2015, art. 2.3.3.1.5.6, lit. c)."
   - id: b
-    texto: "El comité escolar de convivencia, porque es la instancia que coordina la construcción, la evaluación y el ajuste del manual."
+    texto: "El comité escolar de convivencia, porque es la instancia que coordina la revisión del manual."
     justificacion: "Confunde coordinar con adoptar. El comité escolar de convivencia coordina la construcción, la evaluación y el ajuste del manual (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2), pero adoptarlo es función del consejo directivo (art. 2.3.3.1.5.6, lit. c)."
   - id: c
-    texto: "El consejo directivo del colegio, una vez que la comunidad educativa ha hecho la revisión del manual."
+    texto: "El consejo directivo del colegio, después de que la comunidad educativa ha construido y ajustado el manual con el comité."
     justificacion: "Adoptar el manual de convivencia es función del consejo directivo (Decreto 1075 de 2015, art. 2.3.3.1.5.6, lit. c). Antes, la comunidad educativa lo construye, evalúa y ajusta bajo la coordinación del comité escolar de convivencia (art. 2.3.5.3.2, parágrafo 2), en una revisión anual que lidera el rector y en la que participan los estudiantes (Ley 1620 de 2013, art. 18, num. 3)."
 clave: c

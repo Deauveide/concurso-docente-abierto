@@ -1,6 +1,6 @@
 titulo: "Lo que pide Yuliana"
 componente: competencias-blandas
-fuentes: [ley-1098-2006, decreto-1075-2015]
+fuentes: [ley-1098-2006, res-men-3842-2022]
 estado: verificado-contra-fuente
 verificado_en: 2026-12-07
 elaborado_con: ia
@@ -17,6 +17,6 @@ opciones:
     texto: "Pedirle que le cuente con detalle qué pasa en su casa y desde cuándo, para tener pruebas suficientes antes de informar a alguien."
     justificacion: "El colegio no tiene que probar el maltrato antes de reportarlo: lo que la ley le pide es poner en marcha mecanismos de detección oportuna y de reporte a las autoridades competentes (Ley 1098 de 2006, art. 44, nums. 2 y 9). Verificar la situación le corresponde a la autoridad administrativa, que ordena a su equipo técnico interdisciplinario la verificación de la garantía de los derechos (art. 52). Interrogarla la obliga a repetir lo que vive."
   - id: c
-    texto: "Decirle que no puede guardarle ese secreto y, ese mismo día, informar al rector y a la orientadora para que el caso llegue a la autoridad competente."
-    justificacion: "Le habla con honestidad a Yuliana y cumple el deber de reportar a las autoridades competentes las situaciones de maltrato detectadas (Ley 1098 de 2006, art. 44, num. 9). Lo que ella escribió es maltrato en el sentido del Código, que incluye todo castigo o abuso físico por parte de los padres o de cualquier otra persona (art. 18). Los protocolos del colegio deben tener a la mano los teléfonos de la defensoría de familia, la comisaría de familia y el ICBF (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 7)."
+    texto: "Decirle que esto no puede quedar entre los dos, porque hay que protegerla, y contárselo al rector y a la orientadora antes de que acabe la jornada."
+    justificacion: "Le habla con honestidad a Yuliana y cumple el deber de reportar a las autoridades competentes las situaciones de maltrato detectadas (Ley 1098 de 2006, art. 44, num. 9). Lo que ella escribió es maltrato en el sentido del Código, que incluye todo castigo o abuso físico por parte de los padres o de cualquier otra persona (art. 18), y la ley no admite en ningún caso el castigo físico como forma de corrección (art. 18A, parágrafo). Conocer las rutas de atención del territorio para denunciar posibles casos de vulneración es función del docente de aula (Res. MEN 3842 de 2022, num. 2.1.3.1, función 22)."
 clave: c

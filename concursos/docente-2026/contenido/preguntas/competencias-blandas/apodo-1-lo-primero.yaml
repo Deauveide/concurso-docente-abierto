@@ -11,10 +11,10 @@ dificultad: 1
 enunciado: "¿Qué es lo más adecuado que puede hacer la profesora Nelly en ese momento?"
 opciones:
   - id: a
-    texto: "Llevar de inmediato a Wilmer y a Dairon a coordinación para que les hagan una anotación disciplinaria, porque el manual prohíbe los apodos."
+    texto: "Llevar de inmediato a Wilmer y a Dairon a coordinación para que les hagan una anotación, porque el manual prohíbe los apodos."
     justificacion: "Empieza por la sanción y se salta la escucha. El protocolo de las situaciones tipo I empieza por reunir de inmediato a las partes y mediar de manera pedagógica para que expongan sus puntos de vista y busquen la reparación de los daños (Decreto 1075 de 2015, art. 2.3.5.4.2.8, num. 1), y la ruta debe buscar soluciones «garantizando el debido proceso» (Ley 1620 de 2013, art. 31, num. 3)."
   - id: b
-    texto: "Reunir enseguida a los dos, escuchar a cada uno, mediar para que reparen lo ocurrido y dejar constancia de lo que acuerden."
+    texto: "Reunir enseguida a Wilmer y a Dairon, escuchar a cada uno, mediar para que reparen lo ocurrido y dejar constancia de lo que acuerden."
     justificacion: "Es lo que pide el protocolo de las situaciones tipo I: reunir inmediatamente a las partes, mediar de manera pedagógica para que expongan sus puntos de vista, fijar la solución de manera imparcial y dejar constancia (Decreto 1075 de 2015, art. 2.3.5.4.2.8, nums. 1 y 2). La ley pide que el manual le conceda al educador el rol de orientador y mediador (Ley 1620 de 2013, art. 21)."
   - id: c
     texto: "No señalar a nadie: al volver al salón, conversar con todo el curso sobre el respeto a quien lee despacio, sin nombrar a Wilmer ni a Dairon."
