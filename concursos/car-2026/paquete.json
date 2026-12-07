@@ -24,6 +24,7 @@
   "navegacion": [
     { "texto": "Inicio", "ruta": "/" },
     { "texto": "Empleos", "ruta": "/empleos/" },
+    { "texto": "Ruta del concurso", "ruta": "/ruta/" },
     { "texto": "Acerca", "ruta": "/acerca/" }
   ]
 }

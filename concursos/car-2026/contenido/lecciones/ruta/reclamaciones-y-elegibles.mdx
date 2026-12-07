@@ -1,0 +1,92 @@
+---
+titulo: "Reclamaciones y listas de elegibles"
+resumen: "Los plazos para reclamar en cada etapa, cómo se arma la lista de elegibles, cómo se desempata, cuándo queda en firme y cuánto dura."
+orden: 6
+componente: tramite
+fuentes: [acuerdo-198-2026-cvc, anexo-tecnico-car-2026]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+---
+import { enlace } from '@motor/lib/rutas';
+import DatoCar from '../../../componentes/DatoCar.astro';
+import { HECHOS_CAR } from '../../../hechos';
+
+## Las reclamaciones
+
+En cada etapa puedes reclamar contra tus resultados. Las reglas comunes son estas (Anexo, 2, 4.4, 5.4 y 7.1):
+
+- Reclamas solo contra **tus propios** resultados, no contra los de otros aspirantes.
+- Se presentan por SIMO. La del certificado de discapacidad va por la Ventanilla Única de la CNSC.
+- No sirven para cargar ni corregir documentos: lo que llegue con ellas no se tiene en cuenta.
+- Contra la decisión que las resuelve no procede ningún recurso.
+
+Los plazos se cuentan en días hábiles desde la publicación de los resultados, o desde la comunicación en el caso del certificado de discapacidad:
+
+<DatoCar
+  hecho={HECHOS_CAR.reclamaciones}
+  texto={`Certificado de discapacidad: ${HECHOS_CAR.reclamaciones.valor.certificadoDiscapacidad} días hábiles. Verificación de Requisitos Mínimos: ${HECHOS_CAR.reclamaciones.valor.vrm}. Pruebas escritas y de ejecución: ${HECHOS_CAR.reclamaciones.valor.pruebasEscritas}, más ${HECHOS_CAR.reclamaciones.valor.completarTrasAcceso} para completar la reclamación si pediste acceso a las pruebas y asististe. Valoración de antecedentes: ${HECHOS_CAR.reclamaciones.valor.antecedentes}.`}
+/>
+
+Las fechas de publicación las anuncia la CNSC en su sitio web, con anticipación. Revisa SIMO con frecuencia para no perder un plazo.
+
+## Los resultados consolidados
+
+Con los puntajes definitivos de todas las pruebas, la CNSC publica en SIMO los resultados consolidados (art. 23).
+
+Tu puntaje total es la suma de los puntajes de cada prueba, ponderados con los pesos de la tabla que se aplica a tu empleo (art. 24). La lección de <a href={enlace('/ruta/pruebas/')}>las pruebas</a> trae esas tablas.
+
+## La lista de elegibles
+
+La CNSC arma una lista de elegibles por empleo, en estricto orden de mérito, con los resultados definitivos y ponderados (art. 24). Las listas se publican en el Banco Nacional de Listas de Elegibles del sitio web de la CNSC (art. 25).
+
+- Las listas de los empleos reservados para personas con discapacidad solo sirven para las vacantes para las que se armaron (art. 24).
+- Los elegibles de la modalidad de ascenso solo pueden ser nombrados en las vacantes ofertadas en ese mismo proceso (art. 24, parágrafo).
+
+### Si hay empate
+
+Si dos o más aspirantes tienen el mismo puntaje, ocupan la misma posición. La corporación desempata con estos criterios, en su orden (art. 29):
+
+1. Ser víctima, según la Ley 2421 de 2024.
+2. Tener una discapacidad, solo si la vacante no está reservada para personas con discapacidad.
+3. Tener derechos de carrera administrativa en una entidad cuya carrera vigila la CNSC.
+4. Haber votado en las elecciones inmediatamente anteriores.
+5. Haber hecho la judicatura en casas de justicia o centros de conciliación públicos, o como asesor de conciliadores en equidad.
+6. Mayor puntaje en la prueba de competencias funcionales.
+7. Mayor puntaje en la valoración de antecedentes.
+8. Mayor puntaje en la prueba de competencias comportamentales.
+9. Haber prestado el servicio militar obligatorio, cuando todos los empatados sean varones, o haber terminado el Servicio Social para la Paz.
+10. Si el empate sigue, un sorteo.
+
+### Las exclusiones
+
+<DatoCar
+  hecho={HECHOS_CAR.listasElegibles}
+  texto={`Dentro de los ${HECHOS_CAR.listasElegibles.valor.diasExclusion} días siguientes a la publicación de una lista, la Comisión de Personal de la corporación puede pedir a la CNSC, por SIMO, que excluya a alguien de ella.`}
+/>
+
+La CNSC también puede excluir o reubicar a alguien si hubo un error aritmético en sus puntajes (arts. 26 y 27).
+
+### La firmeza
+
+Una lista queda **en firme** cuando produce plenos efectos. La firmeza puede ser completa, para toda la lista, o individual, para cada elegible sin solicitud de exclusión o con la solicitud ya resuelta (art. 28).
+
+Con la firmeza, la corporación debe nombrarte en período de prueba si ocupas una posición meritoria, es decir, si te alcanza una vacante (art. 28).
+
+Si el empleo tiene vacantes en distintos lugares, la corporación hace una audiencia pública para que los elegibles escojan vacante (art. 30).
+
+### Cuánto dura la lista
+
+<DatoCar
+  hecho={HECHOS_CAR.listasElegibles}
+  texto={`La lista dura ${HECHOS_CAR.listasElegibles.valor.vigenciaAnios} años, contados desde que todas sus posiciones quedan en firme.`}
+/>
+
+Mientras está vigente, la lista se usa para las vacantes convocadas y para las vacantes definitivas de empleos iguales o equivalentes que surjan después en la misma corporación (arts. 24 y 33). Si un elegible sale de la lista, se sigue con el siguiente en orden de mérito (art. 31).
+
+## Qué hacer ahora
+
+- Revisa en el <a href={enlace('/empleos/')}>buscador de empleos</a> cuántas vacantes tiene tu empleo: de eso depende hasta qué posición se nombra.
+- Si te interesa la CVC, mira sus <a href={`${enlace('/empleos/')}#corporacion=cvc`}>empleos en el Valle del Cauca</a>.
+- Anota los plazos de reclamación de esta lección: son cortos y se cuentan en días hábiles.
+- Vuelve al <a href={enlace('/ruta/')}>índice de la ruta</a> para repasar cualquier etapa.

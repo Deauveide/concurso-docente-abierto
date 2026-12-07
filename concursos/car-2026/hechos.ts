@@ -163,6 +163,30 @@ export interface HechosCar {
   ejesTematicos: Hecho<{ publicados: boolean }>;
   /** Tablas de ejecución con valoración de antecedentes (Anexo, 5, nota 1), por acuerdo. */
   variantesEjecucion: Record<'codechoco' | 'cvc', Hecho<TablaPruebasAcuerdo>>;
+  /** Derechos de participación por nivel, en salarios mínimos diarios legales vigentes (art. 6 de los acuerdos). */
+  derechosParticipacion: Hecho<{ profesionalSmdlv: number; tecnicoAsistencialSmdlv: number }>;
+  /** Con el mismo pago se puede cambiar de empleo hasta antes de los últimos días calendario de inscripciones (Anexo, 1.2.6). */
+  cambioDeEmpleo: Hecho<{ diasCalendarioFinales: number }>;
+  /** Cómo se cargan los documentos en SIMO (Anexo, 1.2.1). */
+  documentosSimo: Hecho<{ tamanoMaximoMb: number; dpiDesde: number; dpiHasta: number }>;
+  /** Plazos para reclamar, en días hábiles (Anexo, 2, 4.4, 5.4 y 7.1). */
+  reclamaciones: Hecho<{
+    certificadoDiscapacidad: number;
+    vrm: number;
+    pruebasEscritas: number;
+    completarTrasAcceso: number;
+    antecedentes: number;
+  }>;
+  /** Educación informal que cuenta en la valoración de antecedentes (Anexo, 4.2, literal g, y 6.2). */
+  educacionInformal: Hecho<{ aniosAtras: number; horasMinimas: number }>;
+  /** Educación formal no terminada que cuenta en los niveles técnico y asistencial (Anexo, 6.2). */
+  educacionFormalNoFinalizada: Hecho<{ aniosAtras: number }>;
+  /** Tiempos del día de las pruebas escritas (Anexo, 5, notas 2 y 3). */
+  tiemposPrueba: Hecho<{ ingresoTardeMinutos: number; adicionalDiscapacidadMinutos: number }>;
+  /** Experiencia con jornada inferior a la diaria (Anexo, 6.5). */
+  jornadaParcial: Hecho<{ horasDiarias: number; horasSemanalesMaximas: number }>;
+  /** Plazo para pedir exclusiones de una lista de elegibles y vigencia de la lista (arts. 26 y 33 de los acuerdos). */
+  listasElegibles: Hecho<{ diasExclusion: number; vigenciaAnios: number }>;
   /** Las corporaciones verificadas una a una; la CVC es la prioritaria. */
   porCorporacion: { cvc: HechosCorporacion };
 }
@@ -324,6 +348,62 @@ export const HECHOS_CAR: HechosCar = {
       verificado: true,
       nota: 'La CVC tiene además la tabla general de ejecución 30/25/45 (Tabla No. 10) para sus conductores mecánicos. El modificatorio 219 deja igual la Tabla No. 7 del art. 8.',
     },
+  },
+  derechosParticipacion: {
+    valor: { profesionalSmdlv: 1.5, tecnicoAsistencialSmdlv: 1 },
+    cita: 'Acuerdos 181 a 212 y 230, art. 6, numeral 1: «Para el Nivel Profesional: Un salario y medio mínimo diario legal vigente (1.5 SMDLV)»; «Para los Niveles Técnico y Asistencial: Un salario mínimo diario legal vigente (1 SMDLV)». Parágrafo 1: quienes se inscriben en un empleo reservado para personas con discapacidad están exentos.',
+    fuentes: ACUERDOS,
+    verificado: true,
+    nota: 'El aviso del 8 de septiembre de 2026 los liquidó para 2026, antes del aplazamiento: $87.550 (profesional) y $58.400 (técnico y asistencial).',
+  },
+  cambioDeEmpleo: {
+    valor: { diasCalendarioFinales: 6 },
+    cita: 'Anexo, 1.2.6: con el pago hecho se puede cambiar de empleo «hasta antes de los últimos seis (6) días calendario de la Etapa de Inscripciones, siempre y cuando no haya formalizado su inscripción».',
+    fuentes: ['anexo-tecnico-car-2026'],
+    verificado: true,
+  },
+  documentosSimo: {
+    valor: { tamanoMaximoMb: 2, dpiDesde: 300, dpiHasta: 600 },
+    cita: 'Anexo, 1.2.1: «Cada uno de los documentos cargados en SIMO no debe exceder de 2 MB de tamaño, debe estar en formato PDF y ser legible, con una resolución entre 300 y 600 dpi».',
+    fuentes: ['anexo-tecnico-car-2026'],
+    verificado: true,
+  },
+  reclamaciones: {
+    valor: { certificadoDiscapacidad: 2, vrm: 2, pruebasEscritas: 5, completarTrasAcceso: 2, antecedentes: 5 },
+    cita: 'Anexo, 2: certificado de discapacidad, «durante los dos (2) días hábiles siguientes» por la Ventanilla Única; 4.4: VRM, «dentro de los dos (2) días hábiles siguientes»; 5.4: pruebas escritas y de ejecución, «dentro de los cinco (5) días hábiles siguientes», y «dos (2) días hábiles» para completar después del acceso; 7.1: antecedentes, «dentro de los cinco (5) días hábiles siguientes».',
+    fuentes: ['anexo-tecnico-car-2026'],
+    verificado: true,
+  },
+  educacionInformal: {
+    valor: { aniosAtras: 10, horasMinimas: 16 },
+    cita: 'Anexo, 4.2, literal g: «solamente se van a tener en cuenta los realizados en los últimos diez (10) años, contados hasta la fecha del cierre de inscripciones, cuya duración sea de mínimo (16) horas»; 6.2: la tabla empieza en 16 horas.',
+    fuentes: ['anexo-tecnico-car-2026'],
+    verificado: true,
+  },
+  educacionFormalNoFinalizada: {
+    valor: { aniosAtras: 5 },
+    cita: 'Anexo, 6.2: en los niveles técnico y asistencial «se valorará también la Educación Formal No Finalizada relacionada con las funciones del empleo a proveer, aprobada en los últimos cinco (5) años, contados hasta la fecha de cierre de la Etapa de Inscripciones».',
+    fuentes: ['anexo-tecnico-car-2026'],
+    verificado: true,
+  },
+  tiemposPrueba: {
+    valor: { ingresoTardeMinutos: 30, adicionalDiscapacidadMinutos: 30 },
+    cita: 'Anexo, 5, nota 2: quien llegue tarde «solamente podrá ingresar al sitio de aplicación durante los primeros treinta (30) minutos»; nota 3: quienes acrediten una discapacidad «podrán solicitar un tiempo adicional de hasta 30 minutos para presentar la prueba».',
+    fuentes: ['anexo-tecnico-car-2026'],
+    verificado: true,
+    nota: 'El tiempo adicional exige cargar el certificado de discapacidad al inscribirse; la CNSC verifica la necesidad del ajuste en cada caso.',
+  },
+  jornadaParcial: {
+    valor: { horasDiarias: 8, horasSemanalesMaximas: 44 },
+    cita: 'Anexo, 6.5: «cuando las certificaciones indiquen una jornada laboral inferior a ocho (8) horas diarias, el tiempo de experiencia se establecerá sumando las horas trabajadas y dividiendo el resultado por ocho (8)», sin que exceda las 44 horas semanales.',
+    fuentes: ['anexo-tecnico-car-2026'],
+    verificado: true,
+  },
+  listasElegibles: {
+    valor: { diasExclusion: 5, vigenciaAnios: 2 },
+    cita: 'Acuerdos 181 a 212 y 230, art. 26: la Comisión de Personal puede pedir exclusiones «dentro de los cinco (5) días siguientes a la publicación de una Lista de Elegibles»; art. 33: la lista «tendrá vigencia de dos (2) años contados a partir de la fecha en la que todas las posiciones que la componen adquieran firmeza».',
+    fuentes: ACUERDOS,
+    verificado: true,
   },
   porCorporacion: {
     cvc: {

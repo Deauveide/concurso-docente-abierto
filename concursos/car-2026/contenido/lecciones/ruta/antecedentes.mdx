@@ -1,0 +1,126 @@
+---
+titulo: "La valoración de antecedentes"
+resumen: "Quién presenta la valoración de antecedentes, qué educación y experiencia puntúan, cuáles son los máximos por factor y qué tiene de propio la CVC."
+orden: 5
+componente: tramite
+fuentes: [acuerdo-198-2026-cvc, anexo-tecnico-car-2026, modificatorio-219-2026-cvc]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+---
+import { enlace } from '@motor/lib/rutas';
+import DatoCar from '../../../componentes/DatoCar.astro';
+import RecuadroCorporacion from '../../../componentes/RecuadroCorporacion.astro';
+import { HECHOS_CAR } from '../../../hechos';
+
+export const grupos = HECHOS_CAR.gruposExperiencia.valor.map((g) => `grupo ${g.grupo}, ${g.mesesHasta === null ? `requisito de ${g.mesesDesde} meses o más` : g.mesesDesde === 0 ? `requisito de hasta ${g.mesesHasta} meses` : `requisito de ${g.mesesDesde} a ${g.mesesHasta} meses`}, hasta ${g.diasMaximos} días`).join('; ');
+
+## Qué es y quién la presenta
+
+La valoración de antecedentes puntúa la educación y la experiencia que tengas **por encima** del requisito mínimo del empleo. Lo que usaste para cumplir el mínimo no suma aquí (Anexo, 6).
+
+Solo la presentan quienes pasaron la prueba funcional, que es eliminatoria (art. 19 y Anexo, 6). No se aplica (art. 19, parágrafo 1):
+
+- en los empleos que no exigen experiencia en su requisito mínimo;
+- en los empleos de conductor o conductor mecánico.
+
+Los empleos que combinan otras funciones con la conducción de vehículos sí la presentan (art. 19, parágrafo 2).
+
+<DatoCar
+  hecho={HECHOS_CAR.pruebasPorGrupo['con-experiencia']}
+  texto={`En los empleos que exigen experiencia, la valoración de antecedentes pesa ${HECHOS_CAR.pruebasPorGrupo['con-experiencia'].valor[2].peso} % del puntaje total. Es clasificatoria: no te saca del concurso, pero te ordena en la lista.`}
+/>
+
+Las alternativas y equivalencias del manual de funciones no se usan en esta prueba. Cada documento adicional puntúa en su propio factor (Anexo, 6).
+
+## Cuánto vale cada factor
+
+Los máximos dependen del nivel del empleo y de la clase de experiencia que pide su requisito mínimo (Anexo, 6.1):
+
+<DatoCar
+  hecho={HECHOS_CAR.maximosAntecedentes}
+  texto={`Si el requisito mínimo es experiencia profesional relacionada (o relacionada, en los niveles técnico y asistencial), esa experiencia vale hasta ${HECHOS_CAR.maximosAntecedentes.valor.relacionada.profesional.experienciaRelacionada} puntos. Si el requisito es experiencia profesional (o laboral), es esa la que vale hasta ${HECHOS_CAR.maximosAntecedentes.valor.profesionalOLaboral.profesional.experienciaOtra} puntos. La educación formal vale hasta ${HECHOS_CAR.maximosAntecedentes.valor.relacionada.profesional.educacionFormal} puntos en el nivel profesional y hasta ${HECHOS_CAR.maximosAntecedentes.valor.relacionada.tecnicoAsistencial.educacionFormal} en los niveles técnico y asistencial.`}
+/>
+
+Los puntos de cada factor se acumulan hasta su máximo. Lo que pase del máximo no suma (Anexo, 6.2 y 6.5).
+
+## La educación que puntúa
+
+Solo cuenta la educación **relacionada con las funciones del empleo** y adicional a la que exige el requisito mínimo (Anexo, 6.2).
+
+- **Educación formal:** títulos de pregrado y posgrado. También cuentan las certificaciones de terminación de materias en las que solo falte el grado.
+- **Educación para el trabajo y el desarrollo humano:** programas certificados por instituciones registradas en el SIET (Anexo, 4.2, literal i).
+- **Educación informal:** cursos y eventos de formación cortos, que dan lugar a una constancia de asistencia (Anexo, 4.1.1, literal d).
+
+<DatoCar
+  hecho={HECHOS_CAR.educacionInformal}
+  texto={`De la educación informal solo cuentan los cursos de los últimos ${HECHOS_CAR.educacionInformal.valor.aniosAtras} años antes del cierre de inscripciones, de al menos ${HECHOS_CAR.educacionInformal.valor.horasMinimas} horas cada uno.`}
+/>
+
+<DatoCar
+  hecho={HECHOS_CAR.educacionFormalNoFinalizada}
+  texto={`En los niveles técnico y asistencial también cuenta la educación formal no terminada, aprobada en los últimos ${HECHOS_CAR.educacionFormalNoFinalizada.valor.aniosAtras} años antes del cierre de inscripciones, por semestres aprobados y certificados.`}
+/>
+
+## La experiencia que puntúa
+
+La experiencia se puntúa según un grupo, que depende de cuánta experiencia pide el requisito mínimo del empleo. El grupo se fija con el requisito mínimo, no con sus alternativas (Anexo, 6.5).
+
+<DatoCar
+  hecho={HECHOS_CAR.gruposExperiencia}
+  texto={`Cada grupo tiene un tope de días de experiencia adicional al mínimo que se valoran. Tu puntaje en el factor es el total de días adicionales certificados, multiplicado por el máximo del factor y dividido por el tope de tu grupo. Los grupos son: ${grupos}.`}
+/>
+
+Otras reglas de la experiencia (Anexo, 6.5):
+
+- Si trabajaste en dos lugares al mismo tiempo, ese tiempo cuenta una sola vez.
+- Si te sobra experiencia relacionada después de llegar al máximo, el excedente se cuenta como experiencia profesional o laboral. Al revés no.
+
+<DatoCar
+  hecho={HECHOS_CAR.jornadaParcial}
+  texto={`Si tu certificación indica una jornada de menos de ${HECHOS_CAR.jornadaParcial.valor.horasDiarias} horas diarias, el tiempo se calcula sumando las horas trabajadas y dividiendo por ${HECHOS_CAR.jornadaParcial.valor.horasDiarias}, sin pasar de ${HECHOS_CAR.jornadaParcial.valor.horasSemanalesMaximas} horas semanales.`}
+/>
+
+## Las vacantes reservadas para personas con discapacidad
+
+<DatoCar
+  hecho={HECHOS_CAR.pruebasReservaDiscapacidad}
+  texto={`En las vacantes reservadas para personas con discapacidad no se puntúa la experiencia: solo la educación adicional al mínimo, que pesa ${HECHOS_CAR.pruebasReservaDiscapacidad.valor[2].peso} % del puntaje total.`}
+/>
+
+## Resultados y reclamaciones
+
+Los resultados se publican en SIMO (Anexo, 7).
+
+<DatoCar
+  hecho={HECHOS_CAR.reclamaciones}
+  texto={`Contra los resultados de la valoración de antecedentes puedes reclamar por SIMO dentro de los ${HECHOS_CAR.reclamaciones.valor.antecedentes} días hábiles siguientes a su publicación.`}
+/>
+
+Como en la VRM, la reclamación no sirve para agregar ni cambiar documentos, y contra la decisión no procede ningún recurso (Anexo, 7.1).
+
+<RecuadroCorporacion id="cvc-antecedentes" titulo="En la CVC (Valle del Cauca)">
+
+Las reglas de arriba valen igual en la CVC. Lo propio está en los empleos de conducción y en los que no exigen experiencia:
+
+- Los conductores mecánicos de la CVC no presentan valoración de antecedentes (art. 19, parágrafo 1).
+- Su técnico administrativo con conducción sí la presenta, con la tabla propia del Acuerdo 198 (art. 16).
+
+<DatoCar
+  hecho={HECHOS_CAR.porCorporacion.cvc.pruebasEjecucionConAntecedentes}
+  texto={`En ese empleo, la valoración de antecedentes pesa ${HECHOS_CAR.porCorporacion.cvc.pruebasEjecucionConAntecedentes.valor.pruebas[3].peso} % del puntaje total.`}
+/>
+
+<DatoCar
+  hecho={HECHOS_CAR.porCorporacion.cvc.opec}
+  texto={`En la CVC, ${HECHOS_CAR.porCorporacion.cvc.opec.valor.sinExperiencia.abierto.empleos} empleos de la modalidad abierta y ${HECHOS_CAR.porCorporacion.cvc.opec.valor.sinExperiencia.ascenso.empleos} de ascenso no exigen experiencia. En ellos no hay valoración de antecedentes.`}
+/>
+
+</RecuadroCorporacion>
+
+## Qué hacer ahora
+
+- En el <a href={enlace('/empleos/')}>buscador de empleos</a>, revisa qué experiencia pide tu empleo: de eso dependen tus máximos y tu grupo.
+- Si te interesa la CVC, mira sus <a href={`${enlace('/empleos/')}#corporacion=cvc`}>empleos en el Valle del Cauca</a>.
+- Separa los documentos que cumplen el mínimo de los que suman puntos, y revisa que estos últimos se relacionen con las funciones del empleo.
+- Sigue con la siguiente lección: <a href={enlace('/ruta/reclamaciones-y-elegibles/')}>reclamaciones y listas de elegibles</a>.
