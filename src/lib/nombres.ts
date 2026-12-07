@@ -1,5 +1,5 @@
 import { PAQUETE } from '@concurso/paquete';
-import type { ComponentePractica, Contexto } from './esquemas';
+import { COMPONENTES_POR_AREA, type ComponentePractica, type Contexto } from './esquemas';
 
 /** Los nombres visibles de componentes, áreas y contextos los declara el paquete del concurso. */
 export const NOMBRES_COMPONENTE = Object.fromEntries(PAQUETE.componentes.map((c) => [c.id, c.nombre])) as Record<
@@ -9,9 +9,10 @@ export const NOMBRES_COMPONENTE = Object.fromEntries(PAQUETE.componentes.map((c)
 
 export const NOMBRES_AREA: Record<string, string> = PAQUETE.areas;
 
-export function nombreComponente(c: ComponentePractica, area: string): string {
-  if (c === 'disciplinar') {
-    return `Disciplinar: ${NOMBRES_AREA[area] ?? area}`;
+/** El nombre de un componente; si es `porArea` y hay área, con el área: "Disciplinar: Lengua Castellana". */
+export function nombreComponente(c: ComponentePractica, area: string | null): string {
+  if (COMPONENTES_POR_AREA.includes(c) && area !== null) {
+    return `${NOMBRES_COMPONENTE[c]}: ${NOMBRES_AREA[area] ?? area}`;
   }
   return NOMBRES_COMPONENTE[c];
 }

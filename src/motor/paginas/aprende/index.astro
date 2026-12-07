@@ -1,8 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
-import Base from '../../layouts/Base.astro';
+import Base from '@motor/layouts/Base.astro';
 import { PAQUETE } from '@concurso/paquete';
-import { enlace } from '../../lib/rutas';
+import { enlace } from '@motor/lib/rutas';
 
 const lecciones = (await getCollection('lecciones'))
   .filter((l) => l.id.startsWith('aprende/'))

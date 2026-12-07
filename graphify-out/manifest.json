@@ -1,19 +1,19 @@
 {
   "astro.config.mjs": {
-    "mtime": 1796587723.9689944,
-    "seen": 1796588063.6163442,
-    "ast_hash": "0bac6433c1ace03d525696440788fbdd",
+    "mtime": 1796604822.7461739,
+    "seen": 1796605223.7328682,
+    "ast_hash": "d02813883cb5ff0179ed69d9c209b50a",
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1796597201.227481,
-    "seen": 1796597808.0711594,
+    "mtime": 1796599899.1897304,
+    "seen": 1796605223.733856,
     "ast_hash": "214df7234133150f8d5535f4d4992e33",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
-    "mtime": 1796597270.8957615,
-    "seen": 1796597808.0711677,
+    "mtime": 1796599899.191741,
+    "seen": 1796605223.7338617,
     "ast_hash": "289fe99a4e4d28432eb0e35a393d640e",
     "semantic_hash": ""
   },
@@ -36,57 +36,57 @@
     "semantic_hash": ""
   },
   "tsconfig.json": {
-    "mtime": 1796595266.71493,
-    "seen": 1796595804.0780017,
+    "mtime": 1796599899.310818,
+    "seen": 1796605223.734316,
     "ast_hash": "43d14505d10869e61cd0ea3fb07647fd",
     "semantic_hash": ""
   },
   "vitest.config.ts": {
-    "mtime": 1796597599.6685839,
-    "seen": 1796597808.0715637,
+    "mtime": 1796599899.3128264,
+    "seen": 1796605223.734322,
     "ast_hash": "27727765a9005a1002c05cb2e1636ade",
     "semantic_hash": ""
   },
   "LICENSE-CONTENIDO.md": {
-    "mtime": 1796597237.2106278,
-    "seen": 1796597808.0715659,
+    "mtime": 1796599898.2480688,
+    "seen": 1796605223.7343264,
     "ast_hash": "b332fe72d9b18c922677e14cd76cade0",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796597250.645336,
-    "seen": 1796597808.0715675,
+    "mtime": 1796599898.2480688,
+    "seen": 1796605223.7343302,
     "ast_hash": "a59810e0a5b450f7644ddb09892993f9",
     "semantic_hash": ""
   },
   "src/content.config.ts": {
-    "mtime": 1796587027.494326,
-    "seen": 1796587282.9579053,
+    "mtime": 1796599899.207701,
+    "seen": 1796605223.7339013,
     "ast_hash": "668d1c607fa30e9868296485b7f8bcf9",
     "semantic_hash": ""
   },
   "src/lib/esquemas.ts": {
-    "mtime": 1796585628.816794,
-    "seen": 1796585729.606323,
-    "ast_hash": "0c4d3af8bf3def9b3e396e86e7542dcb",
+    "mtime": 1796604897.6317382,
+    "seen": 1796605223.7339673,
+    "ast_hash": "fe303eca91e15e4d8c9fd977620f9c8c",
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1796587799.204155,
-    "seen": 1796588063.6175478,
+    "mtime": 1796599899.2934606,
+    "seen": 1796605223.7341123,
     "ast_hash": "609a26da7cb871f48e2116bcec729972",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
-    "mtime": 1796586595.0217183,
-    "seen": 1796587282.9581387,
+    "mtime": 1796599899.2954748,
+    "seen": 1796605223.7341158,
     "ast_hash": "da2a3fe92140dabeec74b1b15c508e9a",
     "semantic_hash": ""
   },
   "tests/unit/esquemas.test.ts": {
-    "mtime": 1796585359.2458677,
-    "seen": 1796585729.606774,
-    "ast_hash": "217b9e61599a1a4108939b9c1741e9fb",
+    "mtime": 1796604708.0645368,
+    "seen": 1796605223.7342575,
+    "ast_hash": "59c3bee83ee7d845b500382be01331a7",
     "semantic_hash": ""
   },
   "src/components/AvisoBorrador.astro": {
@@ -96,8 +96,8 @@
     "semantic_hash": ""
   },
   "src/components/BotonAporte.astro": {
-    "mtime": 1796584674.3291821,
-    "seen": 1796584996.5699613,
+    "mtime": 1796599899.2061882,
+    "seen": 1796605223.7338846,
     "ast_hash": "896c3f65a81d6a7127820d71116c7ef3",
     "semantic_hash": ""
   },
@@ -108,8 +108,8 @@
     "semantic_hash": ""
   },
   "src/components/Navegacion.astro": {
-    "mtime": 1796587764.2131324,
-    "seen": 1796588063.6173508,
+    "mtime": 1796599899.207701,
+    "seen": 1796605223.7338934,
     "ast_hash": "ddfed8000afcbe35fd36249de7187f9c",
     "semantic_hash": ""
   },
@@ -120,14 +120,14 @@
     "semantic_hash": ""
   },
   "src/layouts/Base.astro": {
-    "mtime": 1796587764.2131324,
-    "seen": 1796588063.617395,
+    "mtime": 1796599899.2172709,
+    "seen": 1796605223.7339401,
     "ast_hash": "fe5f59518d74422b972c4164abad4bdd",
     "semantic_hash": ""
   },
   "src/layouts/Leccion.astro": {
-    "mtime": 1796584675.2692947,
-    "seen": 1796584996.5709221,
+    "mtime": 1796599899.2192843,
+    "seen": 1796605223.7339437,
     "ast_hash": "43f5edfa17a333dec4a46b758ab9ac94",
     "semantic_hash": ""
   },
@@ -150,8 +150,8 @@
     "semantic_hash": ""
   },
   "src/pages/ruta/index.astro": {
-    "mtime": 1796595337.333111,
-    "seen": 1796595804.0778906,
+    "mtime": 1796599899.2914476,
+    "seen": 1796605223.7341087,
     "ast_hash": "9f0836cd6cf35a8555d9e90d78798237",
     "semantic_hash": ""
   },
@@ -186,14 +186,14 @@
     "semantic_hash": ""
   },
   "src/lib/numeros.ts": {
-    "mtime": 1796587920.4547002,
-    "seen": 1796588063.6174357,
+    "mtime": 1796599899.2273371,
+    "seen": 1796605223.7339778,
     "ast_hash": "8c46e5a1665383be296a6ecdacd2028d",
     "semantic_hash": ""
   },
   "tests/unit/numeros.test.ts": {
-    "mtime": 1796587920.4702706,
-    "seen": 1796588063.6176736,
+    "mtime": 1796599899.3067975,
+    "seen": 1796605223.7342684,
     "ast_hash": "117f848c21f6b16c95fe73104584b33f",
     "semantic_hash": ""
   },
@@ -210,8 +210,8 @@
     "semantic_hash": ""
   },
   "tests/e2e/fichas.spec.ts": {
-    "mtime": 1796587799.2984579,
-    "seen": 1796588063.617589,
+    "mtime": 1796599899.301518,
+    "seen": 1796605223.7341595,
     "ast_hash": "1693f47085ffbe1337dd47161e9ed81c",
     "semantic_hash": ""
   },
@@ -246,8 +246,8 @@
     "semantic_hash": ""
   },
   ".github/workflows/desplegar.yml": {
-    "mtime": 1796597227.8749707,
-    "seen": 1796597808.0701494,
+    "mtime": 1796599898.2319272,
+    "seen": 1796605223.7328537,
     "ast_hash": "221aff67ff16abfff2a27c1faa2b931c",
     "semantic_hash": ""
   },
@@ -270,8 +270,8 @@
     "semantic_hash": ""
   },
   "src/islands/partes/Procedencia.tsx": {
-    "mtime": 1796584674.7369587,
-    "seen": 1796584996.5709157,
+    "mtime": 1796599899.2152574,
+    "seen": 1796605223.7339323,
     "ast_hash": "92a1934f24e65e4e492cf6a4fb5f88f4",
     "semantic_hash": ""
   },
@@ -282,15 +282,15 @@
     "semantic_hash": ""
   },
   "src/lib/banco.ts": {
-    "mtime": 1796585431.3476896,
-    "seen": 1796585729.6063,
-    "ast_hash": "c8e23326cda2cefea2e918310cc04e0f",
+    "mtime": 1796604897.6347315,
+    "seen": 1796605223.733956,
+    "ast_hash": "f4d06db5c7508f627f384e3077549889",
     "semantic_hash": ""
   },
   "src/lib/nombres.ts": {
-    "mtime": 1796585431.1138399,
-    "seen": 1796585729.6063316,
-    "ast_hash": "9ae2d12621a91dce63204ffc493b2166",
+    "mtime": 1796604897.6337328,
+    "seen": 1796605223.7339742,
+    "ast_hash": "12cd243a755969f794f2910dde4148b0",
     "semantic_hash": ""
   },
   "src/lib/practica.ts": {
@@ -306,8 +306,8 @@
     "semantic_hash": ""
   },
   "src/lib/progreso.ts": {
-    "mtime": 1796586095.4862125,
-    "seen": 1796586149.7104135,
+    "mtime": 1796599899.2364237,
+    "seen": 1796605223.7339942,
     "ast_hash": "ff59e8e6367e5856e02b497da6b6db7e",
     "semantic_hash": ""
   },
@@ -315,42 +315,6 @@
     "mtime": 1795622749.2141886,
     "seen": 1796584217.2728205,
     "ast_hash": "b2a7353d38cd5edf8323a7eee0159ec1",
-    "semantic_hash": ""
-  },
-  "src/pages/aprende/[...slug].astro": {
-    "mtime": 1795622749.2207212,
-    "seen": 1796584217.272835,
-    "ast_hash": "4e214a78e3ee1a768ed6a81dc399e10e",
-    "semantic_hash": ""
-  },
-  "src/pages/aprende/index.astro": {
-    "mtime": 1796587788.15395,
-    "seen": 1796588063.6174939,
-    "ast_hash": "14a770d317c8112da4f59b99a68fc7fb",
-    "semantic_hash": ""
-  },
-  "src/pages/entrenar/banco/[componente].json.ts": {
-    "mtime": 1796584676.023291,
-    "seen": 1796584996.5709922,
-    "ast_hash": "bdd894c4b03537dca0c461f782bd748f",
-    "semantic_hash": ""
-  },
-  "src/pages/entrenar/practica/[componente].astro": {
-    "mtime": 1796584676.648396,
-    "seen": 1796584996.5710003,
-    "ast_hash": "43611e963d81aa17e58f29fb35001364",
-    "semantic_hash": ""
-  },
-  "src/pages/entrenar/practica/index.astro": {
-    "mtime": 1796584676.5197482,
-    "seen": 1796584996.571002,
-    "ast_hash": "bc55e342fb0776f7c4cc5add713df10a",
-    "semantic_hash": ""
-  },
-  "src/pages/entrenar/tarjetas.json.ts": {
-    "mtime": 1796584677.0206485,
-    "seen": 1796584996.5710173,
-    "ast_hash": "548d619f1ace46a7dec26041ade27a4e",
     "semantic_hash": ""
   },
   "tests/e2e/aprende.spec.ts": {
@@ -372,8 +336,8 @@
     "semantic_hash": ""
   },
   "tests/e2e/datos/banco-prueba.ts": {
-    "mtime": 1796584677.5020561,
-    "seen": 1796584996.5711062,
+    "mtime": 1796599899.2995048,
+    "seen": 1796605223.7341514,
     "ast_hash": "ba8f402a9fa2f29dab784b15974b23b0",
     "semantic_hash": ""
   },
@@ -390,21 +354,21 @@
     "semantic_hash": ""
   },
   "tests/unit/banco.test.ts": {
-    "mtime": 1795622749.3583221,
-    "seen": 1796584217.2729933,
-    "ast_hash": "1d8ec0f2e3002afe4209e390d22f7c90",
+    "mtime": 1796604708.0707157,
+    "seen": 1796605223.7342145,
+    "ast_hash": "6903638156cb011c911f7f5ed9522c7f",
     "semantic_hash": ""
   },
   "tests/unit/entrenamiento.test.ts": {
-    "mtime": 1796586595.0257404,
-    "seen": 1796587282.9582467,
+    "mtime": 1796599899.3047862,
+    "seen": 1796605223.7342534,
     "ast_hash": "a9ad24dc518a94b6fd2e3a27ee71640e",
     "semantic_hash": ""
   },
   "tests/unit/nombres.test.ts": {
-    "mtime": 1795622749.3654504,
-    "seen": 1796584217.2730193,
-    "ast_hash": "48561153e1dfcbe5cc5578ff67c7050b",
+    "mtime": 1796604708.0677278,
+    "seen": 1796605223.7342644,
+    "ast_hash": "11e7e3e3cfa5660f1b9ffbfd018d12e1",
     "semantic_hash": ""
   },
   "tests/unit/practica.test.ts": {
@@ -414,8 +378,8 @@
     "semantic_hash": ""
   },
   "tests/unit/progreso.test.ts": {
-    "mtime": 1796586086.8417003,
-    "seen": 1796586149.7105832,
+    "mtime": 1796599899.3088076,
+    "seen": 1796605223.7342932,
     "ast_hash": "8d6f2feeb50f93b3394e298f7556a7e0",
     "semantic_hash": ""
   },
@@ -426,8 +390,8 @@
     "semantic_hash": ""
   },
   "src/islands/Repaso.tsx": {
-    "mtime": 1796584675.000113,
-    "seen": 1796584996.5709114,
+    "mtime": 1796599899.2152574,
+    "seen": 1796605223.7339237,
     "ast_hash": "c45e16d34d89f809ebe995c64be0047d",
     "semantic_hash": ""
   },
@@ -435,12 +399,6 @@
     "mtime": 1795622749.2121618,
     "seen": 1796584217.272817,
     "ast_hash": "64655ffb036a85b4ad50c709a6a0bff6",
-    "semantic_hash": ""
-  },
-  "src/pages/entrenar/repaso.astro": {
-    "mtime": 1796587788.1644378,
-    "seen": 1796588063.6175218,
-    "ast_hash": "296e0322e5272d6a81c7b88db5a33452",
     "semantic_hash": ""
   },
   "tests/e2e/repaso.spec.ts": {
@@ -456,8 +414,8 @@
     "semantic_hash": ""
   },
   "src/islands/Prueba.tsx": {
-    "mtime": 1796595337.3232925,
-    "seen": 1796595804.0777726,
+    "mtime": 1796599899.2132437,
+    "seen": 1796605223.7339191,
     "ast_hash": "34660159afb7ebb2cac91fd0851a105c",
     "semantic_hash": ""
   },
@@ -468,32 +426,20 @@
     "semantic_hash": ""
   },
   "src/lib/prueba.ts": {
-    "mtime": 1796587920.456708,
-    "seen": 1796588063.6174593,
+    "mtime": 1796599899.2384348,
+    "seen": 1796605223.7339978,
     "ast_hash": "e4ee94995308b0761819993b4a0cb469",
     "semantic_hash": ""
   },
   "src/lib/sesion-prueba.ts": {
-    "mtime": 1796586086.8417003,
-    "seen": 1796586149.710427,
+    "mtime": 1796599899.2399566,
+    "seen": 1796605223.734014,
     "ast_hash": "ab20ffa9c4ddcb367a8d3f6a497dbd84",
     "semantic_hash": ""
   },
-  "src/pages/entrenar/diagnostico.astro": {
-    "mtime": 1796587788.15395,
-    "seen": 1796588063.6175065,
-    "ast_hash": "edca22bd848436a853255d63cab46c0e",
-    "semantic_hash": ""
-  },
-  "src/pages/entrenar/simulacro.astro": {
-    "mtime": 1796587788.1644378,
-    "seen": 1796588063.6175234,
-    "ast_hash": "97ebd22fe7279f07f33e4e208e50fb72",
-    "semantic_hash": ""
-  },
   "tests/e2e/prueba.spec.ts": {
-    "mtime": 1796584677.6310995,
-    "seen": 1796584996.5711243,
+    "mtime": 1796599899.301518,
+    "seen": 1796605223.734186,
     "ast_hash": "196c4f39ade20eee7e4b2079d31c9642",
     "semantic_hash": ""
   },
@@ -504,14 +450,14 @@
     "semantic_hash": ""
   },
   "tests/unit/sesion-prueba.test.ts": {
-    "mtime": 1796586086.850557,
-    "seen": 1796586149.7105958,
+    "mtime": 1796599899.310818,
+    "seen": 1796605223.7343116,
     "ast_hash": "b019714e738b7cc8c1b0f9660bc73b7e",
     "semantic_hash": ""
   },
   "src/islands/Cuestionario.tsx": {
-    "mtime": 1796584674.484045,
-    "seen": 1796584996.570902,
+    "mtime": 1796599899.2097166,
+    "seen": 1796605223.7339056,
     "ast_hash": "544721c2c56966d26090894ea0be8a69",
     "semantic_hash": ""
   },
@@ -521,15 +467,9 @@
     "ast_hash": "0a93b695c29601465d4601c21ab4d09e",
     "semantic_hash": ""
   },
-  "src/pages/entrenar/cuestionario.astro": {
-    "mtime": 1796584676.1496768,
-    "seen": 1796584996.5709941,
-    "ast_hash": "ac86afe8cd4323afe2fb8b92a45c8866",
-    "semantic_hash": ""
-  },
   "tests/e2e/cuestionario.spec.ts": {
-    "mtime": 1796584677.3820813,
-    "seen": 1796584996.5711043,
+    "mtime": 1796599899.2974894,
+    "seen": 1796605223.734147,
     "ast_hash": "d49b6ff4a767119fd06626b4f5febd2b",
     "semantic_hash": ""
   },
@@ -540,27 +480,21 @@
     "semantic_hash": ""
   },
   "src/islands/MiRuta.tsx": {
-    "mtime": 1796587752.3319108,
-    "seen": 1796588063.6173666,
+    "mtime": 1796599899.2117293,
+    "seen": 1796605223.73391,
     "ast_hash": "db09c6e8c8d1df5e3c00025f3542f8b9",
     "semantic_hash": ""
   },
   "src/lib/dominio.ts": {
-    "mtime": 1796584675.3821774,
-    "seen": 1796584996.5709376,
+    "mtime": 1796599899.2212996,
+    "seen": 1796605223.733964,
     "ast_hash": "e01044e13fb5b2045d4fcab39e9a8718",
     "semantic_hash": ""
   },
   "src/lib/plan.ts": {
-    "mtime": 1796584675.5057352,
-    "seen": 1796584996.5709543,
+    "mtime": 1796599899.2343948,
+    "seen": 1796605223.7339816,
     "ast_hash": "cb78174da95eeb477a15ad99b52ec6de",
-    "semantic_hash": ""
-  },
-  "src/pages/entrenar/index.astro": {
-    "mtime": 1796595337.3293357,
-    "seen": 1796595804.0778732,
-    "ast_hash": "8673013cf4bb309b28a8fbd2667de21f",
     "semantic_hash": ""
   },
   "tests/e2e/mi-ruta.spec.ts": {
@@ -582,8 +516,8 @@
     "semantic_hash": ""
   },
   "src/pages/revision.astro": {
-    "mtime": 1796595337.331097,
-    "seen": 1796595804.077886,
+    "mtime": 1796599899.2914476,
+    "seen": 1796605223.7341006,
     "ast_hash": "68d4e7259eb539ec3069f819e74f7a31",
     "semantic_hash": ""
   },
@@ -600,1628 +534,1760 @@
     "semantic_hash": ""
   },
   "scripts/texto-paginas.mjs": {
-    "mtime": 1796595191.5246813,
-    "seen": 1796595804.077748,
+    "mtime": 1796599899.2021675,
+    "seen": 1796605223.73387,
     "ast_hash": "75a6ff685ae55164511b310cffad7cbe",
     "semantic_hash": ""
   },
   "concursos/docente-2026/concurso.ts": {
-    "mtime": 1795622748.6502626,
-    "seen": 1796584996.5699103,
+    "mtime": 1796599898.2759695,
+    "seen": 1796605223.7328758,
     "ast_hash": "9223b72e4e51f6ce3e9bedacf6c71645",
     "semantic_hash": ""
   },
   "concursos/docente-2026/entrenamiento.ts": {
-    "mtime": 1796595120.0020938,
-    "seen": 1796595804.0776439,
-    "ast_hash": "9c1f8510edf1551974149959ce51ce52",
+    "mtime": 1796604861.0370252,
+    "seen": 1796605223.7337012,
+    "ast_hash": "492d62b39c29ccd1f47b0db9b5ae6afe",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paquete.json": {
-    "mtime": 1796597499.1792617,
-    "seen": 1796597808.0710812,
-    "ast_hash": "168837e7e5ef8a29bb996ecf414d0939",
+    "mtime": 1796604795.8839219,
+    "seen": 1796605223.7337558,
+    "ast_hash": "0edc17252ba33290594b84e6f7f01d17",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paquete.ts": {
-    "mtime": 1796597474.5968676,
-    "seen": 1796597808.0710835,
-    "ast_hash": "fac8409a4ed2e3ec9e4caf5a82e64725",
+    "mtime": 1796604795.886922,
+    "seen": 1796605223.7337594,
+    "ast_hash": "10d4903254cf92c8e6b695f5d2ad5745",
     "semantic_hash": ""
   },
   "src/motor/elegir-paquete.mjs": {
-    "mtime": 1796584628.3206725,
-    "seen": 1796584996.570974,
-    "ast_hash": "460400d693e459a84f4ec26996de8b44",
+    "mtime": 1796604770.8643599,
+    "seen": 1796605223.7340176,
+    "ast_hash": "9c63a04a250dda2814bb37ba1f6da1f6",
     "semantic_hash": ""
   },
   "src/motor/paquete.ts": {
-    "mtime": 1796595337.3253052,
-    "seen": 1796595804.077851,
-    "ast_hash": "9541e080c97a321ad5517350f6fda4c9",
+    "mtime": 1796605016.2302208,
+    "seen": 1796605223.7340906,
+    "ast_hash": "dd17614478d9e4afb9e23f4c6d38e496",
     "semantic_hash": ""
   },
   "tests/unit/elegir-paquete.test.ts": {
-    "mtime": 1796584551.9512346,
-    "seen": 1796584996.571151,
-    "ast_hash": "a110cdf8fe455b82c25075051cb52888",
+    "mtime": 1796604668.7487946,
+    "seen": 1796605223.7342503,
+    "ast_hash": "8902133cb02516dab4e966d7463d86ce",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/competencias-blandas/el-agua-de-la-quebrada.yaml": {
-    "mtime": 1795622748.655364,
-    "seen": 1796587282.9572327,
+    "mtime": 1796599898.2799966,
+    "seen": 1796605223.7328808,
     "ast_hash": "c79c8c100a553b4fb3afbed21e2de3c7",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/competencias-blandas/el-apodo-en-el-descanso.yaml": {
-    "mtime": 1795622748.6715713,
-    "seen": 1796587282.9572356,
+    "mtime": 1796599898.2799966,
+    "seen": 1796605223.7328856,
     "ast_hash": "1dfdd627ff1231fce39c84104f10fe0b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/competencias-blandas/los-equipos-de-la-clase.yaml": {
-    "mtime": 1795622748.6766057,
-    "seen": 1796587282.9572375,
+    "mtime": 1796599898.2825968,
+    "seen": 1796605223.7328892,
     "ast_hash": "592befcb214ee07f72296a6c28d3149a",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/competencias-blandas/una-propuesta-para-el-manual.yaml": {
-    "mtime": 1795622748.678618,
-    "seen": 1796587282.9572399,
+    "mtime": 1796599898.2836075,
+    "seen": 1796605223.732893,
     "ast_hash": "b7baa278d961d69684b9e1edee85976b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/disciplinar/lengua-castellana/dos-titulares-del-mismo-hecho.yaml": {
-    "mtime": 1795622748.6806283,
-    "seen": 1796587282.957248,
+    "mtime": 1796599898.2856176,
+    "seen": 1796605223.7328966,
     "ast_hash": "9a3683a387642721c566a83fa2151270",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/disciplinar/lengua-castellana/la-cancion-del-boga.yaml": {
-    "mtime": 1795622748.6819065,
-    "seen": 1796587282.957256,
+    "mtime": 1796599898.2856176,
+    "seen": 1796605223.7329023,
     "ast_hash": "675c88b6382c0798c7a6cf44ef866f2b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/disciplinar/lengua-castellana/la-emisora-de-la-vereda.yaml": {
-    "mtime": 1795622748.6859303,
-    "seen": 1796587282.957258,
+    "mtime": 1796599898.2876296,
+    "seen": 1796605223.7329082,
     "ast_hash": "24b8c25eafb753e5ef3f5c3bdae7d598",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/disciplinar/lengua-castellana/relatos-de-la-lluvia.yaml": {
-    "mtime": 1795622748.6859303,
-    "seen": 1796587282.9572601,
+    "mtime": 1796599898.2916522,
+    "seen": 1796605223.7329142,
     "ast_hash": "e4f011ecd2ae88b4eb4e8d97eea6cbb6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/lectura-critica/aviso-semana-de-la-lectura-accesible.yaml": {
-    "mtime": 1795622748.687943,
-    "seen": 1796587282.9572618,
+    "mtime": 1796599898.2936628,
+    "seen": 1796605223.732918,
     "ast_hash": "e310f8862d216a69a1b5da131826fe15",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/lectura-critica/columna-la-cosecha-tambien-ensena.yaml": {
-    "mtime": 1795622748.689954,
-    "seen": 1796587282.9572635,
+    "mtime": 1796599898.2956731,
+    "seen": 1796605223.7329216,
     "ast_hash": "56438498df06f8594b67df2ce6a5945d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/lectura-critica/cuento-los-nombres-del-rio.yaml": {
-    "mtime": 1795622748.6939766,
-    "seen": 1796587282.957265,
+    "mtime": 1796599898.3002436,
+    "seen": 1796605223.7329254,
     "ast_hash": "901cbab1216bac16c40ece48e20aac7c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/lectura-critica/leer-en-dos-lenguas-en-la-guajira.yaml": {
-    "mtime": 1795622748.6939766,
-    "seen": 1796587282.957273,
+    "mtime": 1796599898.3022573,
+    "seen": 1796605223.7329307,
     "ast_hash": "280c713b9c0c72a78c2f7c37c348d776",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/pedagogico/cronicas-del-regreso.yaml": {
-    "mtime": 1795622748.6977384,
-    "seen": 1796587282.957275,
+    "mtime": 1796599898.3042705,
+    "seen": 1796605223.732936,
     "ast_hash": "bc6b8c9785397a02d3f424c31fdc4bd9",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/pedagogico/la-lista-en-el-grupo-de-las-familias.yaml": {
-    "mtime": 1795622748.6997502,
-    "seen": 1796587282.9572766,
+    "mtime": 1796599898.306284,
+    "seen": 1796605223.7329416,
     "ast_hash": "c8e78eaa21ca637e21a01684e4989993",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/pedagogico/las-notas-del-primer-periodo.yaml": {
-    "mtime": 1795622748.7037697,
-    "seen": 1796587282.9572785,
+    "mtime": 1796599898.3072963,
+    "seen": 1796605223.7329473,
     "ast_hash": "3605aaebb3e7bb0e021a697419d68da2",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/pedagogico/una-guia-de-cronicas-para-todo-el-grupo.yaml": {
-    "mtime": 1795622748.7057784,
-    "seen": 1796587282.95728,
+    "mtime": 1796599898.3251429,
+    "seen": 1796605223.7329524,
     "ast_hash": "94af1cdac1d69b1d59486330cc177d5d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/pedagogico/voces-del-manglar.yaml": {
-    "mtime": 1795622748.7092998,
-    "seen": 1796587282.9572883,
+    "mtime": 1796599898.3251429,
+    "seen": 1796605223.7329571,
     "ast_hash": "55d1c200f5408b9b6fe83798c58b6f52",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/razonamiento-cuantitativo/asistencia-en-una-semana-de-lluvias.yaml": {
-    "mtime": 1795622748.711311,
-    "seen": 1796587282.95729,
+    "mtime": 1796599898.3271542,
+    "seen": 1796605223.7329607,
     "ast_hash": "3c4e955d269a866239c29f99f87bda5d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/razonamiento-cuantitativo/el-restaurante-escolar-y-la-pesca.yaml": {
-    "mtime": 1795622748.7153327,
-    "seen": 1796587282.9572916,
+    "mtime": 1796599898.3376498,
+    "seen": 1796605223.7329643,
     "ast_hash": "f2266053a42148d99bae4f18f8723f15",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/razonamiento-cuantitativo/la-ruta-escolar-de-las-veredas.yaml": {
-    "mtime": 1795622748.7193544,
-    "seen": 1796587282.9572933,
+    "mtime": 1796599898.3407433,
+    "seen": 1796605223.732968,
     "ast_hash": "2baca4a7130f3bdc82bc9aedca21c7e9",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/razonamiento-cuantitativo/matricula-de-cuatro-sedes.yaml": {
-    "mtime": 1795622748.7311645,
-    "seen": 1796587282.957295,
+    "mtime": 1796599898.3427536,
+    "seen": 1796605223.7329721,
     "ast_hash": "6a3710baba455aa2cd1b0a663876f49c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/razonamiento-cuantitativo/presupuesto-de-una-salida-pedagogica.yaml": {
-    "mtime": 1795622748.736198,
-    "seen": 1796587282.957303,
+    "mtime": 1796599898.3447628,
+    "seen": 1796605223.732976,
     "ast_hash": "7c5e3c87d40dffae4205b0e962e88307",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/acuerdo-245-2026-cartago.yaml": {
-    "mtime": 1795198324.4648194,
-    "seen": 1796587282.9573047,
+    "mtime": 1796599898.364858,
+    "seen": 1796605223.7329798,
     "ast_hash": "877b361f34e149a8da6f2fc91c21a725",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/acuerdo-259-2026-antioquia.yaml": {
-    "mtime": 1795234666.6868782,
-    "seen": 1796587282.9573066,
+    "mtime": 1796599898.364858,
+    "seen": 1796605223.7329836,
     "ast_hash": "cad1f354440e13b69dd0b60cb1630089",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/acuerdo-261-2026-santander.yaml": {
-    "mtime": 1795234666.688895,
-    "seen": 1796587282.957308,
+    "mtime": 1796599898.3668692,
+    "seen": 1796605223.7329872,
     "ast_hash": "0d4258911e6ddc8208441d4b10dbe9c8",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/acuerdo-268-2026-tulua.yaml": {
-    "mtime": 1795198324.1993265,
-    "seen": 1796587282.9573097,
+    "mtime": 1796599898.3688805,
+    "seen": 1796605223.7329907,
     "ast_hash": "5b303019f94615a1c602e7cb8649f3a9",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/acuerdo-270-2026-bogota.yaml": {
-    "mtime": 1795198324.1343822,
-    "seen": 1796587282.9573116,
+    "mtime": 1796599898.3706348,
+    "seen": 1796605223.7329946,
     "ast_hash": "5d51757c6b519c0e4f812adf8f8add66",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/acuerdo-286-2026-buga.yaml": {
-    "mtime": 1795198324.528436,
-    "seen": 1796587282.9573202,
+    "mtime": 1796599898.3726463,
+    "seen": 1796605223.7329981,
     "ast_hash": "e65fdb1371403f999ad568415b2ce312",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/acuerdo-293-2026-norte-de-santander.yaml": {
-    "mtime": 1795234666.6868782,
-    "seen": 1796587282.957322,
+    "mtime": 1796599898.3746583,
+    "seen": 1796605223.7330017,
     "ast_hash": "f292e25a866cfd2e4c1249ca3074c7d4",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/acuerdo-296-2026-valle.yaml": {
-    "mtime": 1795198324.3040984,
-    "seen": 1796587282.9573236,
+    "mtime": 1796599898.3827095,
+    "seen": 1796605223.733005,
     "ast_hash": "0498a32a5d3f49af839cdbe256404f2c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/acuerdo-300-2026-cali.yaml": {
-    "mtime": 1795198324.3925526,
-    "seen": 1796587282.9573252,
+    "mtime": 1796599898.3827095,
+    "seen": 1796605223.7330089,
     "ast_hash": "d4f70ba15dae04182534d8604e8c2405",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/anexo-tecnico-2026.yaml": {
-    "mtime": 1795198843.3990898,
-    "seen": 1796587282.9573267,
+    "mtime": 1796599898.3827095,
+    "seen": 1796605223.7330124,
     "ast_hash": "fee604a20e987542dc2d02dc6a0ac44b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/antioquia-mapa-regiones.yaml": {
-    "mtime": 1795234666.6989756,
-    "seen": 1796587282.9573345,
+    "mtime": 1796599898.3847225,
+    "seen": 1796605223.7330158,
     "ast_hash": "23fe44483cb7a782da7a9f39ffb1bf45",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/banrep-boletin-obeso-1983.yaml": {
-    "mtime": 1795622748.738229,
-    "seen": 1796587282.9573364,
+    "mtime": 1796599898.386478,
+    "seen": 1796605223.733019,
     "ast_hash": "511da596280797d07ce12bbdc166c75f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/cnsc-avisos-docentes-2026.yaml": {
-    "mtime": 1795220084.0297973,
-    "seen": 1796587282.9573379,
+    "mtime": 1796599898.386478,
+    "seen": 1796605223.7330227,
     "ast_hash": "811ae3410ded01e9525bc825eabde05e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/conmerito-simulacros-2026.yaml": {
-    "mtime": 1795622748.738229,
-    "seen": 1796587282.9573393,
+    "mtime": 1796599898.3884912,
+    "seen": 1796605223.733026,
     "ast_hash": "aca0857d67154d8caba0c9b8172dda57",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/dane-proyecciones-area-departamental.yaml": {
-    "mtime": 1795234666.6909137,
-    "seen": 1796587282.957341,
+    "mtime": 1796599898.3884912,
+    "seen": 1796605223.7330296,
     "ast_hash": "d79e816f5fb95fdb237d3f13b290f147",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/dane-proyecciones-area-municipal.yaml": {
-    "mtime": 1795234666.6909137,
-    "seen": 1796587282.9573426,
+    "mtime": 1796599898.3982291,
+    "seen": 1796605223.733033,
     "ast_hash": "9db07b02ca8f59b982ae32307a0cf9a0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/decreto-1075-2015.yaml": {
-    "mtime": 1795622748.7402458,
-    "seen": 1796587282.957351,
+    "mtime": 1796599898.4002411,
+    "seen": 1796605223.7330363,
     "ast_hash": "5ca554ff54d2a40e84b381bf0d6f9da6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/decreto-1290-2009.yaml": {
-    "mtime": 1795622748.7402458,
-    "seen": 1796587282.9573524,
+    "mtime": 1796599898.4022527,
+    "seen": 1796605223.7330399,
     "ast_hash": "0a61a9a41a769a50b93c315b565b4608",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/decreto-1421-2017.yaml": {
-    "mtime": 1795622748.7422576,
-    "seen": 1796587282.9573607,
+    "mtime": 1796599898.4042635,
+    "seen": 1796605223.7330432,
     "ast_hash": "e11be983838b57b7a91664dcd5094d98",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/decreto-2035-2005.yaml": {
-    "mtime": 1795231978.4122279,
-    "seen": 1796587282.9573622,
+    "mtime": 1796599898.4062736,
+    "seen": 1796605223.7330465,
     "ast_hash": "184b9c9fe1f81f7d89b5e534a59bd840",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/decreto-ley-1278-2002.yaml": {
-    "mtime": 1795231975.5529363,
-    "seen": 1796587282.9573636,
+    "mtime": 1796599898.4062736,
+    "seen": 1796605223.7330499,
     "ast_hash": "3a99c16ea549b835180f5220b6f4cf79",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/icfes-cuadernillo-lectura-critica-saber-pro-2026.yaml": {
-    "mtime": 1795622748.7442856,
-    "seen": 1796587282.9573655,
+    "mtime": 1796599898.4082823,
+    "seen": 1796605223.7330532,
     "ast_hash": "01e540095e280a8e600cd8a6baf3ef3b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/icfes-marco-lectura-critica-2021.yaml": {
-    "mtime": 1795622748.7442856,
-    "seen": 1796587282.957367,
+    "mtime": 1796599898.4082823,
+    "seen": 1796605223.7330568,
     "ast_hash": "369cddf2137ac956ff1959dcb147e268",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/icfes-marco-razonamiento-cuantitativo-2023.yaml": {
-    "mtime": 1795622748.7462974,
-    "seen": 1796587282.9573898,
+    "mtime": 1796599898.4102917,
+    "seen": 1796605223.7330601,
     "ast_hash": "c6e37b1156543dc827a20ad05c7f208d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/ley-1098-2006.yaml": {
-    "mtime": 1795622748.7483084,
-    "seen": 1796587282.9573915,
+    "mtime": 1796599898.4143114,
+    "seen": 1796605223.7330635,
     "ast_hash": "9ed3517a9709f97787b268177c0f0a76",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/ley-115-1994.yaml": {
-    "mtime": 1795622748.7503176,
-    "seen": 1796587282.9573934,
+    "mtime": 1796599898.4163218,
+    "seen": 1796605223.7330666,
     "ast_hash": "63a3ed74e8ac5f7c75ab4f112c5650c3",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/ley-1381-2010.yaml": {
-    "mtime": 1795622748.7503176,
-    "seen": 1796587282.9573946,
+    "mtime": 1796599898.4180763,
+    "seen": 1796605223.73307,
     "ast_hash": "40aeb7254b9535e2bde5827ed9ef9912",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/ley-1620-2013.yaml": {
-    "mtime": 1795622748.7523267,
-    "seen": 1796587282.957404,
+    "mtime": 1796599898.4200895,
+    "seen": 1796605223.733073,
     "ast_hash": "6fd20357ea37c3b792a895553738f140",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/ley-23-1982.yaml": {
-    "mtime": 1795622748.7523267,
-    "seen": 1796587282.9574053,
+    "mtime": 1796599898.424113,
+    "seen": 1796605223.7330763,
     "ast_hash": "e29db7efbab4e74463384ed82fa31352",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/ley-599-2000.yaml": {
-    "mtime": 1795622748.7543375,
-    "seen": 1796587282.957407,
+    "mtime": 1796599898.4261248,
+    "seen": 1796605223.73308,
     "ast_hash": "cb72d58cfd17d845be49b00742142edf",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/men-dba-lenguaje-2016.yaml": {
-    "mtime": 1795622748.755885,
-    "seen": 1796587282.9574084,
+    "mtime": 1796599898.4281356,
+    "seen": 1796605223.7330828,
     "ast_hash": "20b44582ffbaf40dbfa5b761f6f3ad1c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/men-estadisticas-educacion-municipio.yaml": {
-    "mtime": 1795234666.688895,
-    "seen": 1796587282.95741,
+    "mtime": 1796599898.4301467,
+    "seen": 1796605223.733086,
     "ast_hash": "5e38e9cc7e1089f534fb09db1e86aac2",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/men-estandares-lenguaje-2006.yaml": {
-    "mtime": 1795622748.7580166,
-    "seen": 1796587282.9574118,
+    "mtime": 1796599898.4480157,
+    "seen": 1796605223.7330902,
     "ast_hash": "0c1484d37be8de4a957e1e654579e755",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/men-lineamientos-lengua-castellana-1998.yaml": {
-    "mtime": 1795622748.760028,
-    "seen": 1796587282.95742,
+    "mtime": 1796599898.4517803,
+    "seen": 1796605223.7330933,
     "ast_hash": "49ad9efb0b7e01f61ab24375fd4904c0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/mincultura-caracterizacion-wayuu.yaml": {
-    "mtime": 1795622748.7620385,
-    "seen": 1796587282.9574215,
+    "mtime": 1796599898.453792,
+    "seen": 1796605223.7330966,
     "ast_hash": "d85ec08f7c4c426be987fe0ceada5b08",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/nds-plan-desarrollo-2024-2027.yaml": {
-    "mtime": 1795235531.2559547,
-    "seen": 1796587282.9574234,
+    "mtime": 1796599898.4559698,
+    "seen": 1796605223.7331,
     "ast_hash": "7fd7622f8bf12580bc20e30cdd2fb8ff",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/obeso-cantos-populares-1877.yaml": {
-    "mtime": 1795622748.7620385,
-    "seen": 1796587282.9574249,
+    "mtime": 1796599898.4579818,
+    "seen": 1796605223.7331035,
     "ast_hash": "7f6c73dce48220a8370222206ca5f9be",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/res-cnsc-11673-2026.yaml": {
-    "mtime": 1795198324.639472,
-    "seen": 1796587282.9574268,
+    "mtime": 1796599898.4599938,
+    "seen": 1796605223.7331069,
     "ast_hash": "1c5afecf2861b1a7cd47b5420f853380",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/res-men-3842-2022.yaml": {
-    "mtime": 1795198324.7611957,
-    "seen": 1796587282.9574347,
+    "mtime": 1796599898.4620063,
+    "seen": 1796605223.7331102,
     "ast_hash": "d1379267de38f7099d7842a87831b6ab",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/santander-provincias-2019.yaml": {
-    "mtime": 1795235533.96506,
-    "seen": 1796587282.9574363,
+    "mtime": 1796599898.4657729,
+    "seen": 1796605223.7331133,
     "ast_hash": "61b6ab3255c526f0cd79c11f0238fdf8",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/simo-opec-2026.yaml": {
-    "mtime": 1795217191.8578787,
-    "seen": 1796587282.957438,
+    "mtime": 1796599898.4677808,
+    "seen": 1796605223.733118,
     "ast_hash": "6d4e6ff7c6c1f19b3f11eb22600eb797",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/terridata-cali-poblacion-etnica.yaml": {
-    "mtime": 1795234666.6909137,
-    "seen": 1796587282.9574392,
+    "mtime": 1796599898.4692907,
+    "seen": 1796605223.7331235,
     "ast_hash": "52eb159535ff8f22340e965d01c449b0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/valle-ordenamiento-subregiones-2023.yaml": {
-    "mtime": 1795234666.6929324,
-    "seen": 1796587282.957441,
+    "mtime": 1796599898.4713008,
+    "seen": 1796605223.7331295,
     "ast_hash": "78e3c0d1b042e4bcc766855efd3a7e7b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/valle-subregion-norte.yaml": {
-    "mtime": 1795234666.6929324,
-    "seen": 1796587282.9574425,
+    "mtime": 1796599898.4753208,
+    "seen": 1796605223.7331336,
     "ast_hash": "a70ae624c0d30252d6a750e9f35e4945",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/w3c-wcag-22.yaml": {
-    "mtime": 1795622748.7640505,
-    "seen": 1796587282.9574504,
+    "mtime": 1796599898.477332,
+    "seen": 1796605223.733137,
     "ast_hash": "b3cd01ffaa6fefe73c10ef9daa31b432",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fuentes/w3c-wcag2ict-22.yaml": {
-    "mtime": 1795622748.7660594,
-    "seen": 1796587282.9574523,
+    "mtime": 1796599898.4793415,
+    "seen": 1796605223.73314,
     "ast_hash": "9f56a5e9a8edcc74c2b1477dc8dae7a2",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-1-lo-primero.yaml": {
-    "mtime": 1795622748.809381,
-    "seen": 1796587282.957454,
+    "mtime": 1796599898.657031,
+    "seen": 1796605223.733144,
     "ast_hash": "eaca55dbcb70e42fd7a09a5e0a685525",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-2-por-que-tipo-i.yaml": {
-    "mtime": 1795622748.8113945,
-    "seen": 1796587282.9574556,
+    "mtime": 1796599898.657031,
+    "seen": 1796605223.7331495,
     "ast_hash": "6075f5acd237a136290c3e901e282ba4",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-3-los-mediadores.yaml": {
-    "mtime": 1795622748.8134067,
-    "seen": 1796587282.957457,
+    "mtime": 1796599898.659045,
+    "seen": 1796605223.7331543,
     "ast_hash": "254625786e769120c63bbef70c4acd76",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-4-cuando-se-repite.yaml": {
-    "mtime": 1795622748.815421,
-    "seen": 1796587282.9574587,
+    "mtime": 1796599898.663069,
+    "seen": 1796605223.733159,
     "ast_hash": "e33fd1c975c86b895f5c5e004c15e77a",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-1-lo-que-cuenta-samuel.yaml": {
-    "mtime": 1795622748.8164308,
-    "seen": 1796587282.9574666,
+    "mtime": 1796599898.665079,
+    "seen": 1796605223.7331645,
     "ast_hash": "f1b73c256ca5582edd19d87674f295e3",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-2-con-quien-planear.yaml": {
-    "mtime": 1795622748.8184576,
-    "seen": 1796587282.9574685,
+    "mtime": 1796599898.665079,
+    "seen": 1796605223.7331688,
     "ast_hash": "14897ef36748072540ea1824de878fc9",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-3-acuerdos-del-curso.yaml": {
-    "mtime": 1795622748.8184576,
-    "seen": 1796587282.9574766,
+    "mtime": 1796599898.6670933,
+    "seen": 1796605223.7331727,
     "ast_hash": "11787d45b1b0b2433fbaa1e6e584a01c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-4-la-peticion-de-la-madre.yaml": {
-    "mtime": 1795622748.8204672,
-    "seen": 1796587282.9574783,
+    "mtime": 1796599898.6670933,
+    "seen": 1796605223.7331762,
     "ast_hash": "2c7799f3387ef8927ce23b0498d7cff5",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-1-la-propuesta.yaml": {
-    "mtime": 1795622748.8224769,
-    "seen": 1796587282.9574802,
+    "mtime": 1796599898.669106,
+    "seen": 1796605223.7331796,
     "ast_hash": "2bd2a4eeec8a69cf80abda54f2ae83a4",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-2-quien-ajusta-el-manual.yaml": {
-    "mtime": 1795622748.8234847,
-    "seen": 1796587282.9574816,
+    "mtime": 1796599898.669106,
+    "seen": 1796605223.733183,
     "ast_hash": "80d8cf34d990268d79bada24171dff5b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-3-la-peticion-de-coordinacion.yaml": {
-    "mtime": 1795622748.8254964,
-    "seen": 1796587282.9574838,
+    "mtime": 1796599898.6708605,
+    "seen": 1796605223.7331865,
     "ast_hash": "f99627d79c0e11e326d0c8872171431b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-4-a-la-salida-del-colegio.yaml": {
-    "mtime": 1795622748.8275073,
-    "seen": 1796587282.9574919,
+    "mtime": 1796599898.6728723,
+    "seen": 1796605223.7331896,
     "ast_hash": "1bf5f8b79241f99ad93ea5d0e0eee975",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-1-dos-proyectos.yaml": {
-    "mtime": 1795622748.8285165,
-    "seen": 1796587282.9574935,
+    "mtime": 1796599898.6728723,
+    "seen": 1796605223.733193,
     "ast_hash": "420e3e13cd940684adbd05d9b603fb8b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-2-la-primera-reunion.yaml": {
-    "mtime": 1795622748.8300776,
-    "seen": 1796587282.957495,
+    "mtime": 1796599898.674883,
+    "seen": 1796605223.7331963,
     "ast_hash": "6b4767003b4fd2f436c90c78febe6cc5",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-3-una-parte-pendiente.yaml": {
-    "mtime": 1795622748.8321033,
-    "seen": 1796587282.9574966,
+    "mtime": 1796599898.674883,
+    "seen": 1796605223.7331996,
     "ast_hash": "9b3930047ee7513c8bac46045b96a6a3",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-1-por-que-escribe-asi.yaml": {
-    "mtime": 1795622748.834113,
-    "seen": 1796587282.957498,
+    "mtime": 1796599898.676894,
+    "seen": 1796605223.733203,
     "ast_hash": "1aa6ad983d675774a7a5ba2f8d5a0451",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-2-errores-o-variante.yaml": {
-    "mtime": 1795622748.837131,
-    "seen": 1796587282.9574997,
+    "mtime": 1796599898.6789045,
+    "seen": 1796605223.7332065,
     "ast_hash": "828767081146c60c8bae10bfd6a5b19a",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-3-la-musica-del-poema.yaml": {
-    "mtime": 1795622748.85827,
-    "seen": 1796587282.9575078,
+    "mtime": 1796599898.6809156,
+    "seen": 1796605223.7332098,
     "ast_hash": "948dc7a2eb645b95bf7aad7614af83a9",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/el-cuento-y-el-corto.yaml": {
-    "mtime": 1795622748.8602805,
-    "seen": 1796587282.9575093,
+    "mtime": 1796599898.6809156,
+    "seen": 1796605223.7332134,
     "ast_hash": "20ccc4cecb058b5bf1c7ab8743633997",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-1-para-el-oido.yaml": {
-    "mtime": 1795622748.8628125,
-    "seen": 1796587282.9575112,
+    "mtime": 1796599898.6829278,
+    "seen": 1796605223.733217,
     "ast_hash": "587e546d113884c49382c636833fa7fa",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-2-gracias-a-la-junta.yaml": {
-    "mtime": 1795622748.8628125,
-    "seen": 1796587282.9575126,
+    "mtime": 1796599898.6829278,
+    "seen": 1796605223.7332206,
     "ast_hash": "742a2e708e872022b4845411cc92565e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-3-lo-que-pidio-dona-ermelina.yaml": {
-    "mtime": 1795622748.8648393,
-    "seen": 1796587282.9575145,
+    "mtime": 1796599898.684937,
+    "seen": 1796605223.733224,
     "ast_hash": "99adf7e3d3c30e980fee12bce76ab663",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/relatos-1-el-primer-borrador.yaml": {
-    "mtime": 1795622748.8668501,
-    "seen": 1796587282.9575226,
+    "mtime": 1796599898.698248,
+    "seen": 1796605223.7332275,
     "ast_hash": "2e9aef70ce1a5aa76a714781e382999c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/relatos-2-las-risas.yaml": {
-    "mtime": 1795622748.8683605,
-    "seen": 1796587282.9575245,
+    "mtime": 1796599898.7321205,
+    "seen": 1796605223.7332308,
     "ast_hash": "910d46f65f874449d61f85c8ac2d12e0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/relatos-3-tres-versiones.yaml": {
-    "mtime": 1795622748.8703709,
-    "seen": 1796587282.9575326,
+    "mtime": 1796599898.7338722,
+    "seen": 1796605223.7332342,
     "ast_hash": "bd6118dc8e20603a5eea7874b03220cc",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/siglo-de-oro-con-pocos-libros.yaml": {
-    "mtime": 1795622748.8723817,
-    "seen": 1796587282.9575343,
+    "mtime": 1796599898.7338722,
+    "seen": 1796605223.7332377,
     "ast_hash": "bc24fbba3c72e9b39521fe164701ece6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-1-lo-que-cambia.yaml": {
-    "mtime": 1795622748.875174,
-    "seen": 1796587282.957536,
+    "mtime": 1796599898.735882,
+    "seen": 1796605223.733241,
     "ast_hash": "bc7d7bf18b6657af35c01fa3b4aba0a7",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-2-una-semana-de-noticias.yaml": {
-    "mtime": 1795622748.875174,
-    "seen": 1796587282.9575377,
+    "mtime": 1796599898.735882,
+    "seen": 1796605223.7332447,
     "ast_hash": "397db56b82937cdb6f9d2cb0048b988a",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-3-una-generalizacion.yaml": {
-    "mtime": 1795622748.8771863,
-    "seen": 1796587282.957539,
+    "mtime": 1796599898.7378926,
+    "seen": 1796605223.7332482,
     "ast_hash": "1125780a704af9d74ee09302570fba8f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/tres-preguntas-sobre-un-relato.yaml": {
-    "mtime": 1795622748.879199,
-    "seen": 1796587282.957547,
+    "mtime": 1796599898.7378926,
+    "seen": 1796605223.7332518,
     "ast_hash": "0ebfc6796e48a57aed6bce5cf25066c8",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/un-parrafo-con-ella.yaml": {
-    "mtime": 1795622748.883219,
-    "seen": 1796587282.9575489,
+    "mtime": 1796599898.7498603,
+    "seen": 1796605223.7332714,
     "ast_hash": "5818ce39bf6614a904b5ac3b00f5f6da",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/aviso-1-inscripcion-previa.yaml": {
-    "mtime": 1795622748.888255,
-    "seen": 1796587282.9575503,
+    "mtime": 1796599898.7538755,
+    "seen": 1796605223.7332754,
     "ast_hash": "0f9162884e11719e3f6fd973c832c005",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/aviso-2-interpretacion-en-lengua-de-senas.yaml": {
-    "mtime": 1795622748.8902647,
-    "seen": 1796587282.957552,
+    "mtime": 1796599898.755884,
+    "seen": 1796605223.7332792,
     "ast_hash": "9841058451343260559e578f64848c40",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/aviso-3-la-nota-al-pie.yaml": {
-    "mtime": 1795622748.8942971,
-    "seen": 1796587282.9575534,
+    "mtime": 1796599898.7573924,
+    "seen": 1796605223.7332826,
     "ast_hash": "2abeb6bcab60f62235b2f9922a12f7e5",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/aviso-4-acceso-al-taller.yaml": {
-    "mtime": 1795622748.8983288,
-    "seen": 1796587282.957555,
+    "mtime": 1796599898.759405,
+    "seen": 1796605223.7332861,
     "ast_hash": "95ad95b52a51554314b5aa6bf7ae9fee",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/cosecha-1-lo-que-hacen-hoy.yaml": {
-    "mtime": 1795622748.90034,
-    "seen": 1796587282.957563,
+    "mtime": 1796599898.7614162,
+    "seen": 1796605223.7332892,
     "ast_hash": "ca0c51021cb31364740ec71e961d3f6e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/cosecha-2-tesis.yaml": {
-    "mtime": 1795622748.9020927,
-    "seen": 1796587282.9575646,
+    "mtime": 1796599898.7634242,
+    "seen": 1796605223.7332928,
     "ast_hash": "c8778997c32a2dc9a12cfb69742410b0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/cosecha-3-funcion-de-la-objecion.yaml": {
-    "mtime": 1795622748.9046073,
-    "seen": 1796587282.9575663,
+    "mtime": 1796599898.7654345,
+    "seen": 1796605223.733296,
     "ast_hash": "561f84808264ccfadc4e28854c5cb276",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/cosecha-4-vacio-del-argumento.yaml": {
-    "mtime": 1795622748.9141786,
-    "seen": 1796587282.9575677,
+    "mtime": 1796599898.7674453,
+    "seen": 1796605223.7332993,
     "ast_hash": "602e661fbe469c2528f659030e870160",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/guajira-1-quien-decide.yaml": {
-    "mtime": 1795622748.9245553,
-    "seen": 1796587282.9575694,
+    "mtime": 1796599898.7694566,
+    "seen": 1796605223.7333028,
     "ast_hash": "d7b0faa87a82c0dcd71020c1af4a935c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/guajira-2-organizacion-del-texto.yaml": {
-    "mtime": 1795622748.9265666,
-    "seen": 1796587282.957571,
+    "mtime": 1796599898.771472,
+    "seen": 1796605223.7333064,
     "ast_hash": "6b037a59c51aaf3ee4a7e90d17dddb6c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/guajira-3-respuesta-a-una-objecion.yaml": {
-    "mtime": 1795622748.9285772,
-    "seen": 1796587282.957579,
+    "mtime": 1796599898.7734852,
+    "seen": 1796605223.73331,
     "ast_hash": "361ed0c7819030f0cbd11a34aee1d081",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-1-la-tarea-de-la-grabadora.yaml": {
-    "mtime": 1795622748.930589,
-    "seen": 1796587282.9575808,
+    "mtime": 1796599898.7775104,
+    "seen": 1796605223.7333136,
     "ast_hash": "f69ec40338c7eb24c191a5e766d15428",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-2-la-linea-sin-letrero.yaml": {
-    "mtime": 1795622748.9326005,
-    "seen": 1796587282.9575825,
+    "mtime": 1796599898.7795217,
+    "seen": 1796605223.7333176,
     "ast_hash": "10478aa70e0a7d297ac8ec5ab39cffb3",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-3-el-silencio-de-la-abuela.yaml": {
-    "mtime": 1795622748.9336095,
-    "seen": 1796587282.957584,
+    "mtime": 1796599898.7812784,
+    "seen": 1796605223.7333217,
     "ast_hash": "7acd567b1c2d069183364615d10d15a9",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-4-el-gesto-del-padre.yaml": {
-    "mtime": 1795622748.9356189,
-    "seen": 1796587282.9575853,
+    "mtime": 1796599898.8087306,
+    "seen": 1796605223.7333267,
     "ast_hash": "724d3e921d9c263c4dbb0038e6b9bc01",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-5-la-memoria-del-lugar.yaml": {
-    "mtime": 1795622748.93952,
-    "seen": 1796587282.957587,
+    "mtime": 1796599898.8225467,
+    "seen": 1796605223.73333,
     "ast_hash": "6f722ed9119bf20d27bd0054ffec0799",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-1-planear-para-todos.yaml": {
-    "mtime": 1795622748.9405298,
-    "seen": 1796587282.957595,
+    "mtime": 1796599898.8245552,
+    "seen": 1796605223.7333353,
     "ast_hash": "561701585d47092042714704c3385d2d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-2-el-piar-de-daniela.yaml": {
-    "mtime": 1795622748.9425578,
-    "seen": 1796587282.957597,
+    "mtime": 1796599898.826566,
+    "seen": 1796605223.7333388,
     "ast_hash": "f4bd9c9170938477f425422b21f915cf",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-3-la-guia-digital.yaml": {
-    "mtime": 1795622748.946584,
-    "seen": 1796587282.9575987,
+    "mtime": 1796599898.8283179,
+    "seen": 1796605223.7333424,
     "ast_hash": "c3257e597f58e192693e48094614a995",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/lista-1-el-grupo-de-las-familias.yaml": {
-    "mtime": 1795622748.9485967,
-    "seen": 1796587282.9576006,
+    "mtime": 1796599898.8283179,
+    "seen": 1796605223.7333457,
     "ast_hash": "0ff099398adc0920bf92b6a53d368a5f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/lista-2-despues-del-diagnostico.yaml": {
-    "mtime": 1795622748.949612,
-    "seen": 1796587282.9576023,
+    "mtime": 1796599898.8303287,
+    "seen": 1796605223.7333508,
     "ast_hash": "0677fc691ac7c94efe6e488ead7daaa7",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/lista-3-de-pie-al-fondo.yaml": {
-    "mtime": 1795622748.9516282,
-    "seen": 1796587282.9576101,
+    "mtime": 1796599898.8303287,
+    "seen": 1796605223.7333562,
     "ast_hash": "2e3c91090b5f53f52167c59f08cbe3e6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/manglar-1-el-papel-de-dona-eusebia.yaml": {
-    "mtime": 1795622748.9541533,
-    "seen": 1796587282.957612,
+    "mtime": 1796599898.8323376,
+    "seen": 1796605223.7333617,
     "ast_hash": "b4c40db51deb1d7b32ab5fa54e92385e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/manglar-2-en-el-plan-de-estudios.yaml": {
-    "mtime": 1795622748.9558637,
-    "seen": 1796587282.95762,
+    "mtime": 1796599898.8343496,
+    "seen": 1796605223.733366,
     "ast_hash": "8accaac939fcaa25b78ca38ea4d1bc0d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/manglar-3-diez-tabletas.yaml": {
-    "mtime": 1795622748.956893,
-    "seen": 1796587282.9576216,
+    "mtime": 1796599898.8343496,
+    "seen": 1796605223.733369,
     "ast_hash": "06ce55f951165a94e3f46f5b596da141",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-1-antes-de-reportar.yaml": {
-    "mtime": 1795622748.958925,
-    "seen": 1796587282.9576232,
+    "mtime": 1796599898.8363607,
+    "seen": 1796605223.7333724,
     "ast_hash": "bb40ac6357de84797faaef0fa59a2e85",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-2-la-hoja-de-calculo.yaml": {
-    "mtime": 1795622748.9609342,
-    "seen": 1796587282.957625,
+    "mtime": 1796599898.8363607,
+    "seen": 1796605223.7333765,
     "ast_hash": "c35217d8b7204d62e89a6ff2a0a7de69",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-3-la-visita-de-dona-gladys.yaml": {
-    "mtime": 1795622748.9629471,
-    "seen": 1796587282.9576263,
+    "mtime": 1796599898.8383708,
+    "seen": 1796605223.733381,
     "ast_hash": "6974496a56fb7a18e5129fd696207dd7",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-4-al-final-del-ano.yaml": {
-    "mtime": 1795622748.9629471,
-    "seen": 1796587282.9576344,
+    "mtime": 1796599898.8383708,
+    "seen": 1796605223.7333865,
     "ast_hash": "74549644f647b29ae553c11b4acd1372",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/regreso-1-el-orden-de-la-unidad.yaml": {
-    "mtime": 1795622748.9785883,
-    "seen": 1796587282.957636,
+    "mtime": 1796599898.8398814,
+    "seen": 1796605223.7333913,
     "ast_hash": "17f599ff96f22e8dde32a6823014fb88",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/regreso-2-los-borradores.yaml": {
-    "mtime": 1795622748.9806008,
-    "seen": 1796587282.9576378,
+    "mtime": 1796599898.8418922,
+    "seen": 1796605223.7333968,
     "ast_hash": "09a8877e8d85d8f0f7ecceb9d51e4761",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/regreso-3-la-abuela-de-keiner.yaml": {
-    "mtime": 1795622748.984629,
-    "seen": 1796587282.9576395,
+    "mtime": 1796599898.8418922,
+    "seen": 1796605223.733403,
     "ast_hash": "ccd87db316e749746dfcd375709cc1ce",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/taller-un-relato-que-preocupa.yaml": {
-    "mtime": 1795622748.9861403,
-    "seen": 1796587282.9576411,
+    "mtime": 1796599898.8439064,
+    "seen": 1796605223.7334085,
     "ast_hash": "7841bb70f56f37c4da50073310bc5ce7",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/almuerzos-1-combinaciones.yaml": {
-    "mtime": 1795622748.9896836,
-    "seen": 1796587282.9576428,
+    "mtime": 1796599898.8459167,
+    "seen": 1796605223.7334125,
     "ast_hash": "49609bf9da6a55fbaa51855fd41d6bfc",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/asistencia-1-el-jueves.yaml": {
-    "mtime": 1795622748.9896836,
-    "seen": 1796587282.957651,
+    "mtime": 1796599898.8459167,
+    "seen": 1796605223.733417,
     "ast_hash": "26d9f0a145f632b298051504126bcb56",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/asistencia-2-la-mediana.yaml": {
-    "mtime": 1795622748.9937215,
-    "seen": 1796587282.9576526,
+    "mtime": 1796599898.847926,
+    "seen": 1796605223.7334206,
     "ast_hash": "eef71cbbac14aecd2b072fd4305eae50",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/asistencia-3-un-numero-representativo.yaml": {
-    "mtime": 1795622748.9957345,
-    "seen": 1796587282.9576542,
+    "mtime": 1796599898.851945,
+    "seen": 1796605223.7334244,
     "ast_hash": "c41e1478d65ed5a5ef3db1ac24016f3e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/matricula-1-peso-de-la-central.yaml": {
-    "mtime": 1795622748.9977489,
-    "seen": 1796587282.957656,
+    "mtime": 1796599898.8539555,
+    "seen": 1796605223.7334278,
     "ast_hash": "5d86143d76bf153e7c2c3aada609b1f8",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/matricula-2-mayor-aumento-porcentual.yaml": {
-    "mtime": 1795622748.9997609,
-    "seen": 1796587282.9576573,
+    "mtime": 1796599898.8559663,
+    "seen": 1796605223.7334313,
     "ast_hash": "ba22d5a4504447fd853dec47e5a8ddeb",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/matricula-3-sumar-porcentajes.yaml": {
-    "mtime": 1795622748.9997609,
-    "seen": 1796587282.9576652,
+    "mtime": 1796599898.8657699,
+    "seen": 1796605223.733435,
     "ast_hash": "d5356730e00ce42ade318dceca7e5d49",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/restaurante-1-pescado-para-180.yaml": {
-    "mtime": 1795622749.0017748,
-    "seen": 1796587282.957667,
+    "mtime": 1796599898.8657699,
+    "seen": 1796605223.7334385,
     "ast_hash": "22dce9a4f7bbc622ff603593f38f8f4d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/restaurante-2-el-porcentaje-del-pescado.yaml": {
-    "mtime": 1795622749.0037894,
-    "seen": 1796587282.9576685,
+    "mtime": 1796599898.8677855,
+    "seen": 1796605223.733442,
     "ast_hash": "df977bb68c93d693a6041c1a49c19932",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/ruta-1-numero-de-viajes.yaml": {
-    "mtime": 1795622749.0037894,
-    "seen": 1796587282.9576705,
+    "mtime": 1796599898.8698003,
+    "seen": 1796605223.7334452,
     "ast_hash": "b8ebfdea37125aadd964906dca652b0f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/ruta-2-hora-del-tercer-viaje.yaml": {
-    "mtime": 1795622749.0058036,
-    "seen": 1796587282.9576719,
+    "mtime": 1796599898.8698003,
+    "seen": 1796605223.7334485,
     "ast_hash": "4437bdab661b81b3163c6fa007c6a3c0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/salida-1-costo-total.yaml": {
-    "mtime": 1795622749.0078175,
-    "seen": 1796587282.9576738,
+    "mtime": 1796599898.8716075,
+    "seen": 1796605223.733452,
     "ast_hash": "572b58ceb9d62dedb4e2817192f5a6c5",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/salida-2-costo-por-estudiante.yaml": {
-    "mtime": 1795622749.0098338,
-    "seen": 1796587282.957682,
+    "mtime": 1796599898.8716075,
+    "seen": 1796605223.7334557,
     "ast_hash": "0a41a6aa3eb41e0b6dc84d1cf1285019",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/sorteo-1-taller-de-huerta.yaml": {
-    "mtime": 1795622749.0115914,
-    "seen": 1796587282.9576838,
+    "mtime": 1796599898.873621,
+    "seen": 1796605223.733462,
     "ast_hash": "50f10389fb8eddc8d5eda876e33932ab",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/atencion-y-seguimiento.yaml": {
-    "mtime": 1795622749.0136058,
-    "seen": 1796587282.9576852,
+    "mtime": 1796599898.8753774,
+    "seen": 1796605223.7334661,
     "ast_hash": "ad9db7b2ed26ca0daf95e1e24a3f0ee0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/comite-escolar-de-convivencia.yaml": {
-    "mtime": 1795622749.0156195,
-    "seen": 1796587282.957687,
+    "mtime": 1796599898.879407,
+    "seen": 1796605223.7334697,
     "ast_hash": "ce4c9fa7655dfb40ad0c0f8960bdfcd5",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/componentes-de-la-ruta.yaml": {
-    "mtime": 1795622749.0176284,
-    "seen": 1796587282.9576883,
+    "mtime": 1796599898.8873453,
+    "seen": 1796605223.7334745,
     "ast_hash": "231f3d04e4cab93672ad01eabb2ebf20",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/comportamentales-del-docente.yaml": {
-    "mtime": 1795622749.0256727,
-    "seen": 1796587282.9576898,
+    "mtime": 1796599898.8899615,
+    "seen": 1796605223.7334797,
     "ast_hash": "0ffdd308e46dbbb6fe9bc78cafb576b2",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/comportamentales-en-la-evaluacion.yaml": {
-    "mtime": 1795622749.0274296,
-    "seen": 1796587282.957698,
+    "mtime": 1796599898.89299,
+    "seen": 1796605223.7334833,
     "ast_hash": "5f441546227d93c037c672ded129b02a",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/promocion-y-prevencion.yaml": {
-    "mtime": 1795622749.0294418,
-    "seen": 1796587282.9576998,
+    "mtime": 1796599898.895,
+    "seen": 1796605223.7334871,
     "ast_hash": "b4f5b242dcb8f241bd94e4fcc61550eb",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/protocolo-tipo-iii.yaml": {
-    "mtime": 1795622749.0294418,
-    "seen": 1796587282.9577014,
+    "mtime": 1796599898.897009,
+    "seen": 1796605223.733492,
     "ast_hash": "6cc7a6f343a582e20570a901cee3192f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/responsabilidades-del-docente.yaml": {
-    "mtime": 1795622749.031453,
-    "seen": 1796587282.9577029,
+    "mtime": 1796599898.9010308,
+    "seen": 1796605223.7334952,
     "ast_hash": "a8b271a7d54b79726ae340cdaa282938",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/tipos-de-situaciones.yaml": {
-    "mtime": 1795622749.042881,
-    "seen": 1796587282.9577048,
+    "mtime": 1796599898.9022086,
+    "seen": 1796605223.7334988,
     "ast_hash": "10b9c1cb91d5297665fe4affc6d63d91",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/competencias-blandas/tres-pruebas-distintas.yaml": {
-    "mtime": 1795622749.0448918,
-    "seen": 1796587282.957713,
+    "mtime": 1796599898.9052303,
+    "seen": 1796605223.7335021,
     "ast_hash": "919f319fb05c3b85fa5dd7cb57ffcd6d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/bilinguismo-coordinado.yaml": {
-    "mtime": 1795622749.0469055,
-    "seen": 1796587282.9577143,
+    "mtime": 1796599898.9112697,
+    "seen": 1796605223.7335057,
     "ast_hash": "07193270b51241f9202d3bfff68b8ab0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/cinco-ejes-de-los-lineamientos.yaml": {
-    "mtime": 1795622749.0469055,
-    "seen": 1796587282.9577162,
+    "mtime": 1796599898.914048,
+    "seen": 1796605223.7335095,
     "ast_hash": "5744a5f49964f6406d94a31156670887",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/cinco-factores.yaml": {
-    "mtime": 1795622749.051452,
-    "seen": 1796587282.9577174,
+    "mtime": 1796599898.9326909,
+    "seen": 1796605223.733513,
     "ast_hash": "8a63087eeef4f37e937481fccd8ba184",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/coherencia-y-cohesion.yaml": {
-    "mtime": 1795622749.051452,
-    "seen": 1796587282.9577193,
+    "mtime": 1796599898.9347022,
+    "seen": 1796605223.7335167,
     "ast_hash": "af848db6f12a245373446cb1eb38adc0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/competencias-del-lenguaje.yaml": {
-    "mtime": 1795622749.0534637,
-    "seen": 1796587282.9577205,
+    "mtime": 1796599898.9387248,
+    "seen": 1796605223.7335198,
     "ast_hash": "af54c36f1684556ec86e4679ebc09eac",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/dba-numerados-y-flexibles.yaml": {
-    "mtime": 1795622749.0544739,
-    "seen": 1796587282.957729,
+    "mtime": 1796599898.9397347,
+    "seen": 1796605223.7335231,
     "ast_hash": "0f0ee7bc17dd8e8d91d2ecaafd832bfe",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/de-estetica-a-literatura.yaml": {
-    "mtime": 1795622749.0565028,
-    "seen": 1796587282.9577305,
+    "mtime": 1796599898.9422767,
+    "seen": 1796605223.7335265,
     "ast_hash": "e8989d160342030a19911436f8e238b8",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/estructura-de-los-dba.yaml": {
-    "mtime": 1795622749.0570133,
-    "seen": 1796587282.9577324,
+    "mtime": 1796599898.9463053,
+    "seen": 1796605223.7335296,
     "ast_hash": "f4d7bc28289c456a2872265126f884e0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/etica-transversal.yaml": {
-    "mtime": 1795622749.0587673,
-    "seen": 1796587282.9577339,
+    "mtime": 1796599898.9483192,
+    "seen": 1796605223.7335327,
     "ast_hash": "1adedef02def7dc64868864fdfafefdd",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/intra-inter-extratextual.yaml": {
-    "mtime": 1795622749.060778,
-    "seen": 1796587282.9577358,
+    "mtime": 1796599898.951854,
+    "seen": 1796605223.7335362,
     "ast_hash": "fe6fcacd411ac2c4873293427dcbe1b6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/la-rejilla.yaml": {
-    "mtime": 1795622749.060778,
-    "seen": 1796587282.957744,
+    "mtime": 1796599898.9538674,
+    "seen": 1796605223.7335398,
     "ast_hash": "ba1f40c871f74218c94f2e31e1983afe",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/niveles-de-lectura.yaml": {
-    "mtime": 1795622749.0627892,
-    "seen": 1796587282.9577456,
+    "mtime": 1796599898.955882,
+    "seen": 1796605223.7335432,
     "ast_hash": "74f95bc38e4bde527f7db5d96c1edcb6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/secuencialidad.yaml": {
-    "mtime": 1795622749.064802,
-    "seen": 1796587282.9577472,
+    "mtime": 1796599898.9578967,
+    "seen": 1796605223.7335465,
     "ast_hash": "8f496eb7ec8a47ae85c1bd914db01610",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/superestructura.yaml": {
-    "mtime": 1795622749.0668128,
-    "seen": 1796587282.957749,
+    "mtime": 1796599898.9619262,
+    "seen": 1796605223.73355,
     "ast_hash": "4a8569217511f7c46765aa64235b1947",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/disciplinar/lengua-castellana/tradicion-oral.yaml": {
-    "mtime": 1795622749.0668128,
-    "seen": 1796587282.9577506,
+    "mtime": 1796599898.9639416,
+    "seen": 1796605223.7335534,
     "ast_hash": "adea2037a6b695803eb2ca78418b38af",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/lectura-critica/argumento.yaml": {
-    "mtime": 1795622749.0688252,
-    "seen": 1796587282.9577522,
+    "mtime": 1796599898.9679668,
+    "seen": 1796605223.7335575,
     "ast_hash": "af192503beaa2e1f4d29c858ce23a4e6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/lectura-critica/inferencia.yaml": {
-    "mtime": 1795622749.070837,
-    "seen": 1796587282.9577606,
+    "mtime": 1796599898.9697218,
+    "seen": 1796605223.7335634,
     "ast_hash": "db5e6716f7b15546df9225c01d68b279",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/lectura-critica/intencion-comunicativa.yaml": {
-    "mtime": 1795622749.0881991,
-    "seen": 1796587282.9577622,
+    "mtime": 1796599898.971734,
+    "seen": 1796605223.733569,
     "ast_hash": "9e46752eadcdc5629b18a58d7094e3e6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/lectura-critica/secuencia-explicativa.yaml": {
-    "mtime": 1795622749.090209,
-    "seen": 1796587282.9577703,
+    "mtime": 1796599898.971734,
+    "seen": 1796605223.7335742,
     "ast_hash": "a5ffcab9ee65451ad7c9429c5e4256cf",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/lectura-critica/tesis.yaml": {
-    "mtime": 1795622749.0922234,
-    "seen": 1796587282.9577718,
+    "mtime": 1796599898.9737473,
+    "seen": 1796605223.7335777,
     "ast_hash": "4ab62d54f04643d116ccc1701ab2000d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/lectura-critica/textos-continuos-y-discontinuos.yaml": {
-    "mtime": 1795622749.0942338,
-    "seen": 1796587282.9577732,
+    "mtime": 1796599898.9757593,
+    "seen": 1796605223.733581,
     "ast_hash": "6c588cbf31bbf2d3a59fb779d380be37",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/lectura-critica/tipologia-textual.yaml": {
-    "mtime": 1795622749.0957434,
-    "seen": 1796587282.9577749,
+    "mtime": 1796599898.9757593,
+    "seen": 1796605223.733585,
     "ast_hash": "18df0bee7f4a269a9ef84628518bdb79",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/lectura-critica/tres-afirmaciones.yaml": {
-    "mtime": 1795622749.0957434,
-    "seen": 1796587282.9577763,
+    "mtime": 1796599898.9777703,
+    "seen": 1796605223.7335904,
     "ast_hash": "f499140fad995769994dabddc5d1bd3a",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/ajustes-razonables.yaml": {
-    "mtime": 1795622749.0997639,
-    "seen": 1796587282.9577847,
+    "mtime": 1796599898.9956217,
+    "seen": 1796605223.7335958,
     "ast_hash": "f147bec15e089644136d75b1cef7b51f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/competencias-funcionales.yaml": {
-    "mtime": 1795622749.101775,
-    "seen": 1796587282.957786,
+    "mtime": 1796599898.9976325,
+    "seen": 1796605223.7336006,
     "ast_hash": "c3759f19430f66aa4dd8d304cb65f4d4",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/decreto-unico-1075.yaml": {
-    "mtime": 1795622749.1037855,
-    "seen": 1796587282.957788,
+    "mtime": 1796599899.0016565,
+    "seen": 1796605223.7336056,
     "ast_hash": "c0f20b1cb644fc465f528e1b634f9d41",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/derechos-humanos-en-la-escuela.yaml": {
-    "mtime": 1795622749.1061268,
-    "seen": 1796587282.9577892,
+    "mtime": 1796599899.0022027,
+    "seen": 1796605223.7336102,
     "ast_hash": "32f91ae99de9195709ea70ec2874b3af",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/dua.yaml": {
-    "mtime": 1795622749.1061268,
-    "seen": 1796587282.957791,
+    "mtime": 1796599899.004215,
+    "seen": 1796605223.733614,
     "ast_hash": "a1471999cb824830f9c0cb6717b40f9d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/escala-de-valoracion.yaml": {
-    "mtime": 1795622749.1081402,
-    "seen": 1796587282.9577925,
+    "mtime": 1796599899.004215,
+    "seen": 1796605223.7336178,
     "ast_hash": "a0f183345ccaf290cb5508bfb07716aa",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/funcion-docente.yaml": {
-    "mtime": 1795622749.1101532,
-    "seen": 1796587282.9578006,
+    "mtime": 1796599899.006231,
+    "seen": 1796605223.733621,
     "ast_hash": "5c83fad5811c8d0271f3cda6b81e265f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/gobierno-escolar.yaml": {
-    "mtime": 1795622749.1121645,
-    "seen": 1796587282.9578023,
+    "mtime": 1796599899.006231,
+    "seen": 1796605223.733625,
     "ast_hash": "5873a696b08feeb70325415d70f4f4d4",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/interes-superior.yaml": {
-    "mtime": 1795622749.1121645,
-    "seen": 1796587282.957804,
+    "mtime": 1796599899.0082443,
+    "seen": 1796605223.7336278,
     "ast_hash": "f375ad386c17cf9fdeb20b2afc5e3de6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/modificar-el-pei.yaml": {
-    "mtime": 1795622749.114177,
-    "seen": 1796587282.9578056,
+    "mtime": 1796599899.0082443,
+    "seen": 1796605223.7336314,
     "ast_hash": "d187f59893ea5e8ae0309c2926df491d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/pei.yaml": {
-    "mtime": 1795622749.1161907,
-    "seen": 1796587282.957807,
+    "mtime": 1796599899.0102544,
+    "seen": 1796605223.7336352,
     "ast_hash": "164465538a03a4a74021edee05757169",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/piar.yaml": {
-    "mtime": 1795622749.1182234,
-    "seen": 1796587282.9578087,
+    "mtime": 1796599899.0107112,
+    "seen": 1796605223.7336383,
     "ast_hash": "d5e0bc28c892696cd0e0587390a7665e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/promocion.yaml": {
-    "mtime": 1795622749.1182234,
-    "seen": 1796587282.9578166,
+    "mtime": 1796599899.0127213,
+    "seen": 1796605223.733642,
     "ast_hash": "d57ddad3e6f7d8fb4d7b543021280abe",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/propositos-de-la-evaluacion.yaml": {
-    "mtime": 1795622749.1202374,
-    "seen": 1796587282.9578183,
+    "mtime": 1796599899.0127213,
+    "seen": 1796605223.733646,
     "ast_hash": "c69792ddeb9ea4b7663bf6c6987d0010",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/reportar-el-maltrato.yaml": {
-    "mtime": 1795622749.1237602,
-    "seen": 1796587282.95782,
+    "mtime": 1796599899.014732,
+    "seen": 1796605223.7336495,
     "ast_hash": "ccb00f55724a6acc2ccdd918be2abd9d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/ruta-y-otras-entidades.yaml": {
-    "mtime": 1795622749.1272814,
-    "seen": 1796587282.9578216,
+    "mtime": 1796599899.014732,
+    "seen": 1796605223.733653,
     "ast_hash": "0c75bc35cf6c150f25217fb87f32f257",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/sanciones-prohibidas.yaml": {
-    "mtime": 1795622749.1373334,
-    "seen": 1796587282.9578233,
+    "mtime": 1796599899.0177536,
+    "seen": 1796605223.7336566,
     "ast_hash": "cc0e04107b588487cdd2fd1f58b69ce9",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/pedagogico/siee.yaml": {
-    "mtime": 1795622749.1413553,
-    "seen": 1796587282.9578247,
+    "mtime": 1796599899.0197663,
+    "seen": 1796605223.73366,
     "ast_hash": "e014d2a6bb9879593a52ad40a9d43af6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/razonamiento-cuantitativo/cambio-porcentual.yaml": {
-    "mtime": 1795622749.1433697,
-    "seen": 1796587282.957833,
+    "mtime": 1796599899.0237887,
+    "seen": 1796605223.7336638,
     "ast_hash": "cacd3391f241c57b0cbf8e2fd8c8c528",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/razonamiento-cuantitativo/costo-fijo-y-costo-variable.yaml": {
-    "mtime": 1795622749.1453822,
-    "seen": 1796587282.9578345,
+    "mtime": 1796599899.0237887,
+    "seen": 1796605223.7336674,
     "ast_hash": "54e47930b4e3365728bc75301dafc80b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/razonamiento-cuantitativo/media-y-mediana.yaml": {
-    "mtime": 1795622749.1478944,
-    "seen": 1796587282.9578364,
+    "mtime": 1796599899.0258012,
+    "seen": 1796605223.733671,
     "ast_hash": "10c70813f1a43b3815dd53e2a50cdfc1",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/razonamiento-cuantitativo/porcentaje-de-un-porcentaje.yaml": {
-    "mtime": 1795622749.149918,
-    "seen": 1796587282.9578378,
+    "mtime": 1796599899.0278342,
+    "seen": 1796605223.7336743,
     "ast_hash": "41ed0ff10a5c8cc511910857c969bc48",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/razonamiento-cuantitativo/porcentajes-con-bases-distintas.yaml": {
-    "mtime": 1795622749.151929,
-    "seen": 1796587282.9578393,
+    "mtime": 1796599899.0278342,
+    "seen": 1796605223.7336779,
     "ast_hash": "a9617b28fde447dbf34877378b7b7f0c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/razonamiento-cuantitativo/principio-multiplicativo.yaml": {
-    "mtime": 1795622749.1544576,
-    "seen": 1796587282.9578474,
+    "mtime": 1796599899.029846,
+    "seen": 1796605223.7336812,
     "ast_hash": "6d996d96f400d670c04cde1a61eb248f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/razonamiento-cuantitativo/probabilidad-simple.yaml": {
-    "mtime": 1795622749.1574993,
-    "seen": 1796587282.957849,
+    "mtime": 1796599899.029846,
+    "seen": 1796605223.7336848,
     "ast_hash": "d3bffdac1fa78026b256d59f623b56ac",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/tarjetas/razonamiento-cuantitativo/redondear-segun-la-situacion.yaml": {
-    "mtime": 1795622749.1574993,
-    "seen": 1796587282.9578507,
+    "mtime": 1796599899.0318565,
+    "seen": 1796605223.733688,
     "ast_hash": "6adcb743b7a0f1c975bb83ce2dcef72c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fichas/antioquia.mdx": {
-    "mtime": 1796587142.1873713,
-    "seen": 1796587282.9583187,
+    "mtime": 1796599898.348784,
+    "seen": 1796605223.7343342,
     "ast_hash": "52a44eea7c39489a7a32a237f126bba6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fichas/cali.mdx": {
-    "mtime": 1796587142.1893716,
-    "seen": 1796587282.9583204,
+    "mtime": 1796599898.352802,
+    "seen": 1796605223.7343378,
     "ast_hash": "47b278b8c40bd54c312863e91897164b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fichas/cartago.mdx": {
-    "mtime": 1796587142.19037,
-    "seen": 1796587282.9583223,
+    "mtime": 1796599898.3548088,
+    "seen": 1796605223.7343411,
     "ast_hash": "9c03d40e6f89a74e42056f738019ddee",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fichas/norte-de-santander.mdx": {
-    "mtime": 1796587142.1925228,
-    "seen": 1796587282.9583237,
+    "mtime": 1796599898.356818,
+    "seen": 1796605223.7343452,
     "ast_hash": "3ad8ff9d2fbdbebeb48564d25294142c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fichas/santander.mdx": {
-    "mtime": 1796587142.1925228,
-    "seen": 1796587282.9583318,
+    "mtime": 1796599898.3608365,
+    "seen": 1796605223.7343493,
     "ast_hash": "7fd86e67ab251d971ed65d06f8cd2059",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fichas/tulua.mdx": {
-    "mtime": 1796587142.194534,
-    "seen": 1796587282.9583335,
+    "mtime": 1796599898.3608365,
+    "seen": 1796605223.7343533,
     "ast_hash": "c27ad0549e3b22a33b60ecb34b15dcd3",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/fichas/valle-del-cauca.mdx": {
-    "mtime": 1796587142.1965432,
-    "seen": 1796587282.9583416,
+    "mtime": 1796599898.3628457,
+    "seen": 1796605223.734358,
     "ast_hash": "3f184d06edbb46478a8663e664958875",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/aprende/competencias-blandas/que-evalua.mdx": {
-    "mtime": 1796587142.1965432,
-    "seen": 1796587282.9583433,
+    "mtime": 1796599898.4873815,
+    "seen": 1796605223.7343633,
     "ast_hash": "5c4379d7fbf5b9f36ec389f3c188ac94",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/aprende/disciplinar/que-evalua.mdx": {
-    "mtime": 1796587142.1985545,
-    "seen": 1796587282.9583511,
+    "mtime": 1796599898.491404,
+    "seen": 1796605223.7343686,
     "ast_hash": "6d480ada82a351e4d54b990b07864e36",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/aprende/lectura-critica/que-evalua.mdx": {
-    "mtime": 1796587142.2005641,
-    "seen": 1796587282.9583528,
+    "mtime": 1796599898.49341,
+    "seen": 1796605223.7343743,
     "ast_hash": "76a31b4b29504c24271a9b1cb1255b35",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/aprende/pedagogico/que-evalua.mdx": {
-    "mtime": 1796587142.2005641,
-    "seen": 1796587282.9583545,
+    "mtime": 1796599898.5032086,
+    "seen": 1796605223.734381,
     "ast_hash": "8b4282b8f820670be40af19d8f2ebca6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/aprende/prueba-escrita.mdx": {
-    "mtime": 1796587142.202578,
-    "seen": 1796587282.958401,
+    "mtime": 1796599898.5052233,
+    "seen": 1796605223.7343876,
     "ast_hash": "d284bb47985c249e6faeda9461adef90",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/aprende/razonamiento-cuantitativo/que-evalua.mdx": {
-    "mtime": 1796587142.2045896,
-    "seen": 1796587282.9584098,
+    "mtime": 1796599898.507238,
+    "seen": 1796605223.7343926,
     "ast_hash": "6d302b8c61f9007574414d817f2ca03e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/ruta/antecedentes.mdx": {
-    "mtime": 1796587142.2045896,
-    "seen": 1796587282.9584115,
+    "mtime": 1796599898.5092525,
+    "seen": 1796605223.7343965,
     "ast_hash": "55a44990a8891d42e8095653cc1edc71",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/ruta/elegir-opec.mdx": {
-    "mtime": 1796587142.2083552,
-    "seen": 1796587282.9584131,
+    "mtime": 1796599898.5092525,
+    "seen": 1796605223.7344005,
     "ast_hash": "17fe0b6bd6a8af440b8d0fe9004b4318",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/ruta/entrevista-y-despues.mdx": {
-    "mtime": 1796587142.2083552,
-    "seen": 1796587282.9584146,
+    "mtime": 1796599898.6499834,
+    "seen": 1796605223.7344046,
     "ast_hash": "86fa91f4a4e4777303742406625083bc",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/ruta/etapas.mdx": {
-    "mtime": 1796587142.211377,
-    "seen": 1796587282.9584162,
+    "mtime": 1796599898.6499834,
+    "seen": 1796605223.734408,
     "ast_hash": "9a5bd44ae6a27c7cfd9e251b286f53a5",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/ruta/inscripcion-simo.mdx": {
-    "mtime": 1796587142.211377,
-    "seen": 1796587282.9584243,
+    "mtime": 1796599898.6519928,
+    "seen": 1796605223.7344115,
     "ast_hash": "56ad267ed744c4b948eac567f60135f6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/ruta/no-licenciados.mdx": {
-    "mtime": 1796587142.2133877,
-    "seen": 1796587282.958426,
+    "mtime": 1796599898.6519928,
+    "seen": 1796605223.734419,
     "ast_hash": "2ca53a541d455e9a02864251e08ceae2",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/ruta/requisitos-minimos.mdx": {
-    "mtime": 1796587142.2133877,
-    "seen": 1796587282.958434,
+    "mtime": 1796599898.6550167,
+    "seen": 1796605223.7344227,
     "ast_hash": "b8bcdcabf09921b2e20d29c1def09387",
     "semantic_hash": ""
   },
   "concursos/docente-2026/datos/opec-lengua-castellana.json": {
-    "mtime": 1795217178.151981,
-    "seen": 1796588063.6172156,
+    "mtime": 1796599899.043664,
+    "seen": 1796605223.733697,
     "ast_hash": "180b3a100e12cf798eaeca0d3868db60",
     "semantic_hash": ""
   },
   "concursos/docente-2026/islas/AlertaFormacion.tsx": {
-    "mtime": 1796587682.808496,
-    "seen": 1796588063.6172335,
+    "mtime": 1796599899.059493,
+    "seen": 1796605223.7337048,
     "ast_hash": "d49f960503871399811e93267ecc817f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/islas/CalculadoraAntecedentes.tsx": {
-    "mtime": 1796587850.6830175,
-    "seen": 1796588063.6172357,
+    "mtime": 1796599899.0637562,
+    "seen": 1796605223.7337084,
     "ast_hash": "a97be67f6a6cc81a0e2be6ee309387bd",
     "semantic_hash": ""
   },
   "concursos/docente-2026/islas/ComparadorEntidades.tsx": {
-    "mtime": 1796587682.8522856,
-    "seen": 1796588063.6172378,
+    "mtime": 1796599899.0655086,
+    "seen": 1796605223.7337122,
     "ast_hash": "17eb42aef7100a572799b2d6b4c568b1",
     "semantic_hash": ""
   },
   "concursos/docente-2026/islas/SeccionTramites.tsx": {
-    "mtime": 1796587735.3122423,
-    "seen": 1796588063.6172395,
+    "mtime": 1796599899.0675206,
+    "seen": 1796605223.7337155,
     "ast_hash": "b6425fc9d8d54659691e8f91c6de9b3e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/lib/alerta.ts": {
-    "mtime": 1796587682.9598365,
-    "seen": 1796588063.6172414,
+    "mtime": 1796599899.0675206,
+    "seen": 1796605223.7337189,
     "ast_hash": "34aaf5975131a3a6cc2771d7c7221bb4",
     "semantic_hash": ""
   },
   "concursos/docente-2026/lib/antecedentes.ts": {
-    "mtime": 1796587920.452692,
-    "seen": 1796588063.6172495,
+    "mtime": 1796599899.0695326,
+    "seen": 1796605223.7337222,
     "ast_hash": "8cd4753161094a595dddbacbeaafba0b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/lib/entidades.ts": {
-    "mtime": 1795218216.2326195,
-    "seen": 1796588063.6172514,
+    "mtime": 1796599899.0695326,
+    "seen": 1796605223.7337255,
     "ast_hash": "40ceacf15ce1fecd63ece4e84db0d2bc",
     "semantic_hash": ""
   },
   "concursos/docente-2026/lib/perfil-almacen.ts": {
-    "mtime": 1795200536.7744746,
-    "seen": 1796588063.617253,
+    "mtime": 1796599899.0715437,
+    "seen": 1796605223.7337308,
     "ast_hash": "45fbf7328f235afac0e00da2967e8dee",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paginas/acerca.astro": {
-    "mtime": 1796587695.0352514,
-    "seen": 1796588063.6172824,
+    "mtime": 1796599899.0750647,
+    "seen": 1796605223.7337372,
     "ast_hash": "27d3c09dcbaefffa2a8b3b86146df3d9",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paginas/entidades/[slug].astro": {
-    "mtime": 1796587695.1173704,
-    "seen": 1796588063.617291,
+    "mtime": 1796599899.0790875,
+    "seen": 1796605223.7337413,
     "ast_hash": "a4df7dcd877086f15aabdedcf2c37fcd",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paginas/entidades/index.astro": {
-    "mtime": 1796587682.6892395,
-    "seen": 1796588063.6172993,
+    "mtime": 1796599899.0831096,
+    "seen": 1796605223.733745,
     "ast_hash": "37fffaca147dc674fb7ab63607ab86b2",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paginas/herramientas/antecedentes.astro": {
-    "mtime": 1796587682.6625433,
-    "seen": 1796588063.617301,
+    "mtime": 1796599899.0871372,
+    "seen": 1796605223.7337484,
     "ast_hash": "0095a238acb8fc2e590f022ab32b29e6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paginas/index.astro": {
-    "mtime": 1796587695.0128753,
-    "seen": 1796588063.617303,
+    "mtime": 1796599899.0911615,
+    "seen": 1796605223.7337523,
     "ast_hash": "f1ba9862f5cf4ee98df98ae60c324c2a",
     "semantic_hash": ""
   },
   "concursos/docente-2026/pruebas/alerta.test.ts": {
-    "mtime": 1796587683.0720415,
-    "seen": 1796588063.6173153,
+    "mtime": 1796599899.1067772,
+    "seen": 1796605223.7337627,
     "ast_hash": "66e98cc0e4910039af9ce81b70618709",
     "semantic_hash": ""
   },
   "concursos/docente-2026/pruebas/antecedentes.test.ts": {
-    "mtime": 1796587920.456708,
-    "seen": 1796588063.6173172,
+    "mtime": 1796599899.1078694,
+    "seen": 1796605223.7337658,
     "ast_hash": "838566384df0b10e8739d938343354b5",
     "semantic_hash": ""
   },
   "concursos/docente-2026/pruebas/entidades.test.ts": {
-    "mtime": 1796587683.1135476,
-    "seen": 1796588063.6173189,
+    "mtime": 1796599899.1098793,
+    "seen": 1796605223.7337692,
     "ast_hash": "dfb461710f6c809c97fbdd61e3027d5a",
     "semantic_hash": ""
   },
   "concursos/docente-2026/pruebas/opec.test.ts": {
-    "mtime": 1796587683.1291869,
-    "seen": 1796588063.6173208,
+    "mtime": 1796599899.1098793,
+    "seen": 1796605223.7337725,
     "ast_hash": "d42bafd833e2665b15eb592815f7476c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/pruebas/perfil-almacen.test.ts": {
-    "mtime": 1796587683.152714,
-    "seen": 1796588063.6173222,
+    "mtime": 1796599899.1129062,
+    "seen": 1796605223.7337782,
     "ast_hash": "73357b782d2e6e275a5ae38b4245477f",
     "semantic_hash": ""
   },
   "src/motor/paginas-del-paquete.mjs": {
-    "mtime": 1796587707.0002081,
-    "seen": 1796588063.6174781,
+    "mtime": 1796599899.2500083,
+    "seen": 1796605223.7340362,
     "ast_hash": "fffc08e4a683d71662b0e3f6af66b920",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/fuentes/manual-de-prueba.yaml": {
-    "mtime": 1796595179.585361,
-    "seen": 1796595804.077696,
+    "mtime": 1796599899.1149259,
+    "seen": 1796605223.7337816,
     "ast_hash": "3483d8945f6e355f4638164d48948be6",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/preguntas/aplicado/cajas-de-lapices.yaml": {
-    "mtime": 1796595179.8696027,
-    "seen": 1796595804.0776982,
+    "mtime": 1796599899.1209638,
+    "seen": 1796605223.7337847,
     "ast_hash": "05aa7b1e6f23e54009c07f2832dcc77e",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/preguntas/aplicado/sillas-del-salon.yaml": {
-    "mtime": 1796595179.9298801,
-    "seen": 1796595804.0777001,
+    "mtime": 1796599899.1229782,
+    "seen": 1796605223.7337883,
     "ast_hash": "e73a011472e058068cb137d8623abe85",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/preguntas/basico/numero-mayor.yaml": {
-    "mtime": 1796595179.8023863,
-    "seen": 1796595804.0777018,
+    "mtime": 1796599899.1249928,
+    "seen": 1796605223.7337916,
     "ast_hash": "9d2d433640d047b0b4adfca4bc2df4d5",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/preguntas/basico/suma-sencilla.yaml": {
-    "mtime": 1796595739.299177,
-    "seen": 1796595804.0777118,
+    "mtime": 1796599899.1249928,
+    "seen": 1796605223.7337973,
     "ast_hash": "092f09a48c216508fff5c0d6969c8f7f",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/tarjetas/aplicado/multiplicar-grupos.yaml": {
-    "mtime": 1796595180.123348,
-    "seen": 1796595804.0777206,
+    "mtime": 1796599899.1287625,
+    "seen": 1796605223.7338035,
     "ast_hash": "17bb4b1975b81bf6d2c37a689e58cb55",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/tarjetas/aplicado/revisar-el-resultado.yaml": {
-    "mtime": 1796595180.185696,
-    "seen": 1796595804.0777223,
+    "mtime": 1796599899.1307764,
+    "seen": 1796605223.7338092,
     "ast_hash": "f6b67602f4a711ab328e10902f783745",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/tarjetas/basico/que-es-comparar.yaml": {
-    "mtime": 1796595180.0729053,
-    "seen": 1796595804.0777245,
+    "mtime": 1796599899.132787,
+    "seen": 1796605223.7338147,
     "ast_hash": "72604cefc3c821e8fa98b780ff8808ce",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/tarjetas/basico/que-es-sumar.yaml": {
-    "mtime": 1796595180.006665,
-    "seen": 1796595804.0777256,
+    "mtime": 1796599899.132787,
+    "seen": 1796605223.7338183,
     "ast_hash": "58bb11b6d570c8ff22f77506a2794110",
     "semantic_hash": ""
   },
   "concursos/prueba/entrenamiento.ts": {
-    "mtime": 1796595159.7213414,
-    "seen": 1796595804.0777276,
-    "ast_hash": "3a5b0327a2903d95c09d2452ecddec2e",
+    "mtime": 1796605114.4283674,
+    "seen": 1796605223.733827,
+    "ast_hash": "12cc425d0e66805e9d21d6b2980e406b",
     "semantic_hash": ""
   },
   "concursos/prueba/islas/SeccionTramites.tsx": {
-    "mtime": 1796595087.269366,
-    "seen": 1796595804.077729,
+    "mtime": 1796599899.1368115,
+    "seen": 1796605223.7338326,
     "ast_hash": "6e55fe20f1b31609217afa562b8046e1",
     "semantic_hash": ""
   },
   "concursos/prueba/paquete.json": {
-    "mtime": 1796597561.6222217,
-    "seen": 1796597808.0711553,
-    "ast_hash": "b999f3444ff3d0b998a38ec566893ba3",
+    "mtime": 1796604795.8859227,
+    "seen": 1796605223.7338445,
+    "ast_hash": "a69f0efe1a3b1de50e07725a396d334c",
     "semantic_hash": ""
   },
   "concursos/prueba/paquete.ts": {
-    "mtime": 1796597471.63996,
-    "seen": 1796597808.0711572,
+    "mtime": 1796599899.1524274,
+    "seen": 1796605223.73385,
     "ast_hash": "1079540f299f3812d7270f91266b13ad",
     "semantic_hash": ""
   },
   "scripts/lib/paginas-html.mjs": {
-    "mtime": 1796595191.5246813,
-    "seen": 1796595804.0777457,
+    "mtime": 1796599899.1937523,
+    "seen": 1796605223.7338657,
     "ast_hash": "b6ebea3822c401f9a5a279b95b5a1c54",
     "semantic_hash": ""
   },
   "scripts/verificar-paquete.mjs": {
-    "mtime": 1796597374.1850605,
-    "seen": 1796597808.071181,
+    "mtime": 1796599899.2041776,
+    "seen": 1796605223.7338736,
     "ast_hash": "93798491e277867bf79eb7fb4657a17d",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/lecciones/aprende/basico/que-evalua.mdx": {
-    "mtime": 1796595721.6718402,
-    "seen": 1796595804.0780604,
+    "mtime": 1796599899.1189528,
+    "seen": 1796605223.734427,
     "ast_hash": "41462902c3489ebb8117b9aab32ca3f9",
     "semantic_hash": ""
   },
   "concursos/prueba/paginas/index.astro": {
-    "mtime": 1796597330.8656142,
-    "seen": 1796597808.0711527,
+    "mtime": 1796599899.1368115,
+    "seen": 1796605223.7338393,
     "ast_hash": "80afa73fe26369bd0ad4715761b218d6",
     "semantic_hash": ""
   },
+  "concursos/docente-2026/contrato.check.ts": {
+    "mtime": 1796604861.1205616,
+    "seen": 1796605223.7336922,
+    "ast_hash": "3ce3c48150af707067c84f8b0756531e",
+    "semantic_hash": ""
+  },
+  "concursos/prueba/contrato.check.ts": {
+    "mtime": 1796604861.2070608,
+    "seen": 1796605223.7338228,
+    "ast_hash": "3ce3c48150af707067c84f8b0756531e",
+    "semantic_hash": ""
+  },
+  "src/motor/entrenamiento.ts": {
+    "mtime": 1796604837.014922,
+    "seen": 1796605223.7340212,
+    "ast_hash": "36f58d9cc67a7908494f1c7ef80643d2",
+    "semantic_hash": ""
+  },
+  "src/motor/esquema-paquete.mjs": {
+    "mtime": 1796604752.834136,
+    "seen": 1796605223.7340248,
+    "ast_hash": "faefde89f5b48e7f91000d6bec909ea4",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas-del-motor.mjs": {
+    "mtime": 1796604795.9712744,
+    "seen": 1796605223.7340293,
+    "ast_hash": "0d328348d41c771d5cc7c0ae73db50e4",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/aprende/[...slug].astro": {
+    "mtime": 1796604810.5711462,
+    "seen": 1796605223.734042,
+    "ast_hash": "2cf5b0bbe22f186433960fdfcfe8118f",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/aprende/index.astro": {
+    "mtime": 1796604810.5489557,
+    "seen": 1796605223.7340474,
+    "ast_hash": "0b02af6337c266154dd0014b8b116873",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/banco/[componente].json.ts": {
+    "mtime": 1796604810.5958657,
+    "seen": 1796605223.7340534,
+    "ast_hash": "48000157046a59850d03d03c8f18995c",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/cuestionario.astro": {
+    "mtime": 1796604810.6202054,
+    "seen": 1796605223.7340567,
+    "ast_hash": "fcca795556f6e7477bb666e5aeca4f70",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/diagnostico.astro": {
+    "mtime": 1796604810.6449375,
+    "seen": 1796605223.7340598,
+    "ast_hash": "6078c50d2f1208a6dcf5c99b7cc7fdbf",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/index.astro": {
+    "mtime": 1796604810.6692972,
+    "seen": 1796605223.7340627,
+    "ast_hash": "359fd3e8943f98f02a918523096accbd",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/practica/[componente].astro": {
+    "mtime": 1796604810.7117066,
+    "seen": 1796605223.7340672,
+    "ast_hash": "3776647750a5929096ae56fb9e5d1f0f",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/practica/index.astro": {
+    "mtime": 1796604810.6945097,
+    "seen": 1796605223.7340713,
+    "ast_hash": "766da9451d38fc061b6cb3a9b7ca0956",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/repaso.astro": {
+    "mtime": 1796604810.736432,
+    "seen": 1796605223.734076,
+    "ast_hash": "d863b1f31aca2de787017e73484d0fe0",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/simulacro.astro": {
+    "mtime": 1796604810.7578602,
+    "seen": 1796605223.734081,
+    "ast_hash": "883f501950dde6f0a900d8267feba8d7",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/tarjetas.json.ts": {
+    "mtime": 1796604810.7810469,
+    "seen": 1796605223.7340856,
+    "ast_hash": "7b422817a7e3419ee9d94466067adbdb",
+    "semantic_hash": ""
+  },
+  "tests/unit/datos/paquetes/id-distinto/concursos/carpeta/paquete.json": {
+    "mtime": 1796604645.6917167,
+    "seen": 1796605223.7342227,
+    "ast_hash": "27d6f3a68345dde653e68ca6d896aad2",
+    "semantic_hash": ""
+  },
+  "tests/unit/datos/paquetes/ilegible/concursos/ilegible/paquete.json": {
+    "mtime": 1796604645.5467563,
+    "seen": 1796605223.7342265,
+    "ast_hash": "14251c6203ad99f5e5e9feb2c72b5a96",
+    "semantic_hash": ""
+  },
+  "tests/unit/datos/paquetes/nav-sin-capacidad/concursos/sin-entrenar/paquete.json": {
+    "mtime": 1796604645.9924283,
+    "seen": 1796605223.7342296,
+    "ast_hash": "c444b5d6d2454744afa82dabc9254b6e",
+    "semantic_hash": ""
+  },
+  "tests/unit/datos/paquetes/sin-base/concursos/roto/paquete.json": {
+    "mtime": 1796604645.438601,
+    "seen": 1796605223.7342346,
+    "ast_hash": "bb43fc419db2e3e63d0a48c5f7da56af",
+    "semantic_hash": ""
+  },
+  "tests/unit/datos/paquetes/url-sin-base/concursos/url/paquete.json": {
+    "mtime": 1796604645.8402274,
+    "seen": 1796605223.7342398,
+    "ast_hash": "ed82750fdf3bb44f6bd2f1d441d60ce2",
+    "semantic_hash": ""
+  },
+  "tests/unit/paginas-del-motor.test.ts": {
+    "mtime": 1796604668.836064,
+    "seen": 1796605223.7342765,
+    "ast_hash": "a8848489d7bd6254c22002982ee325e9",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
-    "mtime": 1796597201.4804044,
-    "seen": 1796597808.0716732,
+    "mtime": 1796599899.187722,
+    "seen": 1796605223.7344453,
     "ast_hash": "ada3fa0fea41fd277d2e39c4a6939f64",
     "semantic_hash": ""
   }

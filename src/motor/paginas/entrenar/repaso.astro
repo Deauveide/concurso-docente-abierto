@@ -1,7 +1,7 @@
 ---
-import Base from '../../layouts/Base.astro';
-import { Repaso } from '../../islands/Repaso';
-import { unirRuta } from '../../lib/rutas';
+import Base from '@motor/layouts/Base.astro';
+import { Repaso } from '@motor/islands/Repaso';
+import { unirRuta } from '@motor/lib/rutas';
 import { PAQUETE } from '@concurso/paquete';
 
 const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/entrenar/', 'repaso/')}`;

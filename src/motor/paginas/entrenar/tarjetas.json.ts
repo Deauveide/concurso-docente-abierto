@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { AREA_ACTIVA } from '@concurso/entrenamiento';
-import { construirTarjetas } from '../../lib/banco';
+import { construirTarjetas } from '@motor/lib/banco';
 
 export const GET: APIRoute = async () => {
   const tarjetas = await getCollection('tarjetas');

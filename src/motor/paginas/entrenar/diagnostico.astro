@@ -1,10 +1,10 @@
 ---
 import { getCollection } from 'astro:content';
-import Base from '../../layouts/Base.astro';
-import { Prueba } from '../../islands/Prueba';
-import { unirRuta } from '../../lib/rutas';
+import Base from '@motor/layouts/Base.astro';
+import { Prueba } from '@motor/islands/Prueba';
+import { unirRuta } from '@motor/lib/rutas';
 import { PAQUETE } from '@concurso/paquete';
-import { COMPONENTES_PRACTICA } from '../../lib/esquemas';
+import { COMPONENTES_PRACTICA } from '@motor/lib/esquemas';
 
 const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/entrenar/', 'diagnostico/')}`;
 const lecciones = await getCollection('lecciones');

@@ -1,8 +1,8 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { AREA_ACTIVA } from '@concurso/entrenamiento';
-import { construirBanco } from '../../../lib/banco';
-import { COMPONENTES_PRACTICA, type ComponentePractica } from '../../../lib/esquemas';
+import { construirBanco } from '@motor/lib/banco';
+import { COMPONENTES_PRACTICA, type ComponentePractica } from '@motor/lib/esquemas';
 
 export async function getStaticPaths() {
   return COMPONENTES_PRACTICA.map((componente) => ({

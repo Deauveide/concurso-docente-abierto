@@ -1,6 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
-import Leccion from '../../layouts/Leccion.astro';
+import Leccion from '@motor/layouts/Leccion.astro';
 
 export async function getStaticPaths() {
   const lecciones = (await getCollection('lecciones')).filter((l) => l.id.startsWith('aprende/'));

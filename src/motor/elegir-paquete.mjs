@@ -1,6 +1,7 @@
 // JavaScript plano: lo importa `astro.config.mjs`, que se carga antes de que exista Vite.
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { validarPaqueteJson } from './esquema-paquete.mjs';
 
 /** @typedef {import('./paquete').PaqueteJson} PaqueteJson */
 
@@ -29,11 +30,23 @@ export function idConcursoActivo(env = process.env, raiz = process.cwd()) {
 }
 
 /**
- * Lee `concursos/<id>/paquete.json`.
+ * Lee y valida `concursos/<id>/paquete.json`. Falla, con la ruta del archivo, si no es JSON,
+ * si no cumple el contrato o si `sitio.id` no es el nombre de la carpeta.
  * @param {string} id
  * @param {string} [raiz]
  * @returns {PaqueteJson}
  */
 export function leerPaqueteJson(id, raiz = process.cwd()) {
-  return JSON.parse(readFileSync(join(raiz, 'concursos', id, 'paquete.json'), 'utf8'));
+  const ruta = `concursos/${id}/paquete.json`;
+  let datos;
+  try {
+    datos = JSON.parse(readFileSync(join(raiz, 'concursos', id, 'paquete.json'), 'utf8'));
+  } catch (e) {
+    throw new Error(`${ruta} no se pudo leer como JSON: ${e instanceof Error ? e.message : e}`);
+  }
+  const json = validarPaqueteJson(datos, ruta);
+  if (json.sitio.id !== id) {
+    throw new Error(`${ruta}: sitio.id es "${json.sitio.id}", pero la carpeta del paquete es "${id}"`);
+  }
+  return json;
 }

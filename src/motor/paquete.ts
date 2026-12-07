@@ -1,3 +1,6 @@
+import type { z } from 'astro/zod';
+import type { esquemaPaqueteJson } from './esquema-paquete.mjs';
+
 /** Lo que el sitio dice de sí mismo: nombre, dirección pública y repositorio. Sale de `paquete.json`. */
 export interface SitioPaquete {
   id: string;
@@ -16,17 +19,34 @@ export interface SitioPaquete {
   colorTema: string;
 }
 
-/** El contenido de `concursos/<id>/paquete.json`: lo único que lee `astro.config.mjs`. */
+/** Lo que el paquete activa del motor. Sin entrenamiento, no hay páginas de entrenar ni de aprende. */
+export interface CapacidadesPaquete {
+  entrenamiento: boolean;
+}
+
+/**
+ * El contenido de `concursos/<id>/paquete.json`: lo único que lee `astro.config.mjs`.
+ * Lo valida `esquemaPaqueteJson` (`esquema-paquete.mjs`); `_PaqueteJsonCoincide` exige que ambos digan lo mismo.
+ */
 export interface PaqueteJson {
   sitio: SitioPaquete;
+  capacidades: CapacidadesPaquete;
   paginas: { patron: string; archivo: string }[];
   navegacion: { texto: string; ruta: string }[];
 }
 
+type Afirmar<T extends true> = T;
+type Inferido = z.infer<typeof esquemaPaqueteJson>;
+/** Falla en `astro check` si el tipo escrito a mano y el esquema dejan de coincidir. */
+export type _PaqueteJsonCoincide = Afirmar<
+  [PaqueteJson] extends [Inferido] ? ([Inferido] extends [PaqueteJson] ? true : false) : false
+>;
+
 /** Todo lo propio de un concurso que el motor necesita conocer. */
 export interface Paquete {
   json: PaqueteJson;
-  componentes: readonly { id: string; nombre: string }[];
+  /** `porArea`: sus piezas declaran un área de `areas` y el banco y los nombres van por área (p. ej. el disciplinar). */
+  componentes: readonly { id: string; nombre: string; porArea?: true }[];
   otrosComponentes: readonly string[];
   areas: Readonly<Record<string, string>>;
   areaActiva: string | null;

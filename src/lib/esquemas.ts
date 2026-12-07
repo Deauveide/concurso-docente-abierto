@@ -15,6 +15,10 @@ function idsDe<const T extends readonly { id: string }[]>(xs: T): Ids<T> {
 export const COMPONENTES_PRACTICA = idsDe(PAQUETE.componentes);
 export type ComponentePractica = (typeof PAQUETE.componentes)[number]['id'];
 export const COMPONENTES = [...COMPONENTES_PRACTICA, ...PAQUETE.otrosComponentes] as const;
+/** Los componentes `porArea` del paquete: sus piezas declaran área y el banco y los nombres van por área. */
+export const COMPONENTES_POR_AREA: readonly string[] = (PAQUETE.componentes as Paquete['componentes'])
+  .filter((c) => c.porArea)
+  .map((c) => c.id);
 export const CONTEXTOS = idsDe(PAQUETE.contextos);
 export const TIPOS_FUENTE = [
   'ley',
@@ -57,7 +61,7 @@ export const esquemaOpcion = z.object({
   justificacion: z.string().min(20),
 });
 
-type DeclaracionPaquete = Pick<Paquete, 'componentes' | 'otrosComponentes' | 'contextos'>;
+type DeclaracionPaquete = Pick<Paquete, 'componentes' | 'otrosComponentes' | 'contextos' | 'areas'>;
 
 /**
  * Una lista de ids como enum de Zod. Si el paquete no declara ninguna, no cabe ningún valor: se dice
@@ -68,7 +72,11 @@ function enumDe<T extends string>(ids: readonly T[], que: string): z.ZodType<T> 
   return z.enum(ids as readonly [T, ...T[]]) as unknown as z.ZodType<T>;
 }
 
-/** Los esquemas de las piezas de contenido, con `componente` y `contextos` restringidos a los del paquete. */
+/**
+ * Los esquemas de las piezas de contenido, con `componente` y `contextos` restringidos a los del paquete.
+ * Una pregunta, un caso o una tarjeta de un componente `porArea` debe declarar un área del paquete: sin ella
+ * el esquema pondría "comun" y el banco, que filtra por área, la dejaría fuera sin aviso.
+ */
 export function crearEsquemas<const P extends DeclaracionPaquete>(p: P) {
   type Practica = P['componentes'][number]['id'];
   type Otro = P['otrosComponentes'][number];
@@ -77,6 +85,18 @@ export function crearEsquemas<const P extends DeclaracionPaquete>(p: P) {
   const practica = enumDe(idsPractica, 'componentes');
   const todos = enumDe<Practica | Otro>([...idsPractica, ...p.otrosComponentes], 'componentes');
   const contexto = enumDe<Ctx>(p.contextos.map((c) => c.id), 'contextos');
+  const porArea = new Set<string>(p.componentes.filter((c) => c.porArea).map((c) => c.id));
+  const areas = Object.keys(p.areas);
+
+  function exigirArea(pieza: { componente: string; area: string }, ctx: z.RefinementCtx) {
+    if (porArea.has(pieza.componente) && !areas.includes(pieza.area)) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['area'],
+        message: `Una pieza de "${pieza.componente}" debe declarar su área: una de ${areas.join(', ') || '(el paquete no declara áreas)'}`,
+      });
+    }
+  }
 
   const camposPieza = {
     titulo: z.string().min(3),
@@ -116,14 +136,14 @@ export function crearEsquemas<const P extends DeclaracionPaquete>(p: P) {
     opciones: z.array(esquemaOpcion).min(3).max(4),
     clave: z.enum(LETRAS),
     dificultad: z.union([z.literal(1), z.literal(2), z.literal(3)]),
-  });
+  }).superRefine(exigirArea);
 
   const esquemaCaso = z.object({
     ...camposPieza,
     componente: practica,
     texto: z.string().min(80),
     atribucion: z.string().optional(),
-  });
+  }).superRefine(exigirArea);
 
   const esquemaTarjeta = z
     .object({
@@ -132,7 +152,8 @@ export function crearEsquemas<const P extends DeclaracionPaquete>(p: P) {
       anverso: z.string().min(3),
       reverso: z.string().min(3),
     })
-    .omit({ titulo: true });
+    .omit({ titulo: true })
+    .superRefine(exigirArea);
 
   return { esquemaLeccion, esquemaFicha, esquemaPregunta, esquemaCaso, esquemaTarjeta };
 }
@@ -147,17 +168,21 @@ export type Caso = z.infer<typeof esquemaCaso>;
 export type Tarjeta = z.infer<typeof esquemaTarjeta>;
 
 /**
- * La carpeta de una pregunta, un caso o una tarjeta debe coincidir con su componente. Las disciplinares van en
- * `disciplinar/<area>/` y deben declarar `area`: sin ella el esquema pone "comun" y el banco, que filtra por
- * área, la dejaría fuera sin aviso.
+ * La carpeta de una pregunta, un caso o una tarjeta debe coincidir con su componente. Las de un componente
+ * `porArea` van en `<componente>/<area>/` y deben declarar `area`: sin ella el esquema pone "comun" y el banco,
+ * que filtra por área, la dejaría fuera sin aviso.
  */
-export function validarCarpetaPieza(id: string, p: { componente: string; area?: unknown }): string[] {
+export function validarCarpetaPieza(
+  id: string,
+  p: { componente: string; area?: unknown },
+  porArea: readonly string[] = COMPONENTES_POR_AREA
+): string[] {
   let esperado: string;
-  if (p.componente === 'disciplinar') {
+  if (porArea.includes(p.componente)) {
     if (typeof p.area !== 'string' || p.area === '' || p.area === 'comun') {
-      return [`${id}: una pieza disciplinar debe declarar su área (por ejemplo, area: lengua-castellana)`];
+      return [`${id}: una pieza de "${p.componente}" debe declarar su área (area: <id del área>)`];
     }
-    esperado = `disciplinar/${p.area}/`;
+    esperado = `${p.componente}/${p.area}/`;
   } else {
     esperado = `${p.componente}/`;
   }

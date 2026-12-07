@@ -1,0 +1,18 @@
+{
+  "sitio": {
+    "id": "roto",
+    "nombre": "Paquete roto",
+    "nombreCorto": "Roto",
+    "descripcion": "Fixture: le falta sitio.base",
+    "concursoCorto": "concurso roto",
+    "concursoLargo": "concurso roto",
+    "revisor": "especialista",
+    "idioma": "es-CO",
+    "repo": { "owner": "ejemplo", "nombre": "ejemplo" },
+    "urlBase": "https://ejemplo.org/roto",
+    "colorTema": "#123456"
+  },
+  "capacidades": { "entrenamiento": true },
+  "paginas": [{ "patron": "/", "archivo": "paginas/index.astro" }],
+  "navegacion": [{ "texto": "Inicio", "ruta": "/" }]
+}

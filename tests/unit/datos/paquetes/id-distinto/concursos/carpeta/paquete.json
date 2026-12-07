@@ -1,0 +1,19 @@
+{
+  "sitio": {
+    "id": "otro",
+    "nombre": "Paquete con otro id",
+    "nombreCorto": "Otro",
+    "descripcion": "Fixture: sitio.id no coincide con la carpeta",
+    "concursoCorto": "concurso otro",
+    "concursoLargo": "concurso otro",
+    "revisor": "especialista",
+    "idioma": "es-CO",
+    "repo": { "owner": "ejemplo", "nombre": "ejemplo" },
+    "urlBase": "https://ejemplo.org/otro",
+    "base": "/otro",
+    "colorTema": "#123456"
+  },
+  "capacidades": { "entrenamiento": true },
+  "paginas": [{ "patron": "/", "archivo": "paginas/index.astro" }],
+  "navegacion": [{ "texto": "Inicio", "ruta": "/" }]
+}

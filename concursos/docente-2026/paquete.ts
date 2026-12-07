@@ -10,7 +10,7 @@ export const PAQUETE = definirPaquete({
     { id: 'razonamiento-cuantitativo', nombre: 'Razonamiento cuantitativo' },
     { id: 'competencias-blandas', nombre: 'Competencias blandas' },
     { id: 'pedagogico', nombre: 'Pedagogía y normativa' },
-    { id: 'disciplinar', nombre: 'Disciplinar' },
+    { id: 'disciplinar', nombre: 'Disciplinar', porArea: true },
   ],
   otrosComponentes: ['tramite', 'entrevista', 'psicotecnica'],
   areas: { 'lengua-castellana': 'Lengua Castellana' },

@@ -1,9 +1,9 @@
 ---
-import Base from '../../layouts/Base.astro';
+import Base from '@motor/layouts/Base.astro';
 import { PAQUETE } from '@concurso/paquete';
-import { MiRuta } from '../../islands/MiRuta';
+import { MiRuta } from '@motor/islands/MiRuta';
 import { AREA_ACTIVA } from '@concurso/entrenamiento';
-import { NOMBRES_AREA } from '../../lib/nombres';
+import { NOMBRES_AREA } from '@motor/lib/nombres';
 
 // Un concurso sin áreas (areaActiva null) titula solo "Mi ruta".
 const areaActiva: string | null = AREA_ACTIVA;

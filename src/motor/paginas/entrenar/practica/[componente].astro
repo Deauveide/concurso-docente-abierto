@@ -1,11 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
-import Base from '../../../layouts/Base.astro';
-import { Practica } from '../../../islands/Practica';
+import Base from '@motor/layouts/Base.astro';
+import { Practica } from '@motor/islands/Practica';
 import { AREA_ACTIVA } from '@concurso/entrenamiento';
-import { COMPONENTES_PRACTICA, type ComponentePractica } from '../../../lib/esquemas';
-import { nombreComponente } from '../../../lib/nombres';
-import { enlace, unirRuta } from '../../../lib/rutas';
+import { COMPONENTES_PRACTICA, type ComponentePractica } from '@motor/lib/esquemas';
+import { nombreComponente } from '@motor/lib/nombres';
+import { enlace, unirRuta } from '@motor/lib/rutas';
 import { PAQUETE } from '@concurso/paquete';
 
 export async function getStaticPaths() {

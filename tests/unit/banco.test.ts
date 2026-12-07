@@ -209,6 +209,13 @@ describe('construcción del banco de preguntas', () => {
     ).toEqual(['disciplinar/lengua-castellana/d1']);
   });
 
+  it('sin área activa, el componente por área no toma piezas de ninguna área', () => {
+    expect(construirBanco('disciplinar', null, entradas).preguntas.map((p) => p.id)).not.toContain(
+      'disciplinar/lengua-castellana/d1'
+    );
+    expect(construirBanco('disciplinar', null, entradas).area).toBeNull();
+  });
+
   it('lanza error cuando una pieza cita una fuente inexistente', () => {
     expect(() =>
       construirBanco('lectura-critica', 'lengua-castellana', { ...entradas, fuentes: [] })
