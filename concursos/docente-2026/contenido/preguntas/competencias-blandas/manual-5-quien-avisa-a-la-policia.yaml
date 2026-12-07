@@ -11,8 +11,8 @@ dificultad: 3
 enunciado: "Sobre lo que le pasó a Génesis a la salida del colegio: según el protocolo de las situaciones tipo III, ¿a quién le corresponde poner el hecho en conocimiento de la Policía Nacional, y cuándo?"
 opciones:
   - id: a
-    texto: "A la profesora Marisol, por su cuenta y sin avisar en el colegio, para no exponer a Génesis ante nadie más."
-    justificacion: "Se salta el protocolo del colegio. La docente debe reportar el caso (Ley 1620 de 2013, art. 19, num. 1), y el protocolo tipo III, además del aviso a la Policía, exige informar a las familias, citar al comité y adoptar medidas para proteger a la víctima y a quienes informaron (Decreto 1075 de 2015, art. 2.3.5.4.2.10, nums. 2, 4 y 6). Nada de eso ocurre si el colegio no se entera."
+    texto: "A la profesora Marisol, que recibió el relato: debe llamar enseguida a la Policía y después contarle al rector."
+    justificacion: "La pregunta es qué asigna el protocolo, y el protocolo tipo III le asigna el aviso a la Policía al presidente del comité escolar de convivencia, de manera inmediata y por el medio más expedito (Decreto 1075 de 2015, art. 2.3.5.4.2.10, num. 3). A la docente le corresponde reportar el caso (Ley 1620 de 2013, art. 19, num. 1) para que el colegio active el protocolo completo: informar a las familias, citar al comité y proteger a la víctima y a quienes informaron (Decreto 1075 de 2015, art. 2.3.5.4.2.10, nums. 2, 4 y 6)."
   - id: b
     texto: "Al comité escolar de convivencia en pleno, en su próxima sesión, una vez haya escuchado con calma a Génesis, al compañero y a sus familias."
     justificacion: "Confunde dos pasos del protocolo. El aviso a la Policía lo hace el presidente del comité «de manera inmediata y por el medio más expedito» (Decreto 1075 de 2015, art. 2.3.5.4.2.10, num. 3); la citación de los integrantes del comité se hace además de ese aviso (num. 4) y no lo reemplaza ni lo aplaza."

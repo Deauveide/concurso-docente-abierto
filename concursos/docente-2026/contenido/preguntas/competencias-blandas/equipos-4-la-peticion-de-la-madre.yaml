@@ -11,8 +11,8 @@ dificultad: 2
 enunciado: "Como prevé el protocolo, el colegio informó a las familias de todos los estudiantes involucrados. Días después, la mamá de Samuel busca a la profesora y le pide los nombres de los compañeros y los teléfonos de sus familias para hablar directamente con ellas. ¿Qué debe responder la profesora?"
 opciones:
   - id: a
-    texto: "Darle los nombres y los teléfonos, porque como madre de Samuel tiene derecho a saber quiénes lo agredieron y a hablar con sus familias."
-    justificacion: "Entrega datos de otros estudiantes y de sus familias. Los protocolos deben garantizar el derecho a la intimidad y a la confidencialidad de la información que se genere en las actuaciones (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 2), y en todas las acciones de la ruta debe garantizarse la protección de datos (art. 2.3.5.4.2.1)."
+    texto: "Remitirla de inmediato a la secretaría de educación, para que presente allí la queja y le entreguen los datos de las otras familias."
+    justificacion: "La queja ante la secretaría de educación es para los casos en que el colegio no actúa, no adopta las medidas necesarias o aplica el protocolo equivocado (Decreto 1075 de 2015, art. 2.3.5.4.2.13), y aquí el colegio ya aplica el protocolo. Además, la confidencialidad de la información de los demás involucrados no depende de la instancia: los protocolos deben garantizarla (art. 2.3.5.4.2.7, num. 2), y en todas las acciones de la ruta se protegen los datos (art. 2.3.5.4.2.1)."
   - id: b
     texto: "Explicarle que no puede dar datos de otros estudiantes, y contarle qué espacios prevé el protocolo y cómo quejarse si el colegio no actúa."
     justificacion: "Protege la confidencialidad que exigen los protocolos (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 2) y le muestra a la madre sus caminos: los espacios en que las partes y sus familias exponen lo ocurrido preservando la intimidad (art. 2.3.5.4.2.9, num. 5) y la queja ante la secretaría de educación si el colegio no actúa o aplica un protocolo equivocado (art. 2.3.5.4.2.13)."

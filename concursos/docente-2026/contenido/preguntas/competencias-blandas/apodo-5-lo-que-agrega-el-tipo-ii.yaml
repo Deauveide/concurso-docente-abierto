@@ -17,6 +17,6 @@ opciones:
     texto: "Avisar sin demora a las familias de los cuatro estudiantes: la de Dairon y las de quienes lo molestaban."
     justificacion: "El protocolo tipo II pide informar de manera inmediata a los padres, madres o acudientes de todos los estudiantes involucrados (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 4), y el protocolo tipo III también lo exige (art. 2.3.5.4.2.10, num. 2). Los pasos mínimos del tipo I no lo incluyen: reunir a las partes y mediar, fijar la solución con constancia y hacer seguimiento (art. 2.3.5.4.2.8, nums. 1 a 3)."
   - id: c
-    texto: "Dejar constancia de la solución acordada y hacer seguimiento para verificar si fue efectiva."
-    justificacion: "Está en los dos protocolos. En el tipo I se deja constancia de la solución y se hace seguimiento para verificar si fue efectiva (Decreto 1075 de 2015, art. 2.3.5.4.2.8, nums. 2 y 3); en el tipo II, el comité hace el análisis y el seguimiento y deja constancia en acta (art. 2.3.5.4.2.9, nums. 7 y 8)."
+    texto: "Que el presidente del comité ponga el caso en conocimiento de la Policía Nacional de inmediato y deje constancia."
+    justificacion: "Es un paso del protocolo tipo III, no del tipo II: el presidente del comité avisa de inmediato a la Policía cuando la situación es constitutiva de presunto delito (Decreto 1075 de 2015, arts. 2.3.5.4.2.6, num. 3, y 2.3.5.4.2.10, num. 3). Los pasos mínimos del protocolo tipo II no lo incluyen (art. 2.3.5.4.2.9)."
 clave: b

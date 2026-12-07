@@ -1,6 +1,6 @@
 titulo: "En la sala de profesores"
 componente: competencias-blandas
-fuentes: [ley-1098-2006]
+fuentes: [ley-1098-2006, decreto-1075-2015]
 estado: verificado-contra-fuente
 verificado_en: 2026-12-07
 elaborado_con: ia
@@ -17,6 +17,6 @@ opciones:
     texto: "Contarles lo que pasa en la casa de Yuliana, para que todos sus profesores la traten con más cuidado y le tengan paciencia con las tareas."
     justificacion: "La intención es buena, pero divulga sin necesidad la vida privada de Yuliana y de su familia (Ley 1098 de 2006, art. 33). Quienes debían conocer el caso ya lo conocen por el reporte (art. 44, num. 9); para tratarla con cuidado en clase, los colegas no necesitan saber qué pasa en su casa."
   - id: c
-    texto: "Sugerirles que hablen ellos mismos con Yuliana y le pregunten qué le pasa, para que se sienta acompañada."
-    justificacion: "Multiplica las veces que Yuliana tendría que contar lo que vive, y la verificación de su situación ya está en manos de la autoridad administrativa competente (Ley 1098 de 2006, art. 52). La ley le pide al colegio mecanismos de apoyo y orientación (art. 44, num. 2), no las preguntas de varios adultos."
+    texto: "Pedir que el caso se presente en el consejo académico, para que los docentes acuerden allí cómo apoyar a Yuliana."
+    justificacion: "Lleva la vida privada de Yuliana y de su familia, que la ley protege contra toda injerencia arbitraria (Ley 1098 de 2006, art. 33), a una instancia que no es para eso: el consejo académico estudia el currículo, organiza el plan de estudios y supervisa la evaluación (Decreto 1075 de 2015, art. 2.3.3.1.5.7). El caso ya lo conoce la autoridad competente por el reporte (Ley 1098 de 2006, art. 44, num. 9)."
 clave: a

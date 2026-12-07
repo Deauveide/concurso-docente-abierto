@@ -11,8 +11,8 @@ dificultad: 1
 enunciado: "¿Cuál es la mejor respuesta de la profesora Marisol a la petición de sus estudiantes?"
 opciones:
   - id: a
-    texto: "Explicarles que el manual lo deciden los directivos y que la propuesta, aunque está muy bien escrita, solo les sirve como ejercicio de clase."
-    justificacion: "Es falso y les quita a los estudiantes un derecho. El manual de convivencia es una herramienta construida, evaluada y ajustada por la comunidad educativa, «con la participación activa de los estudiantes y padres de familia» (Ley 1620 de 2013, art. 21), y su revisión anual debe ser un proceso participativo que involucre a los estudiantes (art. 17, num. 4)."
+    texto: "Radicar la propuesta en la secretaría de educación del municipio, para que le ordene al colegio incluirla en el manual de convivencia."
+    justificacion: "Busca la instancia equivocada. El manual lo construyen, evalúan y ajustan estudiantes, familias, docentes y directivos bajo la coordinación del comité escolar de convivencia (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2), y adoptarlo es función del consejo directivo del establecimiento (art. 2.3.3.1.5.6, lit. c). El canal es la revisión anual del manual, en un proceso participativo que involucre a los estudiantes (Ley 1620 de 2013, art. 17, num. 4)."
   - id: b
     texto: "Ayudarles a afinar los argumentos y a presentar la propuesta en la revisión del manual, que coordina el comité escolar de convivencia."
     justificacion: "El manual se construye, evalúa y ajusta con la comunidad educativa bajo la coordinación del comité escolar de convivencia (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2), y el personero estudiantil y el presidente del consejo de estudiantes integran ese comité (Ley 1620 de 2013, art. 12). Además, une la ciudadanía con el aprendizaje del texto argumentativo."
