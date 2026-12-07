@@ -11,6 +11,10 @@ import {
 import type { EntrenamientoPaquete } from '../../src/motor/entrenamiento';
 import type { Paquete } from '../../src/motor/paquete';
 import { contenidoDe, leerFrontmatter, leerYaml, paquetesConContenido, type Registro } from './leer-contenido';
+import { correctaEsLaMasLarga, medirPistas, UMBRALES_PISTAS } from './pistas';
+
+/** Con menos preguntas que estas, un componente no da para medir las pistas de forma. */
+const MINIMO_PARA_MEDIR_PISTAS = 6;
 
 type EntrenamientoDelPaquete = Pick<EntrenamientoPaquete<string>, 'EJES_REFERENCIA' | 'FORMATO_PRUEBA'>;
 type PaqueteConContenido = { id: string; PAQUETE: Paquete; entrenamiento: EntrenamientoDelPaquete };
@@ -176,6 +180,26 @@ describe.each(PAQUETES)('integridad del contenido de $id', ({ id: idPaquete, PAQ
       const validos = new Set((porComponente[p.componente] ?? []).map((e) => e.id));
       for (const eje of p.ejes ?? []) {
         expect(validos.has(eje), `pregunta ${id} usa el eje "${eje}", que no está en EJES_REFERENCIA.porComponente["${p.componente}"]`).toBe(true);
+      }
+    }
+  });
+
+  it('ningún componente se deja adivinar por la forma', () => {
+    type PreguntaConForma = Parameters<typeof medirPistas>[0][number] & { componente: string };
+    const porComponente = new Map<string, { id: string; datos: PreguntaConForma }[]>();
+    for (const { id, datos } of preguntas) {
+      const p = datos as PreguntaConForma;
+      porComponente.set(p.componente, [...(porComponente.get(p.componente) ?? []), { id, datos: p }]);
+    }
+    for (const [componente, propias] of porComponente) {
+      if (propias.length < MINIMO_PARA_MEDIR_PISTAS) continue;
+      const medida = medirPistas(propias.map((p) => p.datos));
+      const masLargas = propias.filter((p) => correctaEsLaMasLarga(p.datos)).map((p) => p.id);
+      const detalle = `${componente}: la correcta es la más larga en ${masLargas.length} de ${propias.length} (${masLargas.join(', ')})`;
+      expect(medida.proporcionMasLarga, `${detalle}; proporción`).toBeLessThan(UMBRALES_PISTAS.proporcionMasLarga);
+      expect(medida.mediaLargoRelativo, `${detalle}; largo relativo medio`).toBeLessThan(UMBRALES_PISTAS.mediaLargoRelativo);
+      for (const [letra, fraccion] of Object.entries(medida.repartoClave)) {
+        expect(fraccion, `${componente}: la clave «${letra}» se repite demasiado`).toBeLessThan(UMBRALES_PISTAS.repartoClaveMax);
       }
     }
   });
