@@ -594,9 +594,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/competencias-blandas/los-equipos-de-la-clase.yaml": {
-    "mtime": 1796599898.2825968,
-    "seen": 1796605223.7328892,
-    "ast_hash": "592befcb214ee07f72296a6c28d3149a",
+    "mtime": 1796687351.7945042,
+    "seen": 1796687574.4891863,
+    "ast_hash": "eca89963d5f38bc656aecb1867e37fda",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/competencias-blandas/una-propuesta-para-el-manual.yaml": {
@@ -1008,15 +1008,15 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-4-cuando-se-repite.yaml": {
-    "mtime": 1796679172.6865377,
-    "seen": 1796679475.6938794,
-    "ast_hash": "2cea5a08914d397b826d7feb85d87fb1",
+    "mtime": 1796687351.8887217,
+    "seen": 1796687574.5098224,
+    "ast_hash": "8ed307675b9af4dd8c238315a8d79378",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-1-lo-que-cuenta-samuel.yaml": {
-    "mtime": 1796679172.6945274,
-    "seen": 1796679475.6954386,
-    "ast_hash": "81f5482ba7ef6ee3ef50d7f74c591df1",
+    "mtime": 1796687352.1399484,
+    "seen": 1796687574.5106084,
+    "ast_hash": "fbe5e54b5e911d5de5a1be3a4bc60d1e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-2-con-quien-planear.yaml": {
@@ -1026,9 +1026,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-3-acuerdos-del-curso.yaml": {
-    "mtime": 1796599898.6670933,
-    "seen": 1796605223.7331727,
-    "ast_hash": "11787d45b1b0b2433fbaa1e6e584a01c",
+    "mtime": 1796687352.2006464,
+    "seen": 1796687574.5108566,
+    "ast_hash": "bb5c6e89f39455e127e08d65484f4643",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-4-la-peticion-de-la-madre.yaml": {
@@ -1044,21 +1044,21 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-2-quien-ajusta-el-manual.yaml": {
-    "mtime": 1796679172.6990712,
-    "seen": 1796679475.696007,
-    "ast_hash": "9f00a069062f12a030d5b84f11ecfb49",
+    "mtime": 1796687352.3411055,
+    "seen": 1796687574.511362,
+    "ast_hash": "66f63360a568dfa1e26a3f036b9a8731",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-4-a-la-salida-del-colegio.yaml": {
-    "mtime": 1796679219.4718256,
-    "seen": 1796679475.6960118,
-    "ast_hash": "e0443db87e6b99475797d32251ee9e56",
+    "mtime": 1796687352.4050124,
+    "seen": 1796687574.5116992,
+    "ast_hash": "95497ab725212d07fee717dac5b8e7de",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-1-dos-proyectos.yaml": {
-    "mtime": 1796599898.6728723,
-    "seen": 1796605223.733193,
-    "ast_hash": "420e3e13cd940684adbd05d9b603fb8b",
+    "mtime": 1796687352.4711187,
+    "seen": 1796687574.5120175,
+    "ast_hash": "e9f22bee3c7db14c9dc5ac23c8e79407",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-2-la-primera-reunion.yaml": {
@@ -2952,9 +2952,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-1-lo-que-pide-yuliana.yaml": {
-    "mtime": 1796677854.4776413,
-    "seen": 1796678329.732276,
-    "ast_hash": "779538883dbaf0f1a89fd955f8109fe0",
+    "mtime": 1796687351.957641,
+    "seen": 1796687574.5100982,
+    "ast_hash": "083842711afa249ad9f9bf75d5adf46c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-2-el-consejo-de-un-colega.yaml": {
@@ -2964,15 +2964,15 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-3-en-la-sala-de-profesores.yaml": {
-    "mtime": 1796679172.7020707,
-    "seen": 1796679475.695077,
-    "ast_hash": "eb7ad93ebeeaba8bbbfea01523eea5a3",
+    "mtime": 1796687352.0177763,
+    "seen": 1796687574.510352,
+    "ast_hash": "3577de9903b9e83c6166b0b1013a6610",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-4-tres-dias-sin-venir.yaml": {
-    "mtime": 1796679172.6980574,
-    "seen": 1796679475.6950815,
-    "ast_hash": "688e26f22c591cecfffd73a3d372a06b",
+    "mtime": 1796687352.07879,
+    "seen": 1796687574.5103548,
+    "ast_hash": "4b45b9ec86a2d26cad0342f9243228f3",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-5-una-correa-a-tiempo.yaml": {
@@ -2982,9 +2982,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-5-el-registro-del-caso.yaml": {
-    "mtime": 1796679172.6935282,
-    "seen": 1796679475.696002,
-    "ast_hash": "d25fdc69e57c91ab1e89e7c08ff43781",
+    "mtime": 1796687352.2730548,
+    "seen": 1796687574.5111082,
+    "ast_hash": "a6d82b6dd4c6d6f1bec8b367596cfe9b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-3-nombres-en-la-cartelera.yaml": {
@@ -3000,9 +3000,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-4-una-discusion-en-la-salida.yaml": {
-    "mtime": 1796679172.7050724,
-    "seen": 1796679475.6968632,
-    "ast_hash": "c539ade721359857fb9b92033d7f72c1",
+    "mtime": 1796687352.5269318,
+    "seen": 1796687574.512534,
+    "ast_hash": "be4aac36b93026308cce72550a0c2acd",
     "semantic_hash": ""
   },
   "package-lock.json": {
