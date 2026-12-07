@@ -2327,6 +2327,258 @@
     "ast_hash": "b1ff313c19e3d2368c4dfaa27595aaa5",
     "semantic_hash": ""
   },
+  "concursos/car-2026/contenido/fuentes/acuerdo-181-2026-corpoboyaca.yaml": {
+    "mtime": 1796615321.8012362,
+    "seen": 1796615793.9006069,
+    "ast_hash": "992e5b354bc65838164f23105da859e2",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-182-2026-corpocaldas.yaml": {
+    "mtime": 1796615321.8022351,
+    "seen": 1796615793.9006104,
+    "ast_hash": "4aefbf28cc1371e4d33116bf238e4ab6",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-183-2026-corpoguajira.yaml": {
+    "mtime": 1796615321.8042352,
+    "seen": 1796615793.9006133,
+    "ast_hash": "1c6b9fdee00708c9641a0aaf22c2b1f2",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-184-2026-corponor.yaml": {
+    "mtime": 1796615321.805235,
+    "seen": 1796615793.9006155,
+    "ast_hash": "4a11814cd7052a640621121b22b83697",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-185-2026-car.yaml": {
+    "mtime": 1796615321.8072345,
+    "seen": 1796615793.9006174,
+    "ast_hash": "b01d1bca304765fb1f71aab60c8a5096",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-186-2026-corpochivor.yaml": {
+    "mtime": 1796615321.8092346,
+    "seen": 1796615793.9006195,
+    "ast_hash": "ad54cb4dbb534ded1b103666c2f16619",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-187-2026-corporinoquia.yaml": {
+    "mtime": 1796615321.8102357,
+    "seen": 1796615793.9006214,
+    "ast_hash": "ff4a5d6ff63af8a772b9d3db8a880b1f",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-188-2026-cra.yaml": {
+    "mtime": 1796615321.8122346,
+    "seen": 1796615793.9006228,
+    "ast_hash": "756678c239a196352057064712b240ba",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-189-2026-corantioquia.yaml": {
+    "mtime": 1796615321.8155582,
+    "seen": 1796615793.9006248,
+    "ast_hash": "94ec35e5f310cab345c6642131861f7a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-190-2026-cortolima.yaml": {
+    "mtime": 1796615321.816551,
+    "seen": 1796615793.9006264,
+    "ast_hash": "d6ef67ad211ac06e9a50733cc9658c59",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-191-2026-corpouraba.yaml": {
+    "mtime": 1796615321.8175514,
+    "seen": 1796615793.9006286,
+    "ast_hash": "9caa172f2637909c6df346b8ea68a790",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-192-2026-corpoamazonia.yaml": {
+    "mtime": 1796615321.8185532,
+    "seen": 1796615793.90063,
+    "ast_hash": "03ff1955900c35984c095cf3760c4fea",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-193-2026-cda.yaml": {
+    "mtime": 1796615321.8195493,
+    "seen": 1796615793.900632,
+    "ast_hash": "02115c09d6727d9a5f6882040164cfc9",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-194-2026-crq.yaml": {
+    "mtime": 1796615321.8205504,
+    "seen": 1796615793.9006333,
+    "ast_hash": "5d386b895315cdda3f8cd05109f9fe7d",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-195-2026-cormacarena.yaml": {
+    "mtime": 1796615321.8215501,
+    "seen": 1796615793.9006348,
+    "ast_hash": "ed0138cb12a9db4b4e206651852927e1",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-196-2026-coralina.yaml": {
+    "mtime": 1796615321.824552,
+    "seen": 1796615793.9006367,
+    "ast_hash": "f0332ec2acc71398ae87fa1fd31b5c8a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-197-2026-codechoco.yaml": {
+    "mtime": 1796615321.8255513,
+    "seen": 1796615793.900638,
+    "ast_hash": "bfeada140fd9004561fb43b093b55197",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-198-2026-cvc.yaml": {
+    "mtime": 1796615321.8275495,
+    "seen": 1796615793.9006398,
+    "ast_hash": "083aa56b53e46ba6f9bb8399d55e6f1a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-199-2026-csb.yaml": {
+    "mtime": 1796615321.829549,
+    "seen": 1796615793.9006412,
+    "ast_hash": "d126a28c50ecf6698fe09bfaeaff77f5",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-200-2026-cormagdalena.yaml": {
+    "mtime": 1796615321.8305523,
+    "seen": 1796615793.900643,
+    "ast_hash": "63dca0ae167ac7495bf6f8f10b7ead56",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-201-2026-corpamag.yaml": {
+    "mtime": 1796615321.8328831,
+    "seen": 1796615793.9006445,
+    "ast_hash": "12a38b0453e1b8dddbe8e57673193adb",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-202-2026-corpoguavio.yaml": {
+    "mtime": 1796615321.833882,
+    "seen": 1796615793.9006462,
+    "ast_hash": "25750daf2ca4bbfc217f128d424eb36c",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-203-2026-corpocesar.yaml": {
+    "mtime": 1796615321.8348813,
+    "seen": 1796615793.900648,
+    "ast_hash": "62bd96fd6fbc7d23446e3906aaf03152",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-204-2026-crc.yaml": {
+    "mtime": 1796615321.8358817,
+    "seen": 1796615793.9006498,
+    "ast_hash": "61c1f7d71b26704acd32f863c0eaf7a6",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-205-2026-cardique.yaml": {
+    "mtime": 1796615321.8368816,
+    "seen": 1796615793.9006517,
+    "ast_hash": "cb7b4a5c33da085339cce7f593d5c357",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-206-2026-cas.yaml": {
+    "mtime": 1796615321.8368816,
+    "seen": 1796615793.9006534,
+    "ast_hash": "18a2b812fc554e7183cb53d035c00bc3",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-207-2026-carsucre.yaml": {
+    "mtime": 1796615321.8378808,
+    "seen": 1796615793.9006548,
+    "ast_hash": "bf4866631b9e9f49971a5fbb918dfd52",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-208-2026-cam.yaml": {
+    "mtime": 1796615321.8388844,
+    "seen": 1796615793.9006567,
+    "ast_hash": "ffa6798a9da069b7903279aaee2b85f1",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-209-2026-carder.yaml": {
+    "mtime": 1796615321.8388844,
+    "seen": 1796615793.9006581,
+    "ast_hash": "561d9d3199c97c55280242c112e58a7a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-210-2026-corponarino.yaml": {
+    "mtime": 1796615321.8398812,
+    "seen": 1796615793.9006603,
+    "ast_hash": "eab9b4eb38e8ed234f3aa2ea0bc03b1c",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-211-2026-cornare.yaml": {
+    "mtime": 1796615321.8408816,
+    "seen": 1796615793.900662,
+    "ast_hash": "121558201d839d8ceae4bf1e3090d4eb",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-212-2026-cvs.yaml": {
+    "mtime": 1796615321.8418803,
+    "seen": 1796615793.9006636,
+    "ast_hash": "60afa260f8caa08dcc4773f9aec4a081",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/acuerdo-230-2026-cdmb.yaml": {
+    "mtime": 1796615321.8428812,
+    "seen": 1796615793.900665,
+    "ast_hash": "6c84adf4af7bd78b1d01600c1529ffe9",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/anexo-tecnico-car-2026.yaml": {
+    "mtime": 1796615400.9100327,
+    "seen": 1796615793.900667,
+    "ast_hash": "a89f0a810f048ec9acf258eb2912cfd1",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/avisos-car-cnsc.yaml": {
+    "mtime": 1796615401.1922677,
+    "seen": 1796615793.9006686,
+    "ast_hash": "67ebfb0f0521275eeb5eb8978bd4da6a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/men-programas-educacion-superior.yaml": {
+    "mtime": 1796615401.457716,
+    "seen": 1796615793.9006703,
+    "ast_hash": "8eff1d2b1267c2a486d35efdc5d1a59a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/micrositio-car-cnsc.yaml": {
+    "mtime": 1796615401.108627,
+    "seen": 1796615793.9006722,
+    "ast_hash": "357c23395bdf61599ae65e4f050684d1",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/resolucion-10567-2026.yaml": {
+    "mtime": 1796615401.0120904,
+    "seen": 1796615793.9006739,
+    "ast_hash": "69073f47acd065edddd511a0bb218d32",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/simo-opec-car-2026.yaml": {
+    "mtime": 1796615401.2837405,
+    "seen": 1796615793.9006753,
+    "ast_hash": "d5e4debd116ef136f7687d164976cb1d",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/fuentes/snies-consulta-programas.yaml": {
+    "mtime": 1796615401.3709514,
+    "seen": 1796615793.9006772,
+    "ast_hash": "a87fbc11fad02488e701cc5e00c7eaa5",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/hechos.ts": {
+    "mtime": 1796615620.0198004,
+    "seen": 1796615793.9006789,
+    "ast_hash": "c9492573c6ad3268d70fa9ef64c05665",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/pruebas/hechos.test.ts": {
+    "mtime": 1796613735.9756157,
+    "seen": 1796615793.9006805,
+    "ast_hash": "6ec3fc22648d0c01f9303f92cf84c6b7",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
     "mtime": 1796599899.187722,
     "seen": 1796605223.7344453,
