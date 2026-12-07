@@ -49,6 +49,15 @@ describe('perfil-car', () => {
     expect(cargarPerfilCar(m)).toEqual(LLENO);
   });
 
+  it('carga un perfil guardado con el formato de las casillas (un título por nivel) y uno con títulos repetidos', () => {
+    const casillas = { ...LLENO, titulos: ['maestria', 'especializacion'] };
+    expect(cargarPerfilCar(memoria({ [CLAVE_PERFIL_CAR]: JSON.stringify(casillas) }))).toEqual(casillas);
+    const repetidos: PerfilCar = { ...LLENO, titulos: ['especializacion', 'especializacion', 'maestria'] };
+    const m = memoria();
+    guardarPerfilCar(m, repetidos);
+    expect(cargarPerfilCar(m).titulos).toEqual(['especializacion', 'especializacion', 'maestria']);
+  });
+
   it('sin perfil guardado, uno vacío nuevo (no el congelado)', () => {
     const p = cargarPerfilCar(memoria());
     expect(p).toEqual(PERFIL_CAR_VACIO);

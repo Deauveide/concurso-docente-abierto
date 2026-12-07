@@ -20,8 +20,8 @@ async function sinViolaciones(page: Page) {
 
 /** El perfil del Step 1 del brief: maestría y especialización, 80 horas, 2 y 1 certificados, 360 días de profesional. */
 async function llenarPerfil(page: Page) {
-  await page.getByRole('checkbox', { name: 'Maestría' }).check();
-  await page.getByRole('checkbox', { name: 'Especialización' }).check();
+  await page.getByLabel('Maestría', { exact: true }).fill('1');
+  await page.getByLabel('Especialización', { exact: true }).fill('1');
   await page.getByLabel('Horas de educación informal').fill('80');
   await page.getByLabel('Certificados de formación académica').fill('2');
   await page.getByLabel('Certificados de formación laboral').fill('1');
@@ -53,7 +53,7 @@ test.describe('calculadora de antecedentes CAR', () => {
 
     await page.reload();
     await listo(page);
-    await expect(page.getByRole('checkbox', { name: 'Maestría' })).toBeChecked();
+    await expect(page.getByLabel('Maestría', { exact: true })).toHaveValue('1');
     await expect(page.getByLabel('Horas de educación informal')).toHaveValue('80');
     await expect(frase(page)).toContainText('50 de 100');
 
@@ -72,7 +72,7 @@ test.describe('calculadora de antecedentes CAR', () => {
     await listo(page);
     const enlace = page.getByRole('link', { name: 'buscador de empleos' }).first();
     await expect(enlace).toHaveAttribute('href', EMPLEOS);
-    await expect(page.getByRole('checkbox')).toHaveCount(0);
+    await expect(page.getByRole('textbox')).toHaveCount(0);
     await sinViolaciones(page);
   });
 
@@ -80,7 +80,7 @@ test.describe('calculadora de antecedentes CAR', () => {
     await page.goto(`${CALCULADORA}#opec-251069`);
     await listo(page);
     await expect(page.getByText(/no requiere experiencia/).first()).toBeVisible();
-    await expect(page.getByRole('checkbox')).toHaveCount(0);
+    await expect(page.getByRole('textbox')).toHaveCount(0);
     await sinViolaciones(page);
   });
 
@@ -89,7 +89,7 @@ test.describe('calculadora de antecedentes CAR', () => {
     await listo(page);
     await expect(page.getByText(/reservada para personas con discapacidad/).first()).toBeVisible();
     await expect(page.getByLabel(/^Días de experiencia/)).toHaveCount(0);
-    await page.getByRole('checkbox', { name: 'Doctorado' }).check();
+    await page.getByLabel('Doctorado', { exact: true }).fill('1');
     await expect(frase(page)).toContainText('25 de 100');
     await expect(frase(page)).toContainText('2,5 puntos del puntaje final');
     await sinViolaciones(page);
@@ -99,9 +99,24 @@ test.describe('calculadora de antecedentes CAR', () => {
     await page.goto(`${CALCULADORA}#opec-251090`);
     await listo(page);
     await expect(page.getByText(/Tabla No\. 11/).first()).toBeVisible();
-    await expect(page.getByRole('checkbox', { name: 'Tecnológica', exact: true })).toBeVisible();
+    await expect(page.getByLabel('Tecnológica', { exact: true })).toBeVisible();
     await page.getByLabel(/^Días de experiencia relacionada adicionales/).fill('180');
     await expect(frase(page)).toContainText('20 de 100');
+  });
+
+  test('dos títulos del mismo nivel se suman: dos especializaciones dan 20 en educación formal', async ({ page }) => {
+    await page.goto(`${CALCULADORA}#opec-251107`);
+    await listo(page);
+    await expect(page.getByText(/la calculadora cuenta uno/)).toHaveCount(0);
+    const especializaciones = page.getByLabel('Especialización', { exact: true });
+    await especializaciones.fill('2');
+    await expect(page.getByRole('row', { name: /^Educación formal/ }).getByRole('cell').first()).toHaveText('20');
+    await expect(frase(page)).toContainText('20 de 100');
+    await especializaciones.fill('12');
+    await expect(page.getByText('Escribe un número entero de 0 a 9.')).toBeVisible();
+    await expect(especializaciones).toHaveAttribute('aria-invalid', 'true');
+    await expect(frase(page)).toContainText('20 de 100');
+    await sinViolaciones(page);
   });
 
   test('a 375 px de ancho nada se sale de la pantalla', async ({ page }) => {

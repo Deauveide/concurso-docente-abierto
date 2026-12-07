@@ -63,6 +63,10 @@ describe('calcularAntecedentesCar — nivel profesional (Anexo, 6.1.1, 6.2 y 6.5
     expect(puntos(calcularAntecedentesCar(BASE, perfil({ titulos: ['maestria', 'especializacion'] })), /^Educación formal/)).toMatchObject({ puntos: 25, tope: 25 });
   });
 
+  it('dos títulos del mismo nivel se suman: dos especializaciones dan 20 (Anexo, 6.2, «acumulables»)', () => {
+    expect(puntos(calcularAntecedentesCar(BASE, perfil({ titulos: ['especializacion', 'especializacion'] })), /^Educación formal/).puntos).toBe(20);
+  });
+
   it('80 horas de educación informal dan 2,5', () => {
     expect(puntos(calcularAntecedentesCar(BASE, perfil({ horasEducacionInformal: 80 })), /informal/i).puntos).toBe(2.5);
   });
@@ -149,6 +153,11 @@ describe('calcularAntecedentesCar — niveles técnico y asistencial', () => {
     expect(puntos(r, /^Experiencia laboral$/i)).toMatchObject({ puntos: 2.5, tope: 10 });
   });
 
+  it('dos especializaciones tecnológicas dan 10 + 10', () => {
+    const r = calcularAntecedentesCar(TECNICO, perfil({ titulos: ['especializacion-tecnologica', 'especializacion-tecnologica'] }));
+    expect(puntos(r, /^Educación formal/).puntos).toBe(20);
+  });
+
   it('avisa que no suma la educación formal no finalizada', () => {
     expect(aplica(calcularAntecedentesCar(TECNICO, perfil())).avisos.join(' ')).toMatch(/no finalizada/);
   });
@@ -198,6 +207,11 @@ describe('calcularAntecedentesCar — bordes', () => {
     expect(r.total).toBe(82.5);
     expect(r.provisional).toBe(false);
     expect(r.avisos.join(' ')).toMatch(/6\.3/);
+  });
+
+  it('vacante reservada: dos especializaciones dan 15 + 15, con tope de 25 (Anexo, 6.4)', () => {
+    const r = calcularAntecedentesCar({ ...BASE, reservaDiscapacidad: true }, perfil({ titulos: ['especializacion', 'especializacion'] }));
+    expect(puntos(r, /^Educación formal/)).toMatchObject({ puntos: 25, tope: 25 });
   });
 
   it('vacante reservada técnica: 25, 20, 15 y 10 por título; 1 certificado laboral da 10', () => {
