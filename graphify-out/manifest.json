@@ -2568,9 +2568,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/hechos.ts": {
-    "mtime": 1796650892.8602571,
-    "seen": 1796652453.8271706,
-    "ast_hash": "d85ab84e69be2a171eba7bf3aeb06ff7",
+    "mtime": 1796655003.7971964,
+    "seen": 1796656334.9507816,
+    "ast_hash": "34009a2b780b0c42dc8246b8a0f090ac",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/hechos.test.ts": {
@@ -2616,21 +2616,21 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/paginas/acerca.astro": {
-    "mtime": 1796651680.358049,
-    "seen": 1796652453.8307495,
-    "ast_hash": "5a78db943d8aa293e9a334cf9e24dc26",
+    "mtime": 1796655368.8371372,
+    "seen": 1796656334.9537208,
+    "ast_hash": "5bc67a98de54d5500e7731c7a74e3b76",
     "semantic_hash": ""
   },
   "concursos/car-2026/paginas/index.astro": {
-    "mtime": 1796651689.7008345,
-    "seen": 1796652453.8319874,
-    "ast_hash": "18a7949d6c74872b3b75171d0b23990e",
+    "mtime": 1796655863.9007716,
+    "seen": 1796656334.954981,
+    "ast_hash": "b8cd015e74db88957770fe37e72a6a32",
     "semantic_hash": ""
   },
   "concursos/car-2026/paquete.json": {
-    "mtime": 1796651680.3560488,
-    "seen": 1796652453.8319948,
-    "ast_hash": "20e70264d7a7fd66f347fde8d7601efc",
+    "mtime": 1796655332.3446255,
+    "seen": 1796656334.954988,
+    "ast_hash": "4282ba7744db6d245f4a5938d028db0a",
     "semantic_hash": ""
   },
   "concursos/car-2026/paquete.ts": {
@@ -2730,9 +2730,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/islas/FichaEmpleo.tsx": {
-    "mtime": 1796649308.4557588,
-    "seen": 1796649546.7720323,
-    "ast_hash": "5b768c7b105ca3abf6f198d18130e1c9",
+    "mtime": 1796655342.2688546,
+    "seen": 1796656334.9510512,
+    "ast_hash": "58fb8437c78e6868a748d912de4036d8",
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/buscador-vista.ts": {
@@ -2814,9 +2814,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/lecciones.test.ts": {
-    "mtime": 1796653812.695693,
-    "seen": 1796654107.5753746,
-    "ast_hash": "c8b793930065f01bc1a0e675f6724ee9",
+    "mtime": 1796655474.3366687,
+    "seen": 1796656334.9577403,
+    "ast_hash": "3c1b2e4a6d3d6e80315f4821ce362f05",
     "semantic_hash": ""
   },
   "tests/e2e-paquetes/ruta.spec.ts": {
@@ -2826,9 +2826,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/antecedentes.mdx": {
-    "mtime": 1796653841.168347,
-    "seen": 1796654107.7483912,
-    "ast_hash": "262621f3adafd3eea4603b79885744cd",
+    "mtime": 1796655355.4718802,
+    "seen": 1796656335.0947683,
+    "ast_hash": "183a852fe4670535a7c8d613eaaaa395",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/etapas.mdx": {
@@ -2865,6 +2865,48 @@
     "mtime": 1796652743.5945528,
     "seen": 1796653090.209303,
     "ast_hash": "5e2e117d29946c18c37e2bafba2dcef5",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/islas/CalculadoraAntecedentesCar.tsx": {
+    "mtime": 1796655784.6568835,
+    "seen": 1796656334.9510474,
+    "ast_hash": "dd0b756eddab6b986b69e91dc9be71a5",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/lib/antecedentes-car.ts": {
+    "mtime": 1796655122.5233626,
+    "seen": 1796656334.951323,
+    "ast_hash": "b206128fb6fc5ea28b44ddec79882c9c",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/lib/perfil-car.ts": {
+    "mtime": 1796655142.2645187,
+    "seen": 1796656334.9537134,
+    "ast_hash": "1fd7b94bfa3dbac43e53abf8cfb529db",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/paginas/herramientas/antecedentes.astro": {
+    "mtime": 1796655795.8148189,
+    "seen": 1796656334.9549737,
+    "ast_hash": "f7429c5a163842c7430590ecc8cd4860",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/pruebas/antecedentes-car.test.ts": {
+    "mtime": 1796654875.4195483,
+    "seen": 1796656334.955381,
+    "ast_hash": "7b1e853f104fdbab7040ab71bb7c27f2",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/pruebas/perfil-car.test.ts": {
+    "mtime": 1796654893.635969,
+    "seen": 1796656334.9589717,
+    "ast_hash": "10620d650492dc56dba6522da6998d4e",
+    "semantic_hash": ""
+  },
+  "tests/e2e-paquetes/calculadora.spec.ts": {
+    "mtime": 1796654937.3536298,
+    "seen": 1796656335.0727847,
+    "ast_hash": "3d3d9cb6c9905be8fc089295c13d885c",
     "semantic_hash": ""
   },
   "package-lock.json": {

@@ -130,6 +130,11 @@ export default function FichaEmpleo({ empleo, consultadoEn }: Props) {
           </div>
         );
       })}
+      <p>
+        <a class="boton-aporte" href={`${enlace('/herramientas/antecedentes/')}#opec-${empleo.opec}`}>
+          Calcular mis antecedentes para este empleo
+        </a>
+      </p>
 
       <h3>Equivalencias</h3>
       {empleo.equivalencias.length > 0 ? (

@@ -37,6 +37,33 @@ export interface MaximosAntecedentes {
   etdhLaboral: number;
 }
 
+/** Los títulos de educación formal que puntúan en el nivel profesional (Anexo, 6.2 y 6.4). */
+export type TituloProfesional = 'doctorado' | 'maestria' | 'especializacion' | 'profesional';
+/** Los títulos de educación formal que puntúan en los niveles técnico y asistencial (Anexo, 6.2 y 6.4). */
+export type TituloTecnico = 'tecnologica' | 'tecnica-profesional' | 'especializacion-tecnologica' | 'especializacion-tecnica-profesional';
+
+/** Un escalón de una tabla de puntajes: desde cuántas horas o certificados se obtienen cuántos puntos. */
+export interface Escalon {
+  desde: number;
+  puntos: number;
+}
+
+/** Los puntajes de la educación de un nivel. Los topes de cada factor están en los máximos (6.1 o 6.3.1). */
+export interface TablaEducacion<T extends string> {
+  titulos: Readonly<Record<T, number>>;
+  /** Por horas certificadas de educación informal. */
+  informal: readonly Escalon[];
+  /** Por certificados de conocimientos académicos (ETDH, formación académica). */
+  etdhAcademica: readonly Escalon[];
+  /** Por certificados de técnico laboral por competencias (ETDH, formación laboral). */
+  etdhLaboral: readonly Escalon[];
+}
+
+export interface TablasEducacion {
+  profesional: TablaEducacion<TituloProfesional>;
+  tecnicoAsistencial: TablaEducacion<TituloTecnico>;
+}
+
 export interface GrupoExperiencia {
   grupo: 1 | 2 | 3 | 4;
   /** Meses de experiencia del requisito mínimo: desde y hasta (null = sin tope). */
@@ -110,6 +137,15 @@ const ANTECEDENTES = 'Prueba de Valoración de Antecedentes';
 
 type Maximos = Record<'profesional' | 'tecnicoAsistencial', MaximosAntecedentes>;
 
+/** Las franjas de horas de educación informal del Anexo (6.2 y 6.4): 16-31, 32-47, …, 144-159 y 160 o más. */
+const HORAS_INFORMAL = [16, 32, 48, 64, 80, 96, 112, 128, 144, 160] as const;
+
+/** Los escalones de educación informal con los puntajes de cada franja, en el orden de `HORAS_INFORMAL`. */
+function porHoras(puntos: readonly number[]): Escalon[] {
+  if (puntos.length !== HORAS_INFORMAL.length) throw new Error('porHoras: se esperaba un puntaje por franja de horas.');
+  return HORAS_INFORMAL.map((desde, i) => ({ desde, puntos: puntos[i] }));
+}
+
 /** Una tabla de pruebas propia de un acuerdo, con los empleos a los que se aplica. */
 export interface TablaPruebasAcuerdo {
   /** Tabla del art. 16 del acuerdo, p. ej. «Tabla No. 11». */
@@ -160,6 +196,15 @@ export interface HechosCar {
   /** Por tipo de experiencia del requisito mínimo (6.1.1 relacionada; 6.1.2 profesional o laboral) y por nivel. */
   maximosAntecedentes: Hecho<{ relacionada: Maximos; profesionalOLaboral: Maximos }>;
   gruposExperiencia: Hecho<readonly GrupoExperiencia[]>;
+  /** Puntajes de la educación por nivel (Anexo, 6.2); los topes son los de `maximosAntecedentes`. */
+  puntajesEducacion: Hecho<TablasEducacion>;
+  /**
+   * Vacantes reservadas para personas con discapacidad de empleos con experiencia: la experiencia no puntúa (6.3);
+   * máximos de la educación (6.3.1) y sus puntajes por nivel (6.4).
+   */
+  antecedentesReserva: Hecho<
+    { maximos: { educacionFormal: number; educacionInformal: number; etdhAcademica: number; etdhLaboral: number } } & TablasEducacion
+  >;
   ejesTematicos: Hecho<{ publicados: boolean }>;
   /** Tablas de ejecución con valoración de antecedentes (Anexo, 5, nota 1), por acuerdo. */
   variantesEjecucion: Record<'codechoco' | 'cvc', Hecho<TablaPruebasAcuerdo>>;
@@ -306,6 +351,59 @@ export const HECHOS_CAR: HechosCar = {
     fuentes: ['anexo-tecnico-car-2026'],
     verificado: true,
     nota: 'El grupo se fija con el requisito mínimo del empleo y no con sus alternativas (Anexo, 6.5).',
+  },
+  puntajesEducacion: {
+    valor: {
+      profesional: {
+        titulos: { doctorado: 25, maestria: 20, especializacion: 10, profesional: 15 },
+        informal: porHoras([0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]),
+        etdhAcademica: [
+          { desde: 1, puntos: 5 },
+          { desde: 2, puntos: 10 },
+        ],
+        etdhLaboral: [{ desde: 1, puntos: 5 }],
+      },
+      tecnicoAsistencial: {
+        titulos: { tecnologica: 20, 'tecnica-profesional': 15, 'especializacion-tecnologica': 10, 'especializacion-tecnica-profesional': 5 },
+        informal: porHoras([0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]),
+        etdhAcademica: [{ desde: 1, puntos: 5 }],
+        etdhLaboral: [
+          { desde: 1, puntos: 10 },
+          { desde: 2, puntos: 20 },
+        ],
+      },
+    },
+    cita: 'Anexo, 6.2: nivel profesional, «Doctorado 25», «Maestría 20», «Especialización 10», «Profesional 15», «La suma de los puntajes parciales no puede exceder 25 puntos»; informal de «16-31 0,5» a «160 o más 5,0»; formación académica «1 5» y «2 o más 10»; formación laboral «1 o más 5». Técnico y asistencial: tecnológica 20, técnica profesional 15, especialización tecnológica 10, especialización técnica profesional 5, sin exceder 20; la misma tabla informal; formación académica «1 o más 5»; formación laboral «1 10» y «2 o más 20».',
+    fuentes: ['anexo-tecnico-car-2026'],
+    verificado: true,
+    nota: 'Solo cuenta la educación adicional al requisito mínimo y relacionada con las funciones del empleo. En técnico y asistencial también puntúa la educación formal no finalizada, por semestre aprobado (ver `educacionFormalNoFinalizada`).',
+  },
+  antecedentesReserva: {
+    valor: {
+      maximos: { educacionFormal: 25, educacionInformal: 35, etdhAcademica: 20, etdhLaboral: 20 },
+      profesional: {
+        titulos: { doctorado: 25, maestria: 20, especializacion: 15, profesional: 10 },
+        informal: porHoras([3.5, 7, 10.5, 14, 17.5, 21, 24.5, 28, 31.5, 35]),
+        etdhAcademica: [
+          { desde: 1, puntos: 10 },
+          { desde: 2, puntos: 20 },
+        ],
+        etdhLaboral: [{ desde: 1, puntos: 20 }],
+      },
+      tecnicoAsistencial: {
+        titulos: { tecnologica: 25, 'tecnica-profesional': 20, 'especializacion-tecnologica': 15, 'especializacion-tecnica-profesional': 10 },
+        informal: porHoras([3.5, 7, 10.5, 14, 17.5, 21, 24.5, 28, 31.5, 35]),
+        etdhAcademica: [{ desde: 1, puntos: 20 }],
+        etdhLaboral: [
+          { desde: 1, puntos: 10 },
+          { desde: 2, puntos: 20 },
+        ],
+      },
+    },
+    cita: 'Anexo, 6.3: «Se elimina la puntuación otorgada al componente de Experiencia»; 6.3.1, para empleos con requisito de experiencia: formal 25, informal 35, formación académica 20 y formación laboral 20, total 100. 6.4, profesional: doctorado 25, maestría 20, especialización 15, profesional 10; académica «1 10» y «2 o más 20»; laboral «1 o más 20». Técnico y asistencial: tecnológica 25, técnica profesional 20, especialización tecnológica 15, especialización técnica profesional 10; académica «1 o más 20»; laboral «1 10» y «2 o más 20». Informal de «16-31 3,5» a «160 o más 35,0».',
+    fuentes: ['anexo-tecnico-car-2026'],
+    verificado: true,
+    nota: 'Las vacantes reservadas de empleos que no requieren experiencia no tienen valoración de antecedentes: van con la tabla de su grupo (art. 16 de los acuerdos).',
   },
   ejesTematicos: {
     valor: { publicados: false },

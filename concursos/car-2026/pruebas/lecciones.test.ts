@@ -87,8 +87,12 @@ describe('lecciones de la Ruta del concurso (car-2026)', () => {
     }
   });
 
-  it('no enlazan ni prometen la calculadora, que todavía no existe', () => {
-    for (const l of lecciones()) expect(l.cuerpo, l.slug).not.toMatch(/calculadora/i);
+  it('la lección de antecedentes enlaza la calculadora en «Qué hacer ahora», y ninguna la promete como algo futuro', () => {
+    const antecedentes = lecciones().find((l) => l.slug === 'antecedentes');
+    expect(antecedentes).toBeDefined();
+    const cierre = antecedentes!.cuerpo.slice(antecedentes!.cuerpo.lastIndexOf('## Qué hacer ahora'));
+    expect(cierre).toMatch(/enlace\(['"]\/herramientas\/antecedentes\/['"]\)/);
+    for (const l of lecciones()) expect(l.cuerpo, l.slug).not.toMatch(/calculadora[^.\n]*(llegará|pronto|próxima|todavía no|aún no)/i);
   });
 
   it('toda referencia a HECHOS_CAR resuelve a un hecho', () => {
