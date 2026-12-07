@@ -192,3 +192,32 @@ export function slugCorporacion(nombre: string): string {
       .replace(/^-|-$/g, '')
   );
 }
+
+/** Lo que sirve `/empleos/indice.json`: todo lo que el buscador necesita, sin propósito ni funciones. */
+export interface IndiceEmpleos {
+  consultado_en: string;
+  empleos: EmpleoIndice[];
+}
+
+/** El índice del buscador: cada empleo sin su detalle (propósito, funciones y ejes), en el orden de los datos. */
+export function indiceEmpleos(datos: DatosOpecCar): IndiceEmpleos {
+  return {
+    consultado_en: datos.consultado_en,
+    empleos: datos.empleos.map(({ proposito: _p, funciones: _f, ejes: _e, ...indice }) => indice),
+  };
+}
+
+/**
+ * El detalle de cada empleo, partido por corporación: lo que sirve `/empleos/detalle/<slug>.json`, con la OPEC como
+ * clave. Cada archivo queda pequeño y la ficha solo baja el de su corporación.
+ */
+export function detallesPorCorporacion(datos: DatosOpecCar): Map<string, Record<number, DetalleEmpleo>> {
+  const porSlug = new Map<string, Record<number, DetalleEmpleo>>();
+  for (const e of datos.empleos) {
+    const slug = slugCorporacion(e.corporacion);
+    let detalles = porSlug.get(slug);
+    if (!detalles) porSlug.set(slug, (detalles = {}));
+    detalles[e.opec] = e.ejes ? { proposito: e.proposito, funciones: e.funciones, ejes: e.ejes } : { proposito: e.proposito, funciones: e.funciones };
+  }
+  return porSlug;
+}

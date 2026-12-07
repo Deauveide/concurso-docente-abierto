@@ -50,19 +50,43 @@ const palabras = (texto: string) => clave(texto).split(/[^A-Z0-9]+/).filter(Bool
  * Sugiere NBC para lo que la persona escribe. Cada palabra (pasada por `clave`, sin palabras vacías) se recorta a
  * sus primeras 6 letras y debe ser el inicio de alguna palabra del nombre del NBC o de una de sus disciplinas.
  * Así «Arquitecto» llega a ARQUITECTURA Y AFINES y «Contador» a CONTADURIA PUBLICA. No hay búsqueda difusa,
- * sinónimos ni tablas de títulos: solo sugiere y la persona elige. Conserva el orden de `nbcs`.
+ * sinónimos ni tablas de títulos: solo sugiere y la persona elige. Van primero los NBC cuyo nombre coincide y luego
+ * los que coinciden gracias a una disciplina («ingeniero de sistemas» trae antes INGENIERIA DE SISTEMAS… que la
+ * ambiental, que nombra la disciplina SISTEMAS DE GESTION AMBIENTAL); dentro de cada grupo, el orden de `nbcs`.
  */
 export function sugerir<T extends { clave: string; nombre: string; disciplinas: string[] }>(texto: string, nbcs: T[], max = 8): T[] {
   const raices = palabras(texto)
     .filter((p) => !VACIAS.has(p))
     .map((p) => p.slice(0, LETRAS_RAIZ));
   if (raices.length === 0) return [];
-  return nbcs
-    .filter((n) => {
-      const suyas = [n.nombre, ...n.disciplinas].flatMap(palabras);
-      return raices.every((r) => suyas.some((p) => p.startsWith(r)));
-    })
-    .slice(0, max);
+  const coincide = (suyas: string[]) => raices.every((r) => suyas.some((p) => p.startsWith(r)));
+  const porNombre: T[] = [];
+  const porDisciplina: T[] = [];
+  for (const n of nbcs) {
+    const delNombre = palabras(n.nombre);
+    if (coincide(delNombre)) porNombre.push(n);
+    else if (coincide([...delNombre, ...n.disciplinas.flatMap(palabras)])) porDisciplina.push(n);
+  }
+  return [...porNombre, ...porDisciplina].slice(0, max);
+}
+
+/** Un NBC sin «AFINES», puntuación ni palabras vacías: «ARQUITECTURA Y AFINES» y «ARQUITECTURA» dan lo mismo. */
+function raizNbc(claveNbc: string): string {
+  return palabras(claveNbc)
+    .filter((p) => !VACIAS.has(p) && p !== 'AFINES')
+    .join(' ');
+}
+
+/**
+ * Las otras claves de `nbcs` que nombran el mismo núcleo que `claveNbc` con otra redacción: SIMO usa, por ejemplo,
+ * «ARQUITECTURA Y AFINES» y «ARQUITECTURA». Solo une claves que difieren en «Y AFINES», la puntuación o las
+ * palabras vacías; MEDICINA y MEDICINA VETERINARIA siguen siendo distintas. La búsqueda sigue siendo por clave
+ * exacta: esto sirve para avisar que conviene revisar también la otra.
+ */
+export function clavesHermanas<T extends { clave: string }>(claveNbc: string, nbcs: T[]): T[] {
+  const k = clave(claveNbc);
+  const raiz = raizNbc(k);
+  return nbcs.filter((n) => n.clave !== k && raizNbc(n.clave) === raiz);
 }
 
 function pasaFiltro(e: EmpleoIndice, f: FiltroEmpleos): boolean {

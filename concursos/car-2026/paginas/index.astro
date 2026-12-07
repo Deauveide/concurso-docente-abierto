@@ -34,10 +34,21 @@ const miles = (n: number) => n.toLocaleString('es-CO');
   <h2>Estado de las inscripciones</h2>
   <DatoCar hecho={inscripciones} texto={inscripciones.valor.texto} />
 
+  <h2>Busca los empleos que aceptan tu título</h2>
+  <p>
+    En el <a href={enlace('/empleos/')}>buscador de empleos</a> escribes tu título o tu núcleo básico del conocimiento
+    y ves los empleos cuya OPEC lo acepta, con la corporación, el nivel, las vacantes y el requisito por el que
+    coincide.
+  </p>
+  <ul>
+    <li><a href={`${enlace('/empleos/')}#corporacion=cvc`}>Empleos de la CVC</a> (Valle del Cauca)</li>
+    <li><a href={`${enlace('/empleos/')}#corporacion=todas`}>Empleos de todas las corporaciones</a></li>
+  </ul>
+
   <h2>Lo que hay por ahora</h2>
   <p>
-    El sitio está empezando. Por ahora reúne los datos verificados del concurso; llegarán herramientas para buscar
-    empleos y entender cada etapa. En <a href={enlace('/acerca/')}>Acerca de este sitio</a> se explica de dónde salen
-    los datos, con qué licencia se comparten y qué guarda el sitio en tu dispositivo.
+    El sitio está empezando. Por ahora reúne los datos verificados del concurso y el buscador de empleos; llegarán
+    herramientas para entender cada etapa. En <a href={enlace('/acerca/')}>Acerca de este sitio</a> se explica de dónde
+    salen los datos, con qué licencia se comparten y qué guarda el sitio en tu dispositivo.
   </p>
 </Base>

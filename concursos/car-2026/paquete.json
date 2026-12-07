@@ -16,10 +16,14 @@
   "capacidades": { "entrenamiento": false },
   "paginas": [
     { "patron": "/", "archivo": "paginas/index.astro" },
-    { "patron": "/acerca/", "archivo": "paginas/acerca.astro" }
+    { "patron": "/acerca/", "archivo": "paginas/acerca.astro" },
+    { "patron": "/empleos/", "archivo": "paginas/empleos/index.astro" },
+    { "patron": "/empleos/indice.json", "archivo": "paginas/empleos/indice.json.ts" },
+    { "patron": "/empleos/detalle/[corporacion].json", "archivo": "paginas/empleos/detalle/[corporacion].json.ts" }
   ],
   "navegacion": [
     { "texto": "Inicio", "ruta": "/" },
+    { "texto": "Empleos", "ruta": "/empleos/" },
     { "texto": "Acerca", "ruta": "/acerca/" }
   ]
 }

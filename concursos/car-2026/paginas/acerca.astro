@@ -1,9 +1,13 @@
 ---
 import Base from '@motor/layouts/Base.astro';
+import { formatearFecha } from '@motor/lib/fechas';
+import { enlace } from '@motor/lib/rutas';
+import { DATOS_OPEC_CAR } from '../lib/datos-opec';
 import { PAQUETE } from '../paquete';
 
 const { sitio } = PAQUETE.json;
 const urlRepo = `https://github.com/${sitio.repo.owner}/${sitio.repo.nombre}`;
+const consultaOpec = formatearFecha(new Date(DATOS_OPEC_CAR.consultado_en));
 ---
 <Base
   titulo="Acerca de este sitio"
@@ -29,7 +33,8 @@ const urlRepo = `https://github.com/${sitio.repo.owner}/${sitio.repo.nombre}`;
     </li>
     <li>
       Los datos de los empleos (la Oferta Pública de Empleos de Carrera, OPEC) se consultan en SIMO, el sistema de la CNSC.
-      Cada página que los use mostrará la fecha de la consulta: la oferta puede cambiar después.
+      Los que usa el <a href={enlace('/empleos/')}>buscador de empleos</a> se consultaron el {consultaOpec}, y el
+      buscador muestra esa fecha: la oferta puede cambiar después con modificatorios.
     </li>
     <li>
       Un dato que no se ha podido confirmar en la fuente primaria se muestra marcado como <strong>provisional</strong>,

@@ -84,6 +84,12 @@ describe('sugerir (Review Focus 2)', () => {
     expect(sugerir('de en', nbcs)).toEqual([]);
   });
 
+  it('primero los NBC cuyo nombre coincide; luego los que coinciden por una disciplina', () => {
+    const porDisciplina = nbc('INGENIERIA AMBIENTAL, SANITARIA Y AFINES', ['TECNOLOGIA EN SISTEMAS DE GESTION AMBIENTAL']);
+    const porNombre = nbc('INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES');
+    expect(sugerir('ingeniero de sistemas', [porDisciplina, porNombre]).map((n) => n.nombre)).toEqual([porNombre.nombre, porDisciplina.nombre]);
+  });
+
   it('no pasa de max', () => {
     const muchos = Array.from({ length: 12 }, (_, i) => nbc(`INGENIERIA ${String.fromCharCode(65 + i)}`));
     expect(sugerir('ingenieria', muchos)).toHaveLength(8);

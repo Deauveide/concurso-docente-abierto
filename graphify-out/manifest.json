@@ -2616,21 +2616,21 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/paginas/acerca.astro": {
-    "mtime": 1796617751.191473,
-    "seen": 1796618091.6198726,
-    "ast_hash": "30e16a763fd9bf19c0a061a4f113de3e",
+    "mtime": 1796636990.3337698,
+    "seen": 1796638363.3949077,
+    "ast_hash": "ead8824c736c13128769c3ae430a5a92",
     "semantic_hash": ""
   },
   "concursos/car-2026/paginas/index.astro": {
-    "mtime": 1796632377.5601041,
-    "seen": 1796632619.4449925,
-    "ast_hash": "7fe1008197249ff60bdfef4ab101abbf",
+    "mtime": 1796637921.3805833,
+    "seen": 1796638363.3949184,
+    "ast_hash": "d86f62e6bc29ba56d7d336dff2f52e2b",
     "semantic_hash": ""
   },
   "concursos/car-2026/paquete.json": {
-    "mtime": 1796617682.8145492,
-    "seen": 1796618091.6198823,
-    "ast_hash": "2ce4d906d0c431efa3b3800f32419035",
+    "mtime": 1796636968.4496017,
+    "seen": 1796638363.3949206,
+    "ast_hash": "1afb2df3b15c726f8367c59b3da84dfe",
     "semantic_hash": ""
   },
   "concursos/car-2026/paquete.ts": {
@@ -2670,21 +2670,21 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/buscador.ts": {
-    "mtime": 1796635481.6911218,
-    "seen": 1796635672.4783325,
-    "ast_hash": "81832fcde2eb0e7bd357167b42a86485",
+    "mtime": 1796637579.1577587,
+    "seen": 1796638363.3946023,
+    "ast_hash": "81c6332862b9f639409495f09fe806a2",
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/opec.ts": {
-    "mtime": 1796634477.5839107,
-    "seen": 1796634729.39478,
-    "ast_hash": "696c8baee5a60a5d9b0c0e9a8a883c4a",
+    "mtime": 1796636624.3630672,
+    "seen": 1796638363.3949049,
+    "ast_hash": "147e1a0bf1d31b143c6a56ad00654a02",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/buscador.test.ts": {
-    "mtime": 1796635443.0101306,
-    "seen": 1796635672.4820807,
-    "ast_hash": "8e0a3ff26157236e1e3a3be79a36b4e2",
+    "mtime": 1796637544.5042815,
+    "seen": 1796638363.3952003,
+    "ast_hash": "dacc2e068e2c482e9713e0ce32cc4234",
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/datos/requisitos-simo.json": {
@@ -2721,6 +2721,78 @@
     "mtime": 1796634501.408486,
     "seen": 1796634729.511912,
     "ast_hash": "de1c0d8d654bfc9cffc702e76db926a5",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/islas/BuscadorEmpleos.tsx": {
+    "mtime": 1796637921.3785813,
+    "seen": 1796638363.3942666,
+    "ast_hash": "a34a4558e653143bc869573e04ffe625",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/islas/FichaEmpleo.tsx": {
+    "mtime": 1796637693.9890735,
+    "seen": 1796638363.394271,
+    "ast_hash": "ae625569cf5cf935e049fa12c6d8557c",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/lib/buscador-vista.ts": {
+    "mtime": 1796637579.1577587,
+    "seen": 1796638363.3945982,
+    "ast_hash": "91efb4e3359bfd9e3d9b2a103f389842",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/lib/busqueda-almacen.ts": {
+    "mtime": 1796636532.0310922,
+    "seen": 1796638363.3946052,
+    "ast_hash": "7655a870b3f398dd148d6fb1696e303b",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/lib/datos-opec.ts": {
+    "mtime": 1796636624.4873145,
+    "seen": 1796638363.3946073,
+    "ast_hash": "a8654f76924637362ef262f03d8b4d25",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/paginas/empleos/detalle/[corporacion].json.ts": {
+    "mtime": 1796636911.2636645,
+    "seen": 1796638363.3949108,
+    "ast_hash": "653ab5794e3e41b4dcd9c6cbd136e47b",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/paginas/empleos/index.astro": {
+    "mtime": 1796637693.9920745,
+    "seen": 1796638363.3949137,
+    "ast_hash": "d12fb4bdfc02c9a68309a78c606a1dc4",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/paginas/empleos/indice.json.ts": {
+    "mtime": 1796636911.1095028,
+    "seen": 1796638363.3949158,
+    "ast_hash": "3e578e2e5b58f318b58bf11c5708e4ad",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/pruebas/buscador-vista.test.ts": {
+    "mtime": 1796637544.5042815,
+    "seen": 1796638363.3951967,
+    "ast_hash": "36d0fcd898675c197f1e16e60aebc7d7",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/pruebas/busqueda-almacen.test.ts": {
+    "mtime": 1796636349.12937,
+    "seen": 1796638363.3952022,
+    "ast_hash": "2666ddc3bc996e91dee584f776cf307f",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/pruebas/publicar-opec.test.ts": {
+    "mtime": 1796636647.6594322,
+    "seen": 1796638363.3995664,
+    "ast_hash": "ced219eee24d54493b85a69e0bc86e5f",
+    "semantic_hash": ""
+  },
+  "tests/e2e-paquetes/buscador.spec.ts": {
+    "mtime": 1796637921.3821006,
+    "seen": 1796638363.5978892,
+    "ast_hash": "94a9c2a3198cbb60e4c758f7fef4f2d8",
     "semantic_hash": ""
   },
   "package-lock.json": {
