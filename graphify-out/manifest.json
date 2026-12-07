@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1796599899.1897304,
-    "seen": 1796605223.733856,
-    "ast_hash": "214df7234133150f8d5535f4d4992e33",
+    "mtime": 1796606421.756085,
+    "seen": 1796606782.1850705,
+    "ast_hash": "f90f29c9d0b8061d74d5773bd50a4822",
     "semantic_hash": ""
   },
   "playwright.config.ts": {
@@ -72,15 +72,15 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1796599899.2934606,
-    "seen": 1796605223.7341123,
-    "ast_hash": "609a26da7cb871f48e2116bcec729972",
+    "mtime": 1796606326.744252,
+    "seen": 1796606782.1852894,
+    "ast_hash": "393f48b744ba09add8a62862961e0b24",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
-    "mtime": 1796599899.2954748,
-    "seen": 1796605223.7341158,
-    "ast_hash": "da2a3fe92140dabeec74b1b15c508e9a",
+    "mtime": 1796606273.3219516,
+    "seen": 1796606782.185297,
+    "ast_hash": "2a0cc93ab47b14c718165f9e44a757f3",
     "semantic_hash": ""
   },
   "tests/unit/esquemas.test.ts": {
@@ -516,9 +516,9 @@
     "semantic_hash": ""
   },
   "src/pages/revision.astro": {
-    "mtime": 1796599899.2914476,
-    "seen": 1796605223.7341006,
-    "ast_hash": "68d4e7259eb539ec3069f819e74f7a31",
+    "mtime": 1796606374.980843,
+    "seen": 1796606782.1852803,
+    "ast_hash": "1f8a46732577e4bb189b122872afc806",
     "semantic_hash": ""
   },
   "tests/e2e/navegacion.spec.ts": {
@@ -2118,8 +2118,8 @@
     "semantic_hash": ""
   },
   "concursos/prueba/paquete.json": {
-    "mtime": 1796604795.8859227,
-    "seen": 1796605223.7338445,
+    "mtime": 1796606202.2122228,
+    "seen": 1796606782.1850655,
     "ast_hash": "a69f0efe1a3b1de50e07725a396d334c",
     "semantic_hash": ""
   },
@@ -2136,9 +2136,9 @@
     "semantic_hash": ""
   },
   "scripts/verificar-paquete.mjs": {
-    "mtime": 1796599899.2041776,
-    "seen": 1796605223.7338736,
-    "ast_hash": "93798491e277867bf79eb7fb4657a17d",
+    "mtime": 1796606149.9700446,
+    "seen": 1796606782.1850965,
+    "ast_hash": "dbea2cbd4ea67f34c66a3892b59ba774",
     "semantic_hash": ""
   },
   "concursos/prueba/contenido/lecciones/aprende/basico/que-evalua.mdx": {
@@ -2148,8 +2148,8 @@
     "semantic_hash": ""
   },
   "concursos/prueba/paginas/index.astro": {
-    "mtime": 1796599899.1368115,
-    "seen": 1796605223.7338393,
+    "mtime": 1796606535.5552826,
+    "seen": 1796606782.1850612,
     "ast_hash": "80afa73fe26369bd0ad4715761b218d6",
     "semantic_hash": ""
   },
@@ -2214,9 +2214,9 @@
     "semantic_hash": ""
   },
   "src/motor/paginas/entrenar/index.astro": {
-    "mtime": 1796604810.6692972,
-    "seen": 1796605223.7340627,
-    "ast_hash": "359fd3e8943f98f02a918523096accbd",
+    "mtime": 1796606351.2682457,
+    "seen": 1796606782.1852524,
+    "ast_hash": "da29e6016f6c74b219ae328d0bbedae5",
     "semantic_hash": ""
   },
   "src/motor/paginas/entrenar/practica/[componente].astro": {
@@ -2283,6 +2283,48 @@
     "mtime": 1796604668.836064,
     "seen": 1796605223.7342765,
     "ast_hash": "a8848489d7bd6254c22002982ee325e9",
+    "semantic_hash": ""
+  },
+  "playwright.paquetes.config.ts": {
+    "mtime": 1796606406.5684235,
+    "seen": 1796606782.185078,
+    "ast_hash": "ddf042998f6d1782eb46128f9cddcba4",
+    "semantic_hash": ""
+  },
+  "scripts/lib/verificaciones.mjs": {
+    "mtime": 1796606072.5929234,
+    "seen": 1796606782.1850884,
+    "ast_hash": "b4b88ce813fe31abcd61e11a806ebe13",
+    "semantic_hash": ""
+  },
+  "scripts/servir-estatico.mjs": {
+    "mtime": 1796606749.0120609,
+    "seen": 1796606782.185091,
+    "ast_hash": "cf64365a60736947c7acd89c68e54409",
+    "semantic_hash": ""
+  },
+  "tests/e2e-paquetes/prueba.spec.ts": {
+    "mtime": 1796606411.7901783,
+    "seen": 1796606782.1853,
+    "ast_hash": "bcdf6181f9c584cdee233673b809a598",
+    "semantic_hash": ""
+  },
+  "tests/unit/servir-estatico.test.ts": {
+    "mtime": 1796605993.8882139,
+    "seen": 1796606782.18561,
+    "ast_hash": "233b389b21b8d4da7829fd5cd8858070",
+    "semantic_hash": ""
+  },
+  "tests/unit/verificaciones.test.ts": {
+    "mtime": 1796605989.0502064,
+    "seen": 1796606782.1856208,
+    "ast_hash": "8ae6810dc00e7fd2777c4d8b930e6a80",
+    "semantic_hash": ""
+  },
+  "concursos/README.md": {
+    "mtime": 1796606519.4104378,
+    "seen": 1796606782.1856542,
+    "ast_hash": "b1ff313c19e3d2368c4dfaa27595aaa5",
     "semantic_hash": ""
   },
   "package-lock.json": {
