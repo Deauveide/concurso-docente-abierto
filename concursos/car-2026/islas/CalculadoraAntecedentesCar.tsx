@@ -409,7 +409,7 @@ export default function CalculadoraAntecedentesCar() {
             }`;
       const ayudaDias = `${minimo}. Escribe solo los días que pasan de ese mínimo${
         grupo ? `: se valoran hasta ${f(grupo.diasMaximos)} días (grupo ${grupo.grupo} del Anexo, 6.5)` : ''
-      }. ${AYUDA_JORNADA}`;
+      }. ${AYUDA_JORNADA} Estos días se guardan para todos los empleos: si cambias de empleo, revísalos, porque dependen del mínimo de cada uno.`;
 
       cuerpo = (
         <>

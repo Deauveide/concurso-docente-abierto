@@ -36,9 +36,9 @@ const fuentes = await Promise.all(
   <CalculadoraAntecedentesCar client:load />
   <p class="fuente-bloque">
     Reglas que aplica la calculadora: Anexo Técnico, numerales 6 (requisito principal y alternativas), 6.1.1 y 6.1.2
-    (máximos), 6.2 (educación), 6.3, 6.3.1 y 6.4 (vacantes reservadas para personas con discapacidad) y 6.5 (experiencia
-    por grupos, con dos decimales truncados); art. 16 de cada acuerdo (peso de la prueba). Verificado el 7 de diciembre
-    de 2026.
+    (máximos), 6.2 (educación; no suma la educación formal no finalizada), 6.3, 6.3.1 y 6.4 (vacantes reservadas para
+    personas con discapacidad) y 6.5 (experiencia por grupos, con dos decimales truncados); art. 16 de cada acuerdo
+    (peso de la prueba). Verificado el 7 de diciembre de 2026.
   </p>
   <ListaFuentes fuentes={fuentes} />
 </Base>

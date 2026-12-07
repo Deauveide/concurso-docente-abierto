@@ -104,6 +104,26 @@ test.describe('calculadora de antecedentes CAR', () => {
     await expect(frase(page)).toContainText('20 de 100');
   });
 
+  test('un conductor mecánico de la CVC sin experiencia (OPEC 253361) nombra la prueba de ejecución', async ({ page }) => {
+    await page.goto(`${CALCULADORA}#opec-253361`);
+    await listo(page);
+    const motivo = page.locator('.motivo');
+    await expect(motivo).toContainText('no requiere experiencia');
+    await expect(motivo).toContainText('prueba de ejecución');
+    await expect(motivo).not.toContainText('solo de las pruebas escritas');
+  });
+
+  test('la ayuda de los días avisa que se guardan para todos los empleos y hay que revisarlos al cambiar', async ({ page }) => {
+    await page.goto(`${CALCULADORA}#opec-251107`);
+    await listo(page);
+    await expect(page.getByText(/se guardan para todos los empleos: si cambias de empleo, revísalos/)).toBeVisible();
+  });
+
+  test('las reglas de la página dicen que no suma la educación formal no finalizada (Anexo, 6.2)', async ({ page }) => {
+    await page.goto(CALCULADORA);
+    await expect(page.locator('.fuente-bloque').first()).toContainText('6.2 (educación; no suma la educación formal no finalizada)');
+  });
+
   test('dos títulos del mismo nivel se suman: dos especializaciones dan 20 en educación formal', async ({ page }) => {
     await page.goto(`${CALCULADORA}#opec-251107`);
     await listo(page);
