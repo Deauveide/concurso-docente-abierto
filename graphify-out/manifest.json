@@ -990,39 +990,39 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-1-lo-primero.yaml": {
-    "mtime": 1796599898.657031,
-    "seen": 1796605223.733144,
-    "ast_hash": "eaca55dbcb70e42fd7a09a5e0a685525",
+    "mtime": 1796676325.342523,
+    "seen": 1796676720.7363112,
+    "ast_hash": "1542cd43cdacef84cbed6323b4a32a39",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-2-por-que-tipo-i.yaml": {
-    "mtime": 1796599898.657031,
-    "seen": 1796605223.7331495,
-    "ast_hash": "6075f5acd237a136290c3e901e282ba4",
+    "mtime": 1796676325.403944,
+    "seen": 1796676720.7363153,
+    "ast_hash": "2c86f862c5caac70eaf1bedae7bbb41b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-3-los-mediadores.yaml": {
-    "mtime": 1796599898.659045,
-    "seen": 1796605223.7331543,
-    "ast_hash": "254625786e769120c63bbef70c4acd76",
+    "mtime": 1796676325.462322,
+    "seen": 1796676720.7363174,
+    "ast_hash": "a5ca7aeb194017b63cac26385d29b06b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-4-cuando-se-repite.yaml": {
-    "mtime": 1796599898.663069,
-    "seen": 1796605223.733159,
-    "ast_hash": "e33fd1c975c86b895f5c5e004c15e77a",
+    "mtime": 1796676325.5242696,
+    "seen": 1796676720.7363198,
+    "ast_hash": "c54d5cc89e8b64a170d05cf0a00a1a98",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-1-lo-que-cuenta-samuel.yaml": {
-    "mtime": 1796599898.665079,
-    "seen": 1796605223.7331645,
-    "ast_hash": "f1b73c256ca5582edd19d87674f295e3",
+    "mtime": 1796676350.9749494,
+    "seen": 1796676720.7363336,
+    "ast_hash": "7822f379f13bac0ba10519586c0d6de3",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-2-con-quien-planear.yaml": {
-    "mtime": 1796599898.665079,
-    "seen": 1796605223.7331688,
-    "ast_hash": "14897ef36748072540ea1824de878fc9",
+    "mtime": 1796676351.0585344,
+    "seen": 1796676720.7363355,
+    "ast_hash": "276de62d83ce76cc7d5fd155db90e6e6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-3-acuerdos-del-curso.yaml": {
@@ -1032,27 +1032,27 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-4-la-peticion-de-la-madre.yaml": {
-    "mtime": 1796599898.6670933,
-    "seen": 1796605223.7331762,
-    "ast_hash": "2c7799f3387ef8927ce23b0498d7cff5",
+    "mtime": 1796676351.1191578,
+    "seen": 1796676720.7366037,
+    "ast_hash": "5dfbddbb2b312a19a39364665b8dcfea",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-1-la-propuesta.yaml": {
-    "mtime": 1796599898.669106,
-    "seen": 1796605223.7331796,
-    "ast_hash": "2bd2a4eeec8a69cf80abda54f2ae83a4",
+    "mtime": 1796676366.6625614,
+    "seen": 1796676720.7366056,
+    "ast_hash": "fecbe610e218e2b63a3f7be96c2efa92",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-2-quien-ajusta-el-manual.yaml": {
-    "mtime": 1796599898.669106,
-    "seen": 1796605223.733183,
-    "ast_hash": "80d8cf34d990268d79bada24171dff5b",
+    "mtime": 1796676366.7283225,
+    "seen": 1796676720.736608,
+    "ast_hash": "4d3ffb0b2bb3293fdc4e76fcbff612dd",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-3-la-peticion-de-coordinacion.yaml": {
-    "mtime": 1796599898.6708605,
-    "seen": 1796605223.7331865,
-    "ast_hash": "f99627d79c0e11e326d0c8872171431b",
+    "mtime": 1796676366.6635644,
+    "seen": 1796676720.73661,
+    "ast_hash": "b83fb9f8cdec7055e0fd89127ca5c9e2",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-4-a-la-salida-del-colegio.yaml": {
@@ -1074,9 +1074,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-3-una-parte-pendiente.yaml": {
-    "mtime": 1796599898.674883,
-    "seen": 1796605223.7331996,
-    "ast_hash": "9b3930047ee7513c8bac46045b96a6a3",
+    "mtime": 1796676366.6655667,
+    "seen": 1796676720.7373729,
+    "ast_hash": "9a26c6264304b279c1d44b264c75b3d3",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-1-por-que-escribe-asi.yaml": {
@@ -2943,6 +2943,42 @@
     "mtime": 1796674810.6532166,
     "seen": 1796675291.9298315,
     "ast_hash": "f2ee4d29d3324ccdc9dbbf0ddcd90119",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/casos/competencias-blandas/el-diario-de-yuliana.yaml": {
+    "mtime": 1796676405.3310468,
+    "seen": 1796676720.71595,
+    "ast_hash": "7da6ac02136d84a55b260832b7714930",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-5-lo-que-agrega-el-tipo-ii.yaml": {
+    "mtime": 1796676475.749844,
+    "seen": 1796676720.7363229,
+    "ast_hash": "0998208ace45676139b13f8ba21c9e59",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-1-lo-que-pide-yuliana.yaml": {
+    "mtime": 1796676475.755887,
+    "seen": 1796676720.7363257,
+    "ast_hash": "caa91f68a8160831c9f2a24372d925a3",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-2-el-consejo-de-un-colega.yaml": {
+    "mtime": 1796676475.7569017,
+    "seen": 1796676720.7363276,
+    "ast_hash": "7a65393c5e7d0377d2ad6758f5d82d10",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-3-en-la-sala-de-profesores.yaml": {
+    "mtime": 1796676475.757903,
+    "seen": 1796676720.7363296,
+    "ast_hash": "e2b3740cd78e2334c959a706d1ed5f0e",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-4-tres-dias-sin-venir.yaml": {
+    "mtime": 1796676475.7652168,
+    "seen": 1796676720.7363312,
+    "ast_hash": "c53abe0c9a592f908952b3405138d721",
     "semantic_hash": ""
   },
   "package-lock.json": {
