@@ -62,12 +62,14 @@ Las demás tablas se aplican a casos particulares. Abre la que corresponda a tu 
 
 </TablaPlegable>
 
-<TablaPlegable resumen="Si te inscribes en una vacante reservada para personas con discapacidad">
+<TablaPlegable resumen="Si te inscribes en una vacante reservada para personas con discapacidad de un empleo que exige experiencia">
 
 <TablaPruebas
   hecho={HECHOS_CAR.pruebasReservaDiscapacidad}
-  titulo="Vacantes reservadas para personas con discapacidad"
+  titulo="Vacantes reservadas para personas con discapacidad, en empleos que exigen experiencia"
 />
+
+Si la vacante reservada es de un empleo que no exige experiencia, se aplica la tabla de los empleos sin experiencia, sin valoración de antecedentes (art. 16).
 
 </TablaPlegable>
 
@@ -100,7 +102,7 @@ Los resultados se publican en SIMO (Anexo, 5.3).
 
 <DatoCar
   hecho={HECHOS_CAR.reclamaciones}
-  texto={`Contra los resultados de las pruebas escritas y de ejecución puedes reclamar por SIMO dentro de los ${HECHOS_CAR.reclamaciones.valor.pruebasEscritas} días hábiles siguientes. Si pides acceso a tus pruebas y asistes, tienes ${HECHOS_CAR.reclamaciones.valor.completarTrasAcceso} días hábiles más para completar la reclamación.`}
+  texto={`Contra los resultados de las pruebas escritas y de ejecución puedes reclamar por SIMO dentro de los ${HECHOS_CAR.reclamaciones.valor.pruebasEscritas} días hábiles siguientes a la publicación. En esa misma reclamación puedes pedir acceso a tus pruebas. Si asistes, tienes ${HECHOS_CAR.reclamaciones.valor.completarTrasAcceso} días hábiles, contados desde el día siguiente al acceso, para completar la reclamación.`}
 />
 
 En el acceso solo ves tus propias pruebas, por un tiempo limitado, sin copiarlas ni fotografiarlas. Contra la decisión no procede ningún recurso (Anexo, 5.4).

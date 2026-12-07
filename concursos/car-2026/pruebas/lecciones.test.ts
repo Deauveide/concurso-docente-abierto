@@ -138,6 +138,17 @@ describe('lecciones de la Ruta del concurso (car-2026)', () => {
     }
   });
 
+  it('la regla de las vacantes reservadas se limita a empleos que exigen experiencia (ronda 1, I-4)', () => {
+    // Acuerdo 198, Tabla No. 9: las reservadas de empleos sin experiencia van con la tabla de su grupo; Anexo 6.3.1.
+    expect(HECHOS_CAR.pruebasReservaDiscapacidad.nota).toMatch(/exigen experiencia/);
+    expect(HECHOS_CAR.pruebasPorGrupo['sin-experiencia'].nota).toMatch(/reservadas/);
+    const pruebas = leer('pruebas').cuerpo;
+    expect(pruebas).toMatch(/resumen="[^"]*reservada[^"]*exige experiencia[^"]*"/);
+    const antecedentes = leer('antecedentes').cuerpo;
+    const dato = antecedentes.slice(antecedentes.indexOf('hecho={HECHOS_CAR.pruebasReservaDiscapacidad}'));
+    expect(dato.slice(0, dato.indexOf('/>'))).toMatch(/exige experiencia/);
+  });
+
   it('la de pruebas dice que los ejes temáticos no están publicados, con su hecho', () => {
     expect(hechosDe('pruebas')).toContain('ejesTematicos');
   });

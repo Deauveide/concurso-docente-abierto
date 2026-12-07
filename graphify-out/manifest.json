@@ -2814,9 +2814,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/lecciones.test.ts": {
-    "mtime": 1796652670.473698,
-    "seen": 1796653090.2375107,
-    "ast_hash": "cb3cd3570ff85eb012211b0ac224c073",
+    "mtime": 1796653812.695693,
+    "seen": 1796654107.5753746,
+    "ast_hash": "c8b793930065f01bc1a0e675f6724ee9",
     "semantic_hash": ""
   },
   "tests/e2e-paquetes/ruta.spec.ts": {
@@ -2826,9 +2826,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/antecedentes.mdx": {
-    "mtime": 1796652714.0202343,
-    "seen": 1796653090.3541448,
-    "ast_hash": "87e1dfe22a8593ad8c705f7aac9e9dc7",
+    "mtime": 1796653841.168347,
+    "seen": 1796654107.7483912,
+    "ast_hash": "262621f3adafd3eea4603b79885744cd",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/etapas.mdx": {
@@ -2838,21 +2838,21 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/inscripcion-simo.mdx": {
-    "mtime": 1796651445.7210274,
-    "seen": 1796652453.9859064,
-    "ast_hash": "b1cd034ffde329a19fb417a3924bd153",
+    "mtime": 1796653841.1648092,
+    "seen": 1796654107.7489378,
+    "ast_hash": "a63507b20cd8a37a2badefdbaa4e7ec7",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/pruebas.mdx": {
-    "mtime": 1796652729.2322052,
-    "seen": 1796653090.3551137,
-    "ast_hash": "6aed83174b3d635e228c01d4d6297250",
+    "mtime": 1796653841.1673312,
+    "seen": 1796654107.748946,
+    "ast_hash": "64603b45a9885a01b2547bc5c5f82b00",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/reclamaciones-y-elegibles.mdx": {
-    "mtime": 1796651680.355046,
-    "seen": 1796652453.985918,
-    "ast_hash": "63025db41e70ea13eb8649e3cf2309a7",
+    "mtime": 1796653841.1658204,
+    "seen": 1796654107.748952,
+    "ast_hash": "e2e329aacf278e29d2e13aafd82580d4",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/ruta/requisitos-minimos.mdx": {
