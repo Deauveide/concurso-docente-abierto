@@ -158,6 +158,47 @@ describe('lecciones de la Ruta del concurso (car-2026)', () => {
   });
 });
 
+describe('las lecciones no dicen más que la norma (revisión final, T8)', () => {
+  const cuerpo = (slug: string) => leer(slug).cuerpo;
+
+  it('etapas no compara con otros concursos sin fuente (M-4)', () => {
+    expect(cuerpo('etapas')).not.toMatch(/frente a otros concursos/);
+    expect(cuerpo('etapas')).toMatch(/^## Lo que conviene saber$/m);
+  });
+
+  it('etapas y requisitos mínimos dan la salvedad del parágrafo del art. 13 (Decreto 498 de 2020) (M-1)', () => {
+    for (const slug of ['etapas', 'requisitos-minimos']) {
+      expect(cuerpo(slug), slug).toMatch(/art\. 13, parágrafo/);
+      expect(cuerpo(slug), slug).toMatch(/Decreto 498 de 2020/);
+    }
+  });
+
+  it('el mismo día y a la misma hora lleva la salvedad del Anexo, 1.2.3 (M-2)', () => {
+    expect(cuerpo('pruebas')).toMatch(/fechas distintas[^.]*\(Anexo, 1\.2\.3\)/);
+    const unSolo = cuerpo('inscripcion-simo').slice(cuerpo('inscripcion-simo').indexOf('HECHOS_CAR.inscripcionUnSoloEmpleo'));
+    expect(unSolo.slice(0, unSolo.indexOf('/>'))).toMatch(/fechas distintas/);
+  });
+
+  it('la exclusión del día de la prueba recoge el debido proceso y la prescripción médica (M-3)', () => {
+    expect(cuerpo('pruebas')).not.toMatch(/queda excluido/);
+    expect(cuerpo('pruebas')).toMatch(/debido proceso/);
+    expect(cuerpo('pruebas')).toMatch(/prescripción médica/);
+  });
+
+  it('la guía de orientación no promete temas (M-5)', () => {
+    expect(cuerpo('pruebas')).not.toMatch(/mientras no haya guía/i);
+    expect(cuerpo('pruebas')).toMatch(/guía indicará la modalidad de las pruebas \(Anexo, 5\.1\)/);
+  });
+
+  it('los errores formales se pueden corregir en cualquier tiempo (M-6)', () => {
+    expect(cuerpo('etapas')).toMatch(/errores formales[^.]*en cualquier tiempo[^.]*\(art\. 10, parágrafo 1\)/);
+  });
+
+  it('las reservadas sin experiencia citan los arts. 16 y 19', () => {
+    expect(cuerpo('antecedentes')).toMatch(/no tienen valoración de antecedentes[^.]*\(arts\. 16 y 19\)/);
+  });
+});
+
 describe('hechosDelTexto', () => {
   it('lee rutas con punto y con corchetes, y se detiene en el hecho', () => {
     const texto = "<DatoCar hecho={HECHOS_CAR.opec} texto={`${HECHOS_CAR.opec.valor.empleos}`} /> {HECHOS_CAR.pruebasPorGrupo['sin-experiencia']}";
