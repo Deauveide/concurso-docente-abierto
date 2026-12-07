@@ -29,7 +29,11 @@ const miles = (n: number) => n.toLocaleString('es-CO');
     texto={`La oferta es de ${miles(opec.valor.empleos)} empleos y ${miles(opec.valor.vacantes)} vacantes.`}
   />
 
-  <p>El sitio sirve para preparar el concurso en cualquiera de las {corporaciones.valor} corporaciones.</p>
+  <p>
+    El sitio sirve para preparar el concurso en cualquiera de las {corporaciones.valor} corporaciones. Su buscador
+    reúne los empleos de la modalidad abierta de todas ellas, incluidas las vacantes reservadas para personas con
+    discapacidad; los empleos de ascenso no están.
+  </p>
 
   <h2>Estado de las inscripciones</h2>
   <DatoCar hecho={inscripciones} texto={inscripciones.valor.texto} />
@@ -41,14 +45,14 @@ const miles = (n: number) => n.toLocaleString('es-CO');
     cada regla.
   </p>
 
-  <h2>Busca los empleos que aceptan tu título</h2>
+  <h2>Busca los empleos que piden tu título</h2>
   <p>
-    En el <a href={enlace('/empleos/')}>buscador de empleos</a> escribes tu título o tu núcleo básico del conocimiento
-    y ves los empleos cuya OPEC lo acepta, con la corporación, el nivel, las vacantes y el requisito por el que
-    coincide.
+    En el <a href={enlace('/empleos/')}>buscador de empleos</a> escribes tu título, tu núcleo básico del conocimiento
+    o «Bachiller» y ves los empleos cuya OPEC lo pide, en el requisito principal o en una alternativa, con la
+    corporación, el nivel, las vacantes y el requisito por el que coincide.
   </p>
   <ul>
-    <li><a href={`${enlace('/empleos/')}#corporacion=cvc`}>Empleos de la CVC</a> (Valle del Cauca)</li>
+    <li><a href={`${enlace('/empleos/')}#corporacion=cvc`}>Busca tu título entre los empleos de la CVC</a> (Valle del Cauca)</li>
     <li><a href={`${enlace('/empleos/')}#corporacion=todas`}>Empleos de todas las corporaciones</a></li>
   </ul>
 

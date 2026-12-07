@@ -123,7 +123,7 @@ test.describe('buscador de empleos CAR', () => {
 
     test('la portada lleva a la CVC y a todas las corporaciones, que quita el filtro guardado', async ({ page }) => {
       await page.goto(CAR);
-      await page.getByRole('link', { name: 'Empleos de la CVC' }).click();
+      await page.getByRole('link', { name: 'Busca tu título entre los empleos de la CVC' }).click();
       await listo(page);
       await expect(page.getByLabel('Corporación')).toHaveValue('cvc');
 
