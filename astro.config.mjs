@@ -60,6 +60,12 @@ export default defineConfig({
         // El cuestionario recibe el componente y el eje en la dirección ("Ejes por repasar", acción del día).
         // Se ignoran al buscar en el precaché para que esa página abra sin conexión.
         ignoreURLParametersMatching: [/^utm_/, /^fbclid$/, /^componente$/, /^eje$/],
+        // Apagado siempre: el docente y el CAR se publican en el mismo origen y el CAR vive dentro del alcance
+        // docente (car/). La limpieza de Workbox borra al activarse todo caché "-precache-" cuyo nombre contenga
+        // el alcance del worker, y el nombre del precaché CAR contiene el alcance docente: activar el worker
+        // docente borraría el precaché CAR y el CAR dejaría de abrir sin conexión. Esa limpieza solo sirve para
+        // cachés de versiones viejas de Workbox. Lo protege tests/e2e-paquetes/dos-sitios.spec.ts.
+        cleanupOutdatedCaches: false,
       },
     }),
   ],

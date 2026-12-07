@@ -35,13 +35,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      # Instala, compila y sube el artefacto de Pages (dist/) por sí misma
-      - uses: withastro/action@v6
-        # El paquete del concurso se elige al compilar; se declara para no depender del valor por defecto
-        env:
-          CONCURSO: docente-2026
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
+          cache: npm
+      - run: npm ci
+      # Compila cada paquete y los combina en dist-publicacion/: el docente en la raíz y el CAR en car/
+      - run: npm run construir:publicacion
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist-publicacion
 
   desplegar:
     needs: construir
