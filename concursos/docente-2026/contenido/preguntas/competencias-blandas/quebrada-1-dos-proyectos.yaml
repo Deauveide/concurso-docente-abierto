@@ -2,7 +2,7 @@ titulo: "Dos proyectos sobre la misma quebrada"
 componente: competencias-blandas
 fuentes: [res-men-3842-2022]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-07
 elaborado_con: ia
 ejes: [trabajo-en-equipo]
 contextos: [rural, etnico-indigena, ambiental]
@@ -11,8 +11,8 @@ dificultad: 1
 enunciado: "¿Qué es lo más adecuado que puede hacer Óscar con su idea de proyecto?"
 opciones:
   - id: a
-    texto: "Sumarse como apoyo al proyecto de Rosalba sin proponer nada desde Lengua, para no imponerle a la colega su propia área."
-    justificacion: "Parece respetuoso, pero renuncia a lo que él puede aportar. El trabajo conjunto con docentes de otras áreas es para articular y enriquecer el trabajo interdisciplinario (Res. MEN 3842 de 2022, num. 2.1.3.4, función 5), y al docente de área le toca orientar la aplicación práctica de los conocimientos de su disciplina en escenarios vinculados a las experiencias cotidianas de los estudiantes (función 4). Sin la lectura y la escritura no hay nada que articular."
+    texto: "Ofrecerse como apoyo en el proyecto que Rosalba ya lleva con sus estudiantes, sin proponer nada desde Lengua, para respetar sus dos años de trabajo y no imponerle su área."
+    justificacion: "Es generoso con la colega, pero renuncia a lo que él puede aportar. El trabajo conjunto con docentes de otras áreas es para articular y enriquecer el trabajo interdisciplinario (Res. MEN 3842 de 2022, num. 2.1.3.4, función 5), y al docente de área le toca orientar la aplicación práctica de los conocimientos de su disciplina en escenarios vinculados a las experiencias cotidianas de los estudiantes (función 4). Sin la lectura y la escritura no hay nada que articular."
   - id: b
     texto: "Pedirle al rector que le entregue la dirección del proyecto de Rosalba, porque la lectura y la escritura atraviesan todas las áreas del currículo."
     justificacion: "Busca resolver por la vía de la autoridad lo que se construye con la colega, y desconoce los dos años de trabajo de Rosalba con sus estudiantes. El trabajo en equipo es una de las competencias comportamentales del docente de aula (Res. MEN 3842 de 2022, num. 2.1.2)."

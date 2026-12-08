@@ -1,6 +1,6 @@
 titulo: "Los mediadores escolares"
 componente: competencias-blandas
-fuentes: [decreto-1075-2015]
+fuentes: [decreto-1075-2015, ley-1620-2013]
 estado: verificado-contra-fuente
 verificado_en: 2026-12-07
 elaborado_con: ia
@@ -11,8 +11,8 @@ dificultad: 2
 enunciado: "La profesora quiere apoyarse en los mediadores escolares de 9.° para atender la situación. ¿Cuál es la forma de hacerlo que corresponde al protocolo de las situaciones tipo I?"
 opciones:
   - id: a
-    texto: "Pedirles a los mediadores que lleven el tema a un círculo de palabra con todo 6.°, para que la reparación sea de todo el grupo y nadie quede señalado."
-    justificacion: "Suena incluyente, pero cambia el protocolo. El tipo I pide reunir a las partes involucradas en el conflicto, aquí Wilmer y Dairon, y mediar para que expongan sus puntos de vista y busquen la reparación (Decreto 1075 de 2015, art. 2.3.5.4.2.8, num. 1); después, fijar la solución con constancia y hacer seguimiento (nums. 2 y 3). Los mediadores participan en los términos del manual (parágrafo), y el manual del caso pide que un docente los acompañe."
+    texto: "Dejar que dos mediadores conversen a solas con Wilmer y Dairon, sin adultos presentes, para que hablen en confianza entre pares y se reconcilien sin sentirse juzgados."
+    justificacion: "Confía en los estudiantes, pero no cumple las condiciones de la norma. Los mediadores participan en el manejo de las situaciones tipo I «en los términos fijados en el Manual de Convivencia» (Decreto 1075 de 2015, art. 2.3.5.4.2.8, parágrafo), y el manual del caso exige que siempre los acompañe un docente; la ley le concede al educador el rol de orientador y mediador (Ley 1620 de 2013, art. 21). Además, hay que fijar la solución, dejar constancia y hacer seguimiento (Decreto 1075 de 2015, art. 2.3.5.4.2.8, nums. 2 y 3), y nada de eso queda asegurado en una conversación sin adultos."
   - id: b
     texto: "No llamar a los mediadores, porque las situaciones de convivencia solo las atiende el comité escolar de convivencia."
     justificacion: "El protocolo de las situaciones tipo I prevé expresamente que los estudiantes capacitados como mediadores participen en el manejo de estos casos en los términos del manual (Decreto 1075 de 2015, art. 2.3.5.4.2.8, parágrafo). Compartir esa tarea con ellos también es formarlos para la convivencia."

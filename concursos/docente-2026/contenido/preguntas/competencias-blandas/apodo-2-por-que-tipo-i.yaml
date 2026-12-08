@@ -14,9 +14,9 @@ opciones:
     texto: "Que el comité escolar de convivencia aún no lo ha conocido, y toda situación es tipo I mientras el comité no la clasifique."
     justificacion: "La clasificación depende de las características de la situación: si es esporádica o repetida, si causa daño al cuerpo o a la salud y si constituye un presunto delito (Decreto 1075 de 2015, art. 2.3.5.4.2.6). No depende de qué instancia la conoce. El protocolo del tipo I lo aplica el establecimiento desde el primer momento, reuniendo a las partes (art. 2.3.5.4.2.8, num. 1)."
   - id: b
-    texto: "Que Wilmer y Dairon están los dos en 6.°, así que entre ellos no hay una relación de poder desigual."
-    justificacion: "La relación de poder asimétrica es un rasgo del acoso escolar (Decreto 1075 de 2015, art. 2.3.5.4.2.5, num. 4), no el criterio que separa los tipos. Una agresión escolar entre compañeros del mismo grado que se repite es tipo II aunque no sea acoso (art. 2.3.5.4.2.6, num. 2, lit. a). Lo que hace de este episodio un tipo I es que es esporádico y no causó daño al cuerpo ni a la salud (num. 1)."
+    texto: "Que se dijeron apodos de igual a igual, los dos de 6.°, y entre compañeros iguales no hay la relación de poder desigual que caracteriza al acoso."
+    justificacion: "Es cierto que entre ellos no hay acoso, pero eso no define el tipo. La relación de poder asimétrica es un rasgo del acoso escolar (Decreto 1075 de 2015, art. 2.3.5.4.2.5, num. 4), no el criterio que separa los tipos. Una agresión escolar entre compañeros del mismo grado que se repite es tipo II aunque no sea acoso (art. 2.3.5.4.2.6, num. 2, lit. a). Lo que hace de este episodio un tipo I es que es esporádico y no causó daño al cuerpo ni a la salud (num. 1)."
   - id: c
-    texto: "Que es un episodio esporádico, el primero entre los dos, y que no causó daño al cuerpo ni a la salud de nadie."
+    texto: "Que es un episodio esporádico, el primero que se conoce entre los dos, y que no causó daño al cuerpo ni a la salud de ninguno."
     justificacion: "Las situaciones tipo I son los conflictos manejados inadecuadamente y las situaciones esporádicas que inciden negativamente en el clima escolar y que «en ningún caso generan daños al cuerpo o a la salud» (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 1). En el caso es la primera vez y nadie resultó lastimado."
 clave: c
