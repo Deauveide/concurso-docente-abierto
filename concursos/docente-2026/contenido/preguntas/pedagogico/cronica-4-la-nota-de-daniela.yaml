@@ -11,7 +11,7 @@ dificultad: 3
 enunciado: "Al cerrar la unidad, el grupo presenta una prueba sobre la crónica. El PIAR de Daniela, ya actualizado, prevé que la responda en braille y con más tiempo. ¿Cómo se valora e informa su desempeño?"
 opciones:
   - id: a
-    texto: "Darle los mismos informes de período que al grupo, con la prueba ajustada, y al cerrar el año anexarles un informe de competencias."
+    texto: "Darle los mismos informes de período que al grupo, con la prueba ajustada, y al cerrar el año anexarle un informe de competencias."
     justificacion: "«Los estudiantes con discapacidad recibirán los mismos informes de seguimiento y retroalimentación que el establecimiento educativo fije en el sistema institucional de evaluación de todos los estudiantes», y cuando el PIAR identifica ajustes particulares en la evaluación, «al finalizar cada año académico se anexará» un informe de competencias (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). El formato de la prueba es uno de los ajustes «evaluativos» del PIAR (art. 2.3.3.5.2.3.5)."
   - id: b
     texto: "Con la prueba ajustada, entregarle un informe anual de competencias en lugar de los informes de período, como prevé la norma para su caso."

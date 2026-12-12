@@ -8,7 +8,7 @@ ejes: [comunicacion-institucional, evaluacion-del-aprendizaje]
 contextos: [rural]
 caso: pedagogico/las-notas-del-primer-periodo
 dificultad: 2
-enunciado: "Brayan, otro estudiante de 7.° B, queda en desempeño bajo aun con las tres evidencias. Su mamá le pide a Yaneth que en el boletín no aparezca la palabra «bajo», porque al niño le afecta mucho. ¿Qué debe hacer Yaneth?"
+enunciado: "En el boletín que define el SIEE del colegio, cada área lleva la nota y el desempeño. Brayan, otro estudiante de 7.° B, queda en desempeño bajo aun con las tres evidencias. Su mamá le pide a Yaneth que en el boletín no aparezca la palabra «bajo», porque al niño le afecta mucho. ¿Qué debe hacer Yaneth?"
 opciones:
   - id: a
     texto: "Dejar en el boletín solo la nota numérica de Brayan, sin el desempeño, ya que la cifra informa lo mismo que la palabra."
