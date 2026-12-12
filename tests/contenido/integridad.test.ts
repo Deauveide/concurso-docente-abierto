@@ -11,10 +11,19 @@ import {
 import type { EntrenamientoPaquete } from '../../src/motor/entrenamiento';
 import type { Paquete } from '../../src/motor/paquete';
 import { contenidoDe, leerFrontmatter, leerYaml, paquetesConContenido, type Registro } from './leer-contenido';
-import { correctaEsLaMasCorta, correctaEsLaMasLarga, medirPistas, UMBRALES_PISTAS } from './pistas';
+import { correctaEsLaIntermedia, correctaEsLaMasCorta, correctaEsLaMasLarga, medirPistas, UMBRALES_PISTAS } from './pistas';
 
 /** Con menos preguntas que estas, un componente no da para medir las pistas de forma. */
 const MINIMO_PARA_MEDIR_PISTAS = 6;
+
+/**
+ * Componentes (`paquete/componente`) que superan el umbral de la correcta de largo intermedio y todavía no se corrigen.
+ * Se audita en la Task 3 (o 2b).
+ */
+const INTERMEDIA_POR_AUDITAR = new Set([
+  'docente-2026/disciplinar', // se audita en la Task 3 (o 2b)
+  'docente-2026/pedagogico', // se audita en la Task 3 (o 2b)
+]);
 
 type EntrenamientoDelPaquete = Pick<EntrenamientoPaquete<string>, 'EJES_REFERENCIA' | 'FORMATO_PRUEBA'>;
 type PaqueteConContenido = { id: string; PAQUETE: Paquete; entrenamiento: EntrenamientoDelPaquete };
@@ -206,6 +215,12 @@ describe.each(PAQUETES)('integridad del contenido de $id', ({ id: idPaquete, PAQ
       for (const [letra, fraccion] of Object.entries(medida.repartoClave)) {
         expect(fraccion, `${componente}: la clave «${letra}» se repite demasiado`).toBeLessThan(UMBRALES_PISTAS.repartoClaveMax);
       }
+      if (INTERMEDIA_POR_AUDITAR.has(`${idPaquete}/${componente}`)) continue;
+      const intermedias = propias.filter((p) => correctaEsLaIntermedia(p.datos)).map((p) => p.id);
+      expect(
+        medida.proporcionIntermedia,
+        `${componente}: la correcta es la de largo intermedio en ${intermedias.length} de las preguntas de tres opciones (${intermedias.join(', ')})`,
+      ).toBeLessThan(UMBRALES_PISTAS.proporcionIntermedia);
     }
   });
 });
