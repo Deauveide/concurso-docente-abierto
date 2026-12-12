@@ -8,15 +8,15 @@ ejes: [comunicacion-institucional]
 contextos: [rural]
 caso: pedagogico/las-notas-del-primer-periodo
 dificultad: 2
-enunciado: "Doña Gladys no entiende por qué Wílmer quedó en desempeño bajo si entrega las tareas. ¿Cuál es la mejor respuesta de Yaneth?"
+enunciado: "Yaneth todavía no ha corregido las notas del período cuando doña Gladys le pregunta por qué Wílmer quedó en desempeño bajo si entrega todas las tareas. ¿Cuál es la mejor respuesta?"
 opciones:
   - id: a
-    texto: "Escucharla con calma y, como Wílmer sí trabaja en clase, subirle la nota a básico de una vez para que el niño no se desanime."
-    justificacion: "La nota no se cambia para tranquilizar a una familia: sale de los criterios, las evidencias y la escala que fija el SIEE (Decreto 1075 de 2015, art. 2.3.3.3.3.4, nums. 1 y 2; Decreto 1290 de 2009, art. 4). Si el trabajo de clase de Wílmer cuenta en la nota, como dice el SIEE del colegio, lo que corresponde es calcularla con esos criterios, no subirla a ojo."
+    texto: "Explicarle que la prueba escrita es la evidencia más objetiva del período y ofrecerle a Wílmer actividades de refuerzo para el siguiente."
+    justificacion: "Defiende una nota que no sigue el sistema del colegio. El SIEE fija los criterios de evaluación y las estrategias de valoración integral (Decreto 1075 de 2015, art. 2.3.3.3.3.4, nums. 1 y 3; Decreto 1290 de 2009, art. 4), y en este colegio las tareas y el trabajo de clase pesan el 50 %. El estudiante tiene derecho a ser evaluado de manera integral (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 1); el refuerzo no repara una nota mal calculada."
   - id: b
-    texto: "Mostrarle los criterios del SIEE y las evidencias de Wílmer, responder su inquietud con base en ellos y explicarle cómo reclamar si no queda de acuerdo."
-    justificacion: "Las familias tienen derecho a conocer los criterios, procedimientos e instrumentos de evaluación y a recibir oportunamente respuesta a sus inquietudes sobre la evaluación de sus hijos (Decreto 1075 de 2015, art. 2.3.3.3.3.14, nums. 1 y 4; Decreto 1290 de 2009, art. 14). El colegio debe mantener la interlocución con ellas (art. 2.3.3.3.3.11, num. 4), y el SIEE define las instancias y los procedimientos de reclamación (art. 2.3.3.3.3.4, num. 10)."
+    texto: "Reconocer el error y recalcular la nota con las tareas, el trabajo de clase y la autoevaluación, para que refleje lo que hizo Wílmer."
+    justificacion: "Doña Gladys tiene razón en lo esencial, y la respuesta honesta es reconocerlo. Los padres tienen derecho a recibir oportunamente respuesta a sus inquietudes sobre la evaluación de sus hijos (Decreto 1075 de 2015, art. 2.3.3.3.3.14, num. 4; Decreto 1290 de 2009, art. 14), y el colegio debe atender sus requerimientos (Decreto 1075 de 2015, art. 2.3.3.3.3.11, num. 6). Recalcular con las tres evidencias aplica el SIEE (art. 2.3.3.3.3.4, nums. 1 y 5) y el derecho de Wílmer a ser evaluado de manera integral (art. 2.3.3.3.3.12, num. 1)."
   - id: c
-    texto: "Pedirle que presente por escrito una reclamación ante el consejo directivo, porque es la instancia que decide sobre la evaluación y así la queja queda registrada desde el principio."
-    justificacion: "El consejo directivo sirve de instancia para decidir reclamaciones sobre evaluación o promoción (Decreto 1075 de 2015, art. 2.3.3.3.3.11, num. 7), pero enviarla allí sin responderle omite la interlocución con la familia (num. 4) y su derecho a recibir oportunamente respuesta a sus inquietudes (art. 2.3.3.3.3.14, num. 4), y salta las instancias y los procedimientos de reclamación que fija el SIEE (art. 2.3.3.3.3.4, num. 10)."
+    texto: "Pedirle que presente por escrito una reclamación ante el consejo directivo, que resuelve los desacuerdos sobre evaluación, y esperar su decisión."
+    justificacion: "El consejo directivo sirve de instancia para decidir reclamaciones sobre evaluación o promoción (Decreto 1075 de 2015, art. 2.3.3.3.3.11, num. 7), pero aquí el error es de la docente y puede corregirlo ella. Mandar a la familia a reclamar omite la atención a sus requerimientos (num. 6) y su derecho a recibir oportunamente respuesta a sus inquietudes (art. 2.3.3.3.3.14, num. 4)."
 clave: b
