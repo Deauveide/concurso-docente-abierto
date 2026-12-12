@@ -8,15 +8,15 @@ ejes: [evaluacion-del-aprendizaje]
 contextos: [urbano, discapacidad-inclusion]
 caso: pedagogico/una-guia-de-cronicas-para-todo-el-grupo
 dificultad: 3
-enunciado: "Al cerrar la unidad, el grupo presenta una prueba sobre la crónica. Una colega le sugiere a Rafael no ponerle nota a Daniela y darle solo mensajes de ánimo, «para que no se compare con los demás». ¿Qué corresponde?"
+enunciado: "Al cerrar la unidad, el grupo presenta una prueba sobre la crónica. Según su PIAR, Daniela la responde en braille y con más tiempo. ¿Cómo se valora e informa su desempeño?"
 opciones:
   - id: a
-    texto: "Valorarla con los mismos criterios e informes del SIEE que al resto del grupo, con los ajustes de evaluación que fije su PIAR."
-    justificacion: "«Los estudiantes con discapacidad recibirán los mismos informes de seguimiento y retroalimentación que el establecimiento educativo fije en el sistema institucional de evaluación de todos los estudiantes» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Lo que cambia es la forma: el PIAR contiene los ajustes «evaluativos» que se requieran (art. 2.3.3.5.2.3.5), como una prueba en un formato que Daniela pueda leer."
+    texto: "Con la prueba ajustada y los mismos informes de período que recibe el grupo; al terminar el año se les anexa un informe de competencias."
+    justificacion: "«Los estudiantes con discapacidad recibirán los mismos informes de seguimiento y retroalimentación que el establecimiento educativo fije en el sistema institucional de evaluación de todos los estudiantes», y cuando el PIAR identifica ajustes particulares en la evaluación, «al finalizar cada año académico se anexará» un informe de competencias (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). El formato de la prueba es uno de los ajustes «evaluativos» del PIAR (art. 2.3.3.5.2.3.5)."
   - id: b
-    texto: "Seguir la sugerencia y darle solo mensajes de ánimo, porque lo importante para Daniela es sentirse acogida en el grupo y no que la midan."
-    justificacion: "Dejarla sin valoración la trata distinto del resto y le quita información sobre lo que aprendió. La norma dice lo contrario: los estudiantes con discapacidad reciben «los mismos informes de seguimiento y retroalimentación» que el SIEE fije para todos (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1), y el currículo flexible mantiene los mismos objetivos generales para todos (art. 2.3.3.5.1.4, num. 5)."
+    texto: "Con la prueba ajustada y, en lugar de los informes de período, un informe anual de competencias, que es el que la norma prevé para su caso."
+    justificacion: "El informe anual no reemplaza los informes de período: se anexa a ellos. Los estudiantes con discapacidad reciben «los mismos informes de seguimiento y retroalimentación» que el SIEE fija para todos, y cuando el PIAR identifica ajustes en la evaluación, al finalizar cada año «se anexará» un informe de competencias (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Sin los informes de período, la familia no sabría cómo va Daniela durante el año."
   - id: c
-    texto: "Dejar que la docente de apoyo la evalúe aparte y le ponga la nota de la unidad, porque la evaluación de los estudiantes con discapacidad le corresponde a ella."
+    texto: "Que la docente de apoyo le aplique la prueba aparte y le ponga la nota, ya que la evaluación de estudiantes con discapacidad es su función."
     justificacion: "La docente de apoyo acompaña, pero no reemplaza al docente de aula. El seguimiento a los aprendizajes de los estudiantes con discapacidad se hace según el SIEE, «con la participación de los docentes de aula, docentes de apoyo y directivos docentes» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.1, lit. c, num. 8, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1), y el informe anual de competencias lo elabora «el docente de aula en coordinación con el docente de apoyo» (art. 2.3.3.5.2.3.7)."
 clave: a
