@@ -8,15 +8,15 @@ ejes: [evaluacion-del-aprendizaje]
 contextos: [urbano, discapacidad-inclusion]
 caso: pedagogico/una-guia-de-cronicas-para-todo-el-grupo
 dificultad: 3
-enunciado: "Al cerrar la unidad, el grupo presenta una prueba sobre la crónica. Según su PIAR, Daniela la responde en braille y con más tiempo. ¿Cómo se valora e informa su desempeño?"
+enunciado: "Al cerrar la unidad, el grupo presenta una prueba sobre la crónica. El PIAR de Daniela, ya actualizado, prevé que la responda en braille y con más tiempo. ¿Cómo se valora e informa su desempeño?"
 opciones:
   - id: a
-    texto: "Con la prueba ajustada y los mismos informes de período que recibe el grupo; al terminar el año se les anexa un informe de competencias."
+    texto: "Darle los mismos informes de período que al grupo, con la prueba ajustada, y al cerrar el año anexarles un informe de competencias."
     justificacion: "«Los estudiantes con discapacidad recibirán los mismos informes de seguimiento y retroalimentación que el establecimiento educativo fije en el sistema institucional de evaluación de todos los estudiantes», y cuando el PIAR identifica ajustes particulares en la evaluación, «al finalizar cada año académico se anexará» un informe de competencias (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). El formato de la prueba es uno de los ajustes «evaluativos» del PIAR (art. 2.3.3.5.2.3.5)."
   - id: b
-    texto: "Con la prueba ajustada y, en lugar de los informes de período, un informe anual de competencias, que es el que la norma prevé para su caso."
+    texto: "Con la prueba ajustada, entregarle un informe anual de competencias en lugar de los informes de período, como prevé la norma para su caso."
     justificacion: "El informe anual no reemplaza los informes de período: se anexa a ellos. Los estudiantes con discapacidad reciben «los mismos informes de seguimiento y retroalimentación» que el SIEE fija para todos, y cuando el PIAR identifica ajustes en la evaluación, al finalizar cada año «se anexará» un informe de competencias (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Sin los informes de período, la familia no sabría cómo va Daniela durante el año."
   - id: c
-    texto: "Que la docente de apoyo le aplique la prueba aparte y le ponga la nota, ya que la evaluación de estudiantes con discapacidad es su función."
-    justificacion: "La docente de apoyo acompaña, pero no reemplaza al docente de aula. El seguimiento a los aprendizajes de los estudiantes con discapacidad se hace según el SIEE, «con la participación de los docentes de aula, docentes de apoyo y directivos docentes» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.1, lit. c, num. 8, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1), y el informe anual de competencias lo elabora «el docente de aula en coordinación con el docente de apoyo» (art. 2.3.3.5.2.3.7)."
+    texto: "Valorarla solo de forma cualitativa, con comentarios escritos sobre su avance, sin nota numérica ni desempeño en la escala."
+    justificacion: "Una valoración solo cualitativa la deja sin la información que reciben sus compañeros. Los estudiantes con discapacidad reciben «los mismos informes de seguimiento y retroalimentación» que el SIEE fija para todos (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1), y en el SIEE la escala institucional y su equivalencia con la nacional rigen para todos (art. 2.3.3.3.3.4, num. 2; art. 2.3.3.3.3.5). Lo que se ajusta es la forma de la prueba, uno de los ajustes «evaluativos» del PIAR (art. 2.3.3.5.2.3.5)."
 clave: a
