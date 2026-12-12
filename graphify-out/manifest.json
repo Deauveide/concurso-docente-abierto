@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1796677623.704705,
-    "seen": 1796678329.862434,
-    "ast_hash": "2576d51e708d51d1e67d8292cb6afa7c",
+    "mtime": 1797104879.8287218,
+    "seen": 1797105512.9495811,
+    "ast_hash": "bbc2732cede07ec6804529526b82ba2b",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -990,21 +990,21 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-1-lo-primero.yaml": {
-    "mtime": 1796688539.9996421,
-    "seen": 1796688726.2873383,
-    "ast_hash": "850f9046bcbc1651fdd1db370347088a",
+    "mtime": 1797105256.2846122,
+    "seen": 1797105512.819653,
+    "ast_hash": "3820a799e9787662378e22e8f3ec4dad",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-2-por-que-tipo-i.yaml": {
-    "mtime": 1796688540.001652,
-    "seen": 1796688726.2873425,
-    "ast_hash": "999fc5f9c34b7a8a702a126bd34650e2",
+    "mtime": 1797105182.8686926,
+    "seen": 1797105512.8196573,
+    "ast_hash": "c42100419e6d15ce875155b8877244a7",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-3-los-mediadores.yaml": {
-    "mtime": 1796688540.001652,
-    "seen": 1796688726.2873454,
-    "ast_hash": "7f2773659dc28a624b8a12eeb75bf52f",
+    "mtime": 1797105247.6490521,
+    "seen": 1797105512.8196597,
+    "ast_hash": "54de01f7f12486df96bf9553ba017586",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-4-cuando-se-repite.yaml": {
@@ -1020,9 +1020,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-2-con-quien-planear.yaml": {
-    "mtime": 1796688540.0036635,
-    "seen": 1796688726.2893457,
-    "ast_hash": "855a1ce18b8125c6efc1522796c4e353",
+    "mtime": 1797105127.062121,
+    "seen": 1797105512.8212276,
+    "ast_hash": "2a1eaa8c44328c2fcd2fcda9367ad47f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-3-acuerdos-del-curso.yaml": {
@@ -1038,15 +1038,15 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-1-la-propuesta.yaml": {
-    "mtime": 1796688540.007691,
-    "seen": 1796688726.2896025,
-    "ast_hash": "8f66c94d4ffacacde9a621a3618ab095",
+    "mtime": 1797105127.0646453,
+    "seen": 1797105512.8220582,
+    "ast_hash": "8baa95750a30b99aafa59eeec178369c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-2-quien-ajusta-el-manual.yaml": {
-    "mtime": 1796687352.3411055,
-    "seen": 1796687574.511362,
-    "ast_hash": "66f63360a568dfa1e26a3f036b9a8731",
+    "mtime": 1797105127.0656488,
+    "seen": 1797105512.8220613,
+    "ast_hash": "a48703ca93e469aac28c312ea47fc70e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-4-a-la-salida-del-colegio.yaml": {
@@ -1062,9 +1062,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-2-la-primera-reunion.yaml": {
-    "mtime": 1796599898.674883,
-    "seen": 1796605223.7331963,
-    "ast_hash": "6b4767003b4fd2f436c90c78febe6cc5",
+    "mtime": 1797105127.0676463,
+    "seen": 1797105512.8228562,
+    "ast_hash": "681688bd32dd96a11af141846ef8e332",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-3-una-parte-pendiente.yaml": {
@@ -2928,15 +2928,15 @@
     "semantic_hash": ""
   },
   "tests/contenido/pistas.ts": {
-    "mtime": 1796677623.7035756,
-    "seen": 1796678329.8628774,
-    "ast_hash": "0da21e30a09a382a609ff96a4c3e9a61",
+    "mtime": 1796689307.3459513,
+    "seen": 1797105512.9498656,
+    "ast_hash": "36b54e32246b999568739bad1b4307cc",
     "semantic_hash": ""
   },
   "tests/unit/pistas.test.ts": {
-    "mtime": 1796677597.136423,
-    "seen": 1796678329.8791733,
-    "ast_hash": "b2a2135b78a1551eaaab5e077d3f22c2",
+    "mtime": 1796689288.87195,
+    "seen": 1797105512.9611845,
+    "ast_hash": "e05399cb1f05f6b19f833e6a9217aa57",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/competencias-blandas/el-diario-de-yuliana.yaml": {
@@ -2964,9 +2964,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-3-en-la-sala-de-profesores.yaml": {
-    "mtime": 1796687352.0177763,
-    "seen": 1796687574.510352,
-    "ast_hash": "3577de9903b9e83c6166b0b1013a6610",
+    "mtime": 1797105127.055076,
+    "seen": 1797105512.820707,
+    "ast_hash": "cb5375e8b43a8f98280529077bb9efa0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-4-tres-dias-sin-venir.yaml": {
@@ -2976,9 +2976,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/diario-5-una-correa-a-tiempo.yaml": {
-    "mtime": 1796677899.7270796,
-    "seen": 1796678329.732298,
-    "ast_hash": "c72b40e295d3c7ecb73657e6db1d6c41",
+    "mtime": 1797105127.0601213,
+    "seen": 1797105512.820968,
+    "ast_hash": "0985b832cbaec6d66e32c1562147db2f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/equipos-5-el-registro-del-caso.yaml": {
@@ -2988,9 +2988,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-3-nombres-en-la-cartelera.yaml": {
-    "mtime": 1796688540.007691,
-    "seen": 1796688726.2898803,
-    "ast_hash": "06aa3e72048b3c86474c845908b35ed9",
+    "mtime": 1797105127.0482278,
+    "seen": 1797105512.822064,
+    "ast_hash": "4aab5f8dc50a86b74c708e28abd2acf5",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/manual-5-quien-avisa-a-la-policia.yaml": {
@@ -3000,9 +3000,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/quebrada-4-una-discusion-en-la-salida.yaml": {
-    "mtime": 1796688540.0109563,
-    "seen": 1796688726.290884,
-    "ast_hash": "86588feeb779562e33e9239a51723ffc",
+    "mtime": 1797105177.6138706,
+    "seen": 1797105512.8231158,
+    "ast_hash": "bd3f086bb41d8fe401f26597318d5540",
     "semantic_hash": ""
   },
   "package-lock.json": {
