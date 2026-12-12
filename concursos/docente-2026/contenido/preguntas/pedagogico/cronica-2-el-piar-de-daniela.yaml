@@ -11,12 +11,12 @@ dificultad: 3
 enunciado: "¿Qué corresponde hacer con el PIAR de Daniela en el nuevo colegio?"
 opciones:
   - id: a
-    texto: "Elaborarle un PIAR nuevo en los 30 días siguientes a su llegada, el plazo que prevé la norma para quien se matricula con el año empezado."
-    justificacion: "Ese plazo es para otro caso: el término no mayor a 30 días se contempla cuando un estudiante «se vincule al sistema educativo de manera extemporánea» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, parágrafo 1, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Daniela no entra al sistema: viene trasladada con su historia escolar, y para el traslado la norma dice que la institución receptora «deberá actualizar el PIAR al nuevo contexto escolar» (parágrafo 2), no empezar uno desde cero."
+    texto: "Elaborarle uno nuevo en los 30 días siguientes a su llegada, con sus docentes, la docente de apoyo, la familia y Daniela, y firmar el acta de acuerdo."
+    justificacion: "Ese plazo es para otro caso: el término no mayor a 30 días se contempla cuando un estudiante «se vincule al sistema educativo de manera extemporánea» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, parágrafo 1, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Daniela no entra al sistema: viene trasladada con su historia escolar, y para el traslado la norma dice que la institución receptora «deberá actualizar el PIAR al nuevo contexto escolar» (parágrafo 2), no empezar uno desde cero. Los participantes y el acta son los correctos; lo que falla es el procedimiento."
   - id: b
     texto: "Que Rafael y la familia lo ajusten en una reunión y empiece a regir ya, sin esperar a firmar un acta, para que los apoyos no se demoren."
     justificacion: "El PIAR no es un acuerdo de un docente con la familia: su diseño lo lideran «el o los docentes de aula con el docente de apoyo, la familia y el estudiante» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1), y al terminarlo se firma un acta de acuerdo entre el acudiente, el directivo, el docente de apoyo y los docentes a cargo (art. 2.3.3.5.2.3.6). El acta es el instrumento con el que la familia hace seguimiento y veeduría a su derecho a la educación inclusiva (parágrafo)."
   - id: c
-    texto: "Actualizar al nuevo colegio el PIAR que trae, con sus docentes, la docente de apoyo, la familia y Daniela, y firmar el acta de acuerdo con un directivo."
+    texto: "Actualizar el que trae al nuevo contexto escolar, con sus docentes, la docente de apoyo, la familia y Daniela, y firmar el acta de acuerdo con un directivo."
     justificacion: "Es lo que prevé la norma para el traslado: la institución receptora «deberá actualizar el PIAR al nuevo contexto escolar» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, parágrafo 2, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Lo lideran los docentes de aula con el docente de apoyo, la familia y el estudiante, y se elabora durante el primer trimestre (art. 2.3.3.5.2.3.5). El acta la firman el acudiente, el directivo, el docente de apoyo y los docentes a cargo (art. 2.3.3.5.2.3.6)."
 clave: c
