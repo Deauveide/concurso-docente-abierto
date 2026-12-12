@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1797108138.4289563,
-    "seen": 1797108479.2090309,
-    "ast_hash": "8f0a6f6483b8c04a0931ad1016c52d52",
+    "mtime": 1797110565.9939594,
+    "seen": 1797110901.4322755,
+    "ast_hash": "60a9de899662de6027cafa4b17487a0a",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -1002,9 +1002,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-3-los-mediadores.yaml": {
-    "mtime": 1797108202.655366,
-    "seen": 1797108479.139679,
-    "ast_hash": "f748bef608f82dcf7ae84d14042d74a0",
+    "mtime": 1797110508.2371817,
+    "seen": 1797110901.3053901,
+    "ast_hash": "5bcac5518f10e9c847deb29568a3015d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/competencias-blandas/apodo-4-cuando-se-repite.yaml": {
@@ -1266,15 +1266,15 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-1-planear-para-todos.yaml": {
-    "mtime": 1797107856.7101285,
-    "seen": 1797108479.153596,
-    "ast_hash": "ea9d9058cfd7a88b5ca1945c12e8325f",
+    "mtime": 1797110449.7965117,
+    "seen": 1797110901.3277292,
+    "ast_hash": "16a3b5fa9fb47f6e4e7a8f08827d1373",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-2-el-piar-de-daniela.yaml": {
-    "mtime": 1797107856.71214,
-    "seen": 1797108479.1535988,
-    "ast_hash": "5b6606078e19f8d8fe2aae6004d04c90",
+    "mtime": 1797110310.1561832,
+    "seen": 1797110901.3277419,
+    "ast_hash": "d7363b98abc53736d0b74667bc811481",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-3-la-guia-digital.yaml": {
@@ -1284,9 +1284,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/lista-1-el-grupo-de-las-familias.yaml": {
-    "mtime": 1797107381.0792148,
-    "seen": 1797108479.1536062,
-    "ast_hash": "ab505f904ad728b5dfb970d5525f437c",
+    "mtime": 1797110449.801033,
+    "seen": 1797110901.3284872,
+    "ast_hash": "782cf73aa069dd1607e8162e1b16a1bf",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/lista-2-despues-del-diagnostico.yaml": {
@@ -1296,21 +1296,21 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/lista-3-de-pie-al-fondo.yaml": {
-    "mtime": 1797107385.5007007,
-    "seen": 1797108479.1538782,
-    "ast_hash": "af4ee39088651bbed718f8fdad7aad1f",
+    "mtime": 1797110449.804027,
+    "seen": 1797110901.329166,
+    "ast_hash": "c26ca39d402568aef4afd625e9ce099f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/manglar-1-el-papel-de-dona-eusebia.yaml": {
-    "mtime": 1797107872.3400745,
-    "seen": 1797108479.153884,
-    "ast_hash": "c1cb62bb3e8aac7e1ee5db334e4bf6fd",
+    "mtime": 1797110449.8115463,
+    "seen": 1797110901.329182,
+    "ast_hash": "fb8fe0e96ea3ee0a69e0c70f27389f81",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/manglar-2-en-el-plan-de-estudios.yaml": {
-    "mtime": 1797107641.2241826,
-    "seen": 1797108479.1538856,
-    "ast_hash": "cfa6c87330528098f43851dcf7c3cd69",
+    "mtime": 1797110372.0475817,
+    "seen": 1797110901.329184,
+    "ast_hash": "23074c5355a612432e8bb46bbe487fc8",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/manglar-3-diez-tabletas.yaml": {
@@ -1320,39 +1320,39 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-1-antes-de-reportar.yaml": {
-    "mtime": 1797107483.6205268,
-    "seen": 1797108479.1538901,
-    "ast_hash": "dcf5177e5c880b5e8b07a26114b89191",
+    "mtime": 1797110449.8135464,
+    "seen": 1797110901.329836,
+    "ast_hash": "78d5283ae771c15bfaf793405dbd7ac1",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-2-la-hoja-de-calculo.yaml": {
-    "mtime": 1797107488.486912,
-    "seen": 1797108479.1538923,
-    "ast_hash": "996949bd3996b0875cd356d22216f305",
+    "mtime": 1797110449.8195574,
+    "seen": 1797110901.3298488,
+    "ast_hash": "ee2eb70deb8d08ff416b0518914f9077",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-3-la-visita-de-dona-gladys.yaml": {
-    "mtime": 1797107492.9379237,
-    "seen": 1797108479.1538944,
-    "ast_hash": "c20b5de464e5d48d3629c12f33fa23b8",
+    "mtime": 1797110230.3361866,
+    "seen": 1797110901.3298519,
+    "ast_hash": "a7857afb50df66b18f4abd28bf384e77",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-4-al-final-del-ano.yaml": {
-    "mtime": 1796599898.8383708,
-    "seen": 1796605223.7333865,
-    "ast_hash": "74549644f647b29ae553c11b4acd1372",
+    "mtime": 1797110372.0505822,
+    "seen": 1797110901.3298545,
+    "ast_hash": "a186d412e56ebfe645d4d443c00d4a21",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/regreso-1-el-orden-de-la-unidad.yaml": {
-    "mtime": 1797107521.700431,
-    "seen": 1797108479.1541646,
-    "ast_hash": "1506cea5ca047da5c7d775b7753699ad",
+    "mtime": 1797110449.832602,
+    "seen": 1797110901.3298688,
+    "ast_hash": "f37e3da34cf57174ee5564669a0dac13",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/regreso-2-los-borradores.yaml": {
-    "mtime": 1797107527.628384,
-    "seen": 1797108479.154167,
-    "ast_hash": "a8ea576e740cb02c5cb9824b5e0d12e1",
+    "mtime": 1797110449.8356051,
+    "seen": 1797110901.329872,
+    "ast_hash": "502210b4c1a1f467ca408019f6d3fd4d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/regreso-3-la-abuela-de-keiner.yaml": {
@@ -3006,33 +3006,33 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/adelanto-pasar-a-septimo.yaml": {
-    "mtime": 1797107593.0237143,
-    "seen": 1797108479.1535919,
-    "ast_hash": "b18ffc0f31a2b9321da2c64052e6531c",
+    "mtime": 1797110449.794509,
+    "seen": 1797110901.3277247,
+    "ast_hash": "0694b47edacc81c1fb9fd2176ff02390",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-4-la-nota-de-daniela.yaml": {
-    "mtime": 1797107350.2314556,
-    "seen": 1797108479.153603,
-    "ast_hash": "d724161cfb0ba4a6b8d8ea3464d34e24",
+    "mtime": 1797110310.1581802,
+    "seen": 1797110901.3284738,
+    "ast_hash": "0fa733c162588d56b5ceb113224ad2d0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/lista-4-de-vuelta-a-quinto.yaml": {
-    "mtime": 1797107391.0852153,
-    "seen": 1797108479.153881,
-    "ast_hash": "e8193017237608edbdff45bea0c7229e",
+    "mtime": 1797110449.8095481,
+    "seen": 1797110901.3291788,
+    "ast_hash": "63faec8bfab714eb0b516f6c1177c22f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-5-la-palabra-bajo.yaml": {
-    "mtime": 1797107875.6841266,
-    "seen": 1797108479.1541615,
-    "ast_hash": "e9842beab7cdd77d41e89701eb6da231",
+    "mtime": 1797110449.8290772,
+    "seen": 1797110901.3298569,
+    "ast_hash": "b5814addfa5371a1d989be92a2aa16f7",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/regreso-4-la-votacion-de-la-feria.yaml": {
-    "mtime": 1797107565.6175444,
-    "seen": 1797108479.1541715,
-    "ast_hash": "6f0187087aa8b0b50e0ef288cf3bb9bf",
+    "mtime": 1797110449.8386047,
+    "seen": 1797110901.3305013,
+    "ast_hash": "31287a31b962fbfe0998e5efa55db2ae",
     "semantic_hash": ""
   },
   "package-lock.json": {
