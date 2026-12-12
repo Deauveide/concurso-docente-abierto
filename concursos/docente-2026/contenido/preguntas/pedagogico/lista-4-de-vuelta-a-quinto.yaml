@@ -8,15 +8,15 @@ ejes: [evaluacion-del-aprendizaje]
 contextos: [urbano, frontera, migracion]
 caso: pedagogico/la-lista-en-el-grupo-de-las-familias
 dificultad: 3
-enunciado: "Uno de los estudiantes que llegaron este año, Yorman, viene trasladado de un colegio de Bucaramanga con una constancia de desempeño que dice que fue promovido a 6.°. En el diagnóstico le fue mal, y una colega propone pasarlo a 5.° «para que vaya más tranquilo». ¿Qué corresponde?"
+enunciado: "Uno de los estudiantes que llegaron este año, Yorman, viene trasladado de un colegio de Bucaramanga con una constancia de desempeño que dice que fue promovido a 6.°. En la evaluación diagnóstica del colegio le fue mal. ¿Qué corresponde?"
 opciones:
   - id: a
-    texto: "Pasarlo a 5.° por unos meses, de común acuerdo con la familia, para que gane confianza sin la presión de un grado que le cuesta."
-    justificacion: "La norma no prevé devolverlo de grado, ni siquiera con el acuerdo de la familia. Si la constancia de desempeño reporta que fue promovido y el estudiante se traslada, «será matriculado en el grado al que fue promovido según el reporte»; si el colegio receptor, por una evaluación diagnóstica, considera que necesita procesos de apoyo, «debe implementarlos» (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17)."
+    texto: "Pedirle al colegio de origen que revise la constancia, ya que el diagnóstico contradice esa promoción, y dejarlo en 6.° mientras tanto."
+    justificacion: "La constancia no se corrige por un diagnóstico del colegio receptor. La norma dice que, si la constancia reporta que el estudiante fue promovido y se traslada, «será matriculado en el grado al que fue promovido según el reporte», y que el diagnóstico sirve para otra cosa: si muestra que necesita procesos de apoyo, el colegio receptor «debe implementarlos» (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17)."
   - id: b
-    texto: "Dejarlo en 6.° y darle los apoyos que muestre necesitar el diagnóstico, para que se ponga al día con su grupo."
+    texto: "Mantenerlo en 6.°, el grado de su constancia, y organizarle los apoyos que el diagnóstico muestre necesarios."
     justificacion: "Es lo que dice la norma: el estudiante promovido que se traslada es matriculado en el grado al que fue promovido según la constancia, y si el colegio receptor considera, por una evaluación diagnóstica, que necesita apoyo para estar acorde con el nuevo curso, debe implementarlo (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17). La ley también obliga a las instituciones a organizar programas de nivelación para quien presente dificultades de aprendizaje (Ley 1098 de 2006, art. 42, num. 6)."
   - id: c
-    texto: "Dejarlo en 6.° con las mismas actividades del grupo, porque el diagnóstico no cambia el grado al que fue promovido."
-    justificacion: "Es cierto que el diagnóstico no cambia el grado: Yorman se matricula en el grado al que fue promovido según la constancia. Pero la misma norma dice que, si el colegio receptor considera por una evaluación diagnóstica que el estudiante necesita procesos de apoyo para estar acorde con las exigencias del nuevo curso, «debe implementarlos» (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17). La ley también obliga a las instituciones a organizar programas de nivelación para quien presente dificultades de aprendizaje (Ley 1098 de 2006, art. 42, num. 6)."
+    texto: "Matricularlo en 6.° de forma provisional y confirmar su grado cuando se conozca el resultado completo del diagnóstico."
+    justificacion: "El diagnóstico no decide el grado: Yorman «será matriculado en el grado al que fue promovido según el reporte», sin condición. Lo que la evaluación diagnóstica define son los procesos de apoyo que el colegio receptor «debe implementar» (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17). La ley también obliga a organizar programas de nivelación para quien presente dificultades de aprendizaje (Ley 1098 de 2006, art. 42, num. 6)."
 clave: b
