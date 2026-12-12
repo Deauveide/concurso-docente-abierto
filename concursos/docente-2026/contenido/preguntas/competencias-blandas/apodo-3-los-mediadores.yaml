@@ -2,7 +2,7 @@ titulo: "Los mediadores escolares"
 componente: competencias-blandas
 fuentes: [decreto-1075-2015, ley-1620-2013]
 estado: verificado-contra-fuente
-verificado_en: 2026-12-07
+verificado_en: 2026-12-12
 elaborado_con: ia
 ejes: [liderazgo, ciudadania]
 contextos: [rural, etnico-afro]
@@ -15,7 +15,7 @@ opciones:
     justificacion: "Confía en los estudiantes, pero no cumple las condiciones de la norma. Los mediadores participan en el manejo de las situaciones tipo I «en los términos fijados en el Manual de Convivencia» (Decreto 1075 de 2015, art. 2.3.5.4.2.8, parágrafo), y el manual del caso exige que siempre los acompañe un docente; la ley pide que el manual le conceda al educador el rol de orientador y mediador (Ley 1620 de 2013, art. 21). Además, hay que fijar la solución, dejar constancia y hacer seguimiento (Decreto 1075 de 2015, art. 2.3.5.4.2.8, nums. 2 y 3), y nada de eso queda asegurado en una conversación sin adultos."
   - id: b
     texto: "Remitir la situación al comité escolar de convivencia y no llamar a los mediadores, porque solo el comité atiende la convivencia."
-    justificacion: "El protocolo de las situaciones tipo I no empieza por remitir al comité: empieza por reunir inmediatamente a las partes y mediar (Decreto 1075 de 2015, art. 2.3.5.4.2.8, num. 1), y prevé expresamente que los estudiantes capacitados como mediadores participen en el manejo de estos casos en los términos del manual (parágrafo). Compartir esa tarea con ellos también es formarlos para la convivencia."
+    justificacion: "La Ley 1620 remite al comité las situaciones de acoso o violencia escolar que se identifiquen (Ley 1620 de 2013, art. 31), pero eso no lo vuelve la única instancia que atiende la convivencia: el mismo artículo deja los protocolos de la ruta a la reglamentación del Gobierno Nacional (parágrafo). Esa reglamentación fija para las situaciones tipo I un protocolo que no empieza por remitir al comité, sino por reunir inmediatamente a las partes y mediar de manera pedagógica (Decreto 1075 de 2015, art. 2.3.5.4.2.8, num. 1), y prevé que los estudiantes capacitados como mediadores participen en el manejo de estos casos en los términos del manual (parágrafo). Compartir esa tarea con ellos también es formarlos para la convivencia."
   - id: c
     texto: "Invitar a dos mediadores al diálogo entre Wilmer y Dairon, acompañarlos ella como pide el manual, dejar por escrito lo acordado y hacer el seguimiento."
     justificacion: "Los estudiantes capacitados como mediadores pueden participar en el manejo de estos casos «en los términos fijados en el Manual de Convivencia» (Decreto 1075 de 2015, art. 2.3.5.4.2.8, parágrafo), y el manual del caso pide que un docente los acompañe. Su participación no cambia el resto del protocolo: reunir a las partes y mediar (num. 1), dejar constancia de la solución (num. 2) y hacer seguimiento para verificar si fue efectiva (num. 3)."
