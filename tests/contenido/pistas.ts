@@ -9,6 +9,11 @@ export interface MedidaPistas {
   proporcionMasLarga: number;
   /** Fracción de preguntas en que la correcta es estrictamente la opción más corta. */
   proporcionMasCorta: number;
+  /**
+   * Fracción de las preguntas de tres opciones en que la correcta es estrictamente la de largo intermedio:
+   * más larga que una y más corta que la otra. Delata la regla «descarta la más larga y la más corta».
+   */
+  proporcionIntermedia: number;
   /** Media, sobre las preguntas, de largo(correcta) ÷ media de largo(distractores). */
   mediaLargoRelativo: number;
   /** Fracción de preguntas con cada letra como clave. */
@@ -17,10 +22,11 @@ export interface MedidaPistas {
 
 type PreguntaMedible = { opciones: readonly { id: string; texto: string }[]; clave: string };
 
-/** El azar puro con 3 opciones da 0,33 en `proporcionMasLarga` y en `proporcionMasCorta`. */
+/** El azar puro con 3 opciones da 0,33 en `proporcionMasLarga`, en `proporcionMasCorta` y en `proporcionIntermedia`. */
 export const UMBRALES_PISTAS = {
   proporcionMasLarga: 0.4,
   proporcionMasCorta: 0.4,
+  proporcionIntermedia: 0.5,
   mediaLargoRelativo: 1.15,
   repartoClaveMax: 0.5,
 } as const;
@@ -48,6 +54,14 @@ export function correctaEsLaMasCorta(p: PreguntaMedible): boolean {
   return distractores.every((d) => correcta < d);
 }
 
+/** Si la pregunta tiene tres opciones y la correcta es estrictamente la de largo intermedio; un empate no cuenta. */
+export function correctaEsLaIntermedia(p: PreguntaMedible): boolean {
+  if (p.opciones.length !== 3) return false;
+  const { correcta, distractores } = partes(p);
+  const [menor, mayor] = [Math.min(...distractores), Math.max(...distractores)];
+  return menor < correcta && correcta < mayor;
+}
+
 function largoRelativo(p: PreguntaMedible): number {
   const { correcta, distractores } = partes(p);
   const media = distractores.reduce((s, d) => s + d, 0) / distractores.length;
@@ -56,13 +70,17 @@ function largoRelativo(p: PreguntaMedible): number {
 
 export function medirPistas(preguntas: readonly PreguntaMedible[]): MedidaPistas {
   const n = preguntas.length;
-  if (n === 0) return { preguntas: 0, proporcionMasLarga: 0, proporcionMasCorta: 0, mediaLargoRelativo: 0, repartoClave: {} };
+  if (n === 0) {
+    return { preguntas: 0, proporcionMasLarga: 0, proporcionMasCorta: 0, proporcionIntermedia: 0, mediaLargoRelativo: 0, repartoClave: {} };
+  }
+  const deTres = preguntas.filter((p) => p.opciones.length === 3);
   const cuentaClave: Record<string, number> = {};
   for (const p of preguntas) cuentaClave[p.clave] = (cuentaClave[p.clave] ?? 0) + 1;
   return {
     preguntas: n,
     proporcionMasLarga: preguntas.filter(correctaEsLaMasLarga).length / n,
     proporcionMasCorta: preguntas.filter(correctaEsLaMasCorta).length / n,
+    proporcionIntermedia: deTres.length === 0 ? 0 : deTres.filter(correctaEsLaIntermedia).length / deTres.length,
     mediaLargoRelativo: preguntas.reduce((s, p) => s + largoRelativo(p), 0) / n,
     repartoClave: Object.fromEntries(Object.entries(cuentaClave).map(([letra, c]) => [letra, c / n])),
   };

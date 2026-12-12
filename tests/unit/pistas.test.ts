@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { medirPistas, UMBRALES_PISTAS } from '../contenido/pistas';
+import { correctaEsLaIntermedia, medirPistas, UMBRALES_PISTAS } from '../contenido/pistas';
 
 /** Una pregunta de ejemplo: cada opción es un texto de `largos[i]` letras; la clave es `clave`. */
 function pregunta(largos: number[], clave: string) {
@@ -63,10 +63,31 @@ describe('medirPistas', () => {
     expect(medida.repartoClave).toEqual({ a: 0.5, b: 0.25, c: 0.25 });
   });
 
+  it('2 de 4 preguntas con la correcta de largo intermedio dan una proporción de 0,5', () => {
+    const medida = medirPistas([
+      pregunta([10, 20, 30], 'b'),
+      pregunta([30, 20, 10], 'b'),
+      pregunta([10, 20, 30], 'a'),
+      pregunta([10, 20, 30], 'c'),
+    ]);
+    expect(medida.proporcionIntermedia).toBe(0.5);
+  });
+
+  it('un empate con la más corta o con la más larga no cuenta como «intermedia»', () => {
+    expect(medirPistas([pregunta([10, 10, 30], 'a'), pregunta([10, 30, 30], 'b')]).proporcionIntermedia).toBe(0);
+  });
+
+  it('la intermedia solo mide las preguntas de tres opciones', () => {
+    const medida = medirPistas([pregunta([10, 20, 30], 'b'), pregunta([10, 20, 30, 40], 'b')]);
+    expect(medida.proporcionIntermedia).toBe(1);
+    expect(correctaEsLaIntermedia(pregunta([10, 20, 30, 40], 'b'))).toBe(false);
+  });
+
   it('los umbrales son los acordados', () => {
     expect(UMBRALES_PISTAS).toEqual({
       proporcionMasLarga: 0.4,
       proporcionMasCorta: 0.4,
+      proporcionIntermedia: 0.5,
       mediaLargoRelativo: 1.15,
       repartoClaveMax: 0.5,
     });
