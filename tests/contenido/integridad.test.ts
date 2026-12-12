@@ -18,11 +18,10 @@ const MINIMO_PARA_MEDIR_PISTAS = 6;
 
 /**
  * Componentes (`paquete/componente`) que superan el umbral de la correcta de largo intermedio y todavía no se corrigen.
- * Se audita en la Task 3 (o 2b).
+ * La prueba falla si uno de ellos ya cumple, para obligar a retirar la excepción.
  */
 const INTERMEDIA_POR_AUDITAR = new Set([
-  'docente-2026/disciplinar', // se audita en la Task 3 (o 2b)
-  'docente-2026/pedagogico', // se audita en la Task 3 (o 2b)
+  'docente-2026/disciplinar', // se audita en la Task 3
 ]);
 
 type EntrenamientoDelPaquete = Pick<EntrenamientoPaquete<string>, 'EJES_REFERENCIA' | 'FORMATO_PRUEBA'>;
@@ -215,12 +214,18 @@ describe.each(PAQUETES)('integridad del contenido de $id', ({ id: idPaquete, PAQ
       for (const [letra, fraccion] of Object.entries(medida.repartoClave)) {
         expect(fraccion, `${componente}: la clave «${letra}» se repite demasiado`).toBeLessThan(UMBRALES_PISTAS.repartoClaveMax);
       }
-      if (INTERMEDIA_POR_AUDITAR.has(`${idPaquete}/${componente}`)) continue;
+      const deTres = propias.filter((p) => p.datos.opciones.length === 3).length;
       const intermedias = propias.filter((p) => correctaEsLaIntermedia(p.datos)).map((p) => p.id);
-      expect(
-        medida.proporcionIntermedia,
-        `${componente}: la correcta es la de largo intermedio en ${intermedias.length} de las preguntas de tres opciones (${intermedias.join(', ')})`,
-      ).toBeLessThan(UMBRALES_PISTAS.proporcionIntermedia);
+      const detalleIntermedia = `${componente}: la correcta es la de largo intermedio en ${intermedias.length} de ${deTres} preguntas de tres opciones (${intermedias.join(', ')})`;
+      if (!INTERMEDIA_POR_AUDITAR.has(`${idPaquete}/${componente}`)) {
+        expect(medida.proporcionIntermedia, detalleIntermedia).toBeLessThan(UMBRALES_PISTAS.proporcionIntermedia);
+      } else {
+        // Una excepción que ya no hace falta se retira: si el componente cumple, esta verificación falla.
+        expect(
+          medida.proporcionIntermedia,
+          `${detalleIntermedia}: ya cumple el umbral, así que hay que retirarlo de INTERMEDIA_POR_AUDITAR`,
+        ).toBeGreaterThanOrEqual(UMBRALES_PISTAS.proporcionIntermedia);
+      }
     }
   });
 });
