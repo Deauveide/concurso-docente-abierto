@@ -11,11 +11,11 @@ dificultad: 2
 enunciado: "Yaneth organiza las notas de 7.° B en una hoja de cálculo para preparar el informe del período. ¿Qué organización es coherente con el SIEE del colegio?"
 opciones:
   - id: a
-    texto: "Una sola columna con la nota final de cada estudiante; al cerrar el período se borran las notas parciales y las autoevaluaciones, y el archivo queda liviano y fácil de enviar."
-    justificacion: "Sin las evidencias no se puede sustentar una nota ante una reclamación ni hacer el seguimiento durante el año, que el SIEE debe prever (Decreto 1075 de 2015, art. 2.3.3.3.3.4, nums. 4 y 10). El Manual de Funciones pide registrar el desempeño escolar para fortalecer la retroalimentación (Res. MEN 3842 de 2022, num. 2.1.3.1, función 15)."
+    texto: "Una columna por evidencia con el mismo peso para las tres, y otra que pase el promedio a la escala nacional que fija el SIEE."
+    justificacion: "La equivalencia con la escala nacional está bien, pero los pesos no: el SIEE de este colegio da el 50 % al trabajo de clase y las tareas, el 30 % a la prueba escrita y el 20 % a la autoevaluación. Los criterios de evaluación los fija el SIEE (Decreto 1075 de 2015, art. 2.3.3.3.3.4, num. 1), y una docente no puede cambiarlos para su grupo: modificar el sistema exige seguir el procedimiento previsto (art. 2.3.3.3.3.8, parágrafo)."
   - id: b
-    texto: "Una columna por evidencia, otra que calcule la nota del período con los pesos del SIEE y otra que muestre el desempeño en la escala nacional según los rangos del SIEE."
-    justificacion: "Refleja lo que fija el SIEE: las evidencias y sus pesos, la escala institucional y su equivalencia con la escala nacional, que toda escala debe expresar (Decreto 1075 de 2015, arts. 2.3.3.3.3.4, num. 2, y 2.3.3.3.3.5; Decreto 1290 de 2009, arts. 4 y 5). Conservar las columnas de evidencias permite explicar cada nota."
+    texto: "Una columna por evidencia, otra que calcule la nota con los pesos del 50, el 30 y el 20 % y otra con su equivalente en la escala nacional."
+    justificacion: "Refleja lo que fija el SIEE del colegio: las tres evidencias con sus pesos, la escala institucional y su equivalencia con la escala nacional (Decreto 1075 de 2015, arts. 2.3.3.3.3.4, nums. 1 y 2, y 2.3.3.3.3.5; Decreto 1290 de 2009, arts. 4 y 5). Conservar las columnas de evidencias permite explicar cada nota y registrar el desempeño, como pide el Manual de Funciones (Res. MEN 3842 de 2022, num. 2.1.3.1, función 15)."
   - id: c
     texto: "Las columnas de evidencias y otra de «esfuerzo» que sume hasta medio punto a quien se esfuerza sin alcanzar la meta, para no desmotivar a nadie."
     justificacion: "Agrega un criterio que el SIEE del colegio no tiene. Los criterios de evaluación y las estrategias de valoración los fija el SIEE (Decreto 1075 de 2015, art. 2.3.3.3.3.4, nums. 1 y 3), y en este colegio la nota combina tres evidencias con pesos definidos. Si se quiere cambiar el sistema, el establecimiento debe seguir el procedimiento previsto para modificarlo (art. 2.3.3.3.3.8, parágrafo); una docente no puede ajustarlo para su grupo."

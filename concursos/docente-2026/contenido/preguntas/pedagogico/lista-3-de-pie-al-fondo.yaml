@@ -11,7 +11,7 @@ dificultad: 3
 enunciado: "Sobre la segunda propuesta, la de dejar de pie al fondo del salón a quien llegue sin la lectura, ¿qué es correcto?"
 opciones:
   - id: a
-    texto: "Que es válida si el consejo directivo la incluye en el manual de convivencia, porque es la instancia que establece los estímulos y las sanciones."
+    texto: "Que es válida si el consejo directivo la incluye en el manual de convivencia, ya que a él le toca fijar los estímulos y las sanciones."
     justificacion: "El consejo directivo establece los estímulos y las sanciones del manual, pero «en ningún caso pueden ser contrarios a la dignidad del estudiante» (Decreto 1075 de 2015, art. 2.3.3.1.5.6, lit. i). Y la ley prohíbe incluir en los manuales sanciones que conlleven maltrato o medidas que afecten la dignidad (Ley 1098 de 2006, art. 45)."
   - id: b
     texto: "Que puede entrar al manual si estudiantes y familias la discuten y la aprueban juntos, porque el manual debe construirse con su participación."
