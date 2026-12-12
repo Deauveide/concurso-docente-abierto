@@ -227,6 +227,23 @@ describe.each(PAQUETES)('integridad del contenido de $id', ({ id: idPaquete, PAQ
         ).toBeGreaterThanOrEqual(UMBRALES_PISTAS.proporcionIntermedia);
       }
     }
+    // Una excepción que no nombra un componente medido de este paquete está mal escrita o sobra.
+    const medidos = new Set(
+      [...porComponente].filter(([, propias]) => propias.length >= MINIMO_PARA_MEDIR_PISTAS).map(([c]) => `${idPaquete}/${c}`),
+    );
+    for (const entrada of INTERMEDIA_POR_AUDITAR) {
+      if (!entrada.startsWith(`${idPaquete}/`)) continue;
+      expect(medidos.has(entrada), `${entrada} está en INTERMEDIA_POR_AUDITAR, pero no es un componente medido`).toBe(true);
+    }
+  });
+});
+
+describe('INTERMEDIA_POR_AUDITAR', () => {
+  it('solo nombra paquetes que existen', () => {
+    const ids = new Set(PAQUETES.map((p) => p.id));
+    for (const entrada of INTERMEDIA_POR_AUDITAR) {
+      expect(ids.has(entrada.split('/')[0]), `${entrada}: el paquete no existe`).toBe(true);
+    }
   });
 });
 
