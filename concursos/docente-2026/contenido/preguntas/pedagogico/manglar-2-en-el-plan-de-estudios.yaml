@@ -2,7 +2,7 @@ titulo: "El proyecto en el plan de estudios"
 componente: pedagogico
 fuentes: [ley-115-1994, decreto-1075-2015]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-25
+verificado_en: 2026-12-12
 elaborado_con: ia
 ejes: [participacion-y-seguimiento-de-procesos-institucionales]
 contextos: [rural, etnico-afro]
@@ -15,8 +15,8 @@ opciones:
     justificacion: "El consejo académico participa en el estudio, la modificación y los ajustes del currículo y en la organización del plan de estudios (Ley 115 de 1994, art. 145; Decreto 1075 de 2015, art. 2.3.3.1.5.7, lits. b y c). Si la propuesta modifica el PEI, decide el consejo directivo, previa consulta con el académico (art. 2.3.3.1.4.2, num. 3)."
   - id: b
     texto: "Incluirlo cada uno en el plan de su área, en uso de la autonomía que la Ley 115 da para organizar las áreas y adoptar métodos de enseñanza."
-    justificacion: "Esa autonomía es de las instituciones y se ejerce dentro de la ley y del PEI (Ley 115 de 1994, art. 77). El plan de estudios lo establece el establecimiento (art. 78), y la intensidad horaria de los proyectos pedagógicos se define en el plan de estudios (Decreto 1075 de 2015, art. 2.3.3.1.6.3)."
+    justificacion: "Esa autonomía es de las instituciones y se ejerce dentro de los límites de la ley y del PEI (Ley 115 de 1994, art. 77). El plan de estudios lo establece el establecimiento (art. 78), y la intensidad horaria de los proyectos pedagógicos se define en el plan de estudios (Decreto 1075 de 2015, art. 2.3.3.1.6.3)."
   - id: c
-    texto: "Someterlo a la aprobación por mayoría de la asamblea general de padres de familia e incorporarlo así al plan de estudios del año siguiente."
-    justificacion: "La asamblea de padres no aprueba el plan de estudios: organizarlo le corresponde al consejo académico (Decreto 1075 de 2015, art. 2.3.3.1.5.7, lit. c). Las familias sí pueden presentar, a través del consejo de padres, propuestas de modificación del PEI (art. 2.3.4.7, lit. j)."
+    texto: "Acordarlo con la comunidad y que lo apruebe la asamblea de padres, como corresponde en un colegio etnoeducativo."
+    justificacion: "La etnoeducación sí tiene en cuenta la participación comunitaria (Ley 115 de 1994, art. 56), pero eso no le traslada a la asamblea de padres la organización del plan de estudios, que le corresponde al consejo académico (art. 145; Decreto 1075 de 2015, art. 2.3.3.1.5.7, lit. c). Las familias sí pueden presentar, a través del consejo de padres, propuestas de modificación del PEI (art. 2.3.4.7, lit. j)."
 clave: a

@@ -1,0 +1,22 @@
+titulo: "¿De vuelta a 5.°?"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015, ley-1098-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-12
+elaborado_con: ia
+ejes: [evaluacion-del-aprendizaje]
+contextos: [urbano, frontera, migracion]
+caso: pedagogico/la-lista-en-el-grupo-de-las-familias
+dificultad: 3
+enunciado: "Uno de los estudiantes que llegaron este año, Yorman, viene trasladado de un colegio de Bucaramanga con una constancia de desempeño que dice que fue promovido a 6.°. En el diagnóstico le fue mal, y una colega propone pasarlo a 5.° «para que vaya más tranquilo». ¿Qué corresponde?"
+opciones:
+  - id: a
+    texto: "Pasarlo a 5.° por unos meses, de común acuerdo con la familia, para que gane confianza sin la presión de un grado que le cuesta."
+    justificacion: "La norma no prevé devolverlo de grado, ni siquiera con el acuerdo de la familia. Si la constancia de desempeño reporta que fue promovido y el estudiante se traslada, «será matriculado en el grado al que fue promovido según el reporte»; si el colegio receptor, por una evaluación diagnóstica, considera que necesita procesos de apoyo, «debe implementarlos» (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17)."
+  - id: b
+    texto: "Dejarlo en 6.°, el grado al que fue promovido, y darle los apoyos que muestre necesitar la evaluación diagnóstica."
+    justificacion: "Es lo que dice la norma: el estudiante promovido que se traslada es matriculado en el grado al que fue promovido según la constancia, y si el colegio receptor considera, por una evaluación diagnóstica, que necesita apoyo para estar acorde con el nuevo curso, debe implementarlo (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17). La ley también obliga a las instituciones a organizar programas de nivelación para quien presente dificultades de aprendizaje (Ley 1098 de 2006, art. 42, num. 6)."
+  - id: c
+    texto: "Remitir el caso a la secretaría de educación para que decida, con un examen, en qué grado debe quedar matriculado Yorman este año."
+    justificacion: "No hay nada que la secretaría deba decidir: la norma ya dice que Yorman se matricula en el grado al que fue promovido y que el apoyo lo implementa el colegio receptor (Decreto 1075 de 2015, art. 2.3.3.3.3.17). La secretaría resuelve las reclamaciones que se presenten sobre la movilidad de estudiantes entre establecimientos de su jurisdicción (art. 2.3.3.3.3.10, num. 4), y aquí no hay una reclamación."
+clave: b

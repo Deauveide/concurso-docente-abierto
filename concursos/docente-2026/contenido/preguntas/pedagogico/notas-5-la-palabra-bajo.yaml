@@ -1,0 +1,22 @@
+titulo: "La palabra «bajo» en el boletín"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-12
+elaborado_con: ia
+ejes: [comunicacion-institucional, evaluacion-del-aprendizaje]
+contextos: [rural]
+caso: pedagogico/las-notas-del-primer-periodo
+dificultad: 2
+enunciado: "Brayan, otro estudiante de 7.° B, queda en desempeño bajo aun con las tres evidencias del SIEE. Su mamá le pide a Yaneth que en el boletín no aparezca la palabra «bajo», porque al niño le afecta mucho. ¿Qué debe hacer Yaneth?"
+opciones:
+  - id: a
+    texto: "Pedirle al consejo académico que autorice para Brayan un boletín sin la escala nacional, porque es la instancia que supervisa la evaluación del colegio."
+    justificacion: "El consejo académico supervisa el proceso general de evaluación (Decreto 1075 de 2015, art. 2.3.3.1.5.7, lit. e), pero no puede quitarle a un boletín lo que la norma exige: toda escala institucional debe expresar su equivalencia con la escala nacional (art. 2.3.3.3.3.5), y la estructura de los informes la define el SIEE para todos (art. 2.3.3.3.3.4, num. 9). Cambiar el SIEE exige seguir el procedimiento previsto para modificarlo (art. 2.3.3.3.3.8, parágrafo), no hacer una excepción para un estudiante."
+  - id: b
+    texto: "Cambiar en su boletín «desempeño bajo» por un comentario de ánimo sobre lo que sí hace bien, para no herir su autoestima."
+    justificacion: "Un comentario de ánimo puede acompañar el informe, pero no reemplazar el desempeño. Toda escala debe expresar su equivalencia con la escala nacional, y el desempeño bajo «se entiende como la no superación» de los desempeños necesarios (Decreto 1075 de 2015, art. 2.3.3.3.3.5; Decreto 1290 de 2009, art. 5). Los informes deben ser claros y dar información integral del avance (Decreto 1075 de 2015, art. 2.3.3.3.3.4, num. 9): ocultar el resultado deja a la familia sin saber que Brayan necesita apoyo."
+  - id: c
+    texto: "Dejar en el boletín su desempeño bajo, con la equivalencia que fija el SIEE, y las actividades de apoyo que le corresponden."
+    justificacion: "Cada escala debe expresar su equivalencia con la escala nacional (Decreto 1075 de 2015, art. 2.3.3.3.3.5; Decreto 1290 de 2009, art. 5), y las familias tienen derecho a recibir los informes periódicos de evaluación (Decreto 1075 de 2015, art. 2.3.3.3.3.14, num. 3). El colegio debe presentarles los informes y el plan de actividades de apoyo, y acordar compromisos (art. 2.3.3.3.3.11, num. 4); aquí el SIEE ya prevé esas actividades para quien termina en bajo."
+clave: c

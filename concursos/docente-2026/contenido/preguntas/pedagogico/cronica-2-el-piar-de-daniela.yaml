@@ -2,7 +2,7 @@ titulo: "El PIAR de Daniela en el nuevo colegio"
 componente: pedagogico
 fuentes: [decreto-1421-2017, decreto-1075-2015]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-25
+verificado_en: 2026-12-12
 elaborado_con: ia
 ejes: [planeacion-y-organizacion]
 contextos: [urbano, discapacidad-inclusion]
@@ -12,11 +12,11 @@ enunciado: "¿Qué corresponde hacer con el PIAR de Daniela en el nuevo colegio?
 opciones:
   - id: a
     texto: "Seguir usando el PIAR del colegio anterior hasta fin de año, porque ya está firmado por la familia y vale para todo el año escolar."
-    justificacion: "Tras un traslado, la institución receptora debe actualizar el PIAR al nuevo contexto escolar (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, parágrafo 2, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Además, el PIAR se actualiza cada año, y el que llegó es del año pasado (art. 2.3.3.5.2.3.5)."
+    justificacion: "Tras un traslado, la institución receptora «deberá actualizar el PIAR al nuevo contexto escolar» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, parágrafo 2, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Además, el PIAR se actualiza cada año, y el que llegó es del año pasado (art. 2.3.3.5.2.3.5)."
   - id: b
-    texto: "Esperar a que la docente de apoyo lo elabore, porque es la especialista en inclusión, y que luego lo entregue a cada docente para aplicarlo en sus clases."
-    justificacion: "El diseño del PIAR lo lideran «el o los docentes de aula con el docente de apoyo, la familia y el estudiante» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). La docente de apoyo participa, pero no lo diseña sola: Rafael y los demás docentes de Daniela lo lideran con ella."
+    texto: "Que Rafael lo converse con Daniela y su familia en confianza, sin actas ni firmas, para que ella se sienta escuchada y no señalada."
+    justificacion: "El diseño lo lideran «el o los docentes de aula con el docente de apoyo, la familia y el estudiante» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1), y al terminarlo se firma un acta de acuerdo entre el acudiente, el directivo, el docente de apoyo y los docentes a cargo (art. 2.3.3.5.2.3.6). El acta no es un trámite que señale a Daniela: es el instrumento con el que su familia hace seguimiento y veeduría a su derecho a la educación inclusiva (parágrafo)."
   - id: c
-    texto: "Actualizarlo en este primer trimestre con sus docentes de aula, la docente de apoyo, la familia y Daniela, porque llega a un nuevo contexto escolar."
-    justificacion: "Así lo prevé la norma: lo lideran los docentes de aula con el docente de apoyo, la familia y el estudiante, se elabora en el primer trimestre y la institución receptora lo actualiza (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5 y parágrafo 2). El acta la firman el acudiente, el directivo, el docente de apoyo y los docentes a cargo (art. 2.3.3.5.2.3.6)."
+    texto: "Actualizarlo en el primer trimestre con sus docentes, la docente de apoyo, la familia y Daniela, y firmar el acta de acuerdo con un directivo."
+    justificacion: "Así lo prevé la norma: lo lideran los docentes de aula con el docente de apoyo, la familia y el estudiante, se elabora en el primer trimestre y la institución receptora lo actualiza al nuevo contexto (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5 y parágrafo 2, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). El acta la firman el acudiente, el directivo, el docente de apoyo y los docentes a cargo (art. 2.3.3.5.2.3.6)."
 clave: c

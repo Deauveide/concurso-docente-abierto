@@ -1,0 +1,22 @@
+titulo: "La nota de Daniela"
+componente: pedagogico
+fuentes: [decreto-1421-2017, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-12
+elaborado_con: ia
+ejes: [evaluacion-del-aprendizaje]
+contextos: [urbano, discapacidad-inclusion]
+caso: pedagogico/una-guia-de-cronicas-para-todo-el-grupo
+dificultad: 3
+enunciado: "Al cerrar la unidad, el grupo presenta una prueba sobre la crónica. Una colega le sugiere a Rafael no ponerle nota a Daniela y darle solo mensajes de ánimo, «para que no se compare con los demás». ¿Qué corresponde?"
+opciones:
+  - id: a
+    texto: "Valorarla con los mismos criterios e informes del SIEE que al resto del grupo, con los ajustes de evaluación que fije su PIAR."
+    justificacion: "«Los estudiantes con discapacidad recibirán los mismos informes de seguimiento y retroalimentación que el establecimiento educativo fije en el sistema institucional de evaluación de todos los estudiantes» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Lo que cambia es la forma: el PIAR contiene los ajustes «evaluativos» que se requieran (art. 2.3.3.5.2.3.5), como una prueba en un formato que Daniela pueda leer."
+  - id: b
+    texto: "Seguir la sugerencia y darle solo mensajes de ánimo, porque lo importante para Daniela es sentirse acogida en el grupo y no que la midan."
+    justificacion: "Dejarla sin valoración la trata distinto del resto y le quita información sobre lo que aprendió. La norma dice lo contrario: los estudiantes con discapacidad reciben «los mismos informes de seguimiento y retroalimentación» que el SIEE fije para todos (Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1), y el currículo flexible mantiene los mismos objetivos generales para todos (art. 2.3.3.5.1.4, num. 5)."
+  - id: c
+    texto: "Dejar que la docente de apoyo la evalúe aparte y le ponga la nota de la unidad, porque la evaluación de los estudiantes con discapacidad le corresponde a ella."
+    justificacion: "La docente de apoyo acompaña, pero no reemplaza al docente de aula. El seguimiento a los aprendizajes de los estudiantes con discapacidad se hace según el SIEE, «con la participación de los docentes de aula, docentes de apoyo y directivos docentes» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.1, lit. c, num. 8, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1), y el informe anual de competencias lo elabora «el docente de aula en coordinación con el docente de apoyo» (art. 2.3.3.5.2.3.7)."
+clave: a
