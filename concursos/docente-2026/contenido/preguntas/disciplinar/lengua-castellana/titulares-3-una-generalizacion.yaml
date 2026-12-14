@@ -4,11 +4,11 @@ area: lengua-castellana
 ejes: [conocimientos-especificos-lengua-castellana]
 fuentes: [men-estandares-lenguaje-2006, men-lineamientos-lengua-castellana-1998]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-25
+verificado_en: 2026-12-14
 elaborado_con: ia
 contextos: [frontera, migracion, urbano]
 caso: disciplinar/lengua-castellana/dos-titulares-del-mismo-hecho
-dificultad: 3
+dificultad: 2
 enunciado: "En la discusión, un estudiante dice: «Esos venezolanos vienen es a robar». Una compañera venezolana sale del salón llorando. ¿Qué debería hacer Hernando, según el factor Ética de la comunicación?"
 opciones:
   - id: a

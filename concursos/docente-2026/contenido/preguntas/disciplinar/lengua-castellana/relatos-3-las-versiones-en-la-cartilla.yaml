@@ -1,0 +1,23 @@
+titulo: "Las tres versiones en la cartilla"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-estandares-lenguaje-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-14
+elaborado_con: ia
+contextos: [etnico-indigena, rural]
+caso: disciplinar/lengua-castellana/relatos-de-la-lluvia
+dificultad: 3
+enunciado: "Tres abuelas contaron el mismo relato de maneras distintas. ¿Qué trabajo con las versiones corresponde mejor al estándar de Literatura de 6.° y 7.° sobre la tradición oral?"
+opciones:
+  - id: a
+    texto: "Unir las tres versiones en una sola que recoja lo mejor de cada abuela, para que ninguna se sienta excluida de la cartilla."
+    justificacion: "Fundir las versiones borra justo lo que el estándar pide estudiar: rasgos que consolidan la tradición oral, como la autoría colectiva y la evolución (Estándares, p. 36). Las diferencias entre las abuelas no son defectos que haya que promediar."
+  - id: b
+    texto: "Publicar las tres con el nombre de quien contó cada una, y estudiar con el grupo qué se mantiene y qué cambia."
+    justificacion: "Es lo que pide el estándar de Literatura de 6.° y 7.°: caracterizar rasgos que consolidan la tradición oral, como el origen, la autoría colectiva, la función social, la evolución y las recurrencias temáticas (Estándares, p. 36). Comparar las versiones muestra esa evolución, y nombrar a cada narradora, con su permiso, reconoce a quien cuenta."
+  - id: c
+    texto: "Publicar la versión de la abuela de más edad, la más cercana al origen del relato, y mencionar las otras."
+    justificacion: "Supone que hay una versión original más auténtica que las demás. El estándar pide caracterizar la autoría colectiva y la evolución de la tradición oral (Estándares, p. 36): las variantes son parte del relato, no copias imperfectas de un original."
+clave: b

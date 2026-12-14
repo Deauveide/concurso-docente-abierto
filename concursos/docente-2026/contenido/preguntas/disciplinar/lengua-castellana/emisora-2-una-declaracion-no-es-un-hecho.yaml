@@ -1,0 +1,23 @@
+titulo: "Una declaración no es un hecho"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-estandares-lenguaje-2006, men-lineamientos-lengua-castellana-1998]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-14
+elaborado_con: ia
+contextos: [rural, conflicto-posconflicto]
+caso: disciplinar/lengua-castellana/la-emisora-de-la-vereda
+dificultad: 2
+enunciado: "Los estudiantes quieren emitir como un hecho que «la carretera la arreglaron gracias a la junta». ¿Qué les debería proponer Arley?"
+opciones:
+  - id: a
+    texto: "No darla por cierta: atribuírsela al presidente de la junta y buscar otra fuente que la confirme o la matice."
+    justificacion: "Una declaración no se vuelve un hecho por el cargo de quien la dice. Desde 8.° y 9.°, el factor de medios pide retomar la información de forma crítica y selectiva «para confrontarla con la que proviene de otras fuentes» (Estándares, p. 39). Atribuir la frase separa lo que se dijo de lo comprobado."
+  - id: b
+    texto: "Emitirla como un hecho, porque así lo vive la comunidad, y abrir luego los micrófonos a los vecinos que lo recuerden distinto."
+    justificacion: "Abrir los micrófonos es valioso, pero llega tarde: la emisora ya habría dado por cierta una afirmación sin contrastarla. Los Estándares de 8.° y 9.° piden confrontar la información con la que proviene de otras fuentes (p. 39), y los Lineamientos, una cultura de la argumentación que exige explicitar razones (num. 4.4)."
+  - id: c
+    texto: "Cortar esa frase de la grabación y emitir el resto de la entrevista, sin mencionar quién arregló la carretera."
+    justificacion: "Cortar la frase esquiva el problema en lugar de enseñar a tratar la información. La frase puede emitirse como lo que es, una declaración; lo que falta es atribuirla y contrastarla con otras fuentes, como piden los Estándares de 8.° y 9.° (p. 39)."
+clave: a

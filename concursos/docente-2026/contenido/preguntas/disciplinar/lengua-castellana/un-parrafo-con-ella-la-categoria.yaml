@@ -1,0 +1,22 @@
+titulo: "Un párrafo con muchas «ella»: la categoría"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-lineamientos-lengua-castellana-1998, men-estandares-lenguaje-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-14
+elaborado_con: ia
+contextos: [rural]
+dificultad: 3
+enunciado: "En una escuela rural de Sucre, un estudiante de 6.° escribió: «María le prestó el cuaderno a Laura porque ella no había ido a clase. Ella se lo devolvió al otro día, pero le faltaban dos hojas. Entonces ella se puso brava». Su profesora nota que no se sabe a quién se refiere cada «ella». Según las categorías de los Lineamientos para analizar un texto, ¿dónde se ubica ese problema?"
+opciones:
+  - id: a
+    texto: "En la coherencia local, que abarca las concordancias entre sujeto y verbo y entre género y número."
+    justificacion: "Las concordancias del párrafo están bien: «ella» es femenino y singular, como María, Laura y los verbos que la acompañan. La coherencia local, que abarca las concordancias sujeto/verbo y género/número (Lineamientos, num. 4.2, Tabla 1), se cumple; el problema es a quién remite el pronombre."
+  - id: b
+    texto: "En la coherencia global, que se refiere al seguimiento de un eje temático a lo largo de todo el texto."
+    justificacion: "El párrafo mantiene su tema de principio a fin: el préstamo del cuaderno. La coherencia global, entendida como el seguimiento de un eje temático (Lineamientos, num. 4.2, Tabla 1), se cumple."
+  - id: c
+    texto: "En la cohesión, que se logra con recursos como los conectores, la puntuación y los pronombres que remiten a lo ya dicho."
+    justificacion: "Los Lineamientos incluyen la pronominalización (anáforas y catáforas) entre las estrategias que garantizan la coherencia y la cohesión en el nivel intratextual (num. 4.2), y los Estándares de 6.° y 7.° nombran los pronombres entre los aspectos de cohesión al reescribir un texto (p. 36). Un pronombre que no deja saber a quién remite es una falla de cohesión."
+clave: c

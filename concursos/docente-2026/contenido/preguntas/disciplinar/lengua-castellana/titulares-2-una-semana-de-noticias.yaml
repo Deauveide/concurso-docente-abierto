@@ -2,9 +2,9 @@ titulo: "Una semana de noticias"
 componente: disciplinar
 area: lengua-castellana
 ejes: [conocimientos-especificos-lengua-castellana]
-fuentes: [men-dba-lenguaje-2016, men-lineamientos-lengua-castellana-1998]
+fuentes: [men-dba-lenguaje-2016, men-lineamientos-lengua-castellana-1998, men-estandares-lenguaje-2006]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-25
+verificado_en: 2026-12-14
 elaborado_con: ia
 contextos: [frontera, migracion, urbano]
 caso: disciplinar/lengua-castellana/dos-titulares-del-mismo-hecho
@@ -12,12 +12,12 @@ dificultad: 1
 enunciado: "Hernando quiere trabajar el DBA 1 de grado 10.°: «Asume una posición crítica y propositiva frente a los medios de comunicación masiva para analizar su influencia en la sociedad actual». ¿Qué actividad se ajusta mejor?"
 opciones:
   - id: a
-    texto: "Seguir una semana la cobertura del hecho en varios medios, comparar a quién citan y qué fotos usan, y escribirle a uno de ellos."
+    texto: "Seguir el hecho durante una semana en varios medios, comparar a quién citan y qué fotos usan, y escribirle una carta a uno."
     justificacion: "Responde a las evidencias del DBA 1 de grado 10.°: analizar los discursos de distintos medios y valorar sus visiones de mundo para tomar una posición propia. Escribirle al medio convierte el análisis en una propuesta, la parte «propositiva» del enunciado."
   - id: b
-    texto: "Hacer una prueba escrita sobre las funciones de los medios y las partes de la noticia, con las definiciones que trae el libro de texto."
-    justificacion: "Los Lineamientos admiten estudiar la estructura de la noticia, pero siempre que el trabajo esté «inscrito en un acto comunicativo real» (num. 4.2). Memorizar definiciones no lleva a analizar cómo los medios cubren un hecho que el curso conoce."
+    texto: "Hacer una prueba escrita sobre la influencia de los medios de comunicación masiva en la sociedad, con las definiciones del libro de texto."
+    justificacion: "Repetir definiciones sobre la influencia de los medios no es analizarla ni tomar posición frente a ella, que es lo que pide el DBA 1 de grado 10.°. Los Lineamientos admiten el trabajo analítico, pero siempre que esté «inscrito en un acto comunicativo real» (num. 4.2), como la cobertura de un hecho que el curso conoce."
   - id: c
-    texto: "No llevar noticias locales a clase mientras el tema siga caliente y trabajar en cambio con noticias de otros países."
-    justificacion: "Aunque busque cuidar la convivencia, deja por fuera los medios con los que el curso interactúa. El DBA 1 de grado 10.° pide analizar la influencia de los medios en la sociedad actual, y el caso ofrece una situación cercana para hacerlo con cuidado."
+    texto: "Invitar a los estudiantes que viven en Villa Clara a contar lo que vivieron y escribir entre todos una noticia más humana."
+    justificacion: "Escribir otra noticia no analiza la influencia de los medios masivos, que es lo que pide el DBA 1 de grado 10.°. Además, pone a los estudiantes del barrio a exponer su historia frente al curso; el factor Ética de la comunicación pide respeto por la diversidad cultural y social en cada situación comunicativa (Estándares, p. 41)."
 clave: a
