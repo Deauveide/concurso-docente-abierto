@@ -1074,9 +1074,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-1-por-que-escribe-asi.yaml": {
-    "mtime": 1797286838.6862724,
-    "seen": 1797287286.1957326,
-    "ast_hash": "8f329d46f83bf75808ef3d1396af8242",
+    "mtime": 1797288414.7251756,
+    "seen": 1797288445.4380405,
+    "ast_hash": "9f928838a4987839c915c99762f40a74",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-2-errores-o-variante.yaml": {
@@ -1086,9 +1086,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-1-para-el-oido.yaml": {
-    "mtime": 1797286999.2424052,
-    "seen": 1797287286.195747,
-    "ast_hash": "dc29dd40cc520524177b1e792a9b6560",
+    "mtime": 1797288322.841662,
+    "seen": 1797288445.4383037,
+    "ast_hash": "0dda78d0b7b7447728bfc9c87e975883",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-3-lo-que-pidio-dona-ermelina.yaml": {
@@ -1104,15 +1104,15 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-2-una-semana-de-noticias.yaml": {
-    "mtime": 1797287071.4513104,
-    "seen": 1797287286.1962543,
-    "ast_hash": "4661c217ebfc02b30c6d9802c6552a06",
+    "mtime": 1797288367.4152794,
+    "seen": 1797288445.4395573,
+    "ast_hash": "03a81aa381fcb33c550bafa57234105e",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-3-una-generalizacion.yaml": {
-    "mtime": 1797286931.6816268,
-    "seen": 1797287286.1962564,
-    "ast_hash": "68889e1ac3ee782dde5d4a29f1b60f3c",
+    "mtime": 1797288317.1583188,
+    "seen": 1797288445.4395597,
+    "ast_hash": "7cc4b176212f019e0625a13060c44924",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/tres-preguntas-sobre-un-relato.yaml": {
@@ -2988,15 +2988,15 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-3-la-competencia-en-juego.yaml": {
-    "mtime": 1797286814.7358422,
-    "seen": 1797287286.1957407,
-    "ast_hash": "34dd688dd23304a6e61df874809f10f2",
+    "mtime": 1797288342.6377804,
+    "seen": 1797288445.4382977,
+    "ast_hash": "0789216a2d69b3f41befe3c65c4c5b45",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/el-cuento-y-el-corto-que-analizar.yaml": {
-    "mtime": 1797286972.969364,
-    "seen": 1797287286.1957438,
-    "ast_hash": "f63660cdfa0164517c0d36ab24db1b94",
+    "mtime": 1797288319.8593655,
+    "seen": 1797288445.438301,
+    "ast_hash": "a97369ccc7f264985b0beceb9b914f49",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-2-una-declaracion-no-es-un-hecho.yaml": {
@@ -3018,21 +3018,21 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/siglo-de-oro-con-una-biblioteca-pequena.yaml": {
-    "mtime": 1797287087.3261974,
-    "seen": 1797287286.1962495,
-    "ast_hash": "c7b79dac1593090463ff39a615bbfac7",
+    "mtime": 1797288342.6377804,
+    "seen": 1797288445.439552,
+    "ast_hash": "8255e3429018a709eadec10b5ff840bf",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-1-el-nivel-del-analisis.yaml": {
-    "mtime": 1797286972.967353,
-    "seen": 1797287286.1962516,
-    "ast_hash": "da264c6b364e93021e2f17fed111c202",
+    "mtime": 1797288342.6377804,
+    "seen": 1797288445.439555,
+    "ast_hash": "29aa9988082cc5221c4ceca96612698f",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/un-parrafo-con-ella-la-categoria.yaml": {
-    "mtime": 1797286972.965343,
-    "seen": 1797287286.196261,
-    "ast_hash": "261d61b40e3e6df0e770b678d0dd73ae",
+    "mtime": 1797288367.4152794,
+    "seen": 1797288445.4398162,
+    "ast_hash": "27cad253a24dee81645a5d8968685b74",
     "semantic_hash": ""
   },
   "package-lock.json": {
