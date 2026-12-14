@@ -1,7 +1,7 @@
-# Graph Report - CoNCursoDocente  (2026-12-12)
+# Graph Report - CoNCursoDocente  (2026-12-14)
 
 ## Corpus Check
-- 504 files · ~741,681 words
+- 504 files · ~741,957 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .css 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `92d02c33`
+- Built from commit: `97db6f2f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -23,16 +23,16 @@
 - boga-1-por-que-escribe-asi.yaml
 - Concurso Docente Abierto
 - boga-2-errores-o-variante.yaml
-- boga-3-la-musica-del-poema.yaml
+- boga-3-la-competencia-en-juego.yaml
 - LICENSE-CONTENIDO.md
 - CalculadoraAntecedentesCar.tsx
 - emisora-1-para-el-oido.yaml
-- emisora-2-gracias-a-la-junta.yaml
+- emisora-2-una-declaracion-no-es-un-hecho.yaml
 - emisora-3-lo-que-pidio-dona-ermelina.yaml
-- relatos-1-el-primer-borrador.yaml
+- relatos-1-una-segunda-version.yaml
 - relatos-2-las-risas.yaml
-- relatos-3-tres-versiones.yaml
-- titulares-1-lo-que-cambia.yaml
+- relatos-3-las-versiones-en-la-cartilla.yaml
+- titulares-1-el-nivel-del-analisis.yaml
 - titulares-2-una-semana-de-noticias.yaml
 - titulares-3-una-generalizacion.yaml
 - apodo-1-lo-primero.yaml
@@ -58,10 +58,10 @@
 - quebrada-1-dos-proyectos.yaml
 - quebrada-2-la-primera-reunion.yaml
 - quebrada-3-una-parte-pendiente.yaml
-- el-cuento-y-el-corto.yaml
-- siglo-de-oro-con-pocos-libros.yaml
+- el-cuento-y-el-corto-que-analizar.yaml
+- siglo-de-oro-con-una-biblioteca-pequena.yaml
 - tres-preguntas-sobre-un-relato.yaml
-- un-parrafo-con-ella.yaml
+- un-parrafo-con-ella-la-categoria.yaml
 - aviso-1-inscripcion-previa.yaml
 - aviso-2-interpretacion-en-lengua-de-senas.yaml
 - aviso-3-la-nota-al-pie.yaml
@@ -333,7 +333,7 @@ Nodes (4): Concurso Docente Abierto, Cómo aportar, Cómo correr el proyecto, Li
 Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
-### Community 8 - "boga-3-la-musica-del-poema.yaml"
+### Community 8 - "boga-3-la-competencia-en-juego.yaml"
 Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
@@ -345,7 +345,7 @@ Nodes (33): CalculadoraAntecedentesCar(), actualizar(), cambiarNumero(), cambiar
 Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
-### Community 12 - "emisora-2-gracias-a-la-junta.yaml"
+### Community 12 - "emisora-2-una-declaracion-no-es-un-hecho.yaml"
 Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
@@ -353,7 +353,7 @@ Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborad
 Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
-### Community 14 - "relatos-1-el-primer-borrador.yaml"
+### Community 14 - "relatos-1-una-segunda-version.yaml"
 Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
@@ -361,11 +361,11 @@ Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborad
 Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
-### Community 16 - "relatos-3-tres-versiones.yaml"
+### Community 16 - "relatos-3-las-versiones-en-la-cartilla.yaml"
 Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
-### Community 17 - "titulares-1-lo-que-cambia.yaml"
+### Community 17 - "titulares-1-el-nivel-del-analisis.yaml"
 Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
@@ -469,11 +469,11 @@ Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con,
 Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
-### Community 43 - "el-cuento-y-el-corto.yaml"
+### Community 43 - "el-cuento-y-el-corto-que-analizar.yaml"
 Cohesion: 0.12
 Nodes (16): area, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
-### Community 44 - "siglo-de-oro-con-pocos-libros.yaml"
+### Community 44 - "siglo-de-oro-con-una-biblioteca-pequena.yaml"
 Cohesion: 0.12
 Nodes (16): area, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
@@ -481,7 +481,7 @@ Nodes (16): area, clave, componente, contextos, dificultad, ejes, elaborado_con,
 Cohesion: 0.12
 Nodes (16): area, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
-### Community 46 - "un-parrafo-con-ella.yaml"
+### Community 46 - "un-parrafo-con-ella-la-categoria.yaml"
 Cohesion: 0.12
 Nodes (16): area, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 

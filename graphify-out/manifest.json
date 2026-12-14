@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1797110565.9939594,
-    "seen": 1797110901.4322755,
-    "ast_hash": "60a9de899662de6027cafa4b17487a0a",
+    "mtime": 1797286993.6610224,
+    "seen": 1797287286.2471263,
+    "ast_hash": "aaf98422181de8c305e58116192992bd",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -1074,39 +1074,21 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-1-por-que-escribe-asi.yaml": {
-    "mtime": 1796599898.676894,
-    "seen": 1796605223.733203,
-    "ast_hash": "1aa6ad983d675774a7a5ba2f8d5a0451",
+    "mtime": 1797286838.6862724,
+    "seen": 1797287286.1957326,
+    "ast_hash": "8f329d46f83bf75808ef3d1396af8242",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-2-errores-o-variante.yaml": {
-    "mtime": 1796599898.6789045,
-    "seen": 1796605223.7332065,
-    "ast_hash": "828767081146c60c8bae10bfd6a5b19a",
-    "semantic_hash": ""
-  },
-  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-3-la-musica-del-poema.yaml": {
-    "mtime": 1796599898.6809156,
-    "seen": 1796605223.7332098,
-    "ast_hash": "948dc7a2eb645b95bf7aad7614af83a9",
-    "semantic_hash": ""
-  },
-  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/el-cuento-y-el-corto.yaml": {
-    "mtime": 1796599898.6809156,
-    "seen": 1796605223.7332134,
-    "ast_hash": "20ccc4cecb058b5bf1c7ab8743633997",
+    "mtime": 1797286811.7374585,
+    "seen": 1797287286.1957366,
+    "ast_hash": "45081e39eaa4784739fd24eb359c152d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-1-para-el-oido.yaml": {
-    "mtime": 1796599898.6829278,
-    "seen": 1796605223.733217,
-    "ast_hash": "587e546d113884c49382c636833fa7fa",
-    "semantic_hash": ""
-  },
-  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-2-gracias-a-la-junta.yaml": {
-    "mtime": 1796599898.6829278,
-    "seen": 1796605223.7332206,
-    "ast_hash": "742a2e708e872022b4845411cc92565e",
+    "mtime": 1797286999.2424052,
+    "seen": 1797287286.195747,
+    "ast_hash": "dc29dd40cc520524177b1e792a9b6560",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-3-lo-que-pidio-dona-ermelina.yaml": {
@@ -1115,58 +1097,28 @@
     "ast_hash": "99adf7e3d3c30e980fee12bce76ab663",
     "semantic_hash": ""
   },
-  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/relatos-1-el-primer-borrador.yaml": {
-    "mtime": 1796599898.698248,
-    "seen": 1796605223.7332275,
-    "ast_hash": "2e9aef70ce1a5aa76a714781e382999c",
-    "semantic_hash": ""
-  },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/relatos-2-las-risas.yaml": {
     "mtime": 1796599898.7321205,
     "seen": 1796605223.7332308,
     "ast_hash": "910d46f65f874449d61f85c8ac2d12e0",
     "semantic_hash": ""
   },
-  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/relatos-3-tres-versiones.yaml": {
-    "mtime": 1796599898.7338722,
-    "seen": 1796605223.7332342,
-    "ast_hash": "bd6118dc8e20603a5eea7874b03220cc",
-    "semantic_hash": ""
-  },
-  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/siglo-de-oro-con-pocos-libros.yaml": {
-    "mtime": 1796599898.7338722,
-    "seen": 1796605223.7332377,
-    "ast_hash": "bc24fbba3c72e9b39521fe164701ece6",
-    "semantic_hash": ""
-  },
-  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-1-lo-que-cambia.yaml": {
-    "mtime": 1796599898.735882,
-    "seen": 1796605223.733241,
-    "ast_hash": "bc7d7bf18b6657af35c01fa3b4aba0a7",
-    "semantic_hash": ""
-  },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-2-una-semana-de-noticias.yaml": {
-    "mtime": 1796599898.735882,
-    "seen": 1796605223.7332447,
-    "ast_hash": "397db56b82937cdb6f9d2cb0048b988a",
+    "mtime": 1797287071.4513104,
+    "seen": 1797287286.1962543,
+    "ast_hash": "4661c217ebfc02b30c6d9802c6552a06",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-3-una-generalizacion.yaml": {
-    "mtime": 1796599898.7378926,
-    "seen": 1796605223.7332482,
-    "ast_hash": "1125780a704af9d74ee09302570fba8f",
+    "mtime": 1797286931.6816268,
+    "seen": 1797287286.1962564,
+    "ast_hash": "68889e1ac3ee782dde5d4a29f1b60f3c",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/tres-preguntas-sobre-un-relato.yaml": {
-    "mtime": 1796599898.7378926,
-    "seen": 1796605223.7332518,
-    "ast_hash": "0ebfc6796e48a57aed6bce5cf25066c8",
-    "semantic_hash": ""
-  },
-  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/un-parrafo-con-ella.yaml": {
-    "mtime": 1796599898.7498603,
-    "seen": 1796605223.7332714,
-    "ast_hash": "5818ce39bf6614a904b5ac3b00f5f6da",
+    "mtime": 1797286972.967353,
+    "seen": 1797287286.1962588,
+    "ast_hash": "3af26591680f6828891e730330d99ea2",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/aviso-1-inscripcion-previa.yaml": {
@@ -1272,9 +1224,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-2-el-piar-de-daniela.yaml": {
-    "mtime": 1797117603.3272846,
-    "seen": 1797118134.3720953,
-    "ast_hash": "4a81774da7d75c2ae6e2e021d47ec3c4",
+    "mtime": 1797118829.1316025,
+    "seen": 1797287286.2006187,
+    "ast_hash": "033c1e1e24c2a9b4409aac657a80c0a7",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-3-la-guia-digital.yaml": {
@@ -3012,27 +2964,75 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-4-la-nota-de-daniela.yaml": {
-    "mtime": 1797117863.3098884,
-    "seen": 1797118134.3721082,
-    "ast_hash": "9fac6fde1d98a762949586bf35a4f657",
+    "mtime": 1797118736.5480902,
+    "seen": 1797287286.2008588,
+    "ast_hash": "08c8fbf7658ecf62b4c03dfa4cdab4c1",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/lista-4-de-vuelta-a-quinto.yaml": {
-    "mtime": 1797117699.7614129,
-    "seen": 1797118134.3731143,
-    "ast_hash": "917f645f63d4fa498bc7ffa7df484021",
+    "mtime": 1797118736.5420473,
+    "seen": 1797287286.2015798,
+    "ast_hash": "b23a3e7f7cd2a525814ccb9f3da55bef",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/notas-5-la-palabra-bajo.yaml": {
-    "mtime": 1797117863.3179233,
-    "seen": 1797118134.3743203,
-    "ast_hash": "334c75036566abf18344933a4b19d579",
+    "mtime": 1797118736.5440633,
+    "seen": 1797287286.2032561,
+    "ast_hash": "0d0c0e6f7c0ea1c75fbe7284f3f2bc7b",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/regreso-4-la-votacion-de-la-feria.yaml": {
     "mtime": 1797117782.872647,
     "seen": 1797118134.3746152,
     "ast_hash": "2cb1cee8743e323c13d025f7399bc1e7",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/boga-3-la-competencia-en-juego.yaml": {
+    "mtime": 1797286814.7358422,
+    "seen": 1797287286.1957407,
+    "ast_hash": "34dd688dd23304a6e61df874809f10f2",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/el-cuento-y-el-corto-que-analizar.yaml": {
+    "mtime": 1797286972.969364,
+    "seen": 1797287286.1957438,
+    "ast_hash": "f63660cdfa0164517c0d36ab24db1b94",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/emisora-2-una-declaracion-no-es-un-hecho.yaml": {
+    "mtime": 1797286879.379259,
+    "seen": 1797287286.195749,
+    "ast_hash": "62d924e12cf9094458dbd72e9ccf781b",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/relatos-1-una-segunda-version.yaml": {
+    "mtime": 1797287087.3261974,
+    "seen": 1797287286.1960018,
+    "ast_hash": "696c41398c1f0097238b2923a2f5b244",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/relatos-3-las-versiones-en-la-cartilla.yaml": {
+    "mtime": 1797286886.0971518,
+    "seen": 1797287286.1962466,
+    "ast_hash": "42b5ecb331240117ea20895922d69543",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/siglo-de-oro-con-una-biblioteca-pequena.yaml": {
+    "mtime": 1797287087.3261974,
+    "seen": 1797287286.1962495,
+    "ast_hash": "c7b79dac1593090463ff39a615bbfac7",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/titulares-1-el-nivel-del-analisis.yaml": {
+    "mtime": 1797286972.967353,
+    "seen": 1797287286.1962516,
+    "ast_hash": "da264c6b364e93021e2f17fed111c202",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/disciplinar/lengua-castellana/un-parrafo-con-ella-la-categoria.yaml": {
+    "mtime": 1797286972.965343,
+    "seen": 1797287286.196261,
+    "ast_hash": "261d61b40e3e6df0e770b678d0dd73ae",
     "semantic_hash": ""
   },
   "package-lock.json": {
