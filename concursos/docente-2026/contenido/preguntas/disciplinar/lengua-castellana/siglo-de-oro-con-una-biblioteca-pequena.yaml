@@ -11,12 +11,12 @@ dificultad: 2
 enunciado: "Un profesor de 10.° de un colegio rural de Nariño, con una biblioteca pequeña, va a trabajar el DBA 3 de grado 10.°: «Caracteriza la literatura en un momento particular de la historia desde el acercamiento a sus principales exponentes, textos, temáticas y recursos estilísticos». Elige el Siglo de Oro español, el periodo del ejemplo del DBA. ¿Qué plan se ajusta mejor?"
 opciones:
   - id: a
-    texto: "Dictar los principales exponentes, las temáticas y los recursos estilísticos del periodo, y evaluarlos con fragmentos del libro de texto."
-    justificacion: "Es el énfasis que critican los Lineamientos: listas de autores y obras, cuestionarios y obras que, si acaso, se leen en fragmentos o resúmenes (num. 4.3). Dictar los recursos no es acercarse a ellos: el DBA pide caracterizar la literatura del periodo desde el acercamiento a sus textos."
+    texto: "Leer un soneto completo y entregar luego una lista de los principales exponentes y temáticas del periodo para memorizar."
+    justificacion: "Leer un soneto completo es un buen comienzo, pero la lista para memorizar vuelve al énfasis que critican los Lineamientos: autores y obras puestos en lista y cuestionarios por llenar (num. 4.3). El DBA pide caracterizar el periodo desde el acercamiento a sus textos, no desde una lista."
   - id: b
     texto: "Leer resúmenes en español actual de varias obras del periodo, para que la lengua de la época no desanime al grupo."
     justificacion: "Busca cuidar la motivación, pero los Lineamientos critican justamente que las obras se lean en fragmentos o resúmenes (num. 4.3) y piden trabajar con «textos completos y no fragmentos» (num. 4.2). Un resumen en español actual borra los recursos estilísticos que el DBA pide caracterizar."
   - id: c
-    texto: "Leer completos unos pocos sonetos, empezando por el de Garcilaso que trae el DBA, y deducir de ellos de qué hablan y cómo lo dicen."
-    justificacion: "Sigue el ejemplo del DBA 3 de grado 10.°: identificar el contexto, las obras y los autores de un periodo, y relacionar el texto con el momento en que se produjo y con el actual. Los Lineamientos piden trabajar con «textos completos y no fragmentos» (num. 4.2), y un soneto se lee completo en una clase."
+    texto: "Leer completos varios sonetos, empezando por el de Garcilaso que trae el DBA, y deducir solo de ellos de qué hablan y cómo lo dicen."
+    justificacion: "Sigue el enunciado del DBA 3 de grado 10.°: caracterizar el periodo «desde el acercamiento a sus principales exponentes, textos, temáticas y recursos estilísticos». Los Lineamientos piden trabajar con «textos completos y no fragmentos» (num. 4.2), y un soneto se lee completo en una clase. El contexto histórico, que el ejemplo del DBA también pide, se suma después de leer."
 clave: c

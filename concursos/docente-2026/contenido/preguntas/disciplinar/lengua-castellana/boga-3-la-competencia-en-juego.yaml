@@ -12,7 +12,7 @@ dificultad: 3
 enunciado: "Leidy propone que el curso explique por qué el boga habla así y en qué situaciones conviene cada forma del castellano. Según los Lineamientos Curriculares, ¿qué competencia se trabaja sobre todo con esa actividad?"
 opciones:
   - id: a
-    texto: "La pragmática o sociocultural, que incluye reconocer las variaciones dialectales y los registros de cada situación."
+    texto: "La pragmática o sociocultural, que incluye reconocer las variaciones dialectales y los registros diversos."
     justificacion: "Los Lineamientos ubican en la competencia pragmática o sociocultural el reconocimiento de las reglas contextuales de la comunicación y de las «variaciones dialectales, registros diversos» presentes en los actos comunicativos (num. 3.4). Explicar en qué situación conviene cada forma es trabajar esas reglas."
   - id: b
     texto: "La gramatical, porque se trata de las reglas fonológicas y fonéticas con que el boga pronuncia cada palabra del poema."

@@ -17,6 +17,6 @@ opciones:
     texto: "En la coherencia global, que se refiere al seguimiento de un eje temático a lo largo de todo el texto."
     justificacion: "El párrafo mantiene su tema de principio a fin: el préstamo del cuaderno. La coherencia global, entendida como el seguimiento de un eje temático (Lineamientos, num. 4.2, Tabla 1), se cumple."
   - id: c
-    texto: "En la cohesión, que se logra con recursos como los conectores, la puntuación y los pronombres que remiten a lo ya dicho."
-    justificacion: "Los Lineamientos incluyen la pronominalización (anáforas y catáforas) entre las estrategias que garantizan la coherencia y la cohesión en el nivel intratextual (num. 4.2), y los Estándares de 6.° y 7.° nombran los pronombres entre los aspectos de cohesión al reescribir un texto (p. 36). Un pronombre que no deja saber a quién remite es una falla de cohesión."
+    texto: "En la cohesión, que se ocupa de cómo se enlazan las oraciones entre sí y no de cada una por separado."
+    justificacion: "Los Lineamientos entienden la cohesión como la ilación de secuencias de oraciones (Tabla 1) e incluyen la pronominalización (anáforas y catáforas) entre las estrategias que garantizan la coherencia y la cohesión en el nivel intratextual (num. 4.2), y los Estándares de 6.° y 7.° nombran los pronombres entre los aspectos de cohesión al reescribir un texto (p. 36). Un pronombre que no deja saber a quién remite es una falla de cohesión."
 clave: c

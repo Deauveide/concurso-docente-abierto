@@ -2,7 +2,7 @@ titulo: "Una semana de noticias"
 componente: disciplinar
 area: lengua-castellana
 ejes: [conocimientos-especificos-lengua-castellana]
-fuentes: [men-dba-lenguaje-2016, men-lineamientos-lengua-castellana-1998, men-estandares-lenguaje-2006]
+fuentes: [men-dba-lenguaje-2016]
 estado: verificado-contra-fuente
 verificado_en: 2026-12-14
 elaborado_con: ia
@@ -15,9 +15,9 @@ opciones:
     texto: "Seguir el hecho durante una semana en varios medios, comparar a quién citan y qué fotos usan, y escribirle una carta a uno."
     justificacion: "Responde a las evidencias del DBA 1 de grado 10.°: analizar los discursos de distintos medios y valorar sus visiones de mundo para tomar una posición propia. Escribirle al medio convierte el análisis en una propuesta, la parte «propositiva» del enunciado."
   - id: b
-    texto: "Hacer una prueba escrita sobre la influencia de los medios de comunicación masiva en la sociedad, con las definiciones del libro de texto."
-    justificacion: "Repetir definiciones sobre la influencia de los medios no es analizarla ni tomar posición frente a ella, que es lo que pide el DBA 1 de grado 10.°. Los Lineamientos admiten el trabajo analítico, pero siempre que esté «inscrito en un acto comunicativo real» (num. 4.2), como la cobertura de un hecho que el curso conoce."
+    texto: "Leer en clase los dos titulares y que cada estudiante asuma una posición crítica sobre cuál es más justo con las cuarenta familias."
+    justificacion: "Opinar sobre dos titulares toma una posición, pero sin el análisis que la sostiene ni la parte propositiva. El DBA 1 de grado 10.° pide asumir la posición «para analizar su influencia en la sociedad actual», y sus evidencias son analizar los discursos de distintos medios y valorar sus visiones de mundo."
   - id: c
     texto: "Invitar a los estudiantes que viven en Villa Clara a contar lo que vivieron y escribir entre todos una noticia más humana."
-    justificacion: "Escribir otra noticia no analiza la influencia de los medios masivos, que es lo que pide el DBA 1 de grado 10.°. Además, pone a los estudiantes del barrio a exponer su historia frente al curso; el factor Ética de la comunicación pide respeto por la diversidad cultural y social en cada situación comunicativa (Estándares, p. 41)."
+    justificacion: "Escribir otra noticia no analiza la influencia de los medios masivos, que es lo que pide el DBA 1 de grado 10.°."
 clave: a

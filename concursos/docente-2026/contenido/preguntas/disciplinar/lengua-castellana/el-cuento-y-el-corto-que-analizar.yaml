@@ -2,21 +2,21 @@ titulo: "El cuento y el cortometraje: qué analizar"
 componente: disciplinar
 area: lengua-castellana
 ejes: [conocimientos-especificos-lengua-castellana]
-fuentes: [men-dba-lenguaje-2016, men-estandares-lenguaje-2006]
+fuentes: [men-dba-lenguaje-2016]
 estado: verificado-contra-fuente
 verificado_en: 2026-12-14
 elaborado_con: ia
 contextos: [etnico-afro, urbano]
 dificultad: 3
-enunciado: "Un colectivo de jóvenes afrodescendientes de Quibdó hizo un cortometraje, con la música y las voces de su barrio, a partir de un cuento de una escritora de la región. La profesora de 9.° quiere comparar las dos obras como pide el DBA 4 de ese grado. ¿Qué debe analizar del corto?"
+enunciado: "Un colectivo de jóvenes afrodescendientes de Quibdó grabó en su barrio un cortometraje basado en un cuento de una escritora de la región. La profesora de 9.° quiere comparar los formatos de las dos obras, como pide el DBA 4 de ese grado. ¿Qué debe analizar del corto?"
 opciones:
   - id: a
     texto: "Lo que el corto le aporta al barrio: cómo reúne las voces de su gente y las hace oír fuera de Quibdó."
     justificacion: "Es un valor real del corto, pero no es lo que pide el DBA 4 de grado 9.°: comparar los formatos para analizar los elementos propios de la narración. El aporte a la comunidad se puede conversar, pero no reemplaza el análisis de cómo narra cada obra."
   - id: b
-    texto: "Cómo narra con los planos, los ángulos y los movimientos de cámara, y con los ruidos ambientales, la música y las voces."
-    justificacion: "Son las evidencias del DBA 4 de grado 9.°: reconocer cómo se presentan los contenidos en el texto audiovisual (planos, ángulos, movimientos de la cámara) y los sonidos de la producción (ruidos ambientales, música y cambios en la voz de los personajes). Con eso se compara con la voz y las descripciones del cuento."
+    texto: "Cómo narra con los planos, los ángulos y los movimientos de cámara, y con lo que se oye en la banda sonora."
+    justificacion: "Son las evidencias del DBA 4 de grado 9.°: reconocer cómo se presentan los contenidos en los textos audiovisuales (planos, ángulos, movimientos de la cámara) y los sonidos de la producción (ruidos ambientales, música y cambios en la voz de los personajes). Con eso se compara con la prosa del cuento."
   - id: c
-    texto: "Si el corto respeta siempre el tema, los personajes y el final del cuento, porque una adaptación fiel no los cambia."
-    justificacion: "Medir el corto solo por su fidelidad supone que el cine debe copiar al libro. El DBA 4 de grado 9.° pide comparar los formatos para analizar cómo narra cada uno, y los Estándares incluyen el cine entre los sistemas no verbales que «se pueden y deben abordar» en la formación en lenguaje (p. 26)."
+    texto: "Qué escenas del cuento conserva el corto y cuáles omite, para decidir cuál de las dos obras cuenta mejor la historia."
+    justificacion: "Compara el contenido, no el formato, y termina en un juicio sobre cuál es mejor. El DBA 4 de grado 9.° pide comparar los formatos para analizar los elementos propios de la narración: cómo se presentan los contenidos en prosa o verso y cómo se presentan en planos, ángulos, movimientos de cámara y sonidos."
 clave: b
