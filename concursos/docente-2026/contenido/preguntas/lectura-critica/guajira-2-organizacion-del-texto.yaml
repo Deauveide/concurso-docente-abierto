@@ -4,19 +4,19 @@ ejes: [lectura-critica]
 contextos: [etnico-indigena, frontera]
 fuentes: [icfes-marco-lectura-critica-2021]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/leer-en-dos-lenguas-en-la-guajira
 dificultad: 2
 enunciado: "¿Cómo se relacionan los dos primeros párrafos del texto con los dos últimos?"
 opciones:
   - id: a
-    texto: "Los primeros dan la norma y el contexto wayuu; los últimos, cómo una escuela la aplica."
-    justificacion: "El texto va de lo general a lo particular: la ley y el territorio wayuu en los dos primeros párrafos; en los dos últimos, cómo una escuela lleva la lengua propia al aula y por qué."
+    texto: "Van de lo general a lo particular: de la ley y el territorio wayuu a lo que hace una escuela."
+    justificacion: "Los dos primeros párrafos dan el marco general (la ley y el territorio wayuu); los dos últimos lo concretan en una escuela y en las razones de sus docentes. Comprender las relaciones entre las partes de un texto es la evidencia 2.3 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
   - id: b
     texto: "Los primeros plantean un problema y los últimos lo refutan con el ejemplo de una escuela."
     justificacion: "Los primeros párrafos no plantean un problema que luego se refute: exponen una norma y un contexto. La escuela de los últimos párrafos no contradice esa información, la concreta."
   - id: c
-    texto: "Los primeros narran la historia del pueblo wayuu y los últimos la comparan con otros pueblos."
-    justificacion: "El texto no narra una historia ni compara al pueblo wayuu con otros pueblos. Los demás grupos étnicos aparecen solo dentro de la definición legal de lenguas nativas."
+    texto: "Los primeros exponen la Ley 1381 y los últimos muestran una escuela que no la cumple."
+    justificacion: "La escuela no contradice la ley: la ley hace obligatoria la enseñanza de la lengua nativa en las escuelas de las comunidades donde se habla, y la escuela alfabetiza en wayuunaiki y enseña también el castellano. Invertir la relación entre el ejemplo y la norma es un error de lectura inferencial."
 clave: a

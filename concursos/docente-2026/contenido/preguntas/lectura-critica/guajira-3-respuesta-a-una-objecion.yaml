@@ -4,19 +4,19 @@ ejes: [lectura-critica]
 contextos: [etnico-indigena, frontera]
 fuentes: [ley-1381-2010, icfes-marco-lectura-critica-2021]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/leer-en-dos-lenguas-en-la-guajira
 dificultad: 3
 enunciado: "Un funcionario afirma: «Si los niños aprenden a leer primero en wayuunaiki, aprenderán peor el castellano». De acuerdo con el texto, ¿cómo le responderían las docentes de la escuela?"
 opciones:
   - id: a
-    texto: "Que el castellano no hace falta en esa escuela, porque la ley obliga a enseñar solo la lengua nativa."
-    justificacion: "La ley hace obligatoria la enseñanza de la lengua nativa, pero no excluye el castellano: manda acordar la intensidad de cada una (Ley 1381 de 2010, art. 20). Además, las docentes enseñan castellano desde el primer grado."
+    texto: "Que el funcionario tiene parte de razón, y por eso alfabetizan en las dos lenguas a la vez."
+    justificacion: "Las docentes no le dan la razón: para ellas el wayuunaiki no es un obstáculo, sino el camino a las dos lenguas. Y no alfabetizan en las dos a la vez: empiezan en wayuunaiki, y el castellano entra primero por la conversación y la canción, y después por la escritura."
   - id: b
-    texto: "Que leer primero en la lengua que se domina permite comprender y luego llevar eso al castellano."
-    justificacion: "Es el razonamiento del último párrafo: la lengua propia no es un obstáculo, sino el camino hacia las dos lenguas. Relacionar un enunciado externo con el texto es una tarea del nivel crítico."
+    texto: "Que se equivoca: comprender primero en la lengua propia abre mejor el paso al castellano."
+    justificacion: "Es el razonamiento del último párrafo: quien aprende a leer en la lengua que domina puede concentrarse en construir sentido y luego llevar esa experiencia al castellano. Confrontar un enunciado externo con el texto es la evidencia 3.2 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
   - id: c
-    texto: "Que el castellano debe enseñarse solo por escrito, para no interferir con la lengua de las familias."
-    justificacion: "El texto dice lo contrario: el castellano entra primero por la conversación y la canción, y después por la escritura. Esta respuesta invierte el orden que describen las docentes."
+    texto: "Que la Ley 1381 obliga a enseñar solo la lengua nativa, así que el castellano sobra en el aula."
+    justificacion: "La ley hace obligatoria la enseñanza de la lengua nativa, pero no excluye el castellano: manda acordar la intensidad de cada una (Ley 1381 de 2010, art. 20). Además, las docentes enseñan castellano desde el primer grado."
 clave: b

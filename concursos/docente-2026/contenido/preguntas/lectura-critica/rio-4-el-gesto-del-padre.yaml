@@ -4,19 +4,19 @@ ejes: [lectura-critica]
 contextos: [conflicto-posconflicto, rural]
 fuentes: [icfes-marco-lectura-critica-2021]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/cuento-los-nombres-del-rio
 dificultad: 3
 enunciado: "Al final, el padre pasa el dedo por las letras del río «como quien le quita el polvo a una foto». ¿Qué sentido tiene ese gesto en el cuento?"
 opciones:
   - id: a
-    texto: "Muestra que el padre, que despreciaba los nombres, halla en el mapa un recuerdo valioso."
-    justificacion: "La comparación con una foto empolvada sugiere algo querido que estaba guardado. Contrasta con su frase inicial sobre la «gente desocupada» y con la escena en que oye la grabación con el volumen bajito."
+    texto: "Revela que el nombre del río le importa más de lo que él mismo quería admitir."
+    justificacion: "La comparación con una foto empolvada sugiere algo querido que estaba guardado. Contrasta con su frase inicial sobre la «gente desocupada» y con la escena en que oye la grabación con el volumen bajito. Unir esas tres partes para interpretar un lenguaje figurado es una tarea del nivel inferencial (marco de Lectura Crítica del Icfes, 2021, 2.5.1)."
   - id: b
-    texto: "Confirma que el padre sigue creyendo que los nombres son cosa de gente desocupada."
+    texto: "Confirma que sigue pensando que los nombres son cosa de gente desocupada."
     justificacion: "El cuento muestra un cambio: primero dice que no tiene tiempo y después escucha la grabación, va a la clausura y busca el nombre. El gesto final no confirma su desdén, lo desmiente."
   - id: c
-    texto: "Indica que el mapa estaba descuidado y que el padre quería limpiarlo antes de la clausura."
-    justificacion: "Es una lectura literal de una comparación. El «como quien» introduce una imagen: no dice que el mapa tuviera polvo, sino cómo era el gesto del padre."
+    texto: "Muestra que se reconcilia con la abuela y acepta el nombre que ella le daba al río."
+    justificacion: "El cuento no muestra una reconciliación ni dice cuál de los dos nombres buscaba el padre: el río quedó con los dos, el de la abuela y el de él. Atribuir al gesto un desenlace que el texto no cuenta es ir más allá de lo que dice."
 clave: a

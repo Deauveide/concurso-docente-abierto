@@ -4,19 +4,19 @@ ejes: [lectura-critica]
 contextos: [urbano, discapacidad-inclusion]
 fuentes: [icfes-marco-lectura-critica-2021]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/aviso-semana-de-la-lectura-accesible
 dificultad: 2
 enunciado: "¿Qué relación tiene la nota al pie con la columna «Apoyos disponibles»?"
 opciones:
   - id: a
-    texto: "La complementa: dice cómo pedir los apoyos que no están en la lista."
-    justificacion: "La nota parte de lo que «no aparece en esta tabla» y ofrece un canal y un plazo para pedirlo. Identificar cómo se relacionan los elementos de un texto discontinuo es una tarea del nivel inferencial."
+    texto: "La amplía: dice cómo y con cuánto tiempo pedir un apoyo que la tabla no trae."
+    justificacion: "La nota parte de lo que «no aparece en esta tabla» y da un canal (el chat o el mostrador) y un plazo (tres días de anticipación). Identificar el tipo de relación entre los elementos de un texto discontinuo es la evidencia 2.5 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
   - id: b
-    texto: "La contradice: advierte que los apoyos listados en la tabla no están garantizados."
-    justificacion: "La nota no pone en duda los apoyos de la tabla. Su «haremos lo posible» se refiere solo a los apoyos nuevos que alguien pida."
+    texto: "La contradice: advierte que nada garantiza los apoyos que aparecen en la tabla."
+    justificacion: "La nota no pone en duda los apoyos de la tabla: habla solo de los que «no aparecen». Su «haremos lo posible» se refiere a esos apoyos nuevos, no a los que ya están anunciados."
   - id: c
-    texto: "La resume: repite en una frase los apoyos que ofrece cada actividad de la semana."
+    texto: "La resume: reúne en una frase los apoyos disponibles de cada actividad."
     justificacion: "La nota no repite ningún apoyo de la tabla; habla de los que faltan. Un resumen recogería lo ya dicho, y esta nota agrega información nueva."
 clave: a

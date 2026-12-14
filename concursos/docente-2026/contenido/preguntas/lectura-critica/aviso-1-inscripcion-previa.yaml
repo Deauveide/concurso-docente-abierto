@@ -4,19 +4,19 @@ ejes: [lectura-critica]
 contextos: [urbano, discapacidad-inclusion]
 fuentes: [icfes-marco-lectura-critica-2021]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/aviso-semana-de-la-lectura-accesible
 dificultad: 1
 enunciado: "Según el aviso, ¿qué actividad exige inscribirse antes?"
 opciones:
   - id: a
-    texto: "Los cuentos para la primera infancia del sábado."
-    justificacion: "Para esa actividad el aviso dice que no se requiere inscripción; lo que pide es que los niños asistan con una persona adulta."
+    texto: "Los cuentos del sábado, que exigen inscribir a la persona adulta que acompaña a los niños."
+    justificacion: "La fila de los cuentos dice «no requiere». Lo que pide es que los niños asistan con una persona adulta, y esa es una condición para asistir, no una inscripción. Confundir un dato de la fila con otro es un error de lectura literal."
   - id: b
-    texto: "El taller de escritura de cartas del martes."
-    justificacion: "Es la única fila con cupo limitado: 12 personas, con inscripción en el mostrador hasta el lunes 8."
+    texto: "El taller de cartas del martes, que tiene solo 12 cupos y se reserva en el mostrador."
+    justificacion: "Es la única fila que pide inscripción: cupo de 12 personas, con inscripción en el mostrador hasta el lunes 8. Las otras tres dicen «no requiere»."
   - id: c
-    texto: "El club de lectura en voz alta del lunes."
-    justificacion: "La fila del club dice expresamente que no requiere inscripción. Su apoyo es la interpretación en Lengua de Señas Colombiana."
+    texto: "El club de lectura en voz alta, porque hay que reservar con tiempo al intérprete de señas."
+    justificacion: "La fila del club dice expresamente que no requiere inscripción, y el intérprete de Lengua de Señas Colombiana ya está previsto. Suponer un trámite que el aviso no pide es agregarle información al texto."
 clave: b

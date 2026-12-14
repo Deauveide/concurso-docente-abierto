@@ -4,19 +4,19 @@ ejes: [lectura-critica]
 contextos: [rural]
 fuentes: [icfes-marco-lectura-critica-2021]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/columna-la-cosecha-tambien-ensena
 dificultad: 1
 enunciado: "Según la columna, ¿cómo responden hoy algunos docentes de la sede a las ausencias durante la cosecha?"
 opciones:
   - id: a
-    texto: "Preparan guías de trabajo para que los estudiantes avancen desde la finca."
-    justificacion: "Las guías de trabajo son una de las medidas que la autora propone al consejo académico en el último párrafo; no describen lo que se hace hoy."
+    texto: "Preparan guías de trabajo y tutorías los sábados para las semanas de recolección."
+    justificacion: "Las guías y las tutorías de los sábados son dos de las medidas que la autora propone al consejo académico en el último párrafo; no describen lo que se hace hoy."
   - id: b
-    texto: "Anotan la inasistencia, citan a los acudientes y dejan que las notas bajen."
-    justificacion: "Es lo que dice de manera explícita el primer párrafo: algunos docentes responden a la ausencia «como si se tratara de una falta» y enumeran esas tres acciones."
+    texto: "La tratan como una falta: la registran, llaman a las familias y dejan caer las calificaciones."
+    justificacion: "Lo dice el primer párrafo: algunos docentes responden «como si se tratara de una falta», anotan la inasistencia, citan a los acudientes y dejan que las notas bajen."
   - id: c
-    texto: "Acompañan a las familias en la recolección para conocer los saberes del campo."
-    justificacion: "La columna no describe a docentes haciendo esto hoy; sus propuestas son otro conjunto de medidas. Atribuir a los docentes una práctica que el texto no menciona es un error de lectura literal."
+    texto: "Citan a los acudientes para acordar con ellos cómo acompañar a los estudiantes en la cosecha."
+    justificacion: "La columna sí dice que algunos docentes citan a los acudientes, pero como parte de tratar la ausencia como una falta, no para acordar un acompañamiento. Unir un dato del texto con un propósito que el texto no le da es un error de lectura literal."
 clave: b
