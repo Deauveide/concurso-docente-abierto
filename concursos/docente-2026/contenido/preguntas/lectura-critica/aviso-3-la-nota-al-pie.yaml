@@ -11,11 +11,11 @@ dificultad: 2
 enunciado: "¿Qué relación tiene la nota al pie con la columna «Apoyos disponibles»?"
 opciones:
   - id: a
-    texto: "La amplía: dice cómo y con cuánto tiempo pedir un apoyo que la tabla no trae."
+    texto: "La completa: indica por dónde y con qué plazo pedir lo que la tabla no incluye."
     justificacion: "La nota parte de lo que «no aparece en esta tabla» y da un canal (el chat o el mostrador) y un plazo (tres días de anticipación). Identificar el tipo de relación entre los elementos de un texto discontinuo es la evidencia 2.5 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
   - id: b
-    texto: "La contradice: advierte que nada garantiza los apoyos que aparecen en la tabla."
-    justificacion: "La nota no pone en duda los apoyos de la tabla: habla solo de los que «no aparecen». Su «haremos lo posible» se refiere a esos apoyos nuevos, no a los que ya están anunciados."
+    texto: "La relativiza: aclara que los apoyos de la tabla se darán en la medida de lo posible."
+    justificacion: "El «haremos lo posible» de la nota se refiere a los apoyos que «no aparecen en esta tabla», no a los que ya están anunciados. Extender una salvedad a lo que no cubre es un error de lectura inferencial."
   - id: c
     texto: "La resume: reúne en una frase los apoyos disponibles de cada actividad."
     justificacion: "La nota no repite ningún apoyo de la tabla; habla de los que faltan. Un resumen recogería lo ya dicho, y esta nota agrega información nueva."

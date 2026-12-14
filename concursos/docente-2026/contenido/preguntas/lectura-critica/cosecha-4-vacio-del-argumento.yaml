@@ -11,10 +11,10 @@ dificultad: 3
 enunciado: "Una integrante del consejo académico quiere evaluar la solidez de la columna antes de votar la propuesta. ¿Qué observación señala un vacío real del argumento?"
 opciones:
   - id: a
-    texto: "Su segundo motivo quedaría más sólido si diera el precio actual del café en el municipio."
-    justificacion: "El precio del grano aparece solo como ejemplo de algo que puede estudiarse en el aula. El segundo motivo no depende de esa cifra, así que su ausencia no lo debilita."
+    texto: "No da el precio actual del café, y sin esa cifra su segundo motivo queda sin sustento."
+    justificacion: "El precio del grano aparece solo como ejemplo de algo que puede estudiarse en el aula. El segundo motivo es pedagógico y no depende de esa cifra, así que su ausencia no lo debilita."
   - id: b
-    texto: "No dice qué edades ni qué tareas acepta, y sin eso su respuesta a la objeción queda incompleta."
+    texto: "Le convendría precisar qué edades y tareas acepta, porque de eso depende su respuesta a la objeción."
     justificacion: "La respuesta a la objeción descansa en distinguir «proteger» de «acompañar». La columna da un criterio general (trabajos que dañan la salud o alejan de la escuela), pero no lo concreta en edades ni en tareas, y sin esa concreción el consejo no puede aplicar la medida sin riesgo de desproteger a alguien. Establecer la validez de los enunciados de un texto argumentativo es la evidencia 3.1 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
   - id: c
     texto: "Como la autora es docente de la sede, su opinión es interesada y no sirve como argumento."

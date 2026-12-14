@@ -11,12 +11,12 @@ dificultad: 2
 enunciado: "¿Cómo se relacionan los dos primeros párrafos del texto con los dos últimos?"
 opciones:
   - id: a
-    texto: "Van de lo general a lo particular: de la ley y el territorio wayuu a lo que hace una escuela."
+    texto: "Van de la norma y el territorio a lo que hace una escuela concreta."
     justificacion: "Los dos primeros párrafos dan el marco general (la ley y el territorio wayuu); los dos últimos lo concretan en una escuela y en las razones de sus docentes. Comprender las relaciones entre las partes de un texto es la evidencia 2.3 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
   - id: b
-    texto: "Los primeros plantean un problema y los últimos lo refutan con el ejemplo de una escuela."
-    justificacion: "Los primeros párrafos no plantean un problema que luego se refute: exponen una norma y un contexto. La escuela de los últimos párrafos no contradice esa información, la concreta."
+    texto: "Los primeros explican la Ley 1381 y el wayuunaiki; los últimos, cómo los reciben las familias wayuu."
+    justificacion: "Los dos últimos párrafos no tratan de cómo reciben las familias la ley o la lengua: cuentan cómo una escuela alfabetiza y por qué lo hacen así sus docentes. Las familias aparecen solo como el lugar donde los niños hablan wayuunaiki."
   - id: c
-    texto: "Los primeros exponen la Ley 1381 y los últimos muestran una escuela que no la cumple."
-    justificacion: "La escuela no contradice la ley: la ley hace obligatoria la enseñanza de la lengua nativa en las escuelas de las comunidades donde se habla, y la escuela alfabetiza en wayuunaiki y enseña también el castellano. Invertir la relación entre el ejemplo y la norma es un error de lectura inferencial."
+    texto: "Los primeros presentan dos posturas sobre la ley, y los últimos buscan conciliarlas."
+    justificacion: "El texto no presenta dos posturas enfrentadas: expone una norma y un contexto, y luego un caso que los concreta. Leer un debate donde hay una exposición es atribuirle al texto una estructura que no tiene."
 clave: a

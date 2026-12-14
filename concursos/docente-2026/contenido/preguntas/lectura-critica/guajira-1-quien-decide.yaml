@@ -14,9 +14,9 @@ opciones:
     texto: "Lo decide cada docente, según la lengua que mejor dominen sus estudiantes."
     justificacion: "Las docentes de la escuela descrita deciden cómo alfabetizar, pero el texto atribuye la distribución del tiempo a un acuerdo entre autoridades. Pasar lo que hace una escuela a la regla general es un error de lectura literal."
   - id: b
-    texto: "Lo eligen las familias de cada comunidad, según la lengua que prefieran para sus hijos."
-    justificacion: "El texto no menciona a las familias en esa decisión: habla de las autoridades de las comunidades, que es otra cosa. Cambiar el sujeto de una afirmación es un error de lectura literal."
+    texto: "Lo fija el Ministerio de Cultura, que reconoce el wayuunaiki como factor de identidad."
+    justificacion: "El texto cita al Ministerio de Cultura sobre el wayuunaiki, pero no le atribuye esa decisión. Mezclar dos datos cercanos del texto es un error de lectura literal."
   - id: c
-    texto: "Lo pactan las autoridades educativas del Estado y las autoridades de las comunidades."
+    texto: "Lo acuerdan el Estado y las autoridades de cada comunidad, sin que una parte decida sola."
     justificacion: "Lo dice el primer párrafo, y coincide con la norma: la intensidad y las modalidades de enseñanza de la lengua nativa frente al castellano se determinan por acuerdo entre las autoridades educativas del Estado y las autoridades de las comunidades, en el marco de los procesos etnoeducativos (Ley 1381 de 2010, art. 20)."
 clave: c

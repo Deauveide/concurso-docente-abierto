@@ -11,7 +11,7 @@ dificultad: 1
 enunciado: "Una persona sorda que se comunica en Lengua de Señas Colombiana quiere ir a una actividad con interpretación. Según el aviso, ¿cuándo puede hacerlo?"
 opciones:
   - id: a
-    texto: "El jueves a las 6:00 p. m., en el cine foro, que ofrece subtítulos descriptivos."
+    texto: "El jueves a las 6:00 p. m., en el cine foro con subtítulos descriptivos."
     justificacion: "Los subtítulos descriptivos sirven a quien no oye, pero no son interpretación en Lengua de Señas Colombiana, que es lo que busca la persona. El aviso no menciona intérprete para el cine foro."
   - id: b
     texto: "El martes a las 10:00 a. m., en el taller de cartas, que tiene acompañamiento especializado."

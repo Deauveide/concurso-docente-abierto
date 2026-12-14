@@ -17,6 +17,6 @@ opciones:
     texto: "Que la partida dejó una herida de la que la abuela prefiere callar, y la maestra lo respeta."
     justificacion: "El cuento no nombra lo que pasó, pero el contraste entre lo mucho que la abuela cuenta y lo único que calla lo sugiere. Que la profesora no pregunte muestra cuidado, no desinterés."
   - id: c
-    texto: "Que a la profesora solo le interesaban los nombres de los lugares, no la historia de las familias."
-    justificacion: "La profesora dedica la tarea a escuchar a los mayores durante tardes enteras y, con lo que cuentan, el curso arma un mapa de cuarenta y dos nombres. No preguntar por lo doloroso es una forma de respeto, no de desinterés."
+    texto: "Que a la profesora le importaban más los nombres de los lugares que las familias."
+    justificacion: "La tarea consiste en escuchar a los mayores, y la abuela habla tres tardes seguidas; con lo que cuentan, el curso arma un mapa de cuarenta y dos nombres. No preguntar por lo doloroso es una forma de respeto, no de desinterés."
 clave: b

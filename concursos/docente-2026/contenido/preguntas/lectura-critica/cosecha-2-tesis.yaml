@@ -11,12 +11,12 @@ dificultad: 2
 enunciado: "¿Cuál es la tesis que defiende la autora de la columna?"
 opciones:
   - id: a
-    texto: "Las sanciones por inasistencia empujan a los estudiantes a abandonar la escuela."
-    justificacion: "Es parte del primer motivo, un argumento que apoya la tesis. Además, la autora lo dice con cautela («suele»), no como una regla que se cumpla siempre."
+    texto: "La cosecha está llena de saberes que la escuela podría aprovechar en el aula."
+    justificacion: "Es el segundo motivo, casi con las palabras de la columna: apoya la tesis, pero no es la postura que el texto defiende. Tomar un argumento por la tesis es confundir una parte con el todo."
   - id: b
-    texto: "Algunos docentes tratan como una falta la ausencia de quienes salen a recoger café."
-    justificacion: "Es la situación que la columna describe al empezar, el punto de partida que la autora critica. Tomar la descripción del problema por la postura que se defiende es confundir una parte con el todo."
+    texto: "Sancionar las ausencias suele llevar a que algunos estudiantes dejen de estudiar."
+    justificacion: "Es el primer motivo, que la autora plantea con cautela («suele»). Sirve para sostener la tesis, pero no es la postura central que la columna busca hacer aceptable."
   - id: c
-    texto: "La escuela rural debería planear sus tiempos y sus clases contando con la cosecha, no castigar."
-    justificacion: "La autora la anuncia con «Sostengo que…» al final del primer párrafo: la escuela debería organizar calendario y currículo en diálogo con la cosecha, en lugar de castigar. Los dos motivos, la respuesta a la objeción y la propuesta final están al servicio de esa idea. Identificar la tesis y los argumentos que la sostienen es parte de la segunda afirmación del marco de Lectura Crítica del Icfes (2021, 2.3)."
+    texto: "La escuela rural tiene que adaptarse a la cosecha y dejar de sancionar las ausencias."
+    justificacion: "La autora la anuncia con «Sostengo que…» al final del primer párrafo: la escuela debería organizar calendario y currículo en diálogo con la cosecha, en lugar de castigar, porque «ese camino está equivocado». Los dos motivos, la respuesta a la objeción y la propuesta final están al servicio de esa idea. Identificar la tesis y los argumentos que la sostienen es parte de la segunda afirmación del marco de Lectura Crítica del Icfes (2021, 2.3)."
 clave: c

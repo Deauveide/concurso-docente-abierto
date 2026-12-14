@@ -7,15 +7,15 @@ estado: verificado-contra-fuente
 verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/aviso-semana-de-la-lectura-accesible
-dificultad: 3
+dificultad: 2
 enunciado: "Una persona que usa silla de ruedas quiere asistir al taller de escritura de cartas y necesita saber si podrá entrar. ¿Qué le permite concluir el aviso?"
 opciones:
   - id: a
     texto: "Que puede ir tranquila: en una semana de lectura accesible, todas las actividades tienen acceso."
     justificacion: "El encabezado anuncia el propósito de la semana, pero la tabla menciona la rampa solo en la fila de los cuentos. Tomar el título como garantía para todas las actividades es generalizar más allá de lo que el aviso dice."
   - id: b
-    texto: "Que el aviso no le asegura la entrada y que tiene hasta el sábado 6 para pedir ese apoyo."
-    justificacion: "La fila del taller no dice nada del acceso físico, y la nota al pie pide avisar con tres días de anticipación. La semana va del lunes 8 al sábado 13, así que el taller es el martes 9, y tres días antes es el sábado 6. Relacionar la nota con una fila de la tabla es la evidencia 2.5 del marco de Lectura Crítica del Icfes (2021, Tabla 1), y aquí exige además derivar el plazo."
+    texto: "Que nada en el aviso le asegura la entrada, así que debe pedir ese apoyo con anticipación."
+    justificacion: "La fila del taller habla de braille y de una tiflóloga, pero no del acceso físico; la rampa aparece solo en la fila de los cuentos. Como ese apoyo no está en la fila del taller, rige la nota al pie: avisar con tres días de anticipación. Relacionar la nota con una fila de la tabla es la evidencia 2.5 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
   - id: c
     texto: "Que la sala del taller seguramente tiene rampa, como la de los cuentos del sábado."
     justificacion: "La rampa y la sala del primer piso aparecen solo en la fila de los cuentos; nada dice que el taller se haga en ese mismo espacio. Pasar un dato de una fila a otra es suponer lo que el texto no dice."
