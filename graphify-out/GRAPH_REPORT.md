@@ -1,7 +1,7 @@
 # Graph Report - CoNCursoDocente  (2026-12-14)
 
 ## Corpus Check
-- 504 files · ~742,568 words
+- 504 files · ~742,594 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .css 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c3a99270`
+- Built from commit: `f12d7912`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -96,7 +96,7 @@
 - regreso-3-la-abuela-de-keiner.yaml
 - asistencia-1-el-jueves.yaml
 - asistencia-2-la-mediana.yaml
-- asistencia-3-el-porcentaje-habitual.yaml
+- asistencia-3-los-puntos-que-arrastra-el-jueves.yaml
 - matricula-1-peso-de-la-central.yaml
 - matricula-2-mayor-aumento-porcentual.yaml
 - matricula-3-el-cambio-de-la-institucion.yaml
@@ -621,7 +621,7 @@ Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con,
 Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
-### Community 81 - "asistencia-3-el-porcentaje-habitual.yaml"
+### Community 81 - "asistencia-3-los-puntos-que-arrastra-el-jueves.yaml"
 Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 

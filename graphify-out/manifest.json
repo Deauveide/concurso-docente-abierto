@@ -1128,21 +1128,21 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/aviso-2-interpretacion-en-lengua-de-senas.yaml": {
-    "mtime": 1797289584.1331751,
-    "seen": 1797290277.2088692,
-    "ast_hash": "fc414acc1db77bcc0637df11d75519f8",
+    "mtime": 1797291628.5976565,
+    "seen": 1797292021.7153392,
+    "ast_hash": "eb94dd5b91be2fd0c47104bf65438618",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/aviso-3-la-nota-al-pie.yaml": {
-    "mtime": 1797289798.3746994,
-    "seen": 1797290277.208878,
-    "ast_hash": "131bc5ee52ca0483b29a5f58a0fb2b94",
+    "mtime": 1797291509.6116316,
+    "seen": 1797292021.7153478,
+    "ast_hash": "b381dd9be1a078d604a2325f55c95c28",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/aviso-4-acceso-al-taller.yaml": {
-    "mtime": 1797289584.3331847,
-    "seen": 1797290277.208886,
-    "ast_hash": "75171338df038b6468a817ee0dad1a1d",
+    "mtime": 1797291509.7204022,
+    "seen": 1797292021.7153542,
+    "ast_hash": "681fd548e7e5e292311744d83ecf7834",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/cosecha-1-lo-que-hacen-hoy.yaml": {
@@ -1152,9 +1152,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/cosecha-2-tesis.yaml": {
-    "mtime": 1797289609.9691432,
-    "seen": 1797290277.2089832,
-    "ast_hash": "e574c55980b182bde09518e5a95d9adb",
+    "mtime": 1797291509.849383,
+    "seen": 1797292021.7160974,
+    "ast_hash": "b316b2b68f20e75e64b13354626774e0",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/cosecha-3-funcion-de-la-objecion.yaml": {
@@ -1164,57 +1164,57 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/cosecha-4-vacio-del-argumento.yaml": {
-    "mtime": 1797289992.1284084,
-    "seen": 1797290277.2090046,
-    "ast_hash": "76b38b88a9659fded8b408a0ae8ef112",
+    "mtime": 1797291509.9911697,
+    "seen": 1797292021.7166858,
+    "ast_hash": "937e567709ba1d21eaa02796fede3727",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/guajira-1-quien-decide.yaml": {
-    "mtime": 1797289633.6077423,
-    "seen": 1797290277.2090144,
-    "ast_hash": "b9e8220d94822de6060a2b944c80480d",
+    "mtime": 1797291754.471661,
+    "seen": 1797292021.716694,
+    "ast_hash": "5e3962e1ac5b9f31332d056edf106ddc",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/guajira-2-organizacion-del-texto.yaml": {
-    "mtime": 1797289633.6990886,
-    "seen": 1797290277.2090225,
-    "ast_hash": "6b1190917d29458d87324f36f05ce9cf",
+    "mtime": 1797291536.7110326,
+    "seen": 1797292021.7167003,
+    "ast_hash": "79f2c8a3aa539cbd835d1e9382471c18",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/guajira-3-respuesta-a-una-objecion.yaml": {
-    "mtime": 1797289633.7916408,
-    "seen": 1797290277.2090294,
-    "ast_hash": "6347d23f8e07dc0f3aea79e4623e86a0",
+    "mtime": 1797291628.6846704,
+    "seen": 1797292021.7167058,
+    "ast_hash": "fe55a4cf2159f36746c26944ce85e58d",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-1-la-tarea-de-la-grabadora.yaml": {
-    "mtime": 1797289733.9782639,
-    "seen": 1797290277.209037,
-    "ast_hash": "b45cf79f20c31f7fee8a96bf8875a87d",
+    "mtime": 1797291754.8864634,
+    "seen": 1797292021.7167122,
+    "ast_hash": "8eaceca979fd54363e41380ba249d950",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-2-la-linea-sin-letrero.yaml": {
-    "mtime": 1797289734.1926851,
-    "seen": 1797290277.209044,
-    "ast_hash": "d684ecd39111ab594daa8174b86acf89",
+    "mtime": 1797291754.5705464,
+    "seen": 1797292021.7167182,
+    "ast_hash": "f2de0a16b68c3d788688de7a7bc78430",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-3-el-silencio-de-la-abuela.yaml": {
-    "mtime": 1797289798.477785,
-    "seen": 1797290277.2090516,
-    "ast_hash": "d1855f1fac197d0c33102e93211d6ba4",
+    "mtime": 1797291628.8130825,
+    "seen": 1797292021.7167237,
+    "ast_hash": "884ad6ac5d9ad7f6b9c722aa35c71324",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-4-el-gesto-del-padre.yaml": {
-    "mtime": 1797289670.0134547,
-    "seen": 1797290277.2090588,
-    "ast_hash": "82d0a4873c42191a5590116cc35c0104",
+    "mtime": 1797291588.8386192,
+    "seen": 1797292021.7167292,
+    "ast_hash": "4cd5e6576b0c26175b6497ad452f96b6",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/lectura-critica/rio-5-la-memoria-del-lugar.yaml": {
-    "mtime": 1797289670.1492977,
-    "seen": 1797290277.2090654,
-    "ast_hash": "904e35af6dbbaa298576bfc3bffda332",
+    "mtime": 1797291628.9695337,
+    "seen": 1797292021.7167344,
+    "ast_hash": "cb16bda50b9e40dda0837518f06d46ed",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/preguntas/pedagogico/cronica-1-planear-para-todos.yaml": {
@@ -3023,16 +3023,16 @@
     "ast_hash": "27cad253a24dee81645a5d8968685b74",
     "semantic_hash": ""
   },
-  "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/asistencia-3-el-porcentaje-habitual.yaml": {
-    "mtime": 1797289693.312067,
-    "seen": 1797290277.254267,
-    "ast_hash": "32af7e21a07a5156f6601dd8897ddef1",
-    "semantic_hash": ""
-  },
   "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/matricula-3-el-cambio-de-la-institucion.yaml": {
     "mtime": 1797289693.5531266,
     "seen": 1797290277.256136,
     "ast_hash": "9f940165246e844f018223b002350f45",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/preguntas/razonamiento-cuantitativo/asistencia-3-los-puntos-que-arrastra-el-jueves.yaml": {
+    "mtime": 1797291650.8009675,
+    "seen": 1797292021.7393708,
+    "ast_hash": "193681d5c7e915c849dba9e48cce0c3b",
     "semantic_hash": ""
   },
   "package-lock.json": {
