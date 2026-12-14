@@ -20,9 +20,7 @@ const MINIMO_PARA_MEDIR_PISTAS = 6;
  * Componentes (`paquete/componente`) que superan el umbral de la correcta de largo intermedio y todavía no se corrigen.
  * La prueba falla si uno de ellos ya cumple, para obligar a retirar la excepción.
  */
-const INTERMEDIA_POR_AUDITAR = new Set([
-  'docente-2026/disciplinar', // se audita en la Task 3
-]);
+const INTERMEDIA_POR_AUDITAR = new Set<string>([]);
 
 type EntrenamientoDelPaquete = Pick<EntrenamientoPaquete<string>, 'EJES_REFERENCIA' | 'FORMATO_PRUEBA'>;
 type PaqueteConContenido = { id: string; PAQUETE: Paquete; entrenamiento: EntrenamientoDelPaquete };
