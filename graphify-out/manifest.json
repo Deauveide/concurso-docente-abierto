@@ -3054,15 +3054,15 @@
     "semantic_hash": ""
   },
   "src/lib/calculo-rapido.ts": {
-    "mtime": 1797304793.6917138,
-    "seen": 1797304984.6548445,
-    "ast_hash": "96115e520c5d95489233118636fda40f",
+    "mtime": 1797306855.00229,
+    "seen": 1797307121.380093,
+    "ast_hash": "04f14e72580d489420fe1dc20df3a94b",
     "semantic_hash": ""
   },
   "tests/unit/calculo-rapido.test.ts": {
-    "mtime": 1797304614.829264,
-    "seen": 1797304984.6712182,
-    "ast_hash": "8d1b6224cd2ac3c92918d01c80a442b3",
+    "mtime": 1797306776.9039576,
+    "seen": 1797307121.3983047,
+    "ast_hash": "23a2aa28f7684d688ca19456a1eaa68d",
     "semantic_hash": ""
   },
   "package-lock.json": {
