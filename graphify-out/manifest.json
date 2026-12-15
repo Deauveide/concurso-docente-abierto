@@ -456,9 +456,9 @@
     "semantic_hash": ""
   },
   "src/islands/Cuestionario.tsx": {
-    "mtime": 1797302667.9155202,
-    "seen": 1797303045.148182,
-    "ast_hash": "d04b12ff87e335fae82b15d3156a48f9",
+    "mtime": 1797319351.673076,
+    "seen": 1797320311.1974761,
+    "ast_hash": "f953b1dad50aad1938ca3b3016ee9326",
     "semantic_hash": ""
   },
   "src/lib/cuestionario.ts": {
@@ -468,21 +468,21 @@
     "semantic_hash": ""
   },
   "tests/e2e/cuestionario.spec.ts": {
-    "mtime": 1797302987.182826,
-    "seen": 1797303045.1614075,
-    "ast_hash": "143d260270ee3a122a0018e1cb2840f3",
+    "mtime": 1797319943.6017437,
+    "seen": 1797320311.219789,
+    "ast_hash": "6b3af40427c7d69b4b9860d323a4316e",
     "semantic_hash": ""
   },
   "tests/unit/cuestionario.test.ts": {
-    "mtime": 1795622749.3594115,
-    "seen": 1796584217.2730014,
-    "ast_hash": "e97673b64849dac9edc8d396dd7f999f",
+    "mtime": 1797319367.295717,
+    "seen": 1797320311.230117,
+    "ast_hash": "d3810bdfa0b5b82c5fa986ffa3ea7ffe",
     "semantic_hash": ""
   },
   "src/islands/MiRuta.tsx": {
-    "mtime": 1796599899.2117293,
-    "seen": 1796605223.73391,
-    "ast_hash": "db09c6e8c8d1df5e3c00025f3542f8b9",
+    "mtime": 1797319707.157184,
+    "seen": 1797320311.1974814,
+    "ast_hash": "92ed9b69c8bfdfe95e900ea4a3c7d9bf",
     "semantic_hash": ""
   },
   "src/lib/dominio.ts": {
@@ -492,15 +492,15 @@
     "semantic_hash": ""
   },
   "src/lib/plan.ts": {
-    "mtime": 1796599899.2343948,
-    "seen": 1796605223.7339816,
-    "ast_hash": "cb78174da95eeb477a15ad99b52ec6de",
+    "mtime": 1797319389.852566,
+    "seen": 1797320311.2022715,
+    "ast_hash": "18e4992db53207daa120c27f6a8b469c",
     "semantic_hash": ""
   },
   "tests/e2e/mi-ruta.spec.ts": {
-    "mtime": 1795622749.2976668,
-    "seen": 1796584217.272955,
-    "ast_hash": "25e28d29ea80e8bdc4c3538b672f9b15",
+    "mtime": 1797319943.455514,
+    "seen": 1797320311.2217975,
+    "ast_hash": "07dae19dc9cccc3d33c8827997ca3d2b",
     "semantic_hash": ""
   },
   "tests/unit/dominio.test.ts": {
@@ -510,9 +510,9 @@
     "semantic_hash": ""
   },
   "tests/unit/plan.test.ts": {
-    "mtime": 1795622749.3674636,
-    "seen": 1796584217.2730317,
-    "ast_hash": "0fb8fef2eee882c4a189055d82630d7a",
+    "mtime": 1797319367.293716,
+    "seen": 1797320311.2339442,
+    "ast_hash": "ee99da73c5446a7436b1c58850330a82",
     "semantic_hash": ""
   },
   "src/pages/revision.astro": {
@@ -3087,6 +3087,18 @@
     "mtime": 1797307682.6429994,
     "seen": 1797318801.796939,
     "ast_hash": "b4b492d65d8d4b21a4b95a2b4dd72208",
+    "semantic_hash": ""
+  },
+  "src/lib/ritmo.ts": {
+    "mtime": 1797319389.8495533,
+    "seen": 1797320311.2038078,
+    "ast_hash": "50903909e58381d3d2992bd47cd9c7ac",
+    "semantic_hash": ""
+  },
+  "tests/unit/ritmo.test.ts": {
+    "mtime": 1797319333.82302,
+    "seen": 1797320311.2353663,
+    "ast_hash": "cbc4353684df198887c341f190135354",
     "semantic_hash": ""
   },
   "package-lock.json": {
