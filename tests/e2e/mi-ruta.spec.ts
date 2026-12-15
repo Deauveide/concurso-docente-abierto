@@ -291,6 +291,7 @@ test.describe('Mi ruta', () => {
     await sembrarRitmo(page, 'razonamiento-cuantitativo', 180_000);
     await expect(page.getByText('Razonamiento cuantitativo: 3 min por pregunta · meta 2')).toBeVisible();
     await expect(page.getByText('Pedagogía y normativa: aún no hay tiempos suficientes')).toBeVisible();
+    await expect(page.getByText(/Las que tardaron más de 15 minutos no cuentan\./)).toBeVisible();
     const enlaceVelocidad = page.getByRole('link', { name: /Haz una ronda de cálculo rápido: vas a 3 min por pregunta y la meta es 2\./ });
     await expect(enlaceVelocidad).toHaveAttribute('href', /calculo-rapido\/$/);
     await enlaceVelocidad.click();

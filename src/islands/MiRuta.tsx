@@ -14,6 +14,7 @@ import { calcularDominio, calcularDominioPorEje, porcentajeDiagnostico } from '.
 import { sugerirPlan, textoCuentaRegresiva, type EjePorRepasar } from '../lib/plan';
 import { calcularRitmo, textoRitmo } from '../lib/ritmo';
 import { fechaColombia } from '../lib/fechas';
+import { DURACION_MAXIMA_MS } from '../lib/tiempo';
 import { formatearNumero } from '../lib/numeros';
 import { enlace } from '../lib/rutas';
 import { PAQUETE } from '@concurso/paquete';
@@ -214,7 +215,8 @@ export function MiRuta(): JSX.Element {
         </ul>
         <p class="ayuda">
           El ritmo es el promedio de minutos por pregunta en tus últimas {DOMINIO.ventana} respuestas
-          con tiempo medido; se muestra desde {DOMINIO.minimo}. Las que tardaron más de 15 minutos no cuentan.
+          con tiempo medido; se muestra desde {DOMINIO.minimo}. Las que tardaron más de{' '}
+          {formatearNumero(DURACION_MAXIMA_MS / 60_000)} minutos no cuentan.
         </p>
 
         <h3 id="mr-ejes">Ejes por repasar</h3>
