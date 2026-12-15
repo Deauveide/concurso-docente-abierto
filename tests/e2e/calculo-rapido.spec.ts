@@ -25,9 +25,10 @@ test.describe('Cálculo rápido', () => {
     await expect(page.getByText('meta: 30 s por ejercicio')).toBeVisible();
     await jugarRonda(page);
 
-    await expect(page.getByRole('heading', { level: 2, name: 'Resultado de la ronda' })).toBeVisible();
+    // El foco no cae al body: va al encabezado del resultado.
+    await expect(page.getByRole('heading', { level: 2, name: 'Resultado de la ronda' })).toBeFocused();
     await expect(page.getByText(/Aciertos: \d+ de 10\./)).toBeVisible();
-    await expect(page.getByText(/Ritmo: \d+ s por ejercicio, frente a la meta de 30 s\./)).toBeVisible();
+    await expect(page.getByText(/Ritmo: [\d,]+ s por ejercicio, frente a la meta de 30 s\./)).toBeVisible();
     await expect(page.locator('.calculo-nivel')).toContainText(/nivel/);
     await expect(page.locator('.aviso-almacen')).toHaveCount(0);
 
@@ -35,7 +36,7 @@ test.describe('Cálculo rápido', () => {
     expect(JSON.parse(guardado ?? 'null').rondas).toHaveLength(1);
 
     await page.getByRole('button', { name: 'Otra ronda' }).click();
-    await expect(page.getByRole('button', { name: 'Empezar ronda de 10' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Empezar ronda de 10' })).toBeFocused();
   });
 
   test('la retroalimentación trae la explicación del ejercicio', async ({ page }) => {

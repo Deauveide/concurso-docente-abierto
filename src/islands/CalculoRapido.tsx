@@ -63,6 +63,8 @@ export function CalculoRapido(): JSX.Element {
   const encabezadoRef = useRef<HTMLHeadingElement>(null);
   const enfocarRetro = useRef(false);
   const enfocarEncabezado = useRef(false);
+  const empezarRef = useRef<HTMLButtonElement>(null);
+  const enfocarEmpezar = useRef(false);
 
   // La primera ronda se genera al hidratar, no en el clic: el módulo y `Intl` tardan en frío.
   useEffect(() => {
@@ -83,6 +85,10 @@ export function CalculoRapido(): JSX.Element {
     if (enfocarEncabezado.current && encabezadoRef.current) {
       enfocarEncabezado.current = false;
       encabezadoRef.current.focus();
+    }
+    if (enfocarEmpezar.current && empezarRef.current) {
+      enfocarEmpezar.current = false;
+      empezarRef.current.focus();
     }
   });
 
@@ -129,11 +135,14 @@ export function CalculoRapido(): JSX.Element {
     });
     setResultado({ aciertos, total: ronda.length, msPromedio, nivelJugado: nivel, nivelNuevo: guardado.nivel });
     setNivel(guardado.nivel);
+    // El botón que tenía el foco desaparece: sin esto el foco cae al body.
+    enfocarEncabezado.current = true;
     setFase('fin');
   }
 
   function otraRonda() {
     setRonda(generarRonda(nivel, crearAzar(semillaNueva()), CUANTOS));
+    enfocarEmpezar.current = true;
     setFase('inicio');
     setElegida(null);
     setResultado(null);
@@ -149,7 +158,7 @@ export function CalculoRapido(): JSX.Element {
           Nivel {nivel} <span class="valor-dominio">· meta: {METAS_CALCULO[nivel]} s por ejercicio</span>
         </p>
         <div class="botones-accion">
-          <button type="button" onClick={empezar}>
+          <button type="button" onClick={empezar} ref={empezarRef}>
             Empezar ronda de {CUANTOS}
           </button>
         </div>
