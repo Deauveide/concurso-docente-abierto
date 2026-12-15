@@ -12,6 +12,15 @@ export interface FormatoPrueba {
   fuentes: string[];
 }
 
+/**
+ * El diagnóstico. Con `porDificultad`, cada componente reparte sus preguntas por nivel y las ordena de
+ * fácil a difícil; como un caso entra completo, un componente puede dar menos que `preguntasPorComponente`.
+ */
+export interface FormatoDiagnostico {
+  preguntasPorComponente: number;
+  porDificultad?: Record<1 | 2 | 3, number>;
+}
+
 /** Eje de la prueba: `id` en kebab-case, único dentro de su componente. */
 export interface EjeReferencia {
   id: string;
@@ -28,8 +37,7 @@ export interface EntrenamientoPaquete<C extends string> {
     minutos: number;
     pesos: Partial<Record<C, number>> | null;
   };
-  /** Con `porDificultad`, cada componente reparte sus preguntas por nivel y las ordena de fácil a difícil. */
-  FORMATO_DIAGNOSTICO: { preguntasPorComponente: number; porDificultad?: Record<1 | 2 | 3, number> };
+  FORMATO_DIAGNOSTICO: FormatoDiagnostico;
   /** Tarjetas nuevas que se introducen por día en el repaso espaciado. */
   NUEVAS_POR_DIA: number;
   /** Mientras una fuente primaria no los confirme, `oficial` es false y la etiqueta lo dice. */

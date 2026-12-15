@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { CONTENIDO, leerYaml } from '../contenido/leer-contenido';
+import { AREA_ACTIVA, FORMATO_DIAGNOSTICO as FORMATO_DOCENTE } from '../../concursos/docente-2026/entrenamiento';
 import { crearAzar } from '../../src/lib/azar';
 import type { BancoComponente, PreguntaPublica } from '../../src/lib/banco';
 import {
@@ -190,16 +192,117 @@ describe('seleccionarDiagnostico', () => {
     }
   });
 
-  it('se queda con lo que hay cuando los casos no dejan completar el total', () => {
+  it('se queda con lo que hay: el máximo alcanzable, no un rango', () => {
+    // Un caso de 4 de nivel 3 y 2 sueltas de nivel 1: caben el caso y 2 sueltas = 6, o 2 sueltas = 2.
     const b = banco([
       conNivel('k1', 3, 'k'), conNivel('k2', 3, 'k'), conNivel('k3', 3, 'k'), conNivel('k4', 3, 'k'),
       conNivel('a1', 1), conNivel('a2', 1),
     ]);
     for (let s = 1; s <= 20; s++) {
-      const sel = seleccionarDiagnostico([b], FORMATO, crearAzar(s));
-      expect(sel.length).toBeGreaterThanOrEqual(2);
-      expect(sel.length).toBeLessThanOrEqual(6);
+      expect(seleccionarDiagnostico([b], FORMATO, crearAzar(s))).toHaveLength(6);
     }
+  });
+
+  it('un banco solo de casos llega al máximo (3 + 3 con casos de 3, 3 y 2)', () => {
+    const b = banco([
+      conNivel('x1', 1, 'x'), conNivel('x2', 1, 'x'), conNivel('x3', 2, 'x'),
+      conNivel('y1', 2, 'y'), conNivel('y2', 3, 'y'), conNivel('y3', 3, 'y'),
+      conNivel('z1', 1, 'z'), conNivel('z2', 2, 'z'),
+    ]);
+    for (let s = 1; s <= 100; s++) {
+      const sel = seleccionarDiagnostico([b], FORMATO, crearAzar(s));
+      expect(sel).toHaveLength(6);
+      const casos = new Set(sel.map((p) => p.caso));
+      expect(casos.has('z')).toBe(false);
+    }
+  });
+
+  it('entre los óptimos prefiere el que más preguntas deja dentro de su cupo por nivel', () => {
+    // Dos sueltas de nivel 3 (cupo 2) más 4 de nivel 1 (cupo 2): las 6 caben en total, pero el cupo
+    // por nivel pide otra mezcla. Con 2 + 2 + 2 disponibles, el reparto exacto siempre gana.
+    const b = banco([
+      conNivel('a1', 1), conNivel('a2', 1), conNivel('a3', 1), conNivel('a4', 1),
+      conNivel('b1', 2), conNivel('b2', 2),
+      conNivel('c1', 3), conNivel('c2', 3), conNivel('c3', 3),
+    ]);
+    for (let s = 1; s <= 50; s++) {
+      expect(porNivel(seleccionarDiagnostico([b], FORMATO, crearAzar(s)))).toEqual([2, 2, 2]);
+    }
+  });
+
+  it('un caso de dificultad mixta se ordena por su media, sin partirse', () => {
+    const b = banco([
+      conNivel('k1', 1, 'k'), conNivel('k2', 3, 'k'), conNivel('k3', 3, 'k'),
+      conNivel('a1', 2), conNivel('b1', 2), conNivel('c1', 1),
+    ]);
+    const sel = seleccionarDiagnostico([b], FORMATO, crearAzar(1)).map((p) => p.id);
+    expect(sel).toHaveLength(6);
+    // Medias: c1 = 1; a1 y b1 = 2; el caso k = 7/3. El caso queda al final, con sus tres juntas.
+    expect(sel.slice(-3)).toEqual(['k1', 'k2', 'k3']);
+    expect(sel[0]).toBe('c1');
+  });
+
+  describe('sobre el banco docente real', () => {
+    const base = `${CONTENIDO}/preguntas`;
+    const filas = leerYaml(base).map((r) => {
+      const d = r.datos as { componente: string; area?: string; caso?: string; dificultad: 1 | 2 | 3 };
+      return { id: r.id, ...d };
+    });
+    const componentes = [...new Set(filas.map((f) => f.componente))];
+
+    function bancoReal(componente: string): BancoComponente {
+      const propias = filas.filter(
+        (f) => f.componente === componente && (f.area === undefined || f.area === AREA_ACTIVA)
+      );
+      return {
+        componente: componente as BancoComponente['componente'],
+        area: null,
+        preguntas: propias.map((f) => ({
+          ...crearPregunta(f.id, componente as PreguntaPublica['componente'], f.caso ?? null),
+          dificultad: f.dificultad,
+        })),
+        casos: {},
+      };
+    }
+
+    /** El máximo de preguntas que suman a lo más `tope` tomando casos completos (mochila exacta). */
+    function maximo(b: BancoComponente, tope: number): number {
+      const tamanos = agruparEnUnidades(b).map((u) => u.preguntas.length);
+      let alcanzables = new Set<number>([0]);
+      for (const t of tamanos) {
+        for (const a of [...alcanzables]) if (a + t <= tope) alcanzables.add(a + t);
+      }
+      return Math.max(...alcanzables);
+    }
+
+    it('cubre los cinco componentes', () => {
+      expect(componentes).toHaveLength(5);
+    });
+
+    it('el total de cada componente es siempre el máximo alcanzable', () => {
+      for (const c of componentes) {
+        const b = bancoReal(c);
+        const tope = maximo(b, FORMATO_DOCENTE.preguntasPorComponente);
+        for (let s = 1; s <= 200; s++) {
+          const sel = seleccionarDiagnostico([b], FORMATO_DOCENTE, crearAzar(s));
+          expect(sel, `${c}, semilla ${s}`).toHaveLength(tope);
+        }
+      }
+    });
+
+    it('cada componente se resuelve en pocos milisegundos', () => {
+      let peor = 0;
+      for (const c of componentes) {
+        const b = bancoReal(c);
+        for (let s = 1; s <= 50; s++) {
+          const t0 = performance.now();
+          seleccionarDiagnostico([b], FORMATO_DOCENTE, crearAzar(s));
+          peor = Math.max(peor, performance.now() - t0);
+        }
+      }
+      console.log(`peor tiempo por componente: ${peor.toFixed(2)} ms`);
+      expect(peor).toBeLessThan(50);
+    });
   });
 
   it('ordena por componente y de fácil a difícil dentro de cada uno', () => {

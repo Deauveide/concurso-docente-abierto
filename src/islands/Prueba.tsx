@@ -652,7 +652,7 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
   function textoFormatoDiagnostico(): string {
     const { preguntasPorComponente: n, porDificultad } = FORMATO_DIAGNOSTICO;
     return porDificultad
-      ? `El diagnóstico tiene ${n} preguntas por componente, de fácil a difícil, sin tiempo límite.`
+      ? `El diagnóstico tiene hasta ${n} preguntas por componente, de fácil a difícil, sin tiempo límite.`
       : `El diagnóstico tiene unas ${n} preguntas por componente, sin tiempo límite.`;
   }
 
