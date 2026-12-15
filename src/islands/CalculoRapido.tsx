@@ -7,25 +7,20 @@ import {
   guardarRonda,
   leerProgresoCalculo,
   claveCalculo,
+  motivoDeNivel,
+  segundosDeRonda,
   type Ejercicio,
   type NivelCalculo,
+  type ResultadoRonda,
 } from '../lib/calculo-rapido';
 import { crearAzar, semillaNueva } from '../lib/azar';
 import { fechaColombia } from '../lib/fechas';
-import { formatearNumero } from '../lib/numeros';
 import { enlace } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
 import { Cronometro } from './partes/Cronometro';
 
 const CUANTOS = 10;
 
-interface Resultado {
-  aciertos: number;
-  total: number;
-  msPromedio: number;
-  nivelJugado: NivelCalculo;
-  nivelNuevo: NivelCalculo;
-}
 
 /** El almacén del navegador, o null si está bloqueado (modo privado, política del navegador). */
 function abrirAlmacen(): Storage | null {
@@ -49,28 +44,6 @@ function sePuedeGuardar(almacen: Storage | null): boolean {
   }
 }
 
-function segundos(ms: number): string {
-  return formatearNumero(Math.round(ms / 1000));
-}
-
-/** El porqué del nivel nuevo, con los números de la ronda. */
-export function motivoDeNivel(r: Resultado): string {
-  const { aciertos, total, nivelJugado, nivelNuevo } = r;
-  const ritmo = `${segundos(r.msPromedio)} s por ejercicio`;
-  const meta = METAS_CALCULO[nivelJugado];
-  if (nivelNuevo > nivelJugado) return `Subes al nivel ${nivelNuevo}: acertaste ${aciertos} de ${total} en ${ritmo}.`;
-  if (nivelNuevo < nivelJugado) {
-    return `Bajas al nivel ${nivelNuevo}: acertaste ${aciertos} de ${total}; con la mitad o menos conviene afianzar el nivel anterior.`;
-  }
-  if (nivelJugado === 3 && aciertos / total >= 0.8 && r.msPromedio <= meta * 1000) {
-    return `Sigues en el nivel 3, el más alto: acertaste ${aciertos} de ${total} en ${ritmo}.`;
-  }
-  if (aciertos / total >= 0.8) {
-    return `Te quedas en el nivel ${nivelJugado}: acertaste ${aciertos} de ${total}, pero en ${ritmo} y la meta es ${meta} s. Para subir hay que acertar al menos el 80 % dentro de la meta.`;
-  }
-  return `Te quedas en el nivel ${nivelJugado}: acertaste ${aciertos} de ${total}. Para subir hay que acertar al menos el 80 % en ${meta} s por ejercicio o menos.`;
-}
-
 export function CalculoRapido(): JSX.Element {
   const [almacen, setAlmacen] = useState<Storage | null>(null);
   const [persistente, setPersistente] = useState(true);
@@ -84,7 +57,7 @@ export function CalculoRapido(): JSX.Element {
   const [tiempos, setTiempos] = useState<number[]>([]);
   const [inicioRonda, setInicioRonda] = useState(() => Date.now());
   const [desde, setDesde] = useState(() => Date.now());
-  const [resultado, setResultado] = useState<Resultado | null>(null);
+  const [resultado, setResultado] = useState<ResultadoRonda | null>(null);
 
   const retroRef = useRef<HTMLDivElement>(null);
   const encabezadoRef = useRef<HTMLHeadingElement>(null);
@@ -193,8 +166,8 @@ export function CalculoRapido(): JSX.Element {
           Aciertos: {resultado.aciertos} de {resultado.total}.
         </p>
         <p>
-          Ritmo: {segundos(resultado.msPromedio)} s por ejercicio, frente a la meta de{' '}
-          {METAS_CALCULO[resultado.nivelJugado]} s.
+          Ritmo: {segundosDeRonda(resultado.msPromedio, METAS_CALCULO[resultado.nivelJugado])} s por ejercicio, frente a
+          la meta de {METAS_CALCULO[resultado.nivelJugado]} s.
         </p>
         <p role="status" class="calculo-nivel">
           {motivoDeNivel(resultado)}

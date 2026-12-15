@@ -11,6 +11,8 @@ import {
   guardarRonda,
   leerProgresoCalculo,
   media,
+  motivoDeNivel,
+  segundosDeRonda,
   mediaPonderada,
   porcentajeDe,
   reglaDeTresDirecta,
@@ -617,5 +619,67 @@ describe('progreso del cálculo rápido', () => {
     const progreso = guardarRonda(almacen, 'cd', { ...RONDA, total: 0, aciertos: 0 });
     expect(progreso).toEqual({ nivel: 1, rondas: [] });
     expect(almacen.datos).toEqual({});
+  });
+});
+
+describe('motivoDeNivel', () => {
+  const r = (nivelJugado: NivelCalculo, nivelNuevo: NivelCalculo, aciertos: number, msPromedio: number) => ({
+    aciertos,
+    total: 10,
+    msPromedio,
+    nivelJugado,
+    nivelNuevo,
+  });
+
+  it('sube con los aciertos y el ritmo', () =>
+    expect(motivoDeNivel(r(1, 2, 9, 20000))).toBe('Subes al nivel 2: acertaste 9 de 10 en 20 s por ejercicio.'));
+
+  it('baja con la mitad o menos', () =>
+    expect(motivoDeNivel(r(2, 1, 5, 20000))).toBe(
+      'Bajas al nivel 1: acertaste 5 de 10; con la mitad o menos conviene afianzar el nivel anterior.'
+    ));
+
+  it('en el nivel 3, con aciertos y ritmo, sigue en el más alto', () =>
+    expect(motivoDeNivel(r(3, 3, 9, 50000))).toBe(
+      'Sigues en el nivel 3, el más alto: acertaste 9 de 10 en 50 s por ejercicio.'
+    ));
+
+  it('se queda por lento con los aciertos suficientes', () =>
+    expect(motivoDeNivel(r(1, 1, 8, 35000))).toBe(
+      'Te quedas en el nivel 1: acertaste 8 de 10, pero en 35 s por ejercicio y la meta es 30 s. ' +
+        'Para subir hay que acertar al menos el 80 % dentro de la meta.'
+    ));
+
+  it('se queda por los aciertos', () =>
+    expect(motivoDeNivel(r(2, 2, 7, 20000))).toBe(
+      'Te quedas en el nivel 2: acertaste 7 de 10. Para subir hay que acertar al menos el 80 % en 45 s por ejercicio o menos.'
+    ));
+
+  it('el redondeo no lo contradice: por encima de la meta nunca dice el mismo número que la meta', () => {
+    for (const ms of [30001, 30400, 30499]) {
+      const texto = motivoDeNivel(r(1, 1, 9, ms));
+      expect(texto).not.toContain('en 30 s por ejercicio');
+      expect(texto).toMatch(/en 30,\d s por ejercicio y la meta es 30 s/);
+    }
+  });
+
+  it('en el nivel 3 no habla de subir', () => {
+    expect(motivoDeNivel(r(3, 3, 9, 70000))).not.toContain('subir');
+    expect(motivoDeNivel(r(3, 3, 7, 20000))).not.toContain('subir');
+    expect(motivoDeNivel(r(3, 3, 9, 70000))).toContain('la meta es 60 s');
+  });
+});
+
+describe('segundosDeRonda', () => {
+  it('redondea al segundo', () => {
+    expect(segundosDeRonda(35000, 30)).toBe('35');
+    expect(segundosDeRonda(29600, 30)).toBe('30');
+    expect(segundosDeRonda(30000, 30)).toBe('30');
+  });
+
+  it('si pasa la meta por menos de medio segundo, muestra la décima hacia arriba', () => {
+    expect(segundosDeRonda(30400, 30)).toBe('30,4');
+    expect(segundosDeRonda(30001, 30)).toBe('30,1');
+    expect(segundosDeRonda(30500, 30)).toBe('31');
   });
 });

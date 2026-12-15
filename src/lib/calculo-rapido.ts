@@ -1795,6 +1795,51 @@ export function siguienteNivel(
   return nivel;
 }
 
+/** Lo que muestra la pantalla de resultado de una ronda. */
+export interface ResultadoRonda {
+  aciertos: number;
+  total: number;
+  msPromedio: number;
+  nivelJugado: NivelCalculo;
+  nivelNuevo: NivelCalculo;
+}
+
+/**
+ * Segundos por ejercicio para mostrar, redondeados. Si el ritmo pasa la meta por menos de medio
+ * segundo, el redondeo diría el mismo número que la meta; entonces se muestra la décima hacia arriba.
+ */
+export function segundosDeRonda(ms: number, metaSegundos: number): string {
+  const redondo = Math.round(ms / 1000);
+  if (ms > metaSegundos * 1000 && redondo <= metaSegundos) return formatearNumero(Math.ceil(ms / 100) / 10);
+  return formatearNumero(redondo);
+}
+
+/** El porqué del nivel nuevo, con los números de la ronda. */
+export function motivoDeNivel(r: ResultadoRonda): string {
+  const { aciertos, total, nivelJugado, nivelNuevo } = r;
+  const meta = METAS_CALCULO[nivelJugado];
+  const ritmo = `${segundosDeRonda(r.msPromedio, meta)} s por ejercicio`;
+  const tope = nivelJugado === 3;
+  if (nivelNuevo > nivelJugado) return `Subes al nivel ${nivelNuevo}: acertaste ${aciertos} de ${total} en ${ritmo}.`;
+  if (nivelNuevo < nivelJugado) {
+    return `Bajas al nivel ${nivelNuevo}: acertaste ${aciertos} de ${total}; con la mitad o menos conviene afianzar el nivel anterior.`;
+  }
+  const enMeta = r.msPromedio <= meta * 1000;
+  if (tope && aciertos / total >= 0.8 && enMeta) {
+    return `Sigues en el nivel 3, el más alto: acertaste ${aciertos} de ${total} en ${ritmo}.`;
+  }
+  if (aciertos / total >= 0.8) {
+    const regla = tope
+      ? 'El nivel 3 es el más alto: la meta es acertar al menos el 80 % dentro de ese tiempo.'
+      : 'Para subir hay que acertar al menos el 80 % dentro de la meta.';
+    return `Te quedas en el nivel ${nivelJugado}: acertaste ${aciertos} de ${total}, pero en ${ritmo} y la meta es ${meta} s. ${regla}`;
+  }
+  const regla = tope
+    ? `La meta del nivel más alto es acertar al menos el 80 % en ${meta} s por ejercicio o menos.`
+    : `Para subir hay que acertar al menos el 80 % en ${meta} s por ejercicio o menos.`;
+  return `Te quedas en el nivel ${nivelJugado}: acertaste ${aciertos} de ${total}. ${regla}`;
+}
+
 // ---------------------------------------------------------------------------
 // Progreso, en localStorage. No se mezcla con el dominio del banco.
 
