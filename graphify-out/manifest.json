@@ -258,9 +258,9 @@
     "semantic_hash": ""
   },
   "src/islands/Practica.tsx": {
-    "mtime": 1795622749.1627958,
-    "seen": 1796584217.2727213,
-    "ast_hash": "0a7675633069cda50de7ecf0d0b681f6",
+    "mtime": 1797302662.1062312,
+    "seen": 1797303045.1484182,
+    "ast_hash": "bc7f6c2719a2a9c2a0683b652cae0178",
     "semantic_hash": ""
   },
   "src/islands/partes/AvisoAlmacen.tsx": {
@@ -306,9 +306,9 @@
     "semantic_hash": ""
   },
   "src/lib/progreso.ts": {
-    "mtime": 1796599899.2364237,
-    "seen": 1796605223.7339942,
-    "ast_hash": "ff59e8e6367e5856e02b497da6b6db7e",
+    "mtime": 1797302575.0312374,
+    "seen": 1797303045.1526082,
+    "ast_hash": "73b2f223abe5c69f10b4d0af7dab384e",
     "semantic_hash": ""
   },
   "src/lib/seleccion.ts": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/practica.spec.ts": {
-    "mtime": 1795622749.3037033,
-    "seen": 1796584217.2729602,
-    "ast_hash": "7cacd89e391b652d342bfb7fb0f2c5a4",
+    "mtime": 1797302677.9648871,
+    "seen": 1797303045.1630015,
+    "ast_hash": "5b285160cef8de1f59c016f65a096e82",
     "semantic_hash": ""
   },
   "tests/unit/azar.test.ts": {
@@ -378,9 +378,9 @@
     "semantic_hash": ""
   },
   "tests/unit/progreso.test.ts": {
-    "mtime": 1796599899.3088076,
-    "seen": 1796605223.7342932,
-    "ast_hash": "8d6f2feeb50f93b3394e298f7556a7e0",
+    "mtime": 1797302555.9323494,
+    "seen": 1797303045.1694095,
+    "ast_hash": "c6523bba14fb5e223b9fd075ee61dd7b",
     "semantic_hash": ""
   },
   "tests/unit/seleccion.test.ts": {
@@ -414,9 +414,9 @@
     "semantic_hash": ""
   },
   "src/islands/Prueba.tsx": {
-    "mtime": 1797302053.7399435,
-    "seen": 1797302307.5774958,
-    "ast_hash": "2c2986bad921c67f411709cd98aa48a9",
+    "mtime": 1797302616.558318,
+    "seen": 1797303045.1484222,
+    "ast_hash": "6eadbc84e9443579879eae66c817973f",
     "semantic_hash": ""
   },
   "src/islands/partes/VistaPregunta.tsx": {
@@ -432,9 +432,9 @@
     "semantic_hash": ""
   },
   "src/lib/sesion-prueba.ts": {
-    "mtime": 1796599899.2399566,
-    "seen": 1796605223.734014,
-    "ast_hash": "ab20ffa9c4ddcb367a8d3f6a497dbd84",
+    "mtime": 1797302590.1713097,
+    "seen": 1797303045.1535084,
+    "ast_hash": "178a9d540fe3bb9199b6122c4a66d797",
     "semantic_hash": ""
   },
   "tests/e2e/prueba.spec.ts": {
@@ -450,15 +450,15 @@
     "semantic_hash": ""
   },
   "tests/unit/sesion-prueba.test.ts": {
-    "mtime": 1796599899.310818,
-    "seen": 1796605223.7343116,
-    "ast_hash": "b019714e738b7cc8c1b0f9660bc73b7e",
+    "mtime": 1797302555.9343584,
+    "seen": 1797303045.1708088,
+    "ast_hash": "c0398509b511f46bafadb71f28832163",
     "semantic_hash": ""
   },
   "src/islands/Cuestionario.tsx": {
-    "mtime": 1796599899.2097166,
-    "seen": 1796605223.7339056,
-    "ast_hash": "544721c2c56966d26090894ea0be8a69",
+    "mtime": 1797302667.9155202,
+    "seen": 1797303045.148182,
+    "ast_hash": "d04b12ff87e335fae82b15d3156a48f9",
     "semantic_hash": ""
   },
   "src/lib/cuestionario.ts": {
@@ -468,9 +468,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/cuestionario.spec.ts": {
-    "mtime": 1796599899.2974894,
-    "seen": 1796605223.734147,
-    "ast_hash": "d49b6ff4a767119fd06626b4f5febd2b",
+    "mtime": 1797302987.182826,
+    "seen": 1797303045.1614075,
+    "ast_hash": "143d260270ee3a122a0018e1cb2840f3",
     "semantic_hash": ""
   },
   "tests/unit/cuestionario.test.ts": {
@@ -3033,6 +3033,24 @@
     "mtime": 1797291650.8009675,
     "seen": 1797292021.7393708,
     "ast_hash": "193681d5c7e915c849dba9e48cce0c3b",
+    "semantic_hash": ""
+  },
+  "src/islands/partes/Cronometro.tsx": {
+    "mtime": 1797302662.1042194,
+    "seen": 1797303045.1489198,
+    "ast_hash": "06284b62342f82c010a076fd15b93f83",
+    "semantic_hash": ""
+  },
+  "src/lib/tiempo.ts": {
+    "mtime": 1797302537.1002893,
+    "seen": 1797303045.1535115,
+    "ast_hash": "48e4fb0dd92fa60b18db075cee11d90c",
+    "semantic_hash": ""
+  },
+  "tests/unit/tiempo.test.ts": {
+    "mtime": 1797302555.798573,
+    "seen": 1797303045.1708121,
+    "ast_hash": "c09d73121fdfbdbd1c5ff384f3d21522",
     "semantic_hash": ""
   },
   "package-lock.json": {
