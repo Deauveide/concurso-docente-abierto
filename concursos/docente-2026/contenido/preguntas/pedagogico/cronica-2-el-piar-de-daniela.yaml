@@ -2,7 +2,7 @@ titulo: "El PIAR de Daniela en el nuevo colegio"
 componente: pedagogico
 fuentes: [decreto-1421-2017, decreto-1075-2015]
 estado: verificado-contra-fuente
-verificado_en: 2026-12-12
+verificado_en: 2026-12-15
 elaborado_con: ia
 ejes: [planeacion-y-organizacion]
 contextos: [urbano, discapacidad-inclusion]
@@ -11,7 +11,7 @@ dificultad: 3
 enunciado: "¿Qué corresponde hacer con el PIAR de Daniela en el nuevo colegio?"
 opciones:
   - id: a
-    texto: "Elaborarle uno nuevo en los 30 días siguientes a su llegada, con sus docentes, la docente de apoyo, la familia y Daniela, y firmar el acta."
+    texto: "Hacerle uno nuevo en los 30 días tras su llegada, con sus docentes, la docente de apoyo, la familia y Daniela, y firmar el acta de acuerdo."
     justificacion: "Ese plazo es para otro caso: el término no mayor a 30 días se contempla cuando un estudiante «se vincule al sistema educativo de manera extemporánea» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, parágrafo 1, en la Sección 2 subrogada por el Decreto 1421 de 2017, art. 1). Daniela no entra al sistema: viene trasladada con su historia escolar, y para el traslado la norma dice que la institución receptora «deberá actualizar el PIAR al nuevo contexto escolar» (parágrafo 2), no empezar uno desde cero. Los participantes y el acta son los correctos; lo que falla es el procedimiento."
   - id: b
     texto: "Que Rafael y la familia lo ajusten en una reunión y empiece a regir ya, sin esperar a firmar un acta, para que los apoyos no se demoren."
