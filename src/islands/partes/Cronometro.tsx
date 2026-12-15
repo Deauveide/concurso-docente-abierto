@@ -45,7 +45,8 @@ export function Cronometro({ desde }: { desde: number }): JSX.Element {
           {formatearCronometro(ahora - desde)}
         </span>
       )}
-      <button type="button" class="cronometro-boton" aria-pressed={oculto} onClick={alternar}>
+      {/* Sin aria-pressed: la etiqueta ya dice la acción, y con ella el lector leería el estado al revés. */}
+      <button type="button" class="cronometro-boton" onClick={alternar}>
         {oculto ? 'Mostrar cronómetro' : 'Ocultar cronómetro'}
       </button>
     </div>

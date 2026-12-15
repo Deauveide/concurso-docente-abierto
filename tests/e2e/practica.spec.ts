@@ -125,7 +125,8 @@ test.describe('práctica por componente', () => {
     await expect(page.getByRole('timer')).toBeVisible();
     await expect(page.getByRole('timer')).toHaveText(/^\d+:\d{2}$/);
     const boton = page.getByRole('button', { name: 'Ocultar cronómetro' });
-    await expect(boton).toHaveAttribute('aria-pressed', 'false');
+    // La etiqueta dice la acción; con aria-pressed el lector de pantalla leería el estado al revés.
+    await expect(boton).not.toHaveAttribute('aria-pressed');
 
     const resultado = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
@@ -159,7 +160,7 @@ test.describe('práctica por componente', () => {
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
     await page.getByRole('button', { name: 'Ocultar cronómetro' }).click();
     await expect(page.getByRole('timer')).toHaveCount(0);
-    await expect(page.getByRole('button', { name: 'Mostrar cronómetro' })).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.getByRole('button', { name: 'Mostrar cronómetro' })).not.toHaveAttribute('aria-pressed');
 
     await page.reload();
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
