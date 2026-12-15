@@ -260,6 +260,11 @@ describe('sugerirPlan: velocidad', () => {
     expect(velocidad(base)).toHaveLength(0);
   });
 
+  it('con una meta de cero o negativa no sale ninguna', () => {
+    expect(velocidad({ ...base, meta: 0, ritmo: ritmos({ pedagogico: 4 }) })).toHaveLength(0);
+    expect(velocidad({ ...base, meta: -1, ritmo: ritmos({ pedagogico: 4 }) })).toHaveLength(0);
+  });
+
   it('va después de la práctica', () => {
     const tipos = sugerirPlan({ ...base, ritmo: ritmos({ pedagogico: 4 }) }).map((a) => a.tipo);
     expect(tipos.indexOf('velocidad')).toBe(tipos.indexOf('practica') + 1);

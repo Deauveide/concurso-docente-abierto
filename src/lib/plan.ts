@@ -118,7 +118,8 @@ export function sugerirPlan(e: EntradaPlan): Accion[] {
 /** A lo sumo una acción: práctica de velocidad para el componente que más pasa la meta de tiempo. */
 function accionDeVelocidad(e: EntradaPlan): Accion | null {
   const { ritmo, meta } = e;
-  if (!ritmo || meta === undefined) return null;
+  // Una meta de cero o negativa no tiene sentido: no se sugiere nada en vez de comparar contra ella.
+  if (!ritmo || meta === undefined || meta <= 0) return null;
   let lento: ComponentePractica | null = null;
   let minutos = meta;
   for (const c of COMPONENTES_PRACTICA) {
