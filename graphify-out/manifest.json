@@ -216,9 +216,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/accesibilidad.spec.ts": {
-    "mtime": 1797307888.8662727,
-    "seen": 1797318801.7904823,
-    "ast_hash": "4a4afa5fa5f0d7ce7572108763853a66",
+    "mtime": 1797320654.1881678,
+    "seen": 1797321464.5386384,
+    "ast_hash": "2c53b2686dd9aea433ee28fea66280ba",
     "semantic_hash": ""
   },
   "tests/e2e/sin-conexion.spec.ts": {
@@ -1818,9 +1818,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/aprende/razonamiento-cuantitativo/que-evalua.mdx": {
-    "mtime": 1796599898.507238,
-    "seen": 1796605223.7343926,
-    "ast_hash": "6d302b8c61f9007574414d817f2ca03e",
+    "mtime": 1797321103.4128847,
+    "seen": 1797321464.5739799,
+    "ast_hash": "1239da206060eea2e0aa71ddb6d749d5",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/lecciones/ruta/antecedentes.mdx": {
@@ -3099,6 +3099,12 @@
     "mtime": 1797319333.82302,
     "seen": 1797320311.2353663,
     "ast_hash": "cbc4353684df198887c341f190135354",
+    "semantic_hash": ""
+  },
+  "concursos/docente-2026/contenido/lecciones/aprende/razonamiento-cuantitativo/atajos-de-calculo.mdx": {
+    "mtime": 1797321077.3295753,
+    "seen": 1797321464.573975,
+    "ast_hash": "00bfd1fd4f76b3fd50020043b245f8cc",
     "semantic_hash": ""
   },
   "package-lock.json": {
