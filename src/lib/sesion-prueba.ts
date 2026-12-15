@@ -2,7 +2,7 @@ import { z } from 'astro/zod';
 import { PAQUETE } from '@concurso/paquete';
 import type { ModoPrueba } from './prueba';
 import { claveCronometroOculto } from './tiempo';
-import { claveCalculo } from './calculo-rapido';
+import { claveCalculo } from './clave-calculo';
 
 /** Prueba en curso guardada en localStorage para sobrevivir a una recarga. */
 export interface SesionPrueba {

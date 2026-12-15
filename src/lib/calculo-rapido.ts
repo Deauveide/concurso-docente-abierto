@@ -1,6 +1,7 @@
 import { z } from 'astro/zod';
 import { barajar, hashTexto } from './azar';
 import { formatearNumero } from './numeros';
+import { claveCalculo } from './clave-calculo';
 
 /*
  * Cálculo rápido: ejercicios generados con parámetros, correctos por construcción.
@@ -1821,9 +1822,7 @@ const esquemaProgreso = z.object({
   rondas: z.array(esquemaRonda),
 });
 
-export function claveCalculo(prefijo: string): string {
-  return `${prefijo}:calculo-rapido:v1`;
-}
+export { claveCalculo };
 
 function progresoInicial(): ProgresoCalculo {
   return { nivel: 1, rondas: [] };

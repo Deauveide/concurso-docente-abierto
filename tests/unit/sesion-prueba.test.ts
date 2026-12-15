@@ -1,5 +1,7 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { claveCalculo } from '../../src/lib/calculo-rapido';
+import { claveCalculo as claveCalculoLigera } from '../../src/lib/clave-calculo';
 import { claveCronometroOculto } from '../../src/lib/tiempo';
 import { PAQUETE } from '@concurso/paquete';
 import {
@@ -183,5 +185,17 @@ describe('tiempos de la sesión', () => {
     const a = almacenFalso({ [claveCalculo(PAQUETE.almacen.prefijoClaves)]: '{}', otra: 'x' });
     borrarSesiones(a);
     expect([...a.mapa.keys()]).toEqual(['otra']);
+  });
+});
+
+describe('lo que carga la sesión de prueba', () => {
+  it('no importa el generador del cálculo rápido: Prueba y Mi ruta no deben descargarlo', () => {
+    const fuente = readFileSync('src/lib/sesion-prueba.ts', 'utf8');
+    expect(fuente).not.toMatch(/from '\.\/calculo-rapido'/);
+    expect(fuente).toMatch(/from '\.\/clave-calculo'/);
+  });
+
+  it('la clave del cálculo rápido es la misma desde los dos módulos', () => {
+    expect(claveCalculoLigera('cd')).toBe(claveCalculo('cd'));
   });
 });
