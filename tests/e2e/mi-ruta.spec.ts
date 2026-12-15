@@ -35,6 +35,42 @@ async function practicar(page: Page, componente: string, acertar: boolean) {
   }
 }
 
+/** Siembra en IndexedDB 6 intentos de `componente` de `ms` milisegundos y el diagnóstico hecho, y recarga. */
+async function sembrarRitmo(page: Page, componente: string, ms: number) {
+  await abrir(page);
+  await page.evaluate(
+    ([c, duracion]) =>
+      new Promise<void>((resolve, reject) => {
+        const pedido = indexedDB.open('cd-progreso');
+        pedido.onerror = () => reject(pedido.error);
+        pedido.onsuccess = () => {
+          const tx = pedido.result.transaction('datos', 'readwrite');
+          const almacen = tx.objectStore('datos');
+          const intentos = [1, 2, 3, 4, 5, 6].map((n) => ({
+            preguntaId: `${c}/sembrada-${n}`,
+            componente: c,
+            opcion: 'a',
+            correcta: true,
+            fecha: '2026-11-20',
+            instante: 1_000 + n,
+            modo: 'practica',
+            duracionMs: duracion,
+          }));
+          almacen.put(intentos, 'intentos:v1');
+          almacen.put(
+            [{ sesion: 'd1', fecha: '2026-11-20', instante: 900, porComponente: [{ componente: c, correctas: 3, total: 6 }] }],
+            'diagnosticos:v1'
+          );
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+      }),
+    [componente, ms] as const
+  );
+  await page.reload();
+  await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+}
+
 async function sinViolaciones(page: Page) {
   const resultado = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
@@ -70,7 +106,7 @@ test.describe('Mi ruta', () => {
   test('después de practicar se ve el avance', async ({ page }) => {
     await practicar(page, 'lectura-critica', true);
     await page.goto('./entrenar/');
-    const fila = page.getByRole('listitem').filter({ hasText: 'Lectura crítica' });
+    const fila = page.locator('.lista-dominio').getByRole('listitem').filter({ hasText: 'Lectura crítica' });
     await expect(fila).toContainText('Sin datos todavía (3 de 5 preguntas)');
   });
 
@@ -190,7 +226,7 @@ test.describe('Mi ruta', () => {
   test('borrar mi progreso pide confirmación y vacía el avance', async ({ page }) => {
     await practicar(page, 'lectura-critica', true);
     await abrir(page);
-    const fila = page.getByRole('listitem').filter({ hasText: 'Lectura crítica' });
+    const fila = page.locator('.lista-dominio').getByRole('listitem').filter({ hasText: 'Lectura crítica' });
     await expect(fila).toContainText('(3 de 5 preguntas)');
 
     await page.getByRole('button', { name: 'Borrar mi progreso' }).click();
@@ -249,6 +285,30 @@ test.describe('Mi ruta', () => {
     });
     await abrir(page);
     await expect(page.getByText(/Antecedentes: entre .+ y .+ de 100 según tu calculadora\./)).toBeVisible();
+  });
+
+  test('Mi ruta muestra el ritmo y sugiere velocidad', async ({ page }) => {
+    await sembrarRitmo(page, 'razonamiento-cuantitativo', 180_000);
+    await expect(page.getByText('Razonamiento cuantitativo: 3 min por pregunta · meta 2')).toBeVisible();
+    await expect(page.getByText('Pedagogía y normativa: aún no hay tiempos suficientes')).toBeVisible();
+    const enlaceVelocidad = page.getByRole('link', { name: /Haz una ronda de cálculo rápido: vas a 3 min por pregunta y la meta es 2\./ });
+    await expect(enlaceVelocidad).toHaveAttribute('href', /calculo-rapido\/$/);
+    await enlaceVelocidad.click();
+    await expect(page).toHaveURL(/entrenar\/calculo-rapido\/$/);
+  });
+
+  test('la sugerencia de velocidad de otro componente abre la prueba escrita', async ({ page }) => {
+    await sembrarRitmo(page, 'pedagogico', 240_000);
+    await expect(page.getByText('Pedagogía y normativa: 4 min por pregunta · meta 2')).toBeVisible();
+    await page.getByRole('link', { name: /Haz un cuestionario con tiempo de Pedagogía y normativa/ }).click();
+    await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+    await expect(page.getByRole('radio', { name: 'Prueba escrita' })).toBeChecked();
+    await expect(
+      page.getByRole('group', { name: 'Pedagogía y normativa', exact: true }).getByRole('checkbox', { name: 'Incluir Pedagogía y normativa' })
+    ).toBeChecked();
+    await expect(
+      page.getByRole('group', { name: 'Lectura crítica', exact: true }).getByRole('checkbox', { name: 'Incluir Lectura crítica' })
+    ).not.toBeChecked();
   });
 
   test('sin violaciones WCAG', async ({ page }) => {

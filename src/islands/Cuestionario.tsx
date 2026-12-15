@@ -81,17 +81,24 @@ function ejesEfectivos(ejes: SeleccionEjes): SeleccionEjes {
   return efectivos;
 }
 
-/** Componente y eje que llegan en la dirección (`?componente=…&eje=…`), si ambos son válidos. */
+/**
+ * Lo que llega en la dirección (`?componente=…&eje=…&modo=…`): un componente válido, su eje si es válido
+ * (si no, se ignora) y el modo. `modo=prueba` abre «Prueba escrita». Sin componente válido, `null`.
+ */
 export function seleccionDeDireccion(
   consulta: string
-): { componente: ComponentePractica; eje: string } | null {
+): { componente: ComponentePractica; eje: string | null; modo: 'retroalimentacion' | 'prueba' | null } | null {
   const params = new URLSearchParams(consulta);
   const componente = COMPONENTES_PRACTICA.find((c) => c === params.get('componente'));
+  if (!componente) return null;
   const eje = params.get('eje');
-  if (!componente || !eje) return null;
-  return EJES_REFERENCIA.porComponente[componente].some((e) => e.id === eje)
-    ? { componente, eje }
-    : null;
+  const ejeValido = eje !== null && EJES_REFERENCIA.porComponente[componente].some((e) => e.id === eje);
+  const modo = params.get('modo');
+  return {
+    componente,
+    eje: ejeValido ? eje : null,
+    modo: modo === 'prueba' || modo === 'retroalimentacion' ? modo : null,
+  };
 }
 
 /** Isla del cuestionario a medida (Decisión 16). */
@@ -136,7 +143,8 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
     const deLaDireccion = seleccionDeDireccion(window.location.search);
     if (deLaDireccion) {
       setComponentes([deLaDireccion.componente]);
-      setEjes({ [deLaDireccion.componente]: [deLaDireccion.eje] });
+      if (deLaDireccion.eje) setEjes({ [deLaDireccion.componente]: [deLaDireccion.eje] });
+      if (deLaDireccion.modo === 'prueba') setModo('prueba-escrita');
     }
     Promise.all([cargarBancos(), obtenerProgreso()])
       .then(([lista, prog]) => {

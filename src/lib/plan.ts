@@ -4,9 +4,10 @@ import { diasEntre, formatearFecha } from './fechas';
 import { nombreComponente } from './nombres';
 import { formatearNumero } from './numeros';
 import type { Dominio } from './dominio';
+import { formatearMinutos, type Ritmo } from './ritmo';
 
 export interface Accion {
-  tipo: 'diagnostico' | 'repaso' | 'practica' | 'cuestionario' | 'simulacro';
+  tipo: 'diagnostico' | 'repaso' | 'practica' | 'cuestionario' | 'simulacro' | 'velocidad';
   texto: string;
   /** Ruta interna sin el prefijo `base`; puede llevar una consulta (`?componente=…`). */
   ruta: string;
@@ -29,6 +30,12 @@ export interface EntradaPlan {
   ejeARepasar?: EjePorRepasar | null;
   /** Porcentaje por componente en el diagnóstico más reciente (`porcentajeDiagnostico`). */
   diagnostico?: Partial<Record<ComponentePractica, number>>;
+  /** Minutos por pregunta de cada componente (`calcularRitmo`). */
+  ritmo?: Record<ComponentePractica, Ritmo>;
+  /** Minutos por pregunta que el paquete propone como meta. */
+  meta?: number;
+  /** El paquete ofrece el modo de cálculo rápido. */
+  calculoRapido?: boolean;
 }
 
 const DIAS_ENTRE_SIMULACROS = 14;
@@ -83,6 +90,9 @@ export function sugerirPlan(e: EntradaPlan): Accion[] {
     componente: elegido,
   });
 
+  const velocidad = accionDeVelocidad(e);
+  if (velocidad) acciones.push(velocidad);
+
   if (e.ejeARepasar) {
     acciones.push({
       tipo: 'cuestionario',
@@ -103,6 +113,37 @@ export function sugerirPlan(e: EntradaPlan): Accion[] {
     });
   }
   return acciones;
+}
+
+/** A lo sumo una acción: práctica de velocidad para el componente que más pasa la meta de tiempo. */
+function accionDeVelocidad(e: EntradaPlan): Accion | null {
+  const { ritmo, meta } = e;
+  if (!ritmo || meta === undefined) return null;
+  let lento: ComponentePractica | null = null;
+  let minutos = meta;
+  for (const c of COMPONENTES_PRACTICA) {
+    const r = ritmo[c];
+    if (r.estado === 'con-datos' && r.minutosPorPregunta > minutos) {
+      lento = c;
+      minutos = r.minutosPorPregunta;
+    }
+  }
+  if (lento === null) return null;
+  const cifras = `vas a ${formatearMinutos(minutos)} min por pregunta y la meta es ${formatearNumero(meta)}.`;
+  if (lento === 'razonamiento-cuantitativo' && e.calculoRapido) {
+    return {
+      tipo: 'velocidad',
+      texto: `Haz una ronda de cálculo rápido: ${cifras}`,
+      ruta: '/entrenar/calculo-rapido/',
+      componente: lento,
+    };
+  }
+  return {
+    tipo: 'velocidad',
+    texto: `Haz un cuestionario con tiempo de ${nombreComponente(lento, AREA_ACTIVA)}: ${cifras}`,
+    ruta: `/entrenar/cuestionario/?componente=${lento}&modo=prueba`,
+    componente: lento,
+  };
 }
 
 const AVISO = 'estimación no oficial';

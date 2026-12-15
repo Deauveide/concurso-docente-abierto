@@ -12,6 +12,7 @@ import {
 import { tarjetasPendientes } from '../lib/repaso';
 import { calcularDominio, calcularDominioPorEje, porcentajeDiagnostico } from '../lib/dominio';
 import { sugerirPlan, textoCuentaRegresiva, type EjePorRepasar } from '../lib/plan';
+import { calcularRitmo, textoRitmo } from '../lib/ritmo';
 import { fechaColombia } from '../lib/fechas';
 import { formatearNumero } from '../lib/numeros';
 import { enlace } from '../lib/rutas';
@@ -21,6 +22,7 @@ import {
   AREA_ACTIVA,
   DOMINIO,
   EJES_REFERENCIA,
+  MINUTOS_POR_PREGUNTA,
   NUEVAS_POR_DIA,
   UMBRAL_REPASO_EJE,
 } from '@concurso/entrenamiento';
@@ -93,6 +95,7 @@ export function MiRuta(): JSX.Element {
     () => porcentajeDiagnostico(intentos, diagnosticos),
     [intentos, diagnosticos]
   );
+  const ritmo = useMemo(() => calcularRitmo(intentos), [intentos]);
   const ejesPorRepasar = useMemo<(EjePorRepasar & { porcentaje: number })[]>(() => {
     if (!carga) return [];
     const porEje = calcularDominioPorEje(intentos, carga.ejesDePregunta);
@@ -148,6 +151,9 @@ export function MiRuta(): JSX.Element {
     hoyISO: carga.hoy,
     ejeARepasar: ejesPorRepasar[0] ?? null,
     diagnostico,
+    ritmo,
+    meta: MINUTOS_POR_PREGUNTA,
+    calculoRapido: PAQUETE.json.capacidades.calculoRapido,
   });
   const { pesoEscrita, examenEstimadoInicio } = PAQUETE.prueba;
   const peso = pesoEscrita === null ? null : Math.round(pesoEscrita * 100);
@@ -198,6 +204,17 @@ export function MiRuta(): JSX.Element {
           El dominio es el porcentaje de aciertos en tus últimas {DOMINIO.ventana} preguntas
           distintas de cada componente; si repites una pregunta, cuenta tu respuesta más reciente.
           Se muestra desde {DOMINIO.minimo} preguntas.
+        </p>
+
+        <h3 id="mr-ritmo">Ritmo</h3>
+        <ul aria-labelledby="mr-ritmo" class="lista-ritmo">
+          {COMPONENTES_PRACTICA.map((c) => (
+            <li key={c}>{textoRitmo(nombreComponente(c, AREA_ACTIVA), ritmo[c], MINUTOS_POR_PREGUNTA)}</li>
+          ))}
+        </ul>
+        <p class="ayuda">
+          El ritmo es el promedio de minutos por pregunta en tus últimas {DOMINIO.ventana} respuestas
+          con tiempo medido; se muestra desde {DOMINIO.minimo}. Las que tardaron más de 15 minutos no cuentan.
         </p>
 
         <h3 id="mr-ejes">Ejes por repasar</h3>

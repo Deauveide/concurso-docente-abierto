@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { crearAzar } from '../../src/lib/azar';
 import type { BancoComponente, PreguntaPublica } from '../../src/lib/banco';
 import type { ComponentePractica } from '../../src/lib/esquemas';
+import { seleccionDeDireccion } from '../../src/islands/Cuestionario';
 import {
   disponibles,
   filtrarBancos,
@@ -157,5 +158,36 @@ describe('disponibles', () => {
   it('cuenta las preguntas de los bancos', () => {
     expect(disponibles(bancos)).toBe(7);
     expect(disponibles([])).toBe(0);
+  });
+});
+
+describe('seleccionDeDireccion', () => {
+  it('componente y modo de prueba, sin eje', () => {
+    expect(seleccionDeDireccion('?componente=pedagogico&modo=prueba')).toEqual({
+      componente: 'pedagogico',
+      eje: null,
+      modo: 'prueba',
+    });
+  });
+
+  it('un eje inválido se ignora', () => {
+    expect(seleccionDeDireccion('?componente=pedagogico&eje=inventado')).toEqual({
+      componente: 'pedagogico',
+      eje: null,
+      modo: null,
+    });
+  });
+
+  it('un componente inválido da null', () => {
+    expect(seleccionDeDireccion('?componente=inventado')).toBeNull();
+    expect(seleccionDeDireccion('')).toBeNull();
+  });
+
+  it('con componente y eje válidos devuelve los dos', () => {
+    expect(seleccionDeDireccion('?componente=pedagogico&eje=pedagogia-y-didactica')).toEqual({
+      componente: 'pedagogico',
+      eje: 'pedagogia-y-didactica',
+      modo: null,
+    });
   });
 });

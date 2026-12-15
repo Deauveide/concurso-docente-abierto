@@ -251,11 +251,31 @@ test.describe('cuestionario a medida', () => {
     );
   });
 
+  test('un eje inválido se ignora y queda el componente', async ({ page }) => {
+    await page.goto('./entrenar/cuestionario/?componente=pedagogico&eje=inventado');
+    await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+    for (const nombre of NOMBRES) {
+      const casilla = grupoComponente(page, nombre).getByRole('checkbox', { name: `Incluir ${nombre}` });
+      if (nombre === 'Pedagogía y normativa') await expect(casilla).toBeChecked();
+      else await expect(casilla).not.toBeChecked();
+    }
+    await expect(page.getByRole('radio', { name: 'Retroalimentación' })).toBeChecked();
+  });
+
+  test('modo=prueba en la dirección abre en Prueba escrita con solo ese componente', async ({ page }) => {
+    await page.goto('./entrenar/cuestionario/?componente=pedagogico&modo=prueba');
+    await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+    await expect(page.getByRole('radio', { name: 'Prueba escrita' })).toBeChecked();
+    for (const nombre of NOMBRES) {
+      const casilla = grupoComponente(page, nombre).getByRole('checkbox', { name: `Incluir ${nombre}` });
+      if (nombre === 'Pedagogía y normativa') await expect(casilla).toBeChecked();
+      else await expect(casilla).not.toBeChecked();
+    }
+  });
+
   test('ignora un componente o un eje inválido en la dirección', async ({ page }) => {
     for (const consulta of [
       '?componente=inventado&eje=pedagogia-y-didactica',
-      '?componente=pedagogico&eje=inventado',
-      '?componente=lectura-critica&eje=pedagogia-y-didactica',
     ]) {
       await page.goto(`./entrenar/cuestionario/${consulta}`);
       await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
