@@ -216,15 +216,15 @@
     "semantic_hash": ""
   },
   "tests/e2e/accesibilidad.spec.ts": {
-    "mtime": 1795622749.2878666,
-    "seen": 1796584217.2729146,
-    "ast_hash": "d0b7b688243a21269176f44c5fe8429f",
+    "mtime": 1797307888.8662727,
+    "seen": 1797318801.7904823,
+    "ast_hash": "4a4afa5fa5f0d7ce7572108763853a66",
     "semantic_hash": ""
   },
   "tests/e2e/sin-conexion.spec.ts": {
-    "mtime": 1795622749.3374293,
-    "seen": 1796584217.2729764,
-    "ast_hash": "9179eab4a993b30f56a4c0220989090f",
+    "mtime": 1797307957.2840314,
+    "seen": 1797318801.7955225,
+    "ast_hash": "91347248944e53720b816212ffa75860",
     "semantic_hash": ""
   },
   "public/icono.svg": {
@@ -432,9 +432,9 @@
     "semantic_hash": ""
   },
   "src/lib/sesion-prueba.ts": {
-    "mtime": 1797302590.1713097,
-    "seen": 1797303045.1535084,
-    "ast_hash": "178a9d540fe3bb9199b6122c4a66d797",
+    "mtime": 1797307742.219266,
+    "seen": 1797318801.7774498,
+    "ast_hash": "4866c0423c0543d2f8c2660e76f28d27",
     "semantic_hash": ""
   },
   "tests/e2e/prueba.spec.ts": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "tests/unit/sesion-prueba.test.ts": {
-    "mtime": 1797302555.9343584,
-    "seen": 1797303045.1708088,
-    "ast_hash": "c0398509b511f46bafadb71f28832163",
+    "mtime": 1797307778.0232372,
+    "seen": 1797318801.8033004,
+    "ast_hash": "5011bf7ddd142270d312e92a91e44270",
     "semantic_hash": ""
   },
   "src/islands/Cuestionario.tsx": {
@@ -552,9 +552,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/paquete.json": {
-    "mtime": 1796668224.3604891,
-    "seen": 1796669317.5613222,
-    "ast_hash": "0edc17252ba33290594b84e6f7f01d17",
+    "mtime": 1797307742.135156,
+    "seen": 1797318801.7379682,
+    "ast_hash": "4194561c2a75a737f771e611cd90eca3",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paquete.ts": {
@@ -570,15 +570,15 @@
     "semantic_hash": ""
   },
   "src/motor/paquete.ts": {
-    "mtime": 1796668224.5187802,
-    "seen": 1796669317.575267,
-    "ast_hash": "dd17614478d9e4afb9e23f4c6d38e496",
+    "mtime": 1797307742.081452,
+    "seen": 1797318801.7830083,
+    "ast_hash": "f60e721ec46f71eed3bace498f4b4f2f",
     "semantic_hash": ""
   },
   "tests/unit/elegir-paquete.test.ts": {
-    "mtime": 1796668224.583156,
-    "seen": 1796669317.585777,
-    "ast_hash": "8902133cb02516dab4e966d7463d86ce",
+    "mtime": 1797307683.4688523,
+    "seen": 1797318801.7984233,
+    "ast_hash": "b6d92a32fa15c4161d8c2b4d33cbbc72",
     "semantic_hash": ""
   },
   "concursos/docente-2026/contenido/casos/competencias-blandas/el-agua-de-la-quebrada.yaml": {
@@ -2106,15 +2106,15 @@
     "semantic_hash": ""
   },
   "src/motor/esquema-paquete.mjs": {
-    "mtime": 1796668224.47306,
-    "seen": 1796669317.5749614,
-    "ast_hash": "faefde89f5b48e7f91000d6bec909ea4",
+    "mtime": 1797307742.075327,
+    "seen": 1797318801.7787616,
+    "ast_hash": "02389bb1e0221fbcae5b769065ce05f5",
     "semantic_hash": ""
   },
   "src/motor/paginas-del-motor.mjs": {
-    "mtime": 1796668224.4740605,
-    "seen": 1796669317.5749638,
-    "ast_hash": "0d328348d41c771d5cc7c0ae73db50e4",
+    "mtime": 1797307742.1331036,
+    "seen": 1797318801.7787693,
+    "ast_hash": "a7cfbb23cac5b0d5318d32c901fa5f59",
     "semantic_hash": ""
   },
   "src/motor/paginas/aprende/[...slug].astro": {
@@ -2148,9 +2148,9 @@
     "semantic_hash": ""
   },
   "src/motor/paginas/entrenar/index.astro": {
-    "mtime": 1796668224.4961538,
-    "seen": 1796669317.5752542,
-    "ast_hash": "da29e6016f6c74b219ae328d0bbedae5",
+    "mtime": 1797318704.885394,
+    "seen": 1797318801.7817771,
+    "ast_hash": "4d75e6d26ba3c928059c01f37156bb6d",
     "semantic_hash": ""
   },
   "src/motor/paginas/entrenar/practica/[componente].astro": {
@@ -2214,9 +2214,9 @@
     "semantic_hash": ""
   },
   "tests/unit/paginas-del-motor.test.ts": {
-    "mtime": 1796668224.5876772,
-    "seen": 1796669317.5871263,
-    "ast_hash": "a8848489d7bd6254c22002982ee325e9",
+    "mtime": 1797307683.4730225,
+    "seen": 1797318801.7995813,
+    "ast_hash": "f9be943314f5241d07a3a1ea4b84a858",
     "semantic_hash": ""
   },
   "playwright.paquetes.config.ts": {
@@ -3063,6 +3063,30 @@
     "mtime": 1797306776.9039576,
     "seen": 1797307121.3983047,
     "ast_hash": "23a2aa28f7684d688ca19456a1eaa68d",
+    "semantic_hash": ""
+  },
+  "src/islands/CalculoRapido.tsx": {
+    "mtime": 1797307840.945037,
+    "seen": 1797318801.7545288,
+    "ast_hash": "5240335f515c5c270ec15b5c1c9dce79",
+    "semantic_hash": ""
+  },
+  "src/motor/paginas/entrenar/calculo-rapido.astro": {
+    "mtime": 1797307841.0265813,
+    "seen": 1797318801.781141,
+    "ast_hash": "ee6bbef5b027698c219284cdaf96b2e9",
+    "semantic_hash": ""
+  },
+  "tests/e2e/calculo-rapido.spec.ts": {
+    "mtime": 1797307888.7528355,
+    "seen": 1797318801.7923033,
+    "ast_hash": "8238648603204a3e8b770e13ec55e49e",
+    "semantic_hash": ""
+  },
+  "tests/unit/datos/paquetes/calculo-sin-entrenar/concursos/calculo/paquete.json": {
+    "mtime": 1797307682.6429994,
+    "seen": 1797318801.796939,
+    "ast_hash": "b4b492d65d8d4b21a4b95a2b4dd72208",
     "semantic_hash": ""
   },
   "package-lock.json": {
