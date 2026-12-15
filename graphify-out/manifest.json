@@ -312,9 +312,9 @@
     "semantic_hash": ""
   },
   "src/lib/seleccion.ts": {
-    "mtime": 1795622749.2141886,
-    "seen": 1796584217.2728205,
-    "ast_hash": "b2a7353d38cd5edf8323a7eee0159ec1",
+    "mtime": 1797301516.9104543,
+    "seen": 1797301782.469082,
+    "ast_hash": "f0d7df21d40d2c66b80da8c21f270f18",
     "semantic_hash": ""
   },
   "tests/e2e/aprende.spec.ts": {
@@ -384,9 +384,9 @@
     "semantic_hash": ""
   },
   "tests/unit/seleccion.test.ts": {
-    "mtime": 1795622749.4279432,
-    "seen": 1796584217.2730572,
-    "ast_hash": "19aaecbaf9e1b43fb9e142a2578a5dfe",
+    "mtime": 1797301486.2120843,
+    "seen": 1797301782.4942582,
+    "ast_hash": "a9284ec3e0a541691045f8a528940137",
     "semantic_hash": ""
   },
   "src/islands/Repaso.tsx": {
@@ -414,9 +414,9 @@
     "semantic_hash": ""
   },
   "src/islands/Prueba.tsx": {
-    "mtime": 1796599899.2132437,
-    "seen": 1796605223.7339191,
-    "ast_hash": "34660159afb7ebb2cac91fd0851a105c",
+    "mtime": 1797301538.7384262,
+    "seen": 1797301782.4593837,
+    "ast_hash": "48e87b1843fa9f7dece9d48b2db767d8",
     "semantic_hash": ""
   },
   "src/islands/partes/VistaPregunta.tsx": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/prueba.spec.ts": {
-    "mtime": 1796599899.301518,
-    "seen": 1796605223.734186,
-    "ast_hash": "196c4f39ade20eee7e4b2079d31c9642",
+    "mtime": 1797301517.3008704,
+    "seen": 1797301782.4871519,
+    "ast_hash": "da8bf1f04e863cad066ba4fbd186328c",
     "semantic_hash": ""
   },
   "tests/unit/prueba.test.ts": {
@@ -546,9 +546,9 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/entrenamiento.ts": {
-    "mtime": 1796668224.3569698,
-    "seen": 1796669317.5577457,
-    "ast_hash": "492d62b39c29ccd1f47b0db9b5ae6afe",
+    "mtime": 1797301517.1717522,
+    "seen": 1797301782.4340644,
+    "ast_hash": "4d19f78357fa4e2e3f1485431712e615",
     "semantic_hash": ""
   },
   "concursos/docente-2026/paquete.json": {
@@ -2100,9 +2100,9 @@
     "semantic_hash": ""
   },
   "src/motor/entrenamiento.ts": {
-    "mtime": 1796668224.4710488,
-    "seen": 1796669317.5749586,
-    "ast_hash": "36f58d9cc67a7908494f1c7ef80643d2",
+    "mtime": 1797301517.1717522,
+    "seen": 1797301782.4699757,
+    "ast_hash": "63864c523cadb2fd1cd2fe9332554265",
     "semantic_hash": ""
   },
   "src/motor/esquema-paquete.mjs": {
