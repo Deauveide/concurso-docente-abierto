@@ -11,7 +11,7 @@ dificultad: 2
 enunciado: "En la columna, el párrafo que empieza «Se dirá que flexibilizar el calendario…» cumple la función de"
 opciones:
   - id: a
-    texto: "adelantarse a una crítica y mostrar por qué no derriba su propuesta."
+    texto: "adelantarse a una crítica previsible y mostrar por qué no derriba su propuesta."
     justificacion: "La autora formula lo que diría alguien en contra («Se dirá que…»), distingue proteger de acompañar y cierra diciendo que la escuela debe estar presente durante la cosecha: su propuesta sigue en pie. Comprender la función de una parte del texto es la evidencia 2.1 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
   - id: b
     texto: "presentar una segunda tesis que corrige la del primer párrafo."

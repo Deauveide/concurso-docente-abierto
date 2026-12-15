@@ -11,12 +11,12 @@ dificultad: 3
 enunciado: "¿Qué idea sobre la memoria de un lugar propone el cuento?"
 opciones:
   - id: a
-    texto: "Que la versión de los mayores, que recuerdan con más fidelidad, debería pesar más."
-    justificacion: "El cuento no da preferencia a ninguna versión: el río queda con el nombre de la abuela y con el del papá. La frase de la profesora rechaza que un recuerdo borre a otro."
+    texto: "Que conviene que cada familia conserve su propio nombre para el río, aunque en el mapa quede uno solo."
+    justificacion: "En el mapa del salón no queda un solo nombre: el río queda con los dos, el Arenoso y La Quebrada, y la profesora dice que «así se quedaban». El cuento no propone que cada familia guarde su nombre aparte, sino que los nombres convivan en el mismo mapa."
   - id: b
     texto: "Que un lugar puede tener más de un nombre solo si las familias se ponen de acuerdo."
     justificacion: "Toma la frase de la profesora y le cambia la condición: ella dice «si más de una gente lo quiere», no si se ponen de acuerdo. De hecho, la abuela y el papá nunca se ponen de acuerdo, y el río queda con los dos nombres."
   - id: c
-    texto: "Que la memoria se arma entre muchas voces y admite versiones que conviven sin anularse."
+    texto: "Que ningún nombre tiene por qué borrar a otro: un sitio puede llevar los de varias familias."
     justificacion: "Lo expresa la profesora («un lugar puede tener más de un nombre si más de una gente lo quiere») y lo confirma el río con dos nombres. Reconocer el contenido valorativo de un texto es la evidencia 3.3 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
 clave: c

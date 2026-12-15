@@ -11,12 +11,12 @@ dificultad: 1
 enunciado: "Según el texto, ¿cómo se define cuánto tiempo se dedica a la lengua nativa y cuánto al castellano en las escuelas de las comunidades?"
 opciones:
   - id: a
-    texto: "Lo decide cada docente, según la lengua que mejor dominen sus estudiantes."
-    justificacion: "Las docentes de la escuela descrita deciden cómo alfabetizar, pero el texto atribuye la distribución del tiempo a un acuerdo entre autoridades. Pasar lo que hace una escuela a la regla general es un error de lectura literal."
-  - id: b
     texto: "Lo fija el Ministerio de Cultura, que reconoce el wayuunaiki como factor de identidad."
     justificacion: "El texto cita al Ministerio de Cultura sobre el wayuunaiki, pero no le atribuye esa decisión. Mezclar dos datos cercanos del texto es un error de lectura literal."
+  - id: b
+    texto: "Lo deciden las familias con las docentes wayuu, según la lengua con la que los niños llegan a la escuela."
+    justificacion: "Las docentes de la escuela descrita deciden cómo alfabetizar, y es cierto que los niños llegan hablando wayuunaiki. Pero el texto atribuye la distribución del tiempo entre las lenguas a un acuerdo entre las autoridades educativas del Estado y las de las comunidades, no a las familias ni a las docentes. Pasar lo que hace una escuela a la regla general es un error de lectura literal."
   - id: c
-    texto: "Lo acuerdan el Estado y las autoridades de cada comunidad, sin que una parte decida sola."
-    justificacion: "Lo dice el primer párrafo, y coincide con la norma: la intensidad y las modalidades de enseñanza de la lengua nativa frente al castellano se determinan por acuerdo entre las autoridades educativas del Estado y las autoridades de las comunidades, en el marco de los procesos etnoeducativos (Ley 1381 de 2010, art. 20)."
+    texto: "Es un pacto entre el Estado y las autoridades propias de cada pueblo, no una decisión aislada."
+    justificacion: "El primer párrafo dice que eso «no lo decide una sola parte»: se acuerda entre las autoridades. Coincide con la norma: la intensidad y las modalidades de enseñanza de la lengua nativa frente al castellano se determinan por acuerdo entre las autoridades educativas del Estado y las autoridades de las comunidades, en el marco de los procesos etnoeducativos (Ley 1381 de 2010, art. 20)."
 clave: c

@@ -11,12 +11,12 @@ dificultad: 1
 enunciado: "En el cuento, ¿qué tarea propuso la profesora Maryuris con la grabadora?"
 opciones:
   - id: a
-    texto: "Que recogieran de boca de los mayores los nombres que antes tenían los lugares."
-    justificacion: "Lo dice el segundo párrafo: la tarea «no era para nosotros sino para los mayores» y consistía en preguntarles cómo se llamaban las cosas antes."
+    texto: "Que los mayores, y no los niños, quedaran grabados diciendo los nombres viejos de los sitios."
+    justificacion: "Lo dice el segundo párrafo: la profesora llegó con la grabadora y aclaró que la tarea «no era para nosotros sino para los mayores»: había que preguntarles cómo se llamaban las cosas antes. Por eso después se oye la voz de la abuela en la grabación."
   - id: b
     texto: "Que se grabaran leyendo en voz alta los nombres que iban a poner en el mapa."
     justificacion: "En el cuento no se graba a los estudiantes leyendo; se graba a los mayores contando. El mapa con los nombres se hace después, al final del año."
   - id: c
-    texto: "Que los mayores contaran todo lo que les pasó a las familias cuando se fueron de la vereda."
-    justificacion: "El cuento dice lo contrario: de lo que pasó cuando se fueron, la abuela no habló «y la profesora no le preguntó». La tarea era sobre los nombres de los lugares."
+    texto: "Que niños y mayores escucharan juntos la grabación para recordar cómo se llamaban las cosas antes."
+    justificacion: "La tarea era grabar a los mayores, no escuchar en familia. El único que aparece oyendo la grabación es el papá, y lo hace solo, afuera y con el volumen bajito. Tomar ese detalle por la consigna de la profesora es un error de lectura literal."
 clave: a

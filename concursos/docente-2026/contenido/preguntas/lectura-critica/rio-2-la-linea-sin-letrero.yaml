@@ -14,9 +14,9 @@ opciones:
     texto: "la profesora quería que el nombre del río lo escribieran todos juntos al final del año."
     justificacion: "El mapa grande del final del año es otra actividad, posterior. La frase habla de la hoja de la narradora y empieza con «Así que»: es la consecuencia de lo que acaba de contar sobre su familia, no de un plan de la profesora."
   - id: b
-    texto: "la narradora nunca terminó el mapa que le había pedido la profesora."
-    justificacion: "El problema no es de tiempo. La frase cierra un párrafo dedicado al desacuerdo sobre el nombre del río, y por eso la línea queda sin nombre, no sin terminar."
+    texto: "la narradora esperaba a que su abuela recordara cómo se llamaba antes el río."
+    justificacion: "La abuela sí lo recordaba: decía que antes le decían el Arenoso. La línea quedó sin letrero porque el papá le daba otro nombre, no porque al recuerdo de la abuela le faltara algo. Invertir la causa es un error de lectura inferencial."
   - id: c
-    texto: "en su casa no se ponían de acuerdo sobre cómo se llamaba el río."
+    texto: "en su casa había dos nombres en disputa y ninguno se impuso."
     justificacion: "La frase empieza con «Así que» y recoge lo anterior: la abuela lo llama el Arenoso y el papá, La Quebrada. Conectar una frase con información que apareció antes en el mismo texto es una inferencia puente (marco de Lectura Crítica del Icfes, 2021, 1.5.2)."
 clave: c

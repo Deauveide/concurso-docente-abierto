@@ -7,12 +7,12 @@ estado: verificado-contra-fuente
 verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/cuento-los-nombres-del-rio
-dificultad: 3
+dificultad: 2
 enunciado: "Al final, el padre pasa el dedo por las letras del río «como quien le quita el polvo a una foto». ¿Qué sentido tiene ese gesto en el cuento?"
 opciones:
   - id: a
     texto: "Desmiente con un gesto lo que había dicho al principio sobre los nombres."
-    justificacion: "Al principio el padre dice que «eso de los nombres era cosa de gente desocupada». Después oye la grabación con el volumen bajito, va a la clausura y busca el nombre; la comparación con una foto empolvada sugiere algo querido que estaba guardado. Interpretar el lenguaje figurado uniendo partes distantes del cuento es lo que pide esta pregunta (marco de Lectura Crítica del Icfes, 2021, 2.5.1)."
+    justificacion: "Al principio el padre dice que «eso de los nombres era cosa de gente desocupada». Después oye la grabación con el volumen bajito, va a la clausura y busca el nombre; la comparación con una foto empolvada sugiere algo querido que estaba guardado. Comprender el lenguaje figurado uniendo partes distantes del cuento es una tarea del nivel inferencial (marco de Lectura Crítica del Icfes, 2021, 2.5.1)."
   - id: b
     texto: "Sugiere que el padre aprecia el mapa, aunque sigue creyendo que los nombres son cosa de gente desocupada."
     justificacion: "El padre no solo mira el mapa: busca el nombre del río y lo toca con cuidado. Si siguiera pensando que los nombres no importan, no los buscaría. El gesto no convive con su desdén inicial, lo desmiente."
