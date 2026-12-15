@@ -3053,6 +3053,18 @@
     "ast_hash": "c09d73121fdfbdbd1c5ff384f3d21522",
     "semantic_hash": ""
   },
+  "src/lib/calculo-rapido.ts": {
+    "mtime": 1797304793.6917138,
+    "seen": 1797304984.6548445,
+    "ast_hash": "96115e520c5d95489233118636fda40f",
+    "semantic_hash": ""
+  },
+  "tests/unit/calculo-rapido.test.ts": {
+    "mtime": 1797304614.829264,
+    "seen": 1797304984.6712182,
+    "ast_hash": "8d1b6224cd2ac3c92918d01c80a442b3",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
     "mtime": 1796599899.187722,
     "seen": 1796605223.7344453,
