@@ -31,6 +31,8 @@ import { AvisoAlmacen } from './partes/AvisoAlmacen';
 import { almacenLocal, cargarBancos } from './Prueba';
 import { borrarSesiones } from '../lib/sesion-prueba';
 
+const RUTA_CALCULO_RAPIDO = '/entrenar/calculo-rapido/';
+
 interface Carga {
   almacen: AlmacenProgreso;
   ejesDePregunta: ReadonlyMap<string, readonly string[]>;
@@ -173,6 +175,13 @@ export function MiRuta(): JSX.Element {
             </li>
           ))}
         </ul>
+        {/* El modo queda a la vista en el celular, antes de todo lo demás; si el plan ya lo sugiere, no se repite. */}
+        {PAQUETE.json.capacidades.calculoRapido && !acciones.some((a) => a.ruta === RUTA_CALCULO_RAPIDO) && (
+          <p class="otro-modo">
+            Para ganar agilidad en razonamiento cuantitativo:{' '}
+            <a href={enlace(RUTA_CALCULO_RAPIDO)}>Cálculo rápido</a>, rondas de 10 ejercicios con reloj.
+          </p>
+        )}
         {examenEstimadoInicio !== null && (
           <p class="cuenta-regresiva">{textoCuentaRegresiva(carga.hoy, examenEstimadoInicio)}</p>
         )}

@@ -4,7 +4,6 @@ import { PAQUETE } from '@concurso/paquete';
 import { MiRuta } from '@motor/islands/MiRuta';
 import { AREA_ACTIVA } from '@concurso/entrenamiento';
 import { NOMBRES_AREA } from '@motor/lib/nombres';
-import { enlace } from '@motor/lib/rutas';
 
 // Un concurso sin áreas (areaActiva null) titula solo "Mi ruta".
 const areaActiva: string | null = AREA_ACTIVA;
@@ -29,18 +28,4 @@ const descripcion = otros.includes('tramite')
     </p>
   </noscript>
   <MiRuta client:load />
-
-  {PAQUETE.json.capacidades.calculoRapido && (
-    <section aria-labelledby="modo-calculo">
-      <h2 id="modo-calculo">Más modos de entrenamiento</h2>
-      <ul class="tarjetas">
-        <li>
-          <a class="tarjeta" href={enlace('/entrenar/calculo-rapido/')}>
-            Cálculo rápido
-            <span>Rondas de 10 ejercicios con reloj para ganar agilidad en razonamiento cuantitativo.</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-  )}
 </Base>

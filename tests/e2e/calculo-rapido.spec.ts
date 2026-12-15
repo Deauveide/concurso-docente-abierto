@@ -100,9 +100,15 @@ test.describe('Cálculo rápido', () => {
     await expect(page.getByText('Nivel 1')).toBeVisible();
   });
 
-  test('/entrenar/ enlaza al modo', async ({ page }) => {
+  test('/entrenar/ enlaza al modo en «Hoy», antes de «Borrar mi progreso»', async ({ page }) => {
     await page.goto('./entrenar/');
-    await page.getByRole('link', { name: /Cálculo rápido/ }).click();
+    const enlaceModo = page.getByRole('region', { name: 'Hoy' }).getByRole('link', { name: /Cálculo rápido/ });
+    await expect(enlaceModo).toBeVisible();
+    await expect(page.getByRole('link', { name: /Cálculo rápido/ })).toHaveCount(1);
+    const arribaEnlace = (await enlaceModo.boundingBox())!.y;
+    const arribaBorrar = (await page.getByRole('button', { name: 'Borrar mi progreso' }).boundingBox())!.y;
+    expect(arribaEnlace).toBeLessThan(arribaBorrar);
+    await enlaceModo.click();
     await expect(page.getByRole('heading', { level: 1, name: 'Cálculo rápido' })).toBeVisible();
   });
 });
