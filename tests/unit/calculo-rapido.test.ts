@@ -464,16 +464,26 @@ describe('contextos y notas', () => {
     let vistas = 0;
     for (const e of muestra('fraccion', 3)) {
       expect(e.explicacion).not.toContain('≠');
-      const m = /numerador con numerador y denominador con denominador: (\d+)\/(\d+) \+ (\d+)\/(\d+) no es (\d+)\/(\d+); es (\d+)\/(\d+)/.exec(e.explicacion);
+      const m = /numerador con numerador y denominador con denominador: (\d+)\/(\d+) \+ (\d+)\/(\d+) no es (\d+)\/(\d+); es (\d+)(?:\/(\d+))?\./.exec(e.explicacion);
       if (!e.explicacion.includes('(sumar mal las fracciones)')) continue;
       vistas++;
       expect(m).not.toBeNull();
-      const [n1, d1, n2, d2, mn, md, bn, bd] = m!.slice(1).map(Number);
+      const [n1, d1, n2, d2, mn, md, bn, bd] = m!.slice(1).map((x) => (x === undefined ? 1 : Number(x)));
       expect([mn, md]).toEqual([n1 + n2, d1 + d2]);
       expect(bn * d1 * d2).toBe((n1 * d2 + n2 * d1) * bd);
       expect(mcdT(bn, bd)).toBe(1);
     }
     expect(vistas).toBeGreaterThan(0);
+  });
+
+  it('una suma de fracciones que da un entero se escribe como entero, no como «1/1»', () => {
+    let enteras = 0;
+    for (let s = 1; s <= 4000; s++) {
+      const e = generarEjercicio('fraccion', 3, crearAzar(s * 104729));
+      expect(e.explicacion, e.explicacion).not.toMatch(/\d\/1(?!\d)/);
+      if (/no es \d+\/\d+; es 1\./.test(e.explicacion)) enteras++;
+    }
+    expect(enteras).toBeGreaterThan(0);
   });
 });
 

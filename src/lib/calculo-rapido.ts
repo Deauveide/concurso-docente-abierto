@@ -792,9 +792,11 @@ function fraccionResto(azar: Azar): Borrador {
           const num = n1 * d2 + n2 * d1;
           const den = d1 * d2;
           const g = mcd(num, den);
+          // Si la suma da un entero (1/3 + 2/3), se escribe «1» y no «1/1».
+          const bien = den / g === 1 ? n(num / g) : frac(num / g, den / g);
           return (
             `sumaste las fracciones numerador con numerador y denominador con denominador: ` +
-            `${frac(n1, d1)} + ${frac(n2, d2)} no es ${frac(n1 + n2, d1 + d2)}; es ${frac(num / g, den / g)}. ` +
+            `${frac(n1, d1)} + ${frac(n2, d2)} no es ${frac(n1 + n2, d1 + d2)}; es ${bien}. ` +
             `Además, la segunda fracción se saca de lo que quedaba, no del total`
           );
         },
