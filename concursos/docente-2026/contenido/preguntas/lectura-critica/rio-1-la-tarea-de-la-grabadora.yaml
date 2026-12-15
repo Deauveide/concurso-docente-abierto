@@ -4,7 +4,7 @@ ejes: [lectura-critica]
 contextos: [conflicto-posconflicto, rural]
 fuentes: [icfes-marco-lectura-critica-2021]
 estado: verificado-contra-fuente
-verificado_en: 2026-12-14
+verificado_en: 2026-12-15
 elaborado_con: ia
 caso: lectura-critica/cuento-los-nombres-del-rio
 dificultad: 1
@@ -18,5 +18,5 @@ opciones:
     justificacion: "En el cuento no se graba a los estudiantes leyendo; se graba a los mayores contando. El mapa con los nombres se hace después, al final del año."
   - id: c
     texto: "Que niños y mayores escucharan juntos la grabación para recordar cómo se llamaban las cosas antes."
-    justificacion: "La tarea era grabar a los mayores, no escuchar en familia. El único que aparece oyendo la grabación es el papá, y lo hace solo, afuera y con el volumen bajito. Tomar ese detalle por la consigna de la profesora es un error de lectura literal."
+    justificacion: "La tarea era grabar a los mayores, no escuchar en familia. El único que aparece oyendo la grabación es el papá, sentado afuera y con el volumen bajito. Tomar ese detalle por la consigna de la profesora es un error de lectura literal."
 clave: a

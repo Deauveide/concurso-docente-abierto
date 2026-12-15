@@ -4,7 +4,7 @@ area: lengua-castellana
 ejes: [conocimientos-especificos-lengua-castellana]
 fuentes: [obeso-cantos-populares-1877, banrep-boletin-obeso-1983, men-estandares-lenguaje-2006]
 estado: verificado-contra-fuente
-verificado_en: 2026-12-14
+verificado_en: 2026-12-15
 elaborado_con: ia
 contextos: [etnico-afro, urbano]
 caso: disciplinar/lengua-castellana/la-cancion-del-boga
@@ -19,5 +19,5 @@ opciones:
     justificacion: "En la «Advertencia del autor» de 1877, Obeso explica su grafía: la j que «suple a la s», la r que reemplaza a la d y la escasa pronunciación de la s. El prólogo de la edición de 2009 destaca que la obra expone «el lenguaje de los bogas del río Magdalena» y recoge que Rufino José Cuervo citó los Cantos como muestra de la pronunciación de la costa atlántica."
   - id: c
     texto: "Que mezcla la ortografía de su época con algunos descuidos de imprenta, algo común en los libros publicados en el siglo XIX."
-    justificacion: "En la «Advertencia del autor» de 1877, Obeso explica cómo deben leerse sus grafías, como la j que «suple a la s» o la r que reemplaza a la d. Son una elección de autor para representar una pronunciación, no descuidos de imprenta ni ortografía de la época. Obeso fue además educador, novelista, comediógrafo y traductor (Boletín Cultural y Bibliográfico, 1983)."
+    justificacion: "En la «Advertencia del autor» de 1877, Obeso explica cómo deben leerse sus grafías, como la j que «suple a la s» o la r que reemplaza a la d. Estas grafías son una elección de autor para representar una pronunciación, no descuidos de imprenta ni ortografía de la época. Obeso fue además educador, novelista, comediógrafo y traductor (Boletín Cultural y Bibliográfico, 1983)."
 clave: b
