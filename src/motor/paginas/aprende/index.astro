@@ -4,9 +4,11 @@ import Base from '@motor/layouts/Base.astro';
 import { PAQUETE } from '@concurso/paquete';
 import { enlace } from '@motor/lib/rutas';
 
+// Dentro de un mismo `orden`, la lección «qué evalúa» del componente va primero y las demás siguen por id.
+const esQueEvalua = (id: string) => (id.endsWith('/que-evalua') ? 0 : 1);
 const lecciones = (await getCollection('lecciones'))
   .filter((l) => l.id.startsWith('aprende/'))
-  .sort((a, b) => a.data.orden - b.data.orden || a.id.localeCompare(b.id));
+  .sort((a, b) => a.data.orden - b.data.orden || esQueEvalua(a.id) - esQueEvalua(b.id) || a.id.localeCompare(b.id));
 ---
 <Base
   titulo="Aprende sobre las pruebas"
