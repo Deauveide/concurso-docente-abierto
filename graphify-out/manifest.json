@@ -318,9 +318,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/aprende.spec.ts": {
-    "mtime": 1795622749.2878666,
-    "seen": 1796584217.2729187,
-    "ast_hash": "1aaeae1b8c4a69c59b719ecc14c5b2cc",
+    "mtime": 1797321632.441129,
+    "seen": 1797321897.4900944,
+    "ast_hash": "24e65fad520a651db423694cac6a70a8",
     "semantic_hash": ""
   },
   "tests/e2e/ayudas.ts": {
@@ -2124,9 +2124,9 @@
     "semantic_hash": ""
   },
   "src/motor/paginas/aprende/index.astro": {
-    "mtime": 1796668224.4770596,
-    "seen": 1796669317.5752454,
-    "ast_hash": "0b02af6337c266154dd0014b8b116873",
+    "mtime": 1797321684.150103,
+    "seen": 1797321897.4747694,
+    "ast_hash": "09373618628b8dc601157c016de47674",
     "semantic_hash": ""
   },
   "src/motor/paginas/entrenar/banco/[componente].json.ts": {
