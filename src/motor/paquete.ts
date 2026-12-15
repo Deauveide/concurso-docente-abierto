@@ -22,6 +22,8 @@ export interface SitioPaquete {
 /** Lo que el paquete activa del motor. Sin entrenamiento, no hay páginas de entrenar ni de aprende. */
 export interface CapacidadesPaquete {
   entrenamiento: boolean;
+  /** El modo «Cálculo rápido» de /entrenar/. Exige `entrenamiento`. */
+  calculoRapido: boolean;
 }
 
 /**

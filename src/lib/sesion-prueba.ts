@@ -2,6 +2,7 @@ import { z } from 'astro/zod';
 import { PAQUETE } from '@concurso/paquete';
 import type { ModoPrueba } from './prueba';
 import { claveCronometroOculto } from './tiempo';
+import { claveCalculo } from './calculo-rapido';
 
 /** Prueba en curso guardada en localStorage para sobrevivir a una recarga. */
 export interface SesionPrueba {
@@ -94,13 +95,14 @@ export function borrarSesion(almacen: Pick<Storage, 'removeItem'>, modo: ModoPru
 const MODOS_PRUEBA: readonly ModoPrueba[] = ['diagnostico', 'simulacro', 'cuestionario'];
 
 /**
- * Borra las pruebas en curso de todos los modos y la preferencia del cronómetro.
+ * Borra las pruebas en curso de todos los modos y la preferencia del cronómetro y el progreso del cálculo rápido.
  * No lanza si el almacén está bloqueado.
  */
 export function borrarSesiones(almacen: Pick<Storage, 'removeItem'>): void {
   for (const modo of MODOS_PRUEBA) borrarSesion(almacen, modo);
   try {
     almacen.removeItem(claveCronometroOculto());
+    almacen.removeItem(claveCalculo(PAQUETE.almacen.prefijoClaves));
   } catch {
     // Nada que borrar si el almacén está bloqueado.
   }

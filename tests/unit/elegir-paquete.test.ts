@@ -37,6 +37,16 @@ describe('leerPaqueteJson', () => {
     expect(leerPaqueteJson('docente-2026').capacidades.entrenamiento).toBe(true);
   });
 
+  it('el docente declara el cálculo rápido y CAR no', () => {
+    expect(leerPaqueteJson('docente-2026').capacidades.calculoRapido).toBe(true);
+    expect(leerPaqueteJson('car-2026').capacidades.calculoRapido).toBe(false);
+  });
+
+  it('el cálculo rápido sin la capacidad de entrenamiento falla con capacidades.calculoRapido', () => {
+    const leer = () => leerPaqueteJson('calculo', raizDe('calculo-sin-entrenar'));
+    expect(leer).toThrow('capacidades.calculoRapido');
+  });
+
   it('sin sitio.base falla con la ruta del archivo y el camino del campo', () => {
     const leer = () => leerPaqueteJson('roto', raizDe('sin-base'));
     expect(leer).toThrow(/^concursos\/roto\/paquete\.json/);

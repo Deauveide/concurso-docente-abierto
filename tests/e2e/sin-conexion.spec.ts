@@ -31,6 +31,17 @@ test('una lección abre sin conexión desde la caché del service worker', async
   await context.setOffline(false);
 });
 
+test('el cálculo rápido abre sin conexión desde el precaché', async ({ page, context }) => {
+  await activarServiceWorker(page, '/entrenar/calculo-rapido/');
+
+  await context.setOffline(true);
+  await page.goto('./entrenar/calculo-rapido/');
+  await expect(page.getByRole('heading', { level: 1, name: 'Cálculo rápido' })).toBeVisible();
+  await page.getByRole('button', { name: 'Empezar ronda de 10' }).click();
+  await expect(page.getByRole('heading', { level: 2, name: 'Ejercicio 1 de 10' })).toBeVisible();
+  await context.setOffline(false);
+});
+
 test('con el service worker activo, una dirección sin barra final no muestra la portada', async ({ page, context }) => {
   // GitHub Pages redirige /entidades a /entidades/ (301); `astro preview` responde 404. Se emula la redirección:
   // solo se aplica si el service worker deja pasar la navegación a la red en vez de servir la portada.

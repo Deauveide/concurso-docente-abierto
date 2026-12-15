@@ -19,6 +19,9 @@ const PAGINAS_DE_ENTRENAMIENTO = [
   ['/aprende/[...slug]/', 'aprende/[...slug].astro'],
 ];
 
+/** Las páginas del modo «Cálculo rápido»: exigen entrenamiento y la capacidad `calculoRapido`. */
+const PAGINAS_DE_CALCULO_RAPIDO = [['/entrenar/calculo-rapido/', 'entrenar/calculo-rapido.astro']];
+
 /**
  * Las páginas del motor que le tocan a un paquete según sus capacidades. El `entrypoint` es relativo
  * a la raíz del proyecto, como lo resuelve Astro.
@@ -27,7 +30,10 @@ const PAGINAS_DE_ENTRENAMIENTO = [
  */
 export function rutasDelMotor(json) {
   if (!json.capacidades.entrenamiento) return [];
-  return PAGINAS_DE_ENTRENAMIENTO.map(([patron, archivo]) => ({
+  const paginas = json.capacidades.calculoRapido
+    ? [...PAGINAS_DE_ENTRENAMIENTO, ...PAGINAS_DE_CALCULO_RAPIDO]
+    : PAGINAS_DE_ENTRENAMIENTO;
+  return paginas.map(([patron, archivo]) => ({
     patron,
     entrypoint: `./src/motor/paginas/${archivo}`,
   }));

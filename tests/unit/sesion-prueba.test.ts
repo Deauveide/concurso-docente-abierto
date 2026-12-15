@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
+import { claveCalculo } from '../../src/lib/calculo-rapido';
 import { claveCronometroOculto } from '../../src/lib/tiempo';
+import { PAQUETE } from '@concurso/paquete';
 import {
   borrarSesion,
   borrarSesiones,
@@ -174,6 +176,11 @@ describe('tiempos de la sesión', () => {
   });
   it('borrarSesiones borra también la preferencia del cronómetro', () => {
     const a = almacenFalso({ [claveCronometroOculto()]: '1', otra: 'x' });
+    borrarSesiones(a);
+    expect([...a.mapa.keys()]).toEqual(['otra']);
+  });
+  it('borrarSesiones borra también el progreso del cálculo rápido', () => {
+    const a = almacenFalso({ [claveCalculo(PAQUETE.almacen.prefijoClaves)]: '{}', otra: 'x' });
     borrarSesiones(a);
     expect([...a.mapa.keys()]).toEqual(['otra']);
   });
