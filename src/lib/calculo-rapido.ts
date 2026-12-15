@@ -98,10 +98,19 @@ function mcd(a: number, b: number): number {
 /** Señal para descartar los parámetros y sortear otros. */
 class Regenerar extends Error {}
 
+/** `formatearNumero` crea un Intl.NumberFormat en cada llamada; cada texto se calcula una vez. */
+const formateados = new Map<number, string>();
+
 function n(x: number): string {
   const v = exacto2(x);
   if (v === null || v < 0) throw new Regenerar();
-  return formatearNumero(v);
+  let texto = formateados.get(v);
+  if (texto === undefined) {
+    texto = formatearNumero(v);
+    if (formateados.size > 5000) formateados.clear();
+    formateados.set(v, texto);
+  }
+  return texto;
 }
 
 function pesos(x: number): string {
@@ -167,7 +176,16 @@ type ErrorTipico =
   | 'media sin ponderar'
   | 'orden de magnitud'
   | 'responder la parte contraria'
-  | 'quedarse en un paso'
+  | 'aplicar solo el primer paso'
+  | 'olvidar multiplicar'
+  | 'olvidar dividir'
+  | 'usar solo la diferencia'
+  | 'contar mal los datos'
+  | 'confundir la parte con el total'
+  | 'tomar la razón como fracción'
+  | 'dividir entre un solo término'
+  | 'truncar en vez de redondear'
+  | 'redondear en el sentido equivocado'
   | 'razonamiento aditivo'
   | 'repartir en partes iguales'
   | 'confundir media y mediana'
@@ -241,6 +259,8 @@ function armar(tipo: TipoCalculo, nivel: NivelCalculo, b: Borrador, azar: Azar):
   for (let i = 0; i < validos.length; i++) {
     for (let j = i + 1; j < validos.length; j++) {
       const par = [validos[i], validos[j]];
+      // Cada distractor nombra su propio error: dos con la misma etiqueta no se distinguen.
+      if (par[0].distractor!.error === par[1].distractor!.error) continue;
       const ref = b.mismoLadoQue;
       if (ref !== undefined && respuesta !== ref) {
         const lado = Math.sign(respuesta - ref);
@@ -461,7 +481,7 @@ function porcentajeSucesivo(azar: Azar): Borrador {
       },
       {
         valor: paso1,
-        error: 'quedarse en un paso',
+        error: 'aplicar solo el primer paso',
         nota: () => 'aplicaste solo el primer cambio',
       },
       {
@@ -518,7 +538,7 @@ function porcentajeDoble(azar: Azar): Borrador {
     distractores: [
       {
         valor: grupo,
-        error: 'quedarse en un paso',
+        error: 'aplicar solo el primer paso',
         nota: () => `te quedaste en el primer paso: ${n(grupo)} es todo el grupo de ${g.nombreGrupo}`,
       },
       {
@@ -657,7 +677,7 @@ function fraccionParte(nivel: 1 | 2, azar: Azar): Borrador {
       },
       {
         valor: a / den,
-        error: 'quedarse en un paso',
+        error: 'olvidar multiplicar',
         nota: () => `dividiste entre ${n(den)} pero no multiplicaste por ${n(num)}`,
       },
       {
@@ -742,7 +762,7 @@ function fraccionResto(azar: Azar): Borrador {
       },
       {
         valor: resto1,
-        error: 'quedarse en un paso',
+        error: 'aplicar solo el primer paso',
         nota: () => 'restaste solo el primer gasto',
       },
       {
@@ -768,8 +788,16 @@ function fraccionResto(azar: Azar): Borrador {
       {
         valor: (base * (d1 + d2 - n1 - n2)) / (d1 + d2),
         error: 'sumar mal las fracciones',
-        nota: () =>
-          `sumaste las fracciones numerador con numerador y denominador con denominador, ${frac(n1, d1)} + ${frac(n2, d2)} ≠ ${frac(n1 + n2, d1 + d2)}`,
+        nota: () => {
+          const num = n1 * d2 + n2 * d1;
+          const den = d1 * d2;
+          const g = mcd(num, den);
+          return (
+            `sumaste las fracciones numerador con numerador y denominador con denominador: ` +
+            `${frac(n1, d1)} + ${frac(n2, d2)} no es ${frac(n1 + n2, d1 + d2)}; es ${frac(num / g, den / g)}. ` +
+            `Además, la segunda fracción se saca de lo que quedaba, no del total`
+          );
+        },
       },
     ],
   };
@@ -787,18 +815,37 @@ const RAZONES_SIMPLES = [
     texto: (a: string, b: string) => `En la huerta escolar, por cada ${a} matas de tomate se siembran ${b} de cilantro.`,
     pregunta: (c: string) => `Si hay ${c} matas de tomate, ¿cuántas matas de cilantro hay?`,
     total: 'matas de tomate y de cilantro',
+    razones: undefined,
+    veces: [2, 3, 4, 5, 10],
     unidad: { despues: ' matas' },
   },
   {
     texto: (a: string, b: string) => `En la receta del restaurante escolar, por cada ${a} tazas de arroz van ${b} tazas de agua.`,
     pregunta: (c: string) => `Si se preparan ${c} tazas de arroz, ¿cuántas tazas de agua se necesitan?`,
     total: 'tazas de arroz y de agua',
+    // Recetas creíbles: entre 1 y 2 tazas de agua por taza de arroz.
+    razones: [
+      [2, 3],
+      [3, 4],
+      [3, 5],
+      [4, 5],
+      [4, 7],
+    ],
+    veces: [2, 3, 4, 5, 10],
     unidad: { despues: ' tazas' },
   },
   {
     texto: (a: string, b: string) => `Para la salida pedagógica, por cada ${a} docentes acompañantes van ${b} estudiantes.`,
     pregunta: (c: string) => `Si van ${c} docentes, ¿cuántos estudiantes van?`,
     total: 'docentes y estudiantes',
+    // Un acompañante por cada 12 a 17 estudiantes.
+    razones: [
+      [2, 25],
+      [2, 35],
+      [3, 40],
+      [3, 50],
+    ],
+    veces: [2, 3, 4, 5],
     unidad: { despues: ' estudiantes' },
   },
 ];
@@ -806,11 +853,15 @@ const RAZONES_SIMPLES = [
 function proporcionSimple(azar: Azar): Borrador {
   const ctx = elegir(azar, RAZONES_SIMPLES);
   let a: number, b: number;
-  do {
-    a = entre(azar, 2, 5);
-    b = entre(azar, 2, 10);
-  } while (a === b || mcd(a, b) !== 1);
-  const k = elegir(azar, [2, 3, 4, 5, 10]);
+  if (ctx.razones) {
+    [a, b] = elegir(azar, ctx.razones);
+  } else {
+    do {
+      a = entre(azar, 2, 5);
+      b = entre(azar, 2, 10);
+    } while (a === b || mcd(a, b) !== 1);
+  }
+  const k = elegir(azar, ctx.veces);
   const conocido = a * k;
   const r = b * k;
   return {
@@ -837,7 +888,7 @@ function proporcionSimple(azar: Azar): Borrador {
       },
       {
         valor: k,
-        error: 'quedarse en un paso',
+        error: 'olvidar multiplicar',
         nota: () => `${n(k)} es el número de grupos; faltó multiplicar por ${n(b)}`,
       },
       {
@@ -847,7 +898,7 @@ function proporcionSimple(azar: Azar): Borrador {
       },
       {
         valor: conocido + r,
-        error: 'base equivocada',
+        error: 'confundir la parte con el total',
         nota: () => `ese es el total de ${ctx.total}; la pregunta es por una sola parte`,
       },
       {
@@ -919,7 +970,7 @@ function proporcionReparto(azar: Azar): Borrador {
       },
       {
         valor: (total * a) / b,
-        error: 'base equivocada',
+        error: 'tomar la razón como fracción',
         nota: () => `tomaste ${n(a)}:${n(b)} como si fuera ${frac(a, b)} del total; el total son ${n(partes)} partes`,
       },
       {
@@ -929,17 +980,17 @@ function proporcionReparto(azar: Azar): Borrador {
       },
       {
         valor: unidadParte,
-        error: 'quedarse en un paso',
+        error: 'olvidar multiplicar',
         nota: () => `eso vale una sola parte; faltó multiplicar por ${n(a)}`,
       },
       {
         valor: total / b,
-        error: 'base equivocada',
+        error: 'dividir entre un solo término',
         nota: () => `dividiste el total entre ${n(b)}, que es solo un término de la razón; son ${n(partes)} partes`,
       },
       {
         valor: total / a,
-        error: 'base equivocada',
+        error: 'dividir entre un solo término',
         nota: () => `dividiste el total entre ${n(a)}, que es solo un término de la razón; son ${n(partes)} partes`,
       },
       {
@@ -1020,7 +1071,7 @@ function proporcionTres(azar: Azar): Borrador {
       },
       {
         valor: unidadParte,
-        error: 'quedarse en un paso',
+        error: 'olvidar multiplicar',
         nota: () => `eso vale una sola parte; faltó multiplicar por ${n(vb)}`,
       },
     ],
@@ -1110,12 +1161,12 @@ function reglaDirecta(nivel: 1 | 2, azar: Azar): Borrador {
       },
       {
         valor: unitario * Math.abs(c - a),
-        error: 'quedarse en un paso',
+        error: 'usar solo la diferencia',
         nota: () => `calculaste solo lo de la diferencia, ${n(Math.abs(c - a))}`,
       },
       {
         valor: b * c,
-        error: 'quedarse en un paso',
+        error: 'olvidar dividir',
         nota: () => `multiplicaste ${v(b)} × ${n(c)} y olvidaste dividir entre ${n(a)}`,
       },
       {
@@ -1196,7 +1247,7 @@ function reglaInversa(azar: Azar): Borrador {
       },
       {
         valor: total,
-        error: 'quedarse en un paso',
+        error: 'olvidar dividir',
         nota: () => `${n(total)} es el total de ${ctx.trabajo}; faltó dividir entre ${n(c)}`,
       },
     ],
@@ -1321,12 +1372,12 @@ function promedioSimple(nivel: 1 | 2, azar: Azar): Borrador {
       })),
       {
         valor: suma / (cuantos - 1),
-        error: 'dejar un dato por fuera',
+        error: 'contar mal los datos',
         nota: () => `dividiste entre ${n(cuantos - 1)}; son ${n(cuantos)} datos`,
       },
       {
         valor: suma / (cuantos + 1),
-        error: 'dejar un dato por fuera',
+        error: 'contar mal los datos',
         nota: () => `dividiste entre ${n(cuantos + 1)}; son ${n(cuantos)} datos`,
       },
     ],
@@ -1355,7 +1406,14 @@ function promedioPonderado(azar: Azar): Borrador {
   } while (new Set(w).size < cuantos);
   let x: number[];
   do {
-    x = Array.from({ length: cuantos }, () => entre(azar, 20, 50) / 10);
+    // En décimas. Con tres notas, la última se ajusta para que la suma sea múltiplo de 3:
+    // así la media sin ponderar es exacta y sigue disponible como distractor.
+    const decimas = Array.from({ length: cuantos }, () => entre(azar, 20, 50));
+    if (cuantos === 3) {
+      const resto = (decimas[0] + decimas[1] + decimas[2]) % 3;
+      decimas[2] += decimas[2] - resto >= 20 ? -resto : 3 - resto;
+    }
+    x = decimas.map((d) => d / 10);
   } while (new Set(x).size < cuantos);
 
   const productos = x.map((xi, i) => (xi * w[i]) / 100);
@@ -1396,7 +1454,9 @@ function promedioPonderado(azar: Azar): Borrador {
       ...cruzados.map((wc) => ({
         valor: x.reduce((s, xi, i) => s + xi * wc[i], 0) / 100,
         error: 'cruzar los pesos' as const,
-        nota: () => 'cruzaste los pesos: cada nota va con el porcentaje de su componente',
+        nota: () =>
+          `cruzaste los pesos: ${x.map((xi, i) => `a ${n(xi)} le pusiste el ${pct(wc[i])}`).join(', ')}; ` +
+          `cada nota va con el porcentaje de su componente`,
       })),
       {
         valor: x[iMayor],
@@ -1412,17 +1472,24 @@ function promedio(nivel: NivelCalculo, azar: Azar): Borrador {
 }
 
 // ---------------------------------------------------------------------------
-// Estimación. Los distractores son la misma estimación corrida 10 o 100 veces.
+// Estimación. Cada ejercicio lleva un distractor de orden de magnitud y otro que sale de un
+// error de redondeo típico, a 15–40 % de la clave y más lejos que ella del valor exacto.
 
 /** Un número cercano a `redondo` que vuelve a él al redondear a una cifra significativa. */
 function cercaDe(azar: Azar, redondo: number, decimales = 0): number {
   const escala = Math.pow(10, decimales);
-  const margen = Math.max(1, Math.floor((redondo * escala * 4) / 100));
+  const margen = Math.max(1, Math.floor((redondo * escala * 3) / 100));
   for (let i = 0; i < 20; i++) {
     const x = (Math.round(redondo * escala) + entre(azar, -margen, margen)) / escala;
     if (x > 0 && x !== redondo && unaCifra(x) === redondo) return x;
   }
   throw new Regenerar();
+}
+
+/** Trunca a una cifra significativa: 584 → 500, 4,8 → 4. */
+function truncarUnaCifra(x: number): number {
+  const potencia = Math.pow(10, Math.floor(Math.log10(x)));
+  return redondear2(Math.floor(x / potencia + 1e-9) * potencia);
 }
 
 function distractoresDeMagnitud(r: number): Distractor[] {
@@ -1434,18 +1501,71 @@ function distractoresDeMagnitud(r: number): Distractor[] {
   ];
 }
 
+interface Factor {
+  valor: number;
+  redondo: number;
+  escribir: (x: number) => string;
+}
+
+const ALEJAMIENTO_MINIMO = 0.15;
+const ALEJAMIENTO_MAXIMO = 0.4;
+
+/**
+ * Elige un error de redondeo en uno de los factores: truncar si el dato está por debajo de su
+ * redondeo (584 → 500), o redondear hacia el lado equivocado si está por encima (612 → 700).
+ * Solo sirven los que se alejan de la clave entre 15 % y 40 % y quedan más lejos que ella del
+ * valor exacto; si ninguno sirve, se sortean otros datos.
+ */
+function distractorDeRedondeo(
+  azar: Azar,
+  factores: Factor[],
+  combinar: (valores: number[]) => number,
+  r: number
+): Distractor {
+  const exacto = combinar(factores.map((f) => f.valor));
+  const redondos = factores.map((f) => f.redondo);
+  const candidatos: Distractor[] = [];
+  factores.forEach((f, i) => {
+    const truncar = f.valor < f.redondo;
+    const otro = truncar ? truncarUnaCifra(f.valor) : f.redondo + Math.pow(10, Math.floor(Math.log10(f.redondo)));
+    if (otro <= 0) return;
+    const valor = combinar(redondos.map((x, j) => (j === i ? otro : x)));
+    const alejamiento = Math.abs(valor - r) / r;
+    if (alejamiento < ALEJAMIENTO_MINIMO || alejamiento > ALEJAMIENTO_MAXIMO) return;
+    if (Math.abs(exacto - valor) <= Math.abs(exacto - r)) return;
+    candidatos.push(
+      truncar
+        ? {
+            valor,
+            error: 'truncar en vez de redondear',
+            nota: () =>
+              `cortaste ${f.escribir(f.valor)} a ${f.escribir(otro)}; redondeado a una cifra es ${f.escribir(f.redondo)}`,
+          }
+        : {
+            valor,
+            error: 'redondear en el sentido equivocado',
+            nota: () =>
+              `subiste ${f.escribir(f.valor)} a ${f.escribir(otro)}; el redondeo más cercano es ${f.escribir(f.redondo)}`,
+          }
+    );
+  });
+  if (candidatos.length === 0) throw new Regenerar();
+  return elegir(azar, candidatos);
+}
+
+/** Primeras cifras de 3 a 6: así un error de redondeo mueve el resultado entre 15 % y 40 %. */
 const PRODUCTOS = [
   {
     texto: (a: string, b: string) =>
       `El restaurante escolar sirve ${a} almuerzos al día. ¿Cuál de estos valores se acerca más al total de almuerzos de ${b} días de clase?`,
-    a: [200, 300, 400, 500, 600],
+    a: [300, 400, 500, 600],
     b: [20, 30, 40],
     unidad: { despues: ' almuerzos' },
   },
   {
     texto: (a: string, b: string) =>
       `Cada uno de los ${a} estudiantes de la jornada trae ${b} tapas para el proyecto de reciclaje. ¿Cuál de estos valores se acerca más al total de tapas?`,
-    a: [300, 400, 500, 600, 700, 800],
+    a: [300, 400, 500, 600],
     b: [20, 30, 40, 50],
     unidad: { despues: ' tapas' },
   },
@@ -1458,6 +1578,7 @@ function estimacionProducto(azar: Azar): Borrador {
   const a = cercaDe(azar, ra);
   const b = cercaDe(azar, rb);
   const r = ra * rb;
+  const producto = ([x, y]: number[]) => x * y;
   return {
     enunciado: ctx.texto(n(a), n(b)),
     respuesta: r,
@@ -1468,7 +1589,18 @@ function estimacionProducto(azar: Azar): Borrador {
       `el valor exacto, ${n(a * b)}, está cerca. Atajo: multiplica las cifras (${n(ra / Math.pow(10, Math.floor(Math.log10(ra))))} × ${n(rb / Math.pow(10, Math.floor(Math.log10(rb))))}) y agrega los ceros.`,
     entero: true,
     minimo: 1,
-    distractores: distractoresDeMagnitud(r),
+    distractores: [
+      distractorDeRedondeo(
+        azar,
+        [
+          { valor: a, redondo: ra, escribir: n },
+          { valor: b, redondo: rb, escribir: n },
+        ],
+        producto,
+        r
+      ),
+      ...distractoresDeMagnitud(r),
+    ],
   };
 }
 
@@ -1476,16 +1608,16 @@ const COCIENTES = [
   {
     texto: (t: string, p: string) =>
       `Para la salida se recogieron ${t} entre ${p} familias, con aportes parecidos. ¿Cuál de estos valores se acerca más a lo que aportó cada familia?`,
-    total: [600000, 800000, 900000, 1200000],
-    partes: [20, 30, 40],
+    total: [300000, 400000, 500000, 600000, 800000],
+    partes: [20, 30, 40, 50],
     dinero: true,
     unidad: PESOS,
   },
   {
     texto: (t: string, p: string) =>
       `La institución compró ${t} hojas para fotocopias y las reparte por igual entre ${p} cursos. ¿Cuál de estos valores se acerca más a las hojas de cada curso?`,
-    total: [6000, 8000, 9000, 12000],
-    partes: [20, 30, 40],
+    total: [3000, 4000, 5000, 6000, 8000],
+    partes: [20, 30, 40, 50],
     dinero: false,
     unidad: { despues: ' hojas' },
   },
@@ -1493,8 +1625,7 @@ const COCIENTES = [
 
 function estimacionCociente(azar: Azar): Borrador {
   const ctx = elegir(azar, COCIENTES);
-  // 1.200.000 no tiene una cifra significativa: se descarta si no vuelve a sí mismo.
-  const rt = elegir(azar, ctx.total.filter((t) => unaCifra(t) === t));
+  const rt = elegir(azar, ctx.total);
   const rp = elegir(azar, ctx.partes.filter((p) => rt % p === 0));
   if (rp === undefined) throw new Regenerar();
   const total = ctx.dinero ? cercaDe(azar, rt / 100) * 100 : cercaDe(azar, rt);
@@ -1511,14 +1642,27 @@ function estimacionCociente(azar: Azar): Borrador {
       `Atajo: quita a los dos el mismo número de ceros antes de dividir.`,
     entero: true,
     minimo: 1,
-    distractores: distractoresDeMagnitud(r),
+    // Lo de cada uno no puede pasar del total.
+    maximo: total - 1,
+    distractores: [
+      distractorDeRedondeo(
+        azar,
+        [
+          { valor: total, redondo: rt, escribir: v },
+          { valor: partes, redondo: rp, escribir: n },
+        ],
+        ([x, y]) => x / y,
+        r
+      ),
+      ...distractoresDeMagnitud(r),
+    ],
   };
 }
 
 function estimacionDecimal(azar: Azar): Borrador {
   if (azar() < 0.5) {
-    const ra = elegir(azar, [2000, 3000, 4000, 5000]);
-    const rb = elegir(azar, [5, 20, 30]);
+    const ra = elegir(azar, [3000, 4000, 5000]);
+    const rb = elegir(azar, [4, 5, 6, 30]);
     const a = cercaDe(azar, ra / 10) * 10;
     const b = cercaDe(azar, rb, 1);
     const r = ra * rb;
@@ -1534,14 +1678,31 @@ function estimacionDecimal(azar: Azar): Borrador {
         `el valor exacto, ${pesos(a * b)}, está cerca. Atajo: el decimal se redondea al entero o a la decena más cercana antes de multiplicar.`,
       entero: true,
       minimo: 1,
-      distractores: distractoresDeMagnitud(r),
+      distractores: [
+        distractorDeRedondeo(
+          azar,
+          [
+            { valor: a, redondo: ra, escribir: pesos },
+            { valor: b, redondo: rb, escribir: n },
+          ],
+          ([x, y]) => x * y,
+          r
+        ),
+        ...distractoresDeMagnitud(r),
+      ],
     };
   }
-  const rp = elegir(azar, [10, 20, 50]);
-  const rn = elegir(azar, [2000, 3000, 4000, 5000, 6000]);
+  const rp = elegir(azar, [10, 20, 30, 40, 50]);
+  const rn = elegir(azar, [3000, 4000, 5000, 6000]);
   const p = cercaDe(azar, rp, 1);
   const base = cercaDe(azar, rn / 10) * 10;
   const r = (rp * rn) / 100;
+  const atajo =
+    rp === 50
+      ? 'Atajo: el 50 % es la mitad.'
+      : rp === 10
+        ? 'Atajo: el 10 % es correr la coma un lugar.'
+        : `Atajo: el 10 % es correr la coma un lugar, y el ${pct(rp)} es ${n(rp / 10)} veces eso.`;
   return {
     enunciado:
       `En el municipio hay ${n(base)} estudiantes de colegios oficiales y el ${pct(p)} recibe beca de transporte. ` +
@@ -1551,15 +1712,23 @@ function estimacionDecimal(azar: Azar): Borrador {
     unidad: { despues: ' estudiantes' },
     explicacion:
       `Redondea a una cifra: ${pct(p)} ≈ ${pct(rp)} y ${n(base)} ≈ ${n(rn)}. El ${pct(rp)} de ${n(rn)} es ${n(r)}; ` +
-      `el valor exacto, ${n((p * base) / 100)}, está cerca. ` +
-      (rp === 10
-        ? 'Atajo: el 10 % es correr la coma un lugar.'
-        : rp === 20
-          ? 'Atajo: el 20 % es el doble del 10 %.'
-          : 'Atajo: el 50 % es la mitad.'),
+      `el valor exacto, ${n((p * base) / 100)}, está cerca. ${atajo}`,
     entero: true,
     minimo: 1,
-    distractores: distractoresDeMagnitud(r),
+    // Los becados no pueden ser más que los estudiantes.
+    maximo: base - 1,
+    distractores: [
+      distractorDeRedondeo(
+        azar,
+        [
+          { valor: p, redondo: rp, escribir: pct },
+          { valor: base, redondo: rn, escribir: n },
+        ],
+        ([x, y]) => (x * y) / 100,
+        r
+      ),
+      ...distractoresDeMagnitud(r),
+    ],
   };
 }
 

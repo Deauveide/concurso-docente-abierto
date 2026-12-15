@@ -178,6 +178,305 @@ describe('la clave no se deja adivinar por su forma', () => {
   }
 });
 
+// ---------------------------------------------------------------------------
+// Ronda 1 de revisión: cada distractor nombra el error que de verdad lo produce.
+
+const NOTA = /Si marcaste (.+?): (.*?) \(([^()]+)\)\.(?= Si marcaste|$)/g;
+
+/** Las notas de la explicación: texto de la opción → etiqueta del error. */
+function etiquetas(e: Ejercicio): Map<string, string> {
+  const mapa = new Map<string, string>();
+  for (const m of e.explicacion.matchAll(NOTA)) mapa.set(m[1], m[3]);
+  return mapa;
+}
+
+function mcdT(a: number, b: number): number {
+  return b === 0 ? a : mcdT(b, a % b);
+}
+
+/** Truncar a una cifra significativa: 584 → 500, 4,8 → 4. */
+function truncarUnaCifra(x: number): number {
+  const potencia = Math.pow(10, Math.floor(Math.log10(x)));
+  return c2(Math.floor(x / potencia + 1e-9) * potencia);
+}
+
+/** Los factores de una estimación y cómo se combinan, desde `datos`. */
+function factoresEstimacion(e: Ejercicio): { factores: number[]; combinar: (f: number[]) => number } {
+  const d = e.datos;
+  if (e.nivel === 1) return { factores: [d.a, d.b], combinar: ([x, y]) => x * y };
+  if (e.nivel === 2) return { factores: [d.total, d.partes], combinar: ([x, y]) => x / y };
+  if (d.variante === 0) return { factores: [d.a, d.b], combinar: ([x, y]) => x * y };
+  return { factores: [d.porcentaje, d.base], combinar: ([x, y]) => (x * y) / 100 };
+}
+
+/** Valores que produce cada error nombrado, recalculados desde `datos` sin usar el módulo. */
+function valoresDelError(e: Ejercicio, etiqueta: string): number[] {
+  const d = e.datos;
+  const r = e.respuesta;
+  const magnitud = [r * 10, r / 10, r * 100, r / 100];
+  switch (e.tipo) {
+    case 'porcentaje': {
+      if (e.nivel < 3) {
+        const { base: A, otro: B, porcentaje: p } = d;
+        return (
+          {
+            'base equivocada': [(B * p) / 100, ((A + B) * p) / 100],
+            'responder la parte contraria': [A - r],
+            'orden de magnitud': magnitud,
+          } as Record<string, number[]>
+        )[etiqueta] ?? [];
+      }
+      if (d.variante === 0) {
+        const { base: P, cambio1: c1, cambio2: k2 } = d;
+        return (
+          {
+            'sumar porcentajes': [(P * (100 + c1 + k2)) / 100],
+            'aplicar solo el primer paso': [(P * (100 + c1)) / 100],
+            'invertir el sentido del cambio': [(P * (100 + c1) * (100 - k2)) / 10000],
+          } as Record<string, number[]>
+        )[etiqueta] ?? [];
+      }
+      const { base: A, porcentaje1: p1, porcentaje2: p2 } = d;
+      return (
+        {
+          'aplicar solo el primer paso': [(A * p1) / 100],
+          'base equivocada': [(A * p2) / 100],
+          'sumar porcentajes': [(A * (p1 + p2)) / 100],
+          'responder la parte contraria': [(A * p1) / 100 - r],
+          'orden de magnitud': magnitud,
+        } as Record<string, number[]>
+      )[etiqueta] ?? [];
+    }
+    case 'fraccion': {
+      if (e.nivel < 3) {
+        const { base: A, otro: B, numerador: nu, denominador: de } = d;
+        return (
+          {
+            'base equivocada': [(B * nu) / de, ((A + B) * nu) / de],
+            'responder la parte contraria': [A - r],
+            'olvidar multiplicar': [A / de],
+            'confundir la fracción': [de === 2 ? A / 4 : A / 2],
+            'orden de magnitud': magnitud,
+          } as Record<string, number[]>
+        )[etiqueta] ?? [];
+      }
+      const { base: P, numerador1: n1, denominador1: d1, numerador2: n2, denominador2: d2 } = d;
+      const resto1 = P - (P * n1) / d1;
+      return (
+        {
+          'base equivocada': [P - (P * n1) / d1 - (P * n2) / d2],
+          'aplicar solo el primer paso': [resto1],
+          'responder la parte contraria': [P - r, (resto1 * n2) / d2, (P * n1) / d1],
+          'sumar mal las fracciones': [P * (1 - (n1 + n2) / (d1 + d2))],
+          'orden de magnitud': magnitud,
+        } as Record<string, number[]>
+      )[etiqueta] ?? [];
+    }
+    case 'proporcion': {
+      if (e.nivel === 1) {
+        const { a, b, conocido: C } = d;
+        return (
+          {
+            'invertir la proporción': [(C * a) / b],
+            'razonamiento aditivo': [C + b - a],
+            'olvidar multiplicar': [C / a],
+            'confundir la parte con el total': [C + r],
+            'orden de magnitud': magnitud,
+          } as Record<string, number[]>
+        )[etiqueta] ?? [];
+      }
+      if (e.nivel === 2) {
+        const { a, b, total: T } = d;
+        return (
+          {
+            'invertir la proporción': [(T * b) / (a + b)],
+            'tomar la razón como fracción': [(T * a) / b],
+            'repartir en partes iguales': [T / 2],
+            'olvidar multiplicar': [T / (a + b)],
+            'dividir entre un solo término': [T / a, T / b],
+            'orden de magnitud': magnitud,
+          } as Record<string, number[]>
+        )[etiqueta] ?? [];
+      }
+      const { a, b, c, total: T, pedido } = d;
+      const cuentas = [a, b, c];
+      const v = cuentas[pedido - 1];
+      const suma = a + b + c;
+      const g = mcdT(mcdT(a, b), c);
+      const ordenados = [...cuentas].sort((x, y) => x - y);
+      const espejo = ordenados[2 - ordenados.indexOf(v)];
+      return (
+        {
+          'repartir en partes iguales': [T / 3],
+          'base equivocada': [(T * v) / (suma - v)],
+          'invertir la proporción': [(T * espejo) / suma],
+          'olvidar multiplicar': [(T * g) / suma],
+        } as Record<string, number[]>
+      )[etiqueta] ?? [];
+    }
+    case 'regla-de-tres': {
+      const { cantidad1: a, valor1: b, cantidad2: c } = d;
+      if (e.nivel < 3) {
+        return (
+          {
+            'invertir la proporción': [(b * a) / c],
+            'usar solo la diferencia': [(b / a) * Math.abs(c - a)],
+            'olvidar dividir': [b * c],
+            'orden de magnitud': magnitud,
+          } as Record<string, number[]>
+        )[etiqueta] ?? [];
+      }
+      return (
+        {
+          'invertir la proporción': [(b * c) / a],
+          'razonamiento aditivo': [b - (c - a)],
+          'olvidar dividir': [a * b],
+        } as Record<string, number[]>
+      )[etiqueta] ?? [];
+    }
+    case 'promedio': {
+      if (e.nivel < 3) {
+        const datos = Array.from({ length: d.n }, (_, i) => d[`dato${i + 1}`]);
+        const suma = datos.reduce((s, x) => s + x, 0);
+        const o = [...datos].sort((x, y) => x - y);
+        const m = Math.floor(o.length / 2);
+        const med = o.length % 2 ? o[m] : (o[m - 1] + o[m]) / 2;
+        return (
+          {
+            'confundir media y mediana': [med],
+            'promediar solo los extremos': [(o[0] + o[o.length - 1]) / 2],
+            'dejar un dato por fuera': datos.map((x) => (suma - x) / (d.n - 1)),
+            'contar mal los datos': [suma / (d.n - 1), suma / (d.n + 1)],
+          } as Record<string, number[]>
+        )[etiqueta] ?? [];
+      }
+      const x = Array.from({ length: d.n }, (_, i) => d[`nota${i + 1}`]);
+      const w = Array.from({ length: d.n }, (_, i) => d[`peso${i + 1}`]);
+      const permutaciones = d.n === 2 ? [[w[1], w[0]]] : [[w[2], w[1], w[0]], [w[1], w[2], w[0]], [w[2], w[0], w[1]], [w[0], w[2], w[1]], [w[1], w[0], w[2]]];
+      return (
+        {
+          'media sin ponderar': [x.reduce((s, v) => s + v, 0) / d.n],
+          'cruzar los pesos': permutaciones.map((p) => x.reduce((s, v, i) => s + v * p[i], 0) / 100),
+          'quedarse con el peso mayor': [x[w.indexOf(Math.max(...w))]],
+        } as Record<string, number[]>
+      )[etiqueta] ?? [];
+    }
+    case 'estimacion': {
+      if (etiqueta === 'orden de magnitud') return magnitud;
+      const { factores, combinar } = factoresEstimacion(e);
+      const redondos = factores.map(unaCifra);
+      const salida: number[] = [];
+      factores.forEach((f, i) => {
+        const R = redondos[i];
+        const truncar = f < R && etiqueta === 'truncar en vez de redondear';
+        const alReves = f > R && etiqueta === 'redondear en el sentido equivocado';
+        if (!truncar && !alReves) return;
+        const otro = truncar ? truncarUnaCifra(f) : R + Math.pow(10, Math.floor(Math.log10(R)));
+        salida.push(combinar(redondos.map((x, j) => (j === i ? otro : x))));
+      });
+      return salida;
+    }
+  }
+}
+
+/** Datos que no se escriben en el enunciado como número. */
+function datoVisible(e: Ejercicio, clave: string): boolean {
+  if (['variante', 'n', 'pedido'].includes(clave)) return false;
+  if (e.tipo === 'fraccion' && e.nivel === 1 && (clave === 'numerador' || clave === 'denominador')) return false;
+  return true;
+}
+
+function contieneNumero(texto: string, x: number): boolean {
+  const f = formatearNumero(Math.abs(x)).replace(/\./g, '\\.');
+  return new RegExp(`(?<![\\d.,])${f}(?![\\d]|[.,]\\d)`).test(texto);
+}
+
+describe('cada distractor nombra su propio error', () => {
+  for (const tipo of TIPOS_CALCULO) {
+    for (const nivel of NIVELES) {
+      it(`${tipo}, nivel ${nivel}: etiquetas distintas y valores que salen del error nombrado`, () => {
+        for (const e of muestra(tipo, nivel)) {
+          const mapa = etiquetas(e);
+          const distractores = e.opciones.filter((o) => o.id !== e.clave);
+          expect(mapa.size).toBe(2);
+          const usadas = distractores.map((o) => mapa.get(o.texto));
+          expect(usadas.every((u) => u !== undefined)).toBe(true);
+          expect(new Set(usadas).size).toBe(2);
+          for (const o of distractores) {
+            const posibles = valoresDelError(e, mapa.get(o.texto)!).map(c2);
+            expect(posibles, `${mapa.get(o.texto)} → ${o.texto} en «${e.enunciado}»`).toContain(valorDeOpcion(o.texto));
+          }
+        }
+      });
+
+      it(`${tipo}, nivel ${nivel}: los números del enunciado son los de datos`, () => {
+        for (const e of muestra(tipo, nivel)) {
+          for (const [clave, x] of Object.entries(e.datos)) {
+            if (!datoVisible(e, clave)) continue;
+            expect(contieneNumero(e.enunciado, x), `${clave} = ${x} en «${e.enunciado}»`).toBe(true);
+          }
+        }
+      });
+    }
+  }
+});
+
+describe('la estimación exige estimar', () => {
+  for (const nivel of NIVELES) {
+    it(`nivel ${nivel}: un distractor de magnitud, otro de redondeo a 15–40 % y la clave es la más cercana al valor exacto`, () => {
+      for (const e of muestra('estimacion', nivel)) {
+        const mapa = etiquetas(e);
+        const distractores = e.opciones.filter((o) => o.id !== e.clave);
+        const tipos = distractores.map((o) => mapa.get(o.texto)!);
+        expect(tipos.filter((t) => t === 'orden de magnitud')).toHaveLength(1);
+        expect(['redondear en el sentido equivocado', 'truncar en vez de redondear']).toContain(
+          tipos.find((t) => t !== 'orden de magnitud')
+        );
+
+        const redondeo = valorDeOpcion(distractores.find((o) => mapa.get(o.texto) !== 'orden de magnitud')!.texto);
+        const alejamiento = Math.abs(redondeo - e.respuesta) / e.respuesta;
+        expect(alejamiento).toBeGreaterThanOrEqual(0.15 - 1e-9);
+        expect(alejamiento).toBeLessThanOrEqual(0.4 + 1e-9);
+
+        const { factores, combinar } = factoresEstimacion(e);
+        const exacto = combinar(factores);
+        for (const o of distractores) {
+          expect(Math.abs(exacto - e.respuesta)).toBeLessThan(Math.abs(exacto - valorDeOpcion(o.texto)));
+        }
+      }
+    });
+  }
+});
+
+describe('contextos y notas', () => {
+  it('las razones de la proporción de nivel 1 son creíbles', () => {
+    for (const e of muestra('proporcion', 1)) {
+      const { a, b } = e.datos;
+      if (e.enunciado.includes('docentes')) expect(b / a).toBeGreaterThanOrEqual(10);
+      if (e.enunciado.includes('tazas de arroz')) {
+        expect(b / a).toBeGreaterThan(1);
+        expect(b / a).toBeLessThanOrEqual(2);
+      }
+    }
+  });
+
+  it('la nota de «sumar mal las fracciones» dice cuánto da la suma bien hecha', () => {
+    let vistas = 0;
+    for (const e of muestra('fraccion', 3)) {
+      expect(e.explicacion).not.toContain('≠');
+      const m = /numerador con numerador y denominador con denominador: (\d+)\/(\d+) \+ (\d+)\/(\d+) no es (\d+)\/(\d+); es (\d+)\/(\d+)/.exec(e.explicacion);
+      if (!e.explicacion.includes('(sumar mal las fracciones)')) continue;
+      vistas++;
+      expect(m).not.toBeNull();
+      const [n1, d1, n2, d2, mn, md, bn, bd] = m!.slice(1).map(Number);
+      expect([mn, md]).toEqual([n1 + n2, d1 + d2]);
+      expect(bn * d1 * d2).toBe((n1 * d2 + n2 * d1) * bd);
+      expect(mcdT(bn, bd)).toBe(1);
+    }
+    expect(vistas).toBeGreaterThan(0);
+  });
+});
+
 describe('casos fijos', () => {
   it('el 25 % de 80 es 20', () => expect(porcentajeDe(25, 80)).toBe(20));
   it('3/5 de 45 es 27', () => expect(fraccionDe(3, 5, 45)).toBe(27));
@@ -202,6 +501,21 @@ describe('generarRonda', () => {
         expect(new Set(ronda.map((e) => e.tipo)).size).toBe(6);
         expect(new Set(ronda.map((e) => e.enunciado)).size).toBe(10);
         expect(ronda.every((e) => e.nivel === nivel)).toBe(true);
+      }
+    }
+  });
+
+  it('casi no reintenta: una ronda usa pocas llamadas al azar', () => {
+    // Medida determinista del costo: cada reintento consume azar. Ver el tiempo en el informe.
+    for (const nivel of NIVELES) {
+      for (let s = 1; s <= 300; s++) {
+        const base = crearAzar(s);
+        let llamadas = 0;
+        generarRonda(nivel, () => {
+          llamadas++;
+          return base();
+        });
+        expect(llamadas).toBeLessThanOrEqual(600);
       }
     }
   });
