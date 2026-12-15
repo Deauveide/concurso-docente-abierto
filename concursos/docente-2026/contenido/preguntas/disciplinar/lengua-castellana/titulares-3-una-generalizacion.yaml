@@ -4,7 +4,7 @@ area: lengua-castellana
 ejes: [conocimientos-especificos-lengua-castellana]
 fuentes: [men-estandares-lenguaje-2006, men-lineamientos-lengua-castellana-1998]
 estado: verificado-contra-fuente
-verificado_en: 2026-12-14
+verificado_en: 2026-12-15
 elaborado_con: ia
 contextos: [frontera, migracion, urbano]
 caso: disciplinar/lengua-castellana/dos-titulares-del-mismo-hecho
@@ -15,8 +15,8 @@ opciones:
     texto: "Salir a acompañar a la compañera que lloraba y dejar que el curso siga la discusión por su cuenta mientras regresa."
     justificacion: "Acompañarla es necesario, pero dejar sola la discusión deja la frase sin respuesta frente al grupo. Los Estándares de 10.° y 11.° piden argumentar sobre temas que «puedan ser objeto de intolerancia, segregación, señalamientos» y usar el diálogo y la argumentación para superar enfrentamientos (p. 41)."
   - id: b
-    texto: "Frenar la frase en el acto, porque acusa a todo un grupo sin razones, y retomarla en la clase siguiente con argumentos."
-    justificacion: "Una afirmación sobre todo un grupo no se deja pasar como una opinión más: los Lineamientos piden una cultura de la argumentación que exige explicitar razones (num. 4.4), y los Estándares de 10.° y 11.° piden argumentar sobre temas que pueden ser objeto de intolerancia (p. 41). Frenarla no impide atender a la compañera; retomarla con argumentos vuelve el episodio trabajo del área."
+    texto: "Frenar la frase porque acusa a todo un grupo sin razones, acompañar a la compañera y retomar el tema con argumentos."
+    justificacion: "Una afirmación sobre todo un grupo no se deja pasar como una opinión más: los Lineamientos piden una cultura de la argumentación que exige explicitar razones (num. 4.4), y los Estándares de 10.° y 11.° piden argumentar sobre temas que pueden ser objeto de intolerancia (p. 41). Acompañar a la compañera es parte de la respuesta, y retomar el tema con argumentos vuelve el episodio trabajo del área."
   - id: c
     texto: "Pedirle al curso que baje el tono, seguir con la clase y hablar después en privado con el estudiante que lo dijo."
     justificacion: "La conversación en privado puede servir, pero el curso entero oyó la frase y nadie le respondió con razones. El factor de ética de 10.° y 11.° pide respeto por la diversidad cultural y social y argumentar sobre lo que puede ser objeto de intolerancia (Estándares, p. 41); los Lineamientos, una cultura de la argumentación que exige explicitar razones (num. 4.4)."
