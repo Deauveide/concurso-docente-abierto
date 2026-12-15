@@ -8,7 +8,7 @@ import {
   type PreguntaPublica,
 } from '../lib/banco';
 import { crearAzar, semillaNueva } from '../lib/azar';
-import { seleccionarPrueba } from '../lib/seleccion';
+import { seleccionarDiagnostico, seleccionarPrueba } from '../lib/seleccion';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../lib/esquemas';
 import { nombreComponente } from '../lib/nombres';
 import { obtenerProgreso, type AlmacenProgreso, type Intento } from '../lib/progreso';
@@ -649,13 +649,20 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
     };
   }, [modo]);
 
-  const cuota = (c: ComponentePractica) =>
-    modo === 'diagnostico'
-      ? FORMATO_DIAGNOSTICO.preguntasPorComponente
-      : FORMATO_SIMULACRO.preguntasPorComponente[c];
+  function textoFormatoDiagnostico(): string {
+    const { preguntasPorComponente: n, porDificultad } = FORMATO_DIAGNOSTICO;
+    return porDificultad
+      ? `El diagnóstico tiene ${n} preguntas por componente, de fácil a difícil, sin tiempo límite.`
+      : `El diagnóstico tiene unas ${n} preguntas por componente, sin tiempo límite.`;
+  }
+
+  const cuota = (c: ComponentePractica) => FORMATO_SIMULACRO.preguntasPorComponente[c];
 
   const seleccion = useMemo(
-    () => seleccionarPrueba(bancos, cuota, crearAzar(semilla)),
+    () =>
+      modo === 'diagnostico'
+        ? seleccionarDiagnostico(bancos, FORMATO_DIAGNOSTICO, crearAzar(semilla))
+        : seleccionarPrueba(bancos, cuota, crearAzar(semilla)),
     [bancos, semilla, modo]
   );
 
@@ -706,8 +713,7 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
         <div class="inicio-prueba">
           {modo === 'diagnostico' ? (
             <p>
-              El diagnóstico tiene unas {FORMATO_DIAGNOSTICO.preguntasPorComponente} preguntas por
-              componente, sin tiempo límite. Al final verás tu punto de partida en cada componente.
+              {textoFormatoDiagnostico()} Al final verás tu punto de partida en cada componente.
             </p>
           ) : (
             <>

@@ -4,6 +4,7 @@ import type { BancoComponente, PreguntaPublica } from '../../src/lib/banco';
 import {
   agruparEnUnidades,
   ordenarParaPractica,
+  seleccionarDiagnostico,
   seleccionarPrueba,
 } from '../../src/lib/seleccion';
 
@@ -117,5 +118,96 @@ describe('selección de preguntas', () => {
     expect(
       seleccionarPrueba([fixtureA, fixtureB], () => 2, crearAzar(3)).map((p) => p.componente)
     ).toEqual(['lectura-critica', 'lectura-critica', 'pedagogico', 'pedagogico']);
+  });
+});
+
+describe('seleccionarDiagnostico', () => {
+  const FORMATO = { preguntasPorComponente: 6, porDificultad: { 1: 2, 2: 2, 3: 2 } as const };
+
+  function conNivel(id: string, nivel: 1 | 2 | 3, caso: string | null = null): PreguntaPublica {
+    return { ...crearPregunta(id, 'lectura-critica', caso), dificultad: nivel };
+  }
+
+  function banco(preguntas: PreguntaPublica[]): BancoComponente {
+    return { componente: 'lectura-critica', area: 'comun', preguntas, casos: {} };
+  }
+
+  const porNivel = (sel: PreguntaPublica[]) =>
+    [1, 2, 3].map((n) => sel.filter((p) => p.dificultad === n).length);
+
+  it('sin porDificultad delega en seleccionarPrueba', () => {
+    const esperado = seleccionarPrueba([fixture], () => 4, crearAzar(7)).map((p) => p.id);
+    const sel = seleccionarDiagnostico([fixture], { preguntasPorComponente: 4 }, crearAzar(7));
+    expect(sel.map((p) => p.id)).toEqual(esperado);
+  });
+
+  it('reparte por dificultad', () => {
+    const b = banco([
+      conNivel('a1', 1), conNivel('a2', 1), conNivel('a3', 1),
+      conNivel('b1', 2), conNivel('b2', 2), conNivel('b3', 2),
+      conNivel('c1', 3), conNivel('c2', 3), conNivel('c3', 3),
+    ]);
+    for (let s = 1; s <= 50; s++) {
+      const sel = seleccionarDiagnostico([b], FORMATO, crearAzar(s));
+      expect(sel).toHaveLength(6);
+      expect(porNivel(sel)).toEqual([2, 2, 2]);
+    }
+  });
+
+  it('un caso entra completo', () => {
+    const b = banco([
+      conNivel('k1', 1, 'k'), conNivel('k2', 2, 'k'), conNivel('k3', 3, 'k'),
+      conNivel('a1', 1), conNivel('a2', 1), conNivel('a3', 1),
+      conNivel('b1', 2), conNivel('b2', 2), conNivel('b3', 2),
+      conNivel('c1', 3), conNivel('c2', 3), conNivel('c3', 3),
+    ]);
+    for (let s = 1; s <= 50; s++) {
+      const sel = seleccionarDiagnostico([b], FORMATO, crearAzar(s));
+      expect(sel.length).toBeLessThanOrEqual(6);
+      const deK = sel.filter((p) => p.caso === 'k').map((p) => p.id);
+      expect([0, 3]).toContain(deK.length);
+      if (deK.length === 3) expect(deK).toEqual(['k1', 'k2', 'k3']);
+    }
+  });
+
+  it('completa con otros niveles si falta uno', () => {
+    const b = banco([
+      conNivel('a1', 1), conNivel('a2', 1), conNivel('a3', 1),
+      conNivel('b1', 2), conNivel('b2', 2), conNivel('b3', 2),
+      conNivel('c1', 3),
+    ]);
+    for (let s = 1; s <= 50; s++) {
+      const sel = seleccionarDiagnostico([b], FORMATO, crearAzar(s));
+      expect(sel).toHaveLength(6);
+      expect(porNivel(sel)[2]).toBe(1);
+    }
+  });
+
+  it('nunca más de las que hay', () => {
+    const b = banco([conNivel('a1', 1), conNivel('b1', 2), conNivel('c1', 3), conNivel('c2', 3)]);
+    for (let s = 1; s <= 50; s++) {
+      expect(seleccionarDiagnostico([b], FORMATO, crearAzar(s))).toHaveLength(4);
+    }
+  });
+
+  it('se queda con lo que hay cuando los casos no dejan completar el total', () => {
+    const b = banco([
+      conNivel('k1', 3, 'k'), conNivel('k2', 3, 'k'), conNivel('k3', 3, 'k'), conNivel('k4', 3, 'k'),
+      conNivel('a1', 1), conNivel('a2', 1),
+    ]);
+    for (let s = 1; s <= 20; s++) {
+      const sel = seleccionarDiagnostico([b], FORMATO, crearAzar(s));
+      expect(sel.length).toBeGreaterThanOrEqual(2);
+      expect(sel.length).toBeLessThanOrEqual(6);
+    }
+  });
+
+  it('ordena por componente y de fácil a difícil dentro de cada uno', () => {
+    const b = banco([
+      conNivel('a1', 1), conNivel('a2', 1), conNivel('b1', 2), conNivel('b2', 2),
+      conNivel('c1', 3), conNivel('c2', 3),
+    ]);
+    const sel = seleccionarDiagnostico([b], FORMATO, crearAzar(3));
+    expect(sel.map((p) => p.dificultad)).toEqual([1, 1, 2, 2, 3, 3]);
   });
 });

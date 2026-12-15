@@ -28,7 +28,8 @@ export interface EntrenamientoPaquete<C extends string> {
     minutos: number;
     pesos: Partial<Record<C, number>> | null;
   };
-  FORMATO_DIAGNOSTICO: { preguntasPorComponente: number };
+  /** Con `porDificultad`, cada componente reparte sus preguntas por nivel y las ordena de fácil a difícil. */
+  FORMATO_DIAGNOSTICO: { preguntasPorComponente: number; porDificultad?: Record<1 | 2 | 3, number> };
   /** Tarjetas nuevas que se introducen por día en el repaso espaciado. */
   NUEVAS_POR_DIA: number;
   /** Mientras una fuente primaria no los confirme, `oficial` es false y la etiqueta lo dice. */
