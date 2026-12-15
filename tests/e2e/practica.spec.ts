@@ -118,6 +118,55 @@ test.describe('práctica por componente', () => {
     await expect(page.getByText(/Acertaste \d de 3 preguntas/)).toBeVisible();
   });
 
+  test('la práctica muestra un cronómetro que se puede ocultar y guarda la duración', async ({ page }) => {
+    await page.goto('./entrenar/practica/lectura-critica/');
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+
+    await expect(page.getByRole('timer')).toBeVisible();
+    await expect(page.getByRole('timer')).toHaveText(/^\d+:\d{2}$/);
+    const boton = page.getByRole('button', { name: 'Ocultar cronómetro' });
+    await expect(boton).toHaveAttribute('aria-pressed', 'false');
+
+    const resultado = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+      .analyze();
+    expect(resultado.violations).toEqual([]);
+
+    await page.waitForTimeout(150);
+    await page.getByRole('radio').first().click();
+    await page.getByRole('button', { name: 'Responder' }).click();
+    await expect(page.getByText(/¡Correcto!|Incorrecto/)).toBeVisible();
+
+    await expect
+      .poll(async () => {
+        const intentos = await page.evaluate(
+          () =>
+            new Promise<{ duracionMs?: number }[]>((resolve, reject) => {
+              const pedido = indexedDB.open('cd-progreso');
+              pedido.onerror = () => reject(pedido.error);
+              pedido.onsuccess = () => {
+                const lectura = pedido.result.transaction('datos').objectStore('datos').get('intentos:v1');
+                lectura.onsuccess = () => resolve(lectura.result ?? []);
+                lectura.onerror = () => reject(lectura.error);
+              };
+            })
+        );
+        return intentos.at(-1)?.duracionMs ?? 0;
+      })
+      .toBeGreaterThan(0);
+
+    await page.reload();
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    await page.getByRole('button', { name: 'Ocultar cronómetro' }).click();
+    await expect(page.getByRole('timer')).toHaveCount(0);
+    await expect(page.getByRole('button', { name: 'Mostrar cronómetro' })).toHaveAttribute('aria-pressed', 'true');
+
+    await page.reload();
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    await expect(page.getByRole('timer')).toHaveCount(0);
+    await expect(page.getByRole('button', { name: 'Mostrar cronómetro' })).toBeVisible();
+  });
+
   test('el filtro de contexto reduce la ronda', async ({ page }) => {
     await page.goto('./entrenar/practica/lectura-critica/');
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');

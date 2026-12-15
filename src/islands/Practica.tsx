@@ -18,8 +18,10 @@ import {
 import { obtenerProgreso, type AlmacenProgreso } from '../lib/progreso';
 import { textoAciertos } from '../lib/prueba';
 import { fechaColombia } from '../lib/fechas';
+import { duracionValida } from '../lib/tiempo';
 import { enlace } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
+import { Cronometro } from './partes/Cronometro';
 import { VistaPregunta } from './partes/VistaPregunta';
 
 interface Props {
@@ -41,6 +43,16 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
   const retroRef = useRef<HTMLDivElement>(null);
   const encabezadoRef = useRef<HTMLHeadingElement>(null);
   const enfocarRetro = useRef(false);
+  // Desde que la pregunta se pinta hasta «Responder».
+  const [desde, setDesde] = useState(() => Date.now());
+  const desdeRef = useRef(desde);
+  const indiceVisto = estado.fase === 'preguntando' ? estado.indice : -1;
+  useEffect(() => {
+    if (indiceVisto < 0) return;
+    const ahora = Date.now();
+    desdeRef.current = ahora;
+    setDesde(ahora);
+  }, [indiceVisto, preguntasRonda]);
 
   useEffect(() => {
     if (enfocarRetro.current && retroRef.current) {
@@ -124,6 +136,7 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
 
     if (res.respuesta && almacen) {
       const ahora = new Date();
+      const duracion = ahora.getTime() - desdeRef.current;
       await almacen.registrarIntentos([
         {
           ...res.respuesta,
@@ -131,6 +144,7 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
           fecha: fechaColombia(ahora),
           instante: ahora.getTime(),
           modo: 'practica',
+          ...(duracionValida(duracion) ? { duracionMs: duracion } : {}),
         },
       ]);
       setPersistente(almacen.persistente);
@@ -212,6 +226,7 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
   return (
     <div class="practica-contenedor" data-listo="true">
       <AvisoAlmacen persistente={persistente} />
+      {estado.fase === 'preguntando' && <Cronometro desde={desde} />}
 
       {contextosDisponibles.length > 0 && (
         <div class="filtro-contexto-grupo">

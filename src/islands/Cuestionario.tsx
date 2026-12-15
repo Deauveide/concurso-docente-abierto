@@ -21,7 +21,9 @@ import {
   MINUTOS_POR_PREGUNTA,
 } from '@concurso/entrenamiento';
 import { fechaColombia } from '../lib/fechas';
+import { duracionValida } from '../lib/tiempo';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
+import { Cronometro } from './partes/Cronometro';
 import { VistaPregunta } from './partes/VistaPregunta';
 import {
   FlujoPrueba,
@@ -116,6 +118,17 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
   const retroRef = useRef<HTMLDivElement>(null);
   const resultadoRef = useRef<HTMLHeadingElement>(null);
   const enfocar = useRef<'encabezado' | 'retro' | 'resultado' | null>(null);
+  // Desde que la pregunta se pinta hasta «Responder» (modo con retroalimentación).
+  const [desde, setDesde] = useState(() => Date.now());
+  const desdeRef = useRef(desde);
+  const idRonda = ronda?.id;
+  const indiceVisto = ronda && ronda.estado.fase === 'preguntando' ? ronda.estado.indice : -1;
+  useEffect(() => {
+    if (indiceVisto < 0) return;
+    const ahora = Date.now();
+    desdeRef.current = ahora;
+    setDesde(ahora);
+  }, [idRonda, indiceVisto]);
 
   useEffect(() => {
     let cancelado = false;
@@ -236,6 +249,7 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
       registrados.current.add(preguntaId);
       const p = ronda.preguntas.find((x) => x.id === preguntaId)!;
       const ahora = new Date();
+      const duracion = ahora.getTime() - desdeRef.current;
       await almacen.registrarIntentos([
         {
           preguntaId,
@@ -246,6 +260,7 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
           instante: ahora.getTime(),
           modo: 'cuestionario',
           sesion: ronda.id,
+          ...(duracionValida(duracion) ? { duracionMs: duracion } : {}),
         },
       ]);
       setPersistente(almacen.persistente);
@@ -310,6 +325,10 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
       ? bancos.find((b) => b.componente === pregunta.componente)?.casos[pregunta.caso] ?? null
       : null;
     contenido = (
+      <>
+        {estado.fase === 'preguntando' && (
+          <Cronometro desde={desde} />
+        )}
       <VistaPregunta
         key={pregunta.id}
         pregunta={pregunta}
@@ -347,6 +366,7 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
             : null
         }
       />
+      </>
     );
   } else {
     contenido = (

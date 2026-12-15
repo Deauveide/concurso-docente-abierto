@@ -129,7 +129,8 @@ test.describe('cuestionario a medida', () => {
     await soloComponente(page, 'Lectura crítica');
     await page.getByRole('button', { name: 'Empezar' }).click();
     await expect(page.getByRole('heading', { level: 2, name: 'Pregunta 1 de 3' })).toBeVisible();
-    await expect(page.getByRole('timer')).toHaveCount(0);
+    // Sin cuenta regresiva: solo el cronómetro de la pregunta, que no corta nada.
+    await expect(page.getByRole('timer', { name: 'Tiempo restante' })).toHaveCount(0);
 
     for (let i = 1; i <= 3; i++) {
       await page.locator('article[data-pregunta] input[type="radio"]').first().check();
