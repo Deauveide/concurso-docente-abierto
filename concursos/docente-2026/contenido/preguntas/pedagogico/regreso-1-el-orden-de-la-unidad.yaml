@@ -1,8 +1,8 @@
 titulo: "El orden de la unidad de crónica"
 componente: pedagogico
-fuentes: [decreto-1290-2009, decreto-1075-2015, res-men-3842-2022]
+fuentes: [decreto-1290-2009, decreto-1075-2015, res-men-3842-2022, ley-115-1994]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-25
+verificado_en: 2026-12-12
 elaborado_con: ia
 ejes: [planeacion-y-organizacion]
 contextos: [rural, conflicto-posconflicto]
@@ -11,12 +11,12 @@ dificultad: 2
 enunciado: "¿En qué orden conviene que Luz Dary planee la unidad?"
 opciones:
   - id: a
-    texto: "Definir primero los aprendizajes esperados y los criterios para valorar la crónica, compartirlos con el grupo y luego planear lecturas, entrevistas, borradores y versión final."
-    justificacion: "Así las actividades conducen a lo que se espera lograr. El Manual de Funciones pide elaborar los instrumentos de evaluación según los objetivos del grado (Res. MEN 3842 de 2022, num. 2.1.3.1, función 11). Compartir los criterios antes sigue la lógica del derecho a conocer desde el inicio del año los criterios e instrumentos del SIEE (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 2)."
+    texto: "Definir primero qué deben aprender y cómo se valorará la crónica, y contárselo al grupo, para que cada uno sepa hacia dónde va su trabajo."
+    justificacion: "Así las actividades conducen a lo que se espera lograr. El Manual de Funciones pide elaborar los instrumentos de evaluación según los objetivos del grado (Res. MEN 3842 de 2022, num. 2.1.3.1, función 11). Darlos a conocer antes sigue la lógica del derecho a conocer desde el inicio del año los criterios e instrumentos del SIEE (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 2)."
   - id: b
-    texto: "Empezar de inmediato con las entrevistas, para aprovechar la motivación del grupo, y definir los criterios al final, a partir de las mejores crónicas que escriban los estudiantes."
-    justificacion: "Si los criterios se definen al final, se califica con reglas que los estudiantes no conocían. El Manual pide elaborar los instrumentos de evaluación según los objetivos del grado (Res. MEN 3842 de 2022, num. 2.1.3.1, función 11), en la misma lógica del derecho a conocer desde el inicio del año los criterios e instrumentos del SIEE (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 2)."
+    texto: "Empezar por las entrevistas, que motivan al grupo, y construir con los estudiantes los criterios de evaluación al final, según lo que cada uno logró."
+    justificacion: "Construir criterios con el grupo puede ser valioso, pero al final llega tarde: se valoraría con reglas que los estudiantes no conocían mientras escribían. El Manual pide elaborar los instrumentos de evaluación según los objetivos del grado (Res. MEN 3842 de 2022, num. 2.1.3.1, función 11), no según los resultados, en la misma lógica del derecho a conocer desde el inicio del año los criterios e instrumentos del SIEE (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 2)."
   - id: c
-    texto: "Dedicar el período a la teoría del género con un examen final, y dejar la escritura de la crónica como actividad voluntaria para quienes quieran leer en la feria."
-    justificacion: "Reduce la unidad a la teoría y vuelve opcional la escritura, que es el aprendizaje central. El Manual pide orientar la aplicación práctica de los conocimientos del área en situaciones vinculadas a las experiencias cotidianas de los estudiantes (Res. MEN 3842 de 2022, num. 2.1.3.4, función 4)."
+    texto: "Presentar primero la secuencia de la unidad al consejo académico para que la apruebe y, solo con ese aval, empezar las entrevistas con las familias."
+    justificacion: "El consejo académico organiza el plan de estudios y orienta su ejecución (Ley 115 de 1994, art. 145; Decreto 1075 de 2015, art. 2.3.3.1.5.7, lit. c), y en este colegio el plan de 10.° ya incluye la crónica. Planear las clases de esa unidad le corresponde a la docente: el Manual de Funciones le pide planificar los procesos de enseñanza y aprendizaje y estructurar la planeación académica de su área (Res. MEN 3842 de 2022, nums. 2.1.3.1, función 6, y 2.1.3.4, función 3)."
 clave: a

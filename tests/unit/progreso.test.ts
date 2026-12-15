@@ -288,3 +288,13 @@ describe('almacén de progreso en IndexedDB', () => {
     await expect(b.borrarTodo()).resolves.toBeUndefined();
   });
 });
+
+describe('duracionMs del intento', () => {
+  it('un intento con duracionMs sobrevive a limpiarIntentos, uno sin el campo también', () => {
+    const con = { ...intento1, duracionMs: 42000 };
+    expect(limpiarIntentos([con, intento2])).toEqual([con, intento2]);
+  });
+  it('un intento con duracionMs negativo o decimal se descarta', () => {
+    expect(limpiarIntentos([{ ...intento1, duracionMs: -1 }, { ...intento2, duracionMs: 1.5 }])).toEqual([]);
+  });
+});

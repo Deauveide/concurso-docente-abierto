@@ -1,0 +1,21 @@
+titulo: "Pasar a 7.° antes de tiempo"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-12
+elaborado_con: ia
+ejes: [participacion-y-seguimiento-de-procesos-institucionales]
+contextos: [urbano]
+dificultad: 3
+enunciado: "En un colegio oficial de Popayán, la profesora de Lengua Castellana de 6.° nota en el primer período que Samanta lee y escribe muy por encima de lo esperado para su grado, y a sus docentes de las otras áreas les pasa lo mismo. Sus padres piden que la pasen a 7.°. ¿Qué camino prevé la norma? (Situación ficticia)."
+opciones:
+  - id: a
+    texto: "Que la profesora y los padres lo acuerden y Samanta pase a 7.° de una vez, sin trámites que la hagan esperar y le quiten el entusiasmo."
+    justificacion: "Ni la docente ni la familia deciden solas la promoción anticipada. Durante el primer período, «el consejo académico, previo consentimiento de los padres de familia, recomendará ante el consejo directivo la promoción anticipada», y la decisión «será consignada en el acta del consejo directivo y, si es positiva, en el registro escolar» (Decreto 1075 de 2015, art. 2.3.3.3.3.7; Decreto 1290 de 2009, art. 7)."
+  - id: b
+    texto: "Que los padres le presenten la solicitud por escrito al rector y que él la resuelva mediante una resolución, con base en las notas del período."
+    justificacion: "La norma no le asigna esa decisión al rector. La recomienda el consejo académico, con el consentimiento de los padres, y la decisión queda consignada en el acta del consejo directivo (Decreto 1075 de 2015, art. 2.3.3.3.3.7; Decreto 1290 de 2009, art. 7)."
+  - id: c
+    texto: "Que, con el consentimiento de los padres, el consejo académico le recomiende al consejo directivo su promoción anticipada en este primer período."
+    justificacion: "Es el procedimiento de la norma: «Durante el primer periodo del año escolar el consejo académico, previo consentimiento de los padres de familia, recomendará ante el consejo directivo la promoción anticipada al grado siguiente del estudiante que demuestre un rendimiento superior en el desarrollo cognitivo, personal y social en el marco de las competencias básicas del grado que cursa» (Decreto 1075 de 2015, art. 2.3.3.3.3.7; Decreto 1290 de 2009, art. 7)."
+clave: c

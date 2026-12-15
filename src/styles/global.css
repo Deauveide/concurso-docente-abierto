@@ -270,6 +270,14 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .opcion-item input[type="radio"] { width: 1.5rem; height: 1.5rem; flex: none; }
 .botones-accion button { min-height: 44px; padding: 0.5rem 1.25rem; font: inherit; font-weight: 700; background: var(--acento); color: #ffffff; border: none; border-radius: 0.25rem; cursor: pointer; }
 .botones-accion button:disabled { opacity: 0.5; cursor: not-allowed; }
+.cronometro { display: flex; align-items: center; gap: 0.75rem; margin: 0.5rem 0; }
+.cronometro-tiempo { font-variant-numeric: tabular-nums; font-weight: 700; }
+.cronometro-boton { min-height: 44px; padding: 0.25rem 0.75rem; font: inherit; background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 0.25rem; cursor: pointer; }
+.calculo-opciones { display: flex; flex-direction: column; gap: 0.5rem; margin: 1rem 0; }
+.calculo-opcion { min-height: 44px; padding: 0.5rem 1rem; font: inherit; text-align: left; background: transparent; color: inherit; border: 2px solid var(--borde); border-radius: 0.25rem; cursor: pointer; }
+.calculo-opcion.marcada { border-color: var(--acento); font-weight: 600; background: var(--fondo-suave); }
+.calculo-opcion:disabled { cursor: default; }
+.calculo-contenedor .botones-accion { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0; }
 .retroalimentacion { margin: 1.5rem 0; padding: 1rem; border: 2px solid var(--borde); border-radius: 0.25rem; background: var(--fondo-suave); }
 .retro-acierto { color: #03543f; font-weight: 700; font-size: 1.2rem; margin-top: 0; }
 .retro-error { color: #9b1c1c; font-weight: 700; font-size: 1.2rem; margin-top: 0; }

@@ -3,6 +3,7 @@ import { sugerirPlan, textoCuentaRegresiva, type EntradaPlan } from '../../src/l
 import { porcentajeDiagnostico, type Dominio } from '../../src/lib/dominio';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../../src/lib/esquemas';
 import { fechaColombia } from '../../src/lib/fechas';
+import type { Ritmo } from '../../src/lib/ritmo';
 
 function dominio(
   porc: Partial<Record<ComponentePractica, number>>
@@ -204,5 +205,68 @@ describe('textoCuentaRegresiva', () => {
     expect(textoCuentaRegresiva('2027-08-02', '2027-08-01')).toBe(
       'Ya empezó la ventana estimada del examen (estimación no oficial).'
     );
+  });
+});
+
+function ritmos(min: Partial<Record<ComponentePractica, number>>): Record<ComponentePractica, Ritmo> {
+  const r = {} as Record<ComponentePractica, Ritmo>;
+  for (const c of COMPONENTES_PRACTICA) {
+    const m = min[c];
+    r[c] =
+      m === undefined
+        ? { estado: 'sin-datos', mediciones: 0 }
+        : { estado: 'con-datos', minutosPorPregunta: m, mediciones: 6 };
+  }
+  return r;
+}
+
+describe('sugerirPlan: velocidad', () => {
+  const base: EntradaPlan = { ...todosConDatos, ultimoSimulacro: '2026-11-20', meta: 2 };
+  const velocidad = (e: EntradaPlan) => sugerirPlan(e).filter((a) => a.tipo === 'velocidad');
+
+  it('razonamiento cuantitativo lento con cálculo rápido lleva al cálculo rápido', () => {
+    const v = velocidad({ ...base, calculoRapido: true, ritmo: ritmos({ 'razonamiento-cuantitativo': 3 }) });
+    expect(v).toHaveLength(1);
+    expect(v[0].ruta).toBe('/entrenar/calculo-rapido/');
+    expect(v[0].texto).toBe('Haz una ronda de cálculo rápido: vas a 3 min por pregunta y la meta es 2.');
+  });
+
+  it('sin cálculo rápido lleva a un cuestionario con tiempo', () => {
+    const v = velocidad({ ...base, ritmo: ritmos({ 'razonamiento-cuantitativo': 3.1 }) });
+    expect(v[0].ruta).toBe('/entrenar/cuestionario/?componente=razonamiento-cuantitativo&modo=prueba');
+    expect(v[0].texto).toBe(
+      'Haz un cuestionario con tiempo de Razonamiento cuantitativo: vas a 3,1 min por pregunta y la meta es 2.'
+    );
+  });
+
+  it('otro componente lento lleva al cuestionario aunque haya cálculo rápido', () => {
+    const v = velocidad({ ...base, calculoRapido: true, ritmo: ritmos({ pedagogico: 4 }) });
+    expect(v[0].ruta).toBe('/entrenar/cuestionario/?componente=pedagogico&modo=prueba');
+  });
+
+  it('con dos componentes sobre la meta sale una sola acción, la del más lento', () => {
+    const v = velocidad({
+      ...base,
+      calculoRapido: true,
+      ritmo: ritmos({ 'razonamiento-cuantitativo': 3, pedagogico: 5 }),
+    });
+    expect(v).toHaveLength(1);
+    expect(v[0].componente).toBe('pedagogico');
+  });
+
+  it('con todo bajo la meta, en la meta o sin datos no sale ninguna', () => {
+    expect(velocidad({ ...base, ritmo: ritmos({ pedagogico: 1.5, disciplinar: 2 }) })).toHaveLength(0);
+    expect(velocidad({ ...base, ritmo: ritmos({}) })).toHaveLength(0);
+    expect(velocidad(base)).toHaveLength(0);
+  });
+
+  it('con una meta de cero o negativa no sale ninguna', () => {
+    expect(velocidad({ ...base, meta: 0, ritmo: ritmos({ pedagogico: 4 }) })).toHaveLength(0);
+    expect(velocidad({ ...base, meta: -1, ritmo: ritmos({ pedagogico: 4 }) })).toHaveLength(0);
+  });
+
+  it('va después de la práctica', () => {
+    const tipos = sugerirPlan({ ...base, ritmo: ritmos({ pedagogico: 4 }) }).map((a) => a.tipo);
+    expect(tipos.indexOf('velocidad')).toBe(tipos.indexOf('practica') + 1);
   });
 });

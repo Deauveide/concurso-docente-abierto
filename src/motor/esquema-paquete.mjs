@@ -39,12 +39,19 @@ const esquemaSitio = z
 export const esquemaPaqueteJson = z
   .object({
     sitio: esquemaSitio,
-    capacidades: z.object({ entrenamiento: z.boolean() }),
+    capacidades: z.object({ entrenamiento: z.boolean(), calculoRapido: z.boolean().default(false) }),
     paginas: z.array(z.object({ patron: ruta, archivo: z.string().min(1) })),
     navegacion: z.array(z.object({ texto: z.string().min(1), ruta })),
   })
   .superRefine((json, ctx) => {
     if (json.capacidades.entrenamiento) return;
+    if (json.capacidades.calculoRapido) {
+      ctx.addIssue({
+        code: 'custom',
+        path: ['capacidades', 'calculoRapido'],
+        message: 'el cálculo rápido es un modo de entrenar: exige capacidades.entrenamiento',
+      });
+    }
     json.navegacion.forEach(({ ruta }, i) => {
       const prefijo = RUTAS_DE_ENTRENAMIENTO.find((r) => ruta.startsWith(r));
       if (prefijo) {

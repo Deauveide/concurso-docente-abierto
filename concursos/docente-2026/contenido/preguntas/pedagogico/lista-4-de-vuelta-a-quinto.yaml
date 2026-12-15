@@ -1,0 +1,22 @@
+titulo: "¿De vuelta a 5.°?"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015, ley-1098-2006]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-12
+elaborado_con: ia
+ejes: [evaluacion-del-aprendizaje]
+contextos: [urbano, frontera, migracion]
+caso: pedagogico/la-lista-en-el-grupo-de-las-familias
+dificultad: 3
+enunciado: "Uno de los estudiantes que llegaron este año, Yorman, viene trasladado de un colegio de Bucaramanga con una constancia de desempeño que dice que fue promovido a 6.°. En la evaluación diagnóstica del colegio le fue mal. ¿Qué corresponde?"
+opciones:
+  - id: a
+    texto: "Matricularlo en 5.° hasta que apruebe una evaluación de validación de ese grado, ya que el diagnóstico contradice la promoción."
+    justificacion: "El colegio receptor no puede devolverlo de grado ni condicionar su matrícula a una validación. La norma dice que, si la constancia reporta que el estudiante fue promovido y se traslada, «será matriculado en el grado al que fue promovido según el reporte», y que el diagnóstico sirve para otra cosa: si muestra que necesita procesos de apoyo, el colegio receptor «debe implementarlos» (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17)."
+  - id: b
+    texto: "Mantenerlo en 6.°, el grado de su constancia, y organizarle los apoyos que el diagnóstico muestre necesarios."
+    justificacion: "Es lo que dice la norma: el estudiante promovido que se traslada es matriculado en el grado al que fue promovido según la constancia, y si el colegio receptor considera, por una evaluación diagnóstica, que necesita apoyo para estar acorde con el nuevo curso, debe implementarlo (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17). La ley también obliga a las instituciones a organizar programas de nivelación para quien presente dificultades de aprendizaje (Ley 1098 de 2006, art. 42, num. 6)."
+  - id: c
+    texto: "Matricularlo en 6.° de forma provisional y confirmar su grado cuando se conozca el resultado completo del diagnóstico."
+    justificacion: "El diagnóstico no decide el grado: Yorman «será matriculado en el grado al que fue promovido según el reporte», sin condición. Lo que la evaluación diagnóstica define son los procesos de apoyo que el colegio receptor «debe implementar» (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17). La ley también obliga a organizar programas de nivelación para quien presente dificultades de aprendizaje (Ley 1098 de 2006, art. 42, num. 6)."
+clave: b

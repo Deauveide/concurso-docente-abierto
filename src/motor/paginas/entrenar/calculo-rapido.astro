@@ -1,0 +1,22 @@
+---
+import Base from '@motor/layouts/Base.astro';
+import { CalculoRapido } from '@motor/islands/CalculoRapido';
+---
+<Base
+  titulo="Cálculo rápido"
+  descripcion="Rondas de 10 ejercicios de porcentajes, fracciones, proporciones, promedios y estimación, con el tiempo medido, para ganar agilidad en razonamiento cuantitativo."
+>
+  <p class="antetitulo">Entrenamiento</p>
+  <h1>Cálculo rápido</h1>
+  <p>
+    Resuelve ejercicios de razonamiento cuantitativo contra el reloj, sin calculadora. Cada ronda trae
+    10 ejercicios; tu nivel sube o baja según tus aciertos y tu ritmo.
+  </p>
+
+  <noscript>
+    <p class="aviso-sin-js">
+      El cálculo rápido necesita JavaScript. Actívalo en tu navegador para usarlo.
+    </p>
+  </noscript>
+  <CalculoRapido client:load />
+</Base>

@@ -2,7 +2,7 @@ titulo: "Por qué es una situación tipo I"
 componente: competencias-blandas
 fuentes: [decreto-1075-2015]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-12
 elaborado_con: ia
 ejes: [ciudadania]
 contextos: [rural, etnico-afro]
@@ -11,12 +11,12 @@ dificultad: 2
 enunciado: "La profesora clasifica lo ocurrido como una situación tipo I. ¿Qué rasgo del caso sustenta esa clasificación?"
 opciones:
   - id: a
-    texto: "Que los apodos son agresión verbal, y la agresión verbal es siempre una situación tipo I."
-    justificacion: "Los apodos ofensivos sí son agresión verbal (Decreto 1075 de 2015, art. 2.3.5.4.2.5, num. 3, lit. b), pero la agresión escolar que se presenta de manera repetida o sistemática es una situación tipo II (art. 2.3.5.4.2.6, num. 2). La forma de la agresión no define el tipo."
+    texto: "Que el comité escolar de convivencia aún no lo ha conocido, y toda situación es tipo I mientras el comité no la clasifique."
+    justificacion: "La clasificación depende de las características de la situación: si es esporádica o repetida, si causa daño al cuerpo o a la salud y si constituye un presunto delito (Decreto 1075 de 2015, art. 2.3.5.4.2.6). No depende de qué instancia la conoce. El protocolo del tipo I lo aplica el establecimiento desde el primer momento, reuniendo a las partes (art. 2.3.5.4.2.8, num. 1)."
   - id: b
-    texto: "Que ocurrió durante el descanso y no en una clase."
-    justificacion: "El lugar o el momento no hacen parte de los criterios. La clasificación depende de si la situación es esporádica o repetida, de si causa daño al cuerpo o a la salud y de si constituye un presunto delito (Decreto 1075 de 2015, art. 2.3.5.4.2.6)."
+    texto: "Que se dijeron apodos de igual a igual, los dos de 6.°, y entre compañeros iguales no hay la relación de poder desigual que caracteriza al acoso."
+    justificacion: "La premisa falla: estar en el mismo grado no descarta una relación de poder desigual, porque el acoso escolar lo cometen justamente «sus pares con quienes mantiene una relación de poder asimétrica» (Decreto 1075 de 2015, art. 2.3.5.4.2.5, num. 4). Lo que descarta el acoso aquí es otra cosa: el acoso «se presenta de forma reiterada o a lo largo de un tiempo determinado» (mismo numeral), y este es el primer episodio que se conoce entre los dos. Además, la relación de poder no es el criterio que separa los tipos. Una agresión escolar entre compañeros del mismo grado que se repite es tipo II aunque no sea acoso (art. 2.3.5.4.2.6, num. 2, lit. a). Lo que hace de este episodio un tipo I es que es esporádico y no causó daño al cuerpo ni a la salud (num. 1)."
   - id: c
-    texto: "Que es un episodio esporádico y no causó daño al cuerpo ni a la salud de nadie."
+    texto: "Que es un episodio esporádico, el primero que se conoce entre los dos, y que no causó daño al cuerpo ni a la salud de ninguno."
     justificacion: "Las situaciones tipo I son los conflictos manejados inadecuadamente y las situaciones esporádicas que inciden negativamente en el clima escolar y que «en ningún caso generan daños al cuerpo o a la salud» (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 1). En el caso es la primera vez y nadie resultó lastimado."
 clave: c

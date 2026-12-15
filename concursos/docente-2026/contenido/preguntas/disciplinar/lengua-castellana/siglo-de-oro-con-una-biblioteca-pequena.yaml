@@ -1,0 +1,22 @@
+titulo: "El Siglo de Oro con una biblioteca pequeña"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-dba-lenguaje-2016, men-lineamientos-lengua-castellana-1998]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-15
+elaborado_con: ia
+contextos: [rural]
+dificultad: 2
+enunciado: "Un profesor de 10.° de un colegio rural de Nariño, con una biblioteca pequeña, va a trabajar el DBA 3 de grado 10.°: «Caracteriza la literatura en un momento particular de la historia desde el acercamiento a sus principales exponentes, textos, temáticas y recursos estilísticos». Elige el Siglo de Oro español, el periodo del ejemplo del DBA. ¿Qué plan se ajusta mejor?"
+opciones:
+  - id: a
+    texto: "Leer un soneto completo y entregar luego una lista de los principales exponentes y temáticas del periodo para memorizar."
+    justificacion: "Leer un soneto completo es un buen comienzo, pero la lista para memorizar vuelve al énfasis que critican los Lineamientos: autores y obras puestos en lista y cuestionarios por llenar (num. 4.3). El DBA pide caracterizar el periodo desde el acercamiento a sus textos, no desde una lista."
+  - id: b
+    texto: "Leer resúmenes en español actual de varias obras del periodo, para que la lengua de la época no desanime al grupo."
+    justificacion: "Busca cuidar la motivación, pero los Lineamientos critican justamente que las obras se lean en fragmentos o resúmenes (num. 4.3) y piden trabajar con «textos completos y no fragmentos» (num. 4.2). Un resumen en español actual borra los recursos estilísticos que el DBA pide caracterizar."
+  - id: c
+    texto: "Leer completos varios sonetos, empezando por el de Garcilaso que trae el DBA, y deducir de ellos de qué hablan y cómo lo dicen."
+    justificacion: "Sigue el enunciado del DBA 3 de grado 10.°: caracterizar el periodo «desde el acercamiento a sus principales exponentes, textos, temáticas y recursos estilísticos». Los Lineamientos piden trabajar con «textos completos y no fragmentos» (num. 4.2), y un soneto se lee completo en una clase. El contexto histórico, que el ejemplo del DBA también pide, se suma después de leer."
+clave: c

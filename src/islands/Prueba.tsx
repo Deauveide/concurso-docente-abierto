@@ -8,7 +8,7 @@ import {
   type PreguntaPublica,
 } from '../lib/banco';
 import { crearAzar, semillaNueva } from '../lib/azar';
-import { seleccionarPrueba } from '../lib/seleccion';
+import { seleccionarDiagnostico, seleccionarPrueba } from '../lib/seleccion';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../lib/esquemas';
 import { nombreComponente } from '../lib/nombres';
 import { obtenerProgreso, type AlmacenProgreso, type Intento } from '../lib/progreso';
@@ -37,6 +37,7 @@ import {
 } from '@concurso/entrenamiento';
 import { PAQUETE } from '@concurso/paquete';
 import { fechaColombia } from '../lib/fechas';
+import { acumularTiempo, duracionValida } from '../lib/tiempo';
 import { formatearNumero } from '../lib/numeros';
 import { enlace, enlaceRepaso } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
@@ -317,6 +318,8 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
   const confirmacionRef = useRef<HTMLParagraphElement>(null);
   const resultadoRef = useRef<HTMLHeadingElement>(null);
   const enfocarEncabezado = useRef(false);
+  // Desde cuándo está a la vista la pregunta actual; al restaurar una sesión se cuenta desde la restauración.
+  const vistaDesde = useRef(Date.now());
 
   const porId = useMemo(
     () => new Map(bancos.flatMap((b) => b.preguntas.map((p) => [p.id, p] as const))),
@@ -380,16 +383,26 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
     if (ls) guardarSesion(ls, siguiente);
   }
 
+  /** Suma al tiempo de la pregunta visible lo que lleva a la vista y reinicia la cuenta. */
+  function conTiempo(s: SesionPrueba): SesionPrueba {
+    const ahoraMs = Date.now();
+    const id = s.preguntas[s.actual];
+    const desde = vistaDesde.current;
+    vistaDesde.current = ahoraMs;
+    if (id === undefined) return s;
+    return { ...s, tiempos: acumularTiempo(s.tiempos ?? {}, id, desde, ahoraMs) };
+  }
+
   function elegir(preguntaId: string, opcion: string) {
     if (terminandoRef.current) return;
-    const s = sesionRef.current;
+    const s = conTiempo(sesionRef.current);
     actualizar({ ...s, respuestas: { ...s.respuestas, [preguntaId]: opcion } });
   }
 
   function irA(indice: number) {
     if (terminandoRef.current) return;
-    const s = sesionRef.current;
-    if (indice < 0 || indice >= s.preguntas.length) return;
+    if (indice < 0 || indice >= sesionRef.current.preguntas.length) return;
+    const s = conTiempo(sesionRef.current);
     enfocarEncabezado.current = true;
     setConfirmando(false);
     actualizar({ ...s, actual: indice });
@@ -399,7 +412,7 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
     // Contra el doble toque y el fin de tiempo simultáneo: se califica una sola vez.
     if (terminandoRef.current) return;
     terminandoRef.current = true;
-    const s = sesionRef.current;
+    const s = conTiempo(sesionRef.current);
     const lista = s.preguntas.map((id) => porId.get(id)).filter((p): p is PreguntaPublica => !!p);
     const resultado = calificarPrueba(
       lista,
@@ -419,6 +432,9 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
         instante: momento.getTime(),
         modo,
         sesion: s.id,
+        ...(duracionValida(s.tiempos?.[p.id] ?? 0)
+          ? { duracionMs: Math.round(s.tiempos![p.id]) }
+          : {}),
       }));
     // Del diagnóstico se guarda también el resultado por componente, con las omitidas en el total,
     // para que Mi ruta muestre el mismo porcentaje que la pantalla de resultado (R1 de los residuales).
@@ -649,13 +665,20 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
     };
   }, [modo]);
 
-  const cuota = (c: ComponentePractica) =>
-    modo === 'diagnostico'
-      ? FORMATO_DIAGNOSTICO.preguntasPorComponente
-      : FORMATO_SIMULACRO.preguntasPorComponente[c];
+  function textoFormatoDiagnostico(): string {
+    const { preguntasPorComponente: n, porDificultad } = FORMATO_DIAGNOSTICO;
+    return porDificultad
+      ? `El diagnóstico tiene hasta ${n} preguntas por componente, de fácil a difícil, sin tiempo límite.`
+      : `El diagnóstico tiene unas ${n} preguntas por componente, sin tiempo límite.`;
+  }
+
+  const cuota = (c: ComponentePractica) => FORMATO_SIMULACRO.preguntasPorComponente[c];
 
   const seleccion = useMemo(
-    () => seleccionarPrueba(bancos, cuota, crearAzar(semilla)),
+    () =>
+      modo === 'diagnostico'
+        ? seleccionarDiagnostico(bancos, FORMATO_DIAGNOSTICO, crearAzar(semilla))
+        : seleccionarPrueba(bancos, cuota, crearAzar(semilla)),
     [bancos, semilla, modo]
   );
 
@@ -706,8 +729,7 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
         <div class="inicio-prueba">
           {modo === 'diagnostico' ? (
             <p>
-              El diagnóstico tiene unas {FORMATO_DIAGNOSTICO.preguntasPorComponente} preguntas por
-              componente, sin tiempo límite. Al final verás tu punto de partida en cada componente.
+              {textoFormatoDiagnostico()} Al final verás tu punto de partida en cada componente.
             </p>
           ) : (
             <>

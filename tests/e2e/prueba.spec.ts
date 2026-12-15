@@ -54,7 +54,7 @@ test.describe('diagnóstico y simulacro', () => {
     await abrir(page, './entrenar/diagnostico/');
     await expect(
       page.getByText(
-        'El diagnóstico tiene unas 4 preguntas por componente, sin tiempo límite. Al final verás tu punto de partida en cada componente.'
+        'El diagnóstico tiene hasta 6 preguntas por componente, de fácil a difícil, sin tiempo límite. Al final verás tu punto de partida en cada componente.'
       )
     ).toBeVisible();
     await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();

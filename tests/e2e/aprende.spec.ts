@@ -20,3 +20,12 @@ test('sección aprende navega a la lección de prueba escrita y muestra su estru
 
   await expect(page.getByRole('link', { name: 'Sugerir corrección o aporte' })).toBeVisible();
 });
+
+test('en aprende, «qué evalúa» de un componente va antes que sus otras lecciones', async ({ page }) => {
+  await page.goto('./aprende/');
+  const titulos = await page.locator('main li > a').allTextContents();
+  const queEvalua = titulos.indexOf('Razonamiento cuantitativo: qué evalúa y cómo prepararse');
+  const atajos = titulos.indexOf('Razonamiento cuantitativo: atajos de cálculo');
+  expect(queEvalua).toBeGreaterThanOrEqual(0);
+  expect(atajos).toBe(queEvalua + 1);
+});

@@ -1,0 +1,22 @@
+titulo: "El registro del caso"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015, ley-1620-2013]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-07
+elaborado_con: ia
+ejes: [etica]
+contextos: [urbano, discapacidad-inclusion]
+caso: competencias-blandas/los-equipos-de-la-clase
+dificultad: 3
+enunciado: "El comité escolar de convivencia atendió el caso de Samuel como situación tipo II y dejó constancia en acta. La profesora Luz Dary se pregunta qué pasa con el registro del caso en el Sistema de Información Unificado de Convivencia Escolar. ¿Qué dice la norma?"
+opciones:
+  - id: a
+    texto: "Que no conviene registrarlo: para proteger la intimidad de Samuel y de su familia, el caso debe quedarse solo en el acta del comité."
+    justificacion: "Protege la intimidad por un camino que la norma no prevé. El protocolo tipo II ordena reportar la información del caso al aplicativo del Sistema de Información Unificado de Convivencia Escolar (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 9), y es ese sistema el que debe garantizar el derecho a la intimidad y la confidencialidad de las personas involucradas (Ley 1620 de 2013, art. 28)."
+  - id: b
+    texto: "Que lo reporta al aplicativo el presidente del comité, y que la orientación escolar también documenta y registra estos casos."
+    justificacion: "El presidente del comité escolar de convivencia reporta la información del caso al aplicativo del sistema (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 9), y el personal de orientación escolar debe documentar y registrar en el sistema los casos de acoso o violencia escolar (Ley 1620 de 2013, art. 32, num. 2). El seguimiento de la ruta se centra en el registro de las situaciones tipo II y III en ese sistema (Decreto 1075 de 2015, art. 2.3.5.4.2.14)."
+  - id: c
+    texto: "Que el comité debe remitirlo de inmediato al ICBF, que es la entidad donde se registran y se atienden los casos tipo II."
+    justificacion: "Confunde dos pasos de la ruta. La remisión a las autoridades administrativas procede cuando se requieren medidas de restablecimiento de derechos (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 2), no en todo caso tipo II. Y el traslado al ICBF, a la comisaría de familia, a la personería o a la Policía de Infancia y Adolescencia llega «una vez agotada esta instancia», y solo para las situaciones de alto riesgo de violencia escolar o de vulneración de derechos sexuales y reproductivos que no puedan resolverse por las vías del manual y requieran la intervención de otras entidades: lo hace el rector, de conformidad con las decisiones del comité (Ley 1620 de 2013, art. 31, último inciso). El registro del caso se hace en el Sistema de Información Unificado de Convivencia Escolar, al que reporta el presidente del comité (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 9)."
+clave: b

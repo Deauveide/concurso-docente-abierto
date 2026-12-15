@@ -1,0 +1,22 @@
+titulo: "La palabra «bajo» en el boletín"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-12
+elaborado_con: ia
+ejes: [comunicacion-institucional, evaluacion-del-aprendizaje]
+contextos: [rural]
+caso: pedagogico/las-notas-del-primer-periodo
+dificultad: 2
+enunciado: "En el boletín que define el SIEE del colegio, cada área lleva la nota y el desempeño. Brayan, otro estudiante de 7.° B, queda en desempeño bajo aun con las tres evidencias. Su mamá le pide a Yaneth que en el boletín no aparezca la palabra «bajo», porque al niño le afecta mucho. ¿Qué debe hacer Yaneth?"
+opciones:
+  - id: a
+    texto: "Dejar en el boletín solo la nota numérica de Brayan, sin el desempeño, ya que la cifra informa lo mismo que la palabra."
+    justificacion: "El SIEE fija la escala institucional y su equivalencia con la escala nacional, y la estructura de los informes, para todos los estudiantes (Decreto 1075 de 2015, art. 2.3.3.3.3.4, nums. 2 y 9; art. 2.3.3.3.3.5; Decreto 1290 de 2009, arts. 4 y 5). Quitarle a un estudiante una parte del informe cambia el sistema para él, y modificar el SIEE exige seguir el procedimiento previsto (Decreto 1075 de 2015, art. 2.3.3.3.3.8, parágrafo)."
+  - id: b
+    texto: "Dejar en blanco su nota de Lengua Castellana en el boletín hasta que Brayan termine las actividades de apoyo del período siguiente."
+    justificacion: "Los padres tienen derecho a recibir los informes periódicos de evaluación (Decreto 1075 de 2015, art. 2.3.3.3.3.14, num. 3; Decreto 1290 de 2009, art. 14), y el estudiante, a conocer los resultados de su evaluación (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 3). Las actividades de apoyo no reemplazan el informe: el colegio presenta a la vez los informes periódicos y el plan de actividades de apoyo (art. 2.3.3.3.3.11, num. 4)."
+  - id: c
+    texto: "Mantener el desempeño bajo, con su equivalencia en la escala del colegio, y anotar en el boletín las actividades de apoyo que le corresponden."
+    justificacion: "La escala y su equivalencia con la escala nacional, y la estructura de los informes, las fija el SIEE (Decreto 1075 de 2015, arts. 2.3.3.3.3.4, nums. 2 y 9, y 2.3.3.3.3.5; Decreto 1290 de 2009, arts. 4 y 5), y una docente no puede cambiarlas para un estudiante (Decreto 1075 de 2015, art. 2.3.3.3.3.8, parágrafo). El colegio debe presentar a la familia y al estudiante los informes periódicos y el plan de actividades de apoyo, y acordar los compromisos (art. 2.3.3.3.3.11, num. 4); aquí el SIEE ya prevé esas actividades para quien termina en bajo."
+clave: c

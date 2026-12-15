@@ -1,0 +1,22 @@
+titulo: "Los puntos que arrastra el jueves"
+componente: razonamiento-cuantitativo
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-14
+elaborado_con: ia
+ejes: [razonamiento-matematico]
+contextos: [urbano, frontera, migracion]
+caso: razonamiento-cuantitativo/asistencia-en-una-semana-de-lluvias
+dificultad: 3
+enunciado: "Para su informe, la coordinación quiere mostrar cuánto arrastra el jueves a la media por debajo de la mediana, con las dos medidas expresadas como porcentaje del grupo de 32 estudiantes. ¿Cuántos puntos porcentuales las separan?"
+opciones:
+  - id: a
+    texto: "7,14 puntos"
+    justificacion: "Divide la diferencia entre la media: (30 − 28) ÷ 28 ≈ 0,0714. Eso es un cambio porcentual con base en la media, no una diferencia en puntos del grupo: es el error de la base equivocada. Los puntos porcentuales restan dos porcentajes con la misma base, 32: 30 ÷ 32 = 93,75 % y 28 ÷ 32 = 87,5 %, y 93,75 − 87,5 = 6,25."
+  - id: b
+    texto: "6,67 puntos"
+    justificacion: "Divide la diferencia entre la mediana: (30 − 28) ÷ 30 ≈ 0,0667. Es un cambio porcentual con base en la mediana, otra vez la base equivocada. Como porcentaje del grupo de 32, la diferencia es 93,75 % − 87,5 % = 6,25 puntos."
+  - id: c
+    texto: "6,25 puntos"
+    justificacion: "La media es (31 + 30 + 31 + 18 + 30) ÷ 5 = 140 ÷ 5 = 28, y la mediana de 18, 30, 30, 31, 31 es 30. Como porcentaje del grupo: 28 ÷ 32 = 0,875 (87,5 %) y 30 ÷ 32 = 0,9375 (93,75 %). La diferencia es 93,75 − 87,5 = 6,25 puntos porcentuales. Comprobación: (30 − 28) ÷ 32 = 2 ÷ 32 = 0,0625."
+clave: c

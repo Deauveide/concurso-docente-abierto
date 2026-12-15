@@ -11,6 +11,16 @@ import {
 import type { EntrenamientoPaquete } from '../../src/motor/entrenamiento';
 import type { Paquete } from '../../src/motor/paquete';
 import { contenidoDe, leerFrontmatter, leerYaml, paquetesConContenido, type Registro } from './leer-contenido';
+import { correctaEsLaIntermedia, correctaEsLaMasCorta, correctaEsLaMasLarga, medirPistas, UMBRALES_PISTAS } from './pistas';
+
+/** Con menos preguntas que estas, un componente no da para medir las pistas de forma. */
+const MINIMO_PARA_MEDIR_PISTAS = 6;
+
+/**
+ * Componentes (`paquete/componente`) que superan el umbral de la correcta de largo intermedio y todavía no se corrigen.
+ * La prueba falla si uno de ellos ya cumple, para obligar a retirar la excepción.
+ */
+const INTERMEDIA_POR_AUDITAR = new Set<string>([]);
 
 type EntrenamientoDelPaquete = Pick<EntrenamientoPaquete<string>, 'EJES_REFERENCIA' | 'FORMATO_PRUEBA'>;
 type PaqueteConContenido = { id: string; PAQUETE: Paquete; entrenamiento: EntrenamientoDelPaquete };
@@ -177,6 +187,60 @@ describe.each(PAQUETES)('integridad del contenido de $id', ({ id: idPaquete, PAQ
       for (const eje of p.ejes ?? []) {
         expect(validos.has(eje), `pregunta ${id} usa el eje "${eje}", que no está en EJES_REFERENCIA.porComponente["${p.componente}"]`).toBe(true);
       }
+    }
+  });
+
+  it('ningún componente se deja adivinar por la forma', () => {
+    type PreguntaConForma = Parameters<typeof medirPistas>[0][number] & { componente: string };
+    const porComponente = new Map<string, { id: string; datos: PreguntaConForma }[]>();
+    for (const { id, datos } of preguntas) {
+      const p = datos as PreguntaConForma;
+      porComponente.set(p.componente, [...(porComponente.get(p.componente) ?? []), { id, datos: p }]);
+    }
+    for (const [componente, propias] of porComponente) {
+      if (propias.length < MINIMO_PARA_MEDIR_PISTAS) continue;
+      const medida = medirPistas(propias.map((p) => p.datos));
+      const masLargas = propias.filter((p) => correctaEsLaMasLarga(p.datos)).map((p) => p.id);
+      const detalle = `${componente}: la correcta es la más larga en ${masLargas.length} de ${propias.length} (${masLargas.join(', ')})`;
+      expect(medida.proporcionMasLarga, `${detalle}; proporción`).toBeLessThan(UMBRALES_PISTAS.proporcionMasLarga);
+      const masCortas = propias.filter((p) => correctaEsLaMasCorta(p.datos)).map((p) => p.id);
+      expect(
+        medida.proporcionMasCorta,
+        `${componente}: la correcta es la más corta en ${masCortas.length} de ${propias.length} (${masCortas.join(', ')})`,
+      ).toBeLessThan(UMBRALES_PISTAS.proporcionMasCorta);
+      expect(medida.mediaLargoRelativo, `${detalle}; largo relativo medio`).toBeLessThan(UMBRALES_PISTAS.mediaLargoRelativo);
+      for (const [letra, fraccion] of Object.entries(medida.repartoClave)) {
+        expect(fraccion, `${componente}: la clave «${letra}» se repite demasiado`).toBeLessThan(UMBRALES_PISTAS.repartoClaveMax);
+      }
+      const deTres = propias.filter((p) => p.datos.opciones.length === 3).length;
+      const intermedias = propias.filter((p) => correctaEsLaIntermedia(p.datos)).map((p) => p.id);
+      const detalleIntermedia = `${componente}: la correcta es la de largo intermedio en ${intermedias.length} de ${deTres} preguntas de tres opciones (${intermedias.join(', ')})`;
+      if (!INTERMEDIA_POR_AUDITAR.has(`${idPaquete}/${componente}`)) {
+        expect(medida.proporcionIntermedia, detalleIntermedia).toBeLessThan(UMBRALES_PISTAS.proporcionIntermedia);
+      } else {
+        // Una excepción que ya no hace falta se retira: si el componente cumple, esta verificación falla.
+        expect(
+          medida.proporcionIntermedia,
+          `${detalleIntermedia}: ya cumple el umbral, así que hay que retirarlo de INTERMEDIA_POR_AUDITAR`,
+        ).toBeGreaterThanOrEqual(UMBRALES_PISTAS.proporcionIntermedia);
+      }
+    }
+    // Una excepción que no nombra un componente medido de este paquete está mal escrita o sobra.
+    const medidos = new Set(
+      [...porComponente].filter(([, propias]) => propias.length >= MINIMO_PARA_MEDIR_PISTAS).map(([c]) => `${idPaquete}/${c}`),
+    );
+    for (const entrada of INTERMEDIA_POR_AUDITAR) {
+      if (!entrada.startsWith(`${idPaquete}/`)) continue;
+      expect(medidos.has(entrada), `${entrada} está en INTERMEDIA_POR_AUDITAR, pero no es un componente medido`).toBe(true);
+    }
+  });
+});
+
+describe('INTERMEDIA_POR_AUDITAR', () => {
+  it('solo nombra paquetes que existen', () => {
+    const ids = new Set(PAQUETES.map((p) => p.id));
+    for (const entrada of INTERMEDIA_POR_AUDITAR) {
+      expect(ids.has(entrada.split('/')[0]), `${entrada}: el paquete no existe`).toBe(true);
     }
   });
 });

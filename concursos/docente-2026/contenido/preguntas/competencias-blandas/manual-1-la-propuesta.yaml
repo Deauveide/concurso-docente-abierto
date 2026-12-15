@@ -2,7 +2,7 @@ titulo: "La propuesta de los estudiantes"
 componente: competencias-blandas
 fuentes: [ley-1620-2013, decreto-1075-2015]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-12
 elaborado_con: ia
 ejes: [ciudadania]
 contextos: [urbano, frontera, migracion]
@@ -11,12 +11,12 @@ dificultad: 1
 enunciado: "¿Cuál es la mejor respuesta de la profesora Marisol a la petición de sus estudiantes?"
 opciones:
   - id: a
-    texto: "Explicarles que el manual lo deciden los directivos y que la propuesta, aunque está muy bien escrita, solo les sirve como ejercicio de clase."
-    justificacion: "Es falso y les quita a los estudiantes un derecho. El manual de convivencia es una herramienta construida, evaluada y ajustada por la comunidad educativa, «con la participación activa de los estudiantes y padres de familia» (Ley 1620 de 2013, art. 21), y su revisión anual debe ser un proceso participativo que involucre a los estudiantes (art. 17, num. 4)."
+    texto: "Radicar por escrito la propuesta ante la secretaría de educación del municipio, para que le ordene al colegio incluirla en el manual de convivencia."
+    justificacion: "Busca la instancia equivocada. El manual lo construyen, evalúan y ajustan estudiantes, familias, docentes y directivos bajo la coordinación del comité escolar de convivencia (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2), y adoptarlo es función del consejo directivo del establecimiento (art. 2.3.3.1.5.6, lit. c). El canal es la revisión anual del manual, en un proceso participativo que involucre a los estudiantes (Ley 1620 de 2013, art. 17, num. 4)."
   - id: b
     texto: "Ayudarles a afinar los argumentos y a presentar la propuesta en la revisión del manual, que coordina el comité escolar de convivencia."
     justificacion: "El manual se construye, evalúa y ajusta con la comunidad educativa bajo la coordinación del comité escolar de convivencia (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2), y el personero estudiantil y el presidente del consejo de estudiantes integran ese comité (Ley 1620 de 2013, art. 12). Además, une la ciudadanía con el aprendizaje del texto argumentativo."
   - id: c
-    texto: "Reescribir ella misma la propuesta en un lenguaje más formal y enviarla a rectoría a nombre del curso, para que la tomen en serio."
-    justificacion: "Ayudar a mejorar un texto es parte de su trabajo; reemplazar la voz de los estudiantes, no. La ley pide que el manual les conceda a los estudiantes un rol activo para participar en la definición de acciones para el manejo de las situaciones de convivencia (Ley 1620 de 2013, art. 21)."
+    texto: "Abrir la propuesta a todo el colegio: que estudiantes, familias y docentes la voten y, si gana, pedir que entre de una vez al manual, para que sea de todos."
+    justificacion: "Parece la opción más democrática, pero se salta el procedimiento. El manual lo construyen, evalúan y ajustan estudiantes, familias, docentes y directivos bajo la coordinación del comité escolar de convivencia (Decreto 1075 de 2015, art. 2.3.5.3.2, parágrafo 2), y adoptarlo es función del consejo directivo (art. 2.3.3.1.5.6, lit. c). Una votación general organizada desde un curso no reemplaza ese proceso."
 clave: b

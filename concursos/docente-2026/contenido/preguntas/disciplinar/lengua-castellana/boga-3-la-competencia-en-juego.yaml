@@ -1,0 +1,23 @@
+titulo: "La competencia en juego"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-lineamientos-lengua-castellana-1998, obeso-cantos-populares-1877]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-14
+elaborado_con: ia
+contextos: [etnico-afro, urbano]
+caso: disciplinar/lengua-castellana/la-cancion-del-boga
+dificultad: 3
+enunciado: "Leidy propone que el curso explique por qué el boga habla así y en qué situaciones conviene cada forma del castellano. Según los Lineamientos Curriculares, ¿qué competencia se trabaja sobre todo con esa actividad?"
+opciones:
+  - id: a
+    texto: "La pragmática o sociocultural, que incluye reconocer las variaciones dialectales y los registros diversos."
+    justificacion: "Los Lineamientos ubican en la competencia pragmática o sociocultural el reconocimiento de las reglas contextuales de la comunicación y de las «variaciones dialectales, registros diversos» presentes en los actos comunicativos (num. 3.4). Explicar en qué situación conviene cada forma es trabajar esas reglas."
+  - id: b
+    texto: "La gramatical, porque se trata de las reglas fonológicas y fonéticas con que el boga pronuncia cada palabra del poema."
+    justificacion: "La competencia gramatical se refiere a las reglas sintácticas, morfológicas, fonológicas y fonéticas de los enunciados (Lineamientos, num. 3.4). Describir cómo suena «trite» toca ese plano, pero la actividad pregunta por el uso según la situación, y los Lineamientos ubican las variaciones dialectales en la competencia pragmática."
+  - id: c
+    texto: "La literaria, porque el texto es un poema y ese saber surge de la lectura y el análisis de las obras mismas."
+    justificacion: "La competencia literaria es la capacidad de poner en juego un saber surgido de la lectura y el análisis de las obras (Lineamientos, num. 3.4). El poema es literario, pero la actividad no trabaja su lectura: trabaja cuándo se usa cada variante del castellano, que es del orden pragmático."
+clave: a

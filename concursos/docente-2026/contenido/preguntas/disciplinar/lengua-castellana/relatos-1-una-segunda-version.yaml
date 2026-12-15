@@ -1,0 +1,23 @@
+titulo: "Una segunda versión para Yoliana"
+componente: disciplinar
+area: lengua-castellana
+ejes: [conocimientos-especificos-lengua-castellana]
+fuentes: [men-estandares-lenguaje-2006, men-lineamientos-lengua-castellana-1998]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-14
+elaborado_con: ia
+contextos: [etnico-indigena, rural]
+caso: disciplinar/lengua-castellana/relatos-de-la-lluvia
+dificultad: 2
+enunciado: "¿Cómo debería Nelsy responder al primer borrador de Yoliana?"
+opciones:
+  - id: a
+    texto: "Devolverle el borrador sin comentarios y pedirle que lo escriba de nuevo desde cero, esta vez revisando cada palabra en el diccionario."
+    justificacion: "Sin comentarios, Yoliana no sabe qué conservar ni qué cambiar, y empezar desde cero desecha el comienzo, que está logrado. Los Lineamientos piden criterios explícitos que se ponen en escena en la reescritura (num. 5.3.5), y el diccionario no resuelve la concordancia, que los Lineamientos ubican en la coherencia local (num. 4.2.1), ni la puntuación, que los Estándares de 6.° y 7.° cuentan entre los aspectos de cohesión al reescribir (p. 36)."
+  - id: b
+    texto: "Marcar en rojo todos los errores de concordancia, puntuación y tildes, y ponerle la nota a ese borrador como si fuera la versión final."
+    justificacion: "El borrador es una etapa del proceso: los Estándares de 6.° y 7.° piden reescribir el texto atendiendo a su coherencia y su cohesión (p. 36). Marcarlo todo a la vez y calificar la primera versión cierra el proceso antes de la reescritura y no le dice a Yoliana por dónde empezar."
+  - id: c
+    texto: "Decirle qué funciona en el comienzo, señalarle primero la concordancia y la puntuación, y pedirle otra versión."
+    justificacion: "Los Lineamientos conciben la evaluación como una etapa del proceso de producción, con criterios explícitos que se ponen en escena en la reescritura (num. 5.3.5), y ubican la concordancia en la coherencia local, el primer nivel de la producción escrita (num. 4.2.1). Pedir otra versión sigue el subproceso «Reescribo un texto» de los Estándares de 6.° y 7.° (p. 36)."
+clave: c

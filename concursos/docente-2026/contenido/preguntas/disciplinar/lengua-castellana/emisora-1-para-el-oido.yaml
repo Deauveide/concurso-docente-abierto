@@ -4,7 +4,7 @@ area: lengua-castellana
 ejes: [conocimientos-especificos-lengua-castellana]
 fuentes: [men-dba-lenguaje-2016, men-lineamientos-lengua-castellana-1998]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-25
+verificado_en: 2026-12-14
 elaborado_con: ia
 contextos: [rural, conflicto-posconflicto]
 caso: disciplinar/lengua-castellana/la-emisora-de-la-vereda
@@ -12,12 +12,12 @@ dificultad: 1
 enunciado: "Varias personas se perdieron en el primer programa. ¿Qué deben trabajar los estudiantes para el siguiente?"
 opciones:
   - id: a
-    texto: "Leer el mismo texto más despacio y con más volumen, porque el problema estuvo en la forma de leerlo y no en el texto mismo."
-    justificacion: "La voz importa, pero no arregla un texto pensado para leerse. Los Lineamientos recuerdan que quien escucha va tejiendo el significado de inmediato, «con pocas posibilidades de volver atrás» (num. 3.3): el texto mismo tiene que cambiar."
+    texto: "Conservar el texto, pero repartirlo en dos programas más cortos para que la gente no se canse a la mitad."
+    justificacion: "Partir el texto no cambia lo que hizo perder a los oyentes: las oraciones largas de un texto escrito para leerse. Quien escucha va tejiendo el significado «con pocas posibilidades de volver atrás» (Lineamientos, num. 3.3), así que el texto mismo tiene que cambiar."
   - id: b
-    texto: "Reescribir el guion, porque quien escucha no puede releer: oraciones cortas, anunciar el tema y repetir las ideas clave."
-    justificacion: "El DBA 7 de grado 10.° pide producir textos orales atendiendo a los interlocutores, al propósito y a la situación comunicativa. En la radio el oyente no puede releer (Lineamientos, num. 3.3), así que el guion se organiza para escucharse."
+    texto: "Reescribir el texto para el oído, porque leerlo mejor no basta: oraciones cortas, el tema al comienzo y las ideas clave repetidas."
+    justificacion: "Una evidencia del DBA 7 de grado 10.° es construir un texto para ser leído en voz alta teniendo en cuenta la progresión temática. En la radio el oyente no puede releer (Lineamientos, num. 3.3), así que el guion se organiza para escucharse."
   - id: c
-    texto: "Memorizar el texto escrito tal como está y decirlo frente al micrófono, porque sin papeles la voz suena más natural."
-    justificacion: "Memorizar mejora la fluidez, pero conserva las oraciones largas que hicieron perder a los oyentes. El problema es que el texto no se escribió para escucharse (Lineamientos, num. 3.3; DBA 7, grado 10.°)."
+    texto: "Preguntarles a los vecinos del caserío qué partes no entendieron y volver a leerles esas partes en el programa siguiente."
+    justificacion: "Escuchar a la audiencia es valioso, pero releer las mismas partes repite el problema: las oraciones largas de un texto escrito para leerse. Quien escucha no puede volver atrás (Lineamientos, num. 3.3), y una evidencia del DBA 7 de grado 10.° es construir un texto para ser leído en voz alta."
 clave: b

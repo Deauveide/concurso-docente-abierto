@@ -4,19 +4,19 @@ ejes: [lectura-critica]
 contextos: [etnico-indigena, frontera]
 fuentes: [icfes-marco-lectura-critica-2021]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/leer-en-dos-lenguas-en-la-guajira
 dificultad: 2
 enunciado: "¿Cómo se relacionan los dos primeros párrafos del texto con los dos últimos?"
 opciones:
   - id: a
-    texto: "Los primeros dan la norma y el contexto wayuu; los últimos, cómo una escuela la aplica."
-    justificacion: "El texto va de lo general a lo particular: la ley y el territorio wayuu en los dos primeros párrafos; en los dos últimos, cómo una escuela lleva la lengua propia al aula y por qué."
+    texto: "Van de la norma y el territorio a lo que hace una escuela concreta."
+    justificacion: "Los dos primeros párrafos dan el marco general (la ley y el territorio wayuu); los dos últimos lo concretan en una escuela y en las razones de sus docentes. Comprender las relaciones entre las partes de un texto es la evidencia 2.3 del marco de Lectura Crítica del Icfes (2021, Tabla 1)."
   - id: b
-    texto: "Los primeros plantean un problema y los últimos lo refutan con el ejemplo de una escuela."
-    justificacion: "Los primeros párrafos no plantean un problema que luego se refute: exponen una norma y un contexto. La escuela de los últimos párrafos no contradice esa información, la concreta."
+    texto: "Los primeros explican la Ley 1381 y el wayuunaiki; los últimos, cómo los reciben las familias wayuu."
+    justificacion: "Los dos últimos párrafos no tratan de cómo reciben las familias la ley o la lengua: cuentan cómo una escuela alfabetiza y por qué lo hacen así sus docentes. Las familias aparecen como parte del contexto (los niños hablan wayuunaiki en casa y recorren con ellas el territorio), no como el tema de esos párrafos."
   - id: c
-    texto: "Los primeros narran la historia del pueblo wayuu y los últimos la comparan con otros pueblos."
-    justificacion: "El texto no narra una historia ni compara al pueblo wayuu con otros pueblos. Los demás grupos étnicos aparecen solo dentro de la definición legal de lenguas nativas."
+    texto: "Los primeros presentan dos posturas sobre la ley, y los últimos buscan conciliarlas."
+    justificacion: "El texto no presenta dos posturas enfrentadas: expone una norma y un contexto, y luego un caso que los concreta. Leer un debate donde hay una exposición es atribuirle al texto una estructura que no tiene."
 clave: a

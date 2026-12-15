@@ -33,7 +33,8 @@ export const FORMATO_SIMULACRO: Entrenamiento['FORMATO_SIMULACRO'] = {
 };
 
 export const FORMATO_DIAGNOSTICO: Entrenamiento['FORMATO_DIAGNOSTICO'] = {
-  preguntasPorComponente: 4,
+  preguntasPorComponente: 6,
+  porDificultad: { 1: 2, 2: 2, 3: 2 },
 };
 
 /** Tarjetas nuevas que se introducen por día en el repaso espaciado. */

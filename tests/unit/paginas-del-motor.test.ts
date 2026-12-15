@@ -9,8 +9,8 @@ const RAIZ = fileURLToPath(new URL('../../', import.meta.url));
 describe('rutasDelMotor', () => {
   const docente = leerPaqueteJson('docente-2026');
 
-  it('con entrenamiento, inyecta las 11 páginas de entrenar y aprende con sus patrones de hoy', () => {
-    expect(rutasDelMotor(docente).map((r) => r.patron).sort()).toEqual(
+  it('con entrenamiento y sin cálculo rápido, inyecta las 11 páginas de entrenar y aprende con sus patrones de hoy', () => {
+    expect(rutasDelMotor({ ...docente, capacidades: { entrenamiento: true, calculoRapido: false } }).map((r) => r.patron).sort()).toEqual(
       [
         '/entrenar/',
         '/entrenar/practica/',
@@ -27,14 +27,24 @@ describe('rutasDelMotor', () => {
     );
   });
 
+  it('con las dos capacidades, suma la página del cálculo rápido: 12 rutas', () => {
+    const rutas = rutasDelMotor({ ...docente, capacidades: { entrenamiento: true, calculoRapido: true } });
+    expect(rutas).toHaveLength(12);
+    expect(rutas).toContainEqual({
+      patron: '/entrenar/calculo-rapido/',
+      entrypoint: './src/motor/paginas/entrenar/calculo-rapido.astro',
+    });
+    expect(rutasDelMotor(docente)).toHaveLength(12);
+  });
+
   it('cada página apunta a un archivo que existe en src/motor/paginas/', () => {
-    for (const { entrypoint } of rutasDelMotor(docente)) {
+    for (const { entrypoint } of rutasDelMotor({ ...docente, capacidades: { entrenamiento: true, calculoRapido: true } })) {
       expect(entrypoint).toMatch(/^\.\/src\/motor\/paginas\//);
       expect(existsSync(`${RAIZ}${entrypoint}`), entrypoint).toBe(true);
     }
   });
 
   it('sin entrenamiento, no inyecta ninguna página', () => {
-    expect(rutasDelMotor({ ...docente, capacidades: { entrenamiento: false } })).toEqual([]);
+    expect(rutasDelMotor({ ...docente, capacidades: { entrenamiento: false, calculoRapido: false } })).toEqual([]);
   });
 });

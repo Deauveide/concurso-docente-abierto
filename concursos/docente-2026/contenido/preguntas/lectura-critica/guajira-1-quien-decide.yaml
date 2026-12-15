@@ -4,19 +4,19 @@ ejes: [lectura-critica]
 contextos: [etnico-indigena, frontera]
 fuentes: [ley-1381-2010, icfes-marco-lectura-critica-2021]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-14
 elaborado_con: ia
 caso: lectura-critica/leer-en-dos-lenguas-en-la-guajira
 dificultad: 1
 enunciado: "Según el texto, ¿cómo se define cuánto tiempo se dedica a la lengua nativa y cuánto al castellano en las escuelas de las comunidades?"
 opciones:
   - id: a
-    texto: "Lo decide cada docente según el dominio de la lengua que tengan sus estudiantes."
-    justificacion: "El texto atribuye la decisión a un acuerdo entre autoridades, no a cada docente. Las docentes de la escuela descrita deciden cómo alfabetizar, pero dentro de ese marco."
+    texto: "Lo fija el Ministerio de Cultura, que reconoce el wayuunaiki como factor de identidad."
+    justificacion: "El texto cita al Ministerio de Cultura sobre el wayuunaiki, pero no le atribuye esa decisión. Mezclar dos datos cercanos del texto es un error de lectura literal."
   - id: b
-    texto: "Lo fija el Ministerio de Cultura, porque las lenguas nativas son patrimonio inmaterial."
-    justificacion: "El texto dice que estas lenguas son patrimonio cultural inmaterial y cita al Ministerio de Cultura sobre el wayuunaiki, pero no le atribuye esa decisión. Mezclar dos datos cercanos es un error de lectura literal."
+    texto: "Lo deciden las familias con las docentes wayuu, según la lengua con la que los niños llegan a la escuela."
+    justificacion: "Las docentes de la escuela descrita deciden cómo alfabetizar, y es cierto que los niños llegan hablando wayuunaiki. Pero el texto atribuye la distribución del tiempo entre las lenguas a un acuerdo entre las autoridades educativas del Estado y las de las comunidades, no a las familias ni a las docentes. Pasar lo que hace una escuela a la regla general es un error de lectura literal."
   - id: c
-    texto: "Se acuerda entre las autoridades educativas del Estado y las de las comunidades."
-    justificacion: "Lo dice de manera explícita el primer párrafo, y coincide con la norma: la intensidad de la enseñanza se determina por acuerdo entre esas autoridades, en el marco de los procesos etnoeducativos (Ley 1381 de 2010, art. 20)."
+    texto: "Es un pacto entre el Estado y las autoridades propias de cada pueblo, no una decisión aislada."
+    justificacion: "El primer párrafo dice que eso «no lo decide una sola parte»: se acuerda entre las autoridades. Coincide con la norma: la intensidad y las modalidades de enseñanza de la lengua nativa frente al castellano se determinan por acuerdo entre las autoridades educativas del Estado y las autoridades de las comunidades, en el marco de los procesos etnoeducativos (Ley 1381 de 2010, art. 20)."
 clave: c

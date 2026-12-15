@@ -1,22 +1,22 @@
 titulo: "La petición de la madre de Samuel"
 componente: competencias-blandas
-fuentes: [decreto-1075-2015]
+fuentes: [decreto-1075-2015, ley-1620-2013]
 estado: verificado-contra-fuente
-verificado_en: 2026-11-24
+verificado_en: 2026-12-07
 elaborado_con: ia
 ejes: [etica]
 contextos: [urbano, discapacidad-inclusion]
 caso: competencias-blandas/los-equipos-de-la-clase
-dificultad: 3
+dificultad: 2
 enunciado: "Como prevé el protocolo, el colegio informó a las familias de todos los estudiantes involucrados. Días después, la mamá de Samuel busca a la profesora y le pide los nombres de los compañeros y los teléfonos de sus familias para hablar directamente con ellas. ¿Qué debe responder la profesora?"
 opciones:
   - id: a
-    texto: "Darle los nombres y los teléfonos, porque como madre de Samuel tiene derecho a saber quiénes lo agredieron y a hablar con sus familias."
-    justificacion: "Entrega datos de otros estudiantes y de sus familias. Los protocolos deben garantizar el derecho a la intimidad y a la confidencialidad de la información que se genere en las actuaciones (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 2), y en todas las acciones de la ruta debe garantizarse la protección de datos (art. 2.3.5.4.2.1)."
+    texto: "Remitirla de inmediato a la secretaría de educación, para que presente allí la queja y le entreguen los datos de las otras familias."
+    justificacion: "La queja ante la secretaría de educación es para los casos en que el colegio no actúa, no adopta las medidas necesarias o aplica el protocolo equivocado (Decreto 1075 de 2015, art. 2.3.5.4.2.13), y aquí el colegio ya aplica el protocolo. Además, la confidencialidad de la información de los demás involucrados no depende de la instancia: los protocolos deben garantizarla (art. 2.3.5.4.2.7, num. 2), y en todas las acciones de la ruta se protegen los datos (art. 2.3.5.4.2.1)."
   - id: b
-    texto: "Pedirle que no insista y que deje el asunto en manos del colegio, sin darle más información sobre lo que se está haciendo."
-    justificacion: "Le cierra la puerta a una madre que tiene derecho a participar. El protocolo de las situaciones tipo II prevé espacios en los que las partes y sus padres, madres o acudientes exponen y precisan lo acontecido (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 5), y cualquier persona puede quejarse ante la secretaría de educación si el colegio no actúa (art. 2.3.5.4.2.13)."
-  - id: c
     texto: "Explicarle que no puede dar datos de otros estudiantes, y contarle qué espacios prevé el protocolo y cómo quejarse si el colegio no actúa."
     justificacion: "Protege la confidencialidad que exigen los protocolos (Decreto 1075 de 2015, art. 2.3.5.4.2.7, num. 2) y le muestra a la madre sus caminos: los espacios en que las partes y sus familias exponen lo ocurrido preservando la intimidad (art. 2.3.5.4.2.9, num. 5) y la queja ante la secretaría de educación si el colegio no actúa o aplica un protocolo equivocado (art. 2.3.5.4.2.13)."
-clave: c
+  - id: c
+    texto: "Ofrecerle hablar ella misma con las otras familias, sin darle sus datos, y convocar por su cuenta un encuentro para que se reconcilien."
+    justificacion: "No revela datos, pero actúa fuera del comité. Convocar un espacio de conciliación cuando lo pide cualquier miembro de la comunidad educativa es función del comité escolar de convivencia (Ley 1620 de 2013, art. 13, num. 4), y en el tipo II los espacios en que las partes y sus familias exponen lo ocurrido y las acciones restaurativas se dan dentro del protocolo (Decreto 1075 de 2015, art. 2.3.5.4.2.9, nums. 5 y 6), con el análisis y el seguimiento del comité (num. 7). La profesora puede llevarle al comité la petición de la madre; no armar por su cuenta un proceso paralelo."
+clave: b

@@ -1,0 +1,22 @@
+titulo: "La votación de la feria"
+componente: pedagogico
+fuentes: [decreto-1290-2009, decreto-1075-2015, res-men-3842-2022]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-12
+elaborado_con: ia
+ejes: [evaluacion-del-aprendizaje]
+contextos: [rural, conflicto-posconflicto]
+caso: pedagogico/cronicas-del-regreso
+dificultad: 2
+enunciado: "Los estudiantes que organizan la lectura en la feria proponen que la nota de cada crónica sea la que le den los asistentes en una votación. ¿Qué debe orientar Luz Dary?"
+opciones:
+  - id: a
+    texto: "Dejar la votación como un reconocimiento del público y poner la nota con la rúbrica que el grupo ya conoce."
+    justificacion: "Así la comunidad participa sin que la votación se vuelva nota. El estudiante tiene derecho a conocer desde el inicio los criterios, procedimientos e instrumentos de evaluación y a ser evaluado de manera integral (Decreto 1075 de 2015, art. 2.3.3.3.3.12, nums. 1 y 2; Decreto 1290 de 2009, art. 12), y el Manual de Funciones pide elaborar los instrumentos de evaluación según los objetivos del grado (Res. MEN 3842 de 2022, num. 2.1.3.1, función 11). Un reconocimiento del público no contradice nada de eso."
+  - id: b
+    texto: "Aceptar la votación como nota, porque así la comunidad participa en el proyecto y los estudiantes escriben para lectores reales."
+    justificacion: "Escribir para lectores reales es valioso, pero una votación no valora la crónica con los criterios que el grupo conoció: mide el gusto del público o la popularidad del autor. La evaluación institucional es «el proceso permanente y objetivo para valorar el nivel de desempeño de los estudiantes» (Decreto 1075 de 2015, art. 2.3.3.3.3.1, num. 3), y el estudiante tiene derecho a conocer desde el inicio los criterios con que se le evalúa (art. 2.3.3.3.3.12, num. 2)."
+  - id: c
+    texto: "Promediar su propia nota con la del público, para combinar la mirada de la docente con la de la comunidad que escuchó las crónicas."
+    justificacion: "El punto medio conserva el problema: la mitad de la nota seguiría saliendo de una votación que no aplica los criterios que el grupo conoció desde el inicio (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 2). La evaluación debe ser objetiva (art. 2.3.3.3.3.1, num. 3), y la retroalimentación de la comunidad puede recogerse sin convertirla en nota."
+clave: a

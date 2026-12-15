@@ -1,4 +1,9 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { claveCalculo } from '../../src/lib/calculo-rapido';
+import { claveCalculo as claveCalculoLigera } from '../../src/lib/clave-calculo';
+import { claveCronometroOculto } from '../../src/lib/tiempo';
+import { PAQUETE } from '@concurso/paquete';
 import {
   borrarSesion,
   borrarSesiones,
@@ -154,5 +159,43 @@ describe('borrarSesiones', () => {
       },
     };
     expect(() => borrarSesiones(bloqueado)).not.toThrow();
+  });
+});
+
+describe('tiempos de la sesión', () => {
+  it('una sesión guardada sin tiempos carga sin error (guardada antes de esta entrega)', () => {
+    const r = cargarSesion(con(s), 'simulacro', vigentes);
+    expect(r).not.toBeNull();
+    expect(r?.tiempos ?? {}).toEqual({});
+  });
+  it('con tiempos vacíos o con valores carga y los conserva', () => {
+    expect(cargarSesion(con({ ...s, tiempos: {} }), 'simulacro', vigentes)?.tiempos).toEqual({});
+    expect(cargarSesion(con({ ...s, tiempos: { p1: 4000 } }), 'simulacro', vigentes)?.tiempos).toEqual({ p1: 4000 });
+  });
+  it('quita los tiempos de preguntas que ya no están en el banco', () => {
+    const r = cargarSesion(con({ ...s, tiempos: { p1: 4000, zzz: 9 } }), 'simulacro', vigentes);
+    expect(r?.tiempos).toEqual({ p1: 4000 });
+  });
+  it('borrarSesiones borra también la preferencia del cronómetro', () => {
+    const a = almacenFalso({ [claveCronometroOculto()]: '1', otra: 'x' });
+    borrarSesiones(a);
+    expect([...a.mapa.keys()]).toEqual(['otra']);
+  });
+  it('borrarSesiones borra también el progreso del cálculo rápido', () => {
+    const a = almacenFalso({ [claveCalculo(PAQUETE.almacen.prefijoClaves)]: '{}', otra: 'x' });
+    borrarSesiones(a);
+    expect([...a.mapa.keys()]).toEqual(['otra']);
+  });
+});
+
+describe('lo que carga la sesión de prueba', () => {
+  it('no importa el generador del cálculo rápido: Prueba y Mi ruta no deben descargarlo', () => {
+    const fuente = readFileSync('src/lib/sesion-prueba.ts', 'utf8');
+    expect(fuente).not.toMatch(/from '\.\/calculo-rapido'/);
+    expect(fuente).toMatch(/from '\.\/clave-calculo'/);
+  });
+
+  it('la clave del cálculo rápido es la misma desde los dos módulos', () => {
+    expect(claveCalculoLigera('cd')).toBe(claveCalculo('cd'));
   });
 });
