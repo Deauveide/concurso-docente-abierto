@@ -312,9 +312,9 @@
     "semantic_hash": ""
   },
   "src/lib/seleccion.ts": {
-    "mtime": 1797301516.9104543,
-    "seen": 1797301782.469082,
-    "ast_hash": "f0d7df21d40d2c66b80da8c21f270f18",
+    "mtime": 1797302045.770457,
+    "seen": 1797302307.5826519,
+    "ast_hash": "c8e905fe7732e95bfe5e68256735be99",
     "semantic_hash": ""
   },
   "tests/e2e/aprende.spec.ts": {
@@ -384,9 +384,9 @@
     "semantic_hash": ""
   },
   "tests/unit/seleccion.test.ts": {
-    "mtime": 1797301486.2120843,
-    "seen": 1797301782.4942582,
-    "ast_hash": "a9284ec3e0a541691045f8a528940137",
+    "mtime": 1797302021.2558994,
+    "seen": 1797302307.5998733,
+    "ast_hash": "24e85cd5b6c644ffe8370aa5a3b689fa",
     "semantic_hash": ""
   },
   "src/islands/Repaso.tsx": {
@@ -414,9 +414,9 @@
     "semantic_hash": ""
   },
   "src/islands/Prueba.tsx": {
-    "mtime": 1797301538.7384262,
-    "seen": 1797301782.4593837,
-    "ast_hash": "48e87b1843fa9f7dece9d48b2db767d8",
+    "mtime": 1797302053.7399435,
+    "seen": 1797302307.5774958,
+    "ast_hash": "2c2986bad921c67f411709cd98aa48a9",
     "semantic_hash": ""
   },
   "src/islands/partes/VistaPregunta.tsx": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/prueba.spec.ts": {
-    "mtime": 1797301517.3008704,
-    "seen": 1797301782.4871519,
-    "ast_hash": "da8bf1f04e863cad066ba4fbd186328c",
+    "mtime": 1797302053.7416954,
+    "seen": 1797302307.5927389,
+    "ast_hash": "d44e80ae870a89425460c888f3c1ce66",
     "semantic_hash": ""
   },
   "tests/unit/prueba.test.ts": {
@@ -2100,9 +2100,9 @@
     "semantic_hash": ""
   },
   "src/motor/entrenamiento.ts": {
-    "mtime": 1797301517.1717522,
-    "seen": 1797301782.4699757,
-    "ast_hash": "63864c523cadb2fd1cd2fe9332554265",
+    "mtime": 1797302053.7379348,
+    "seen": 1797302307.5831313,
+    "ast_hash": "55f366d8983b27aabc92470c7335ad00",
     "semantic_hash": ""
   },
   "src/motor/esquema-paquete.mjs": {
