@@ -15,6 +15,8 @@ export interface Intento {
   instante: number; /* ms */
   modo: ModoIntento;
   sesion?: string;
+  /** Cuánto tardó la respuesta, en ms. Solo se guarda si `duracionValida`; los intentos viejos no lo traen. */
+  duracionMs?: number;
 }
 
 export interface EstadoGuardado {
@@ -93,6 +95,7 @@ const esquemaIntento = z.object({
   instante: z.number().int(),
   modo: z.enum(MODOS),
   sesion: z.string().optional(),
+  duracionMs: z.number().int().nonnegative().optional(),
 });
 
 const esquemaEstadoTarjeta = z.looseObject({

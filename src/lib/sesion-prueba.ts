@@ -1,6 +1,7 @@
 import { z } from 'astro/zod';
 import { PAQUETE } from '@concurso/paquete';
 import type { ModoPrueba } from './prueba';
+import { claveCronometroOculto } from './tiempo';
 
 /** Prueba en curso guardada en localStorage para sobrevivir a una recarga. */
 export interface SesionPrueba {
@@ -12,6 +13,8 @@ export interface SesionPrueba {
   preguntas: string[];
   respuestas: Record<string, string>;
   actual: number;
+  /** ms acumulados por pregunta; las sesiones guardadas antes de esta entrega no lo traen. */
+  tiempos?: Record<string, number>;
 }
 
 const esquemaSesion = z.object({
@@ -23,6 +26,7 @@ const esquemaSesion = z.object({
   preguntas: z.array(z.string().min(1)),
   respuestas: z.record(z.string(), z.string().min(1)),
   actual: z.number().int(),
+  tiempos: z.record(z.string(), z.number().nonnegative()).optional(),
 });
 
 export function claveSesion(modo: ModoPrueba): string {
@@ -56,7 +60,15 @@ export function cargarSesion(
     const indice = idActual !== undefined ? preguntas.indexOf(idActual) : -1;
     const actual = indice >= 0 ? indice : Math.min(Math.max(s.actual, 0), preguntas.length - 1);
 
-    return { ...s, preguntas, respuestas, actual };
+    const salida: SesionPrueba = { ...s, preguntas, respuestas, actual };
+    if (s.tiempos) {
+      const tiempos: Record<string, number> = {};
+      for (const id of preguntas) {
+        if (s.tiempos[id] !== undefined) tiempos[id] = s.tiempos[id];
+      }
+      salida.tiempos = tiempos;
+    }
+    return salida;
   } catch {
     return null;
   }
@@ -81,7 +93,15 @@ export function borrarSesion(almacen: Pick<Storage, 'removeItem'>, modo: ModoPru
 
 const MODOS_PRUEBA: readonly ModoPrueba[] = ['diagnostico', 'simulacro', 'cuestionario'];
 
-/** Borra las pruebas en curso de todos los modos. No lanza si el almacén está bloqueado. */
+/**
+ * Borra las pruebas en curso de todos los modos y la preferencia del cronómetro.
+ * No lanza si el almacén está bloqueado.
+ */
 export function borrarSesiones(almacen: Pick<Storage, 'removeItem'>): void {
   for (const modo of MODOS_PRUEBA) borrarSesion(almacen, modo);
+  try {
+    almacen.removeItem(claveCronometroOculto());
+  } catch {
+    // Nada que borrar si el almacén está bloqueado.
+  }
 }

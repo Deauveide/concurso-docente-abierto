@@ -37,6 +37,7 @@ import {
 } from '@concurso/entrenamiento';
 import { PAQUETE } from '@concurso/paquete';
 import { fechaColombia } from '../lib/fechas';
+import { acumularTiempo, duracionValida } from '../lib/tiempo';
 import { formatearNumero } from '../lib/numeros';
 import { enlace, enlaceRepaso } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
@@ -317,6 +318,8 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
   const confirmacionRef = useRef<HTMLParagraphElement>(null);
   const resultadoRef = useRef<HTMLHeadingElement>(null);
   const enfocarEncabezado = useRef(false);
+  // Desde cuándo está a la vista la pregunta actual; al restaurar una sesión se cuenta desde la restauración.
+  const vistaDesde = useRef(Date.now());
 
   const porId = useMemo(
     () => new Map(bancos.flatMap((b) => b.preguntas.map((p) => [p.id, p] as const))),
@@ -380,16 +383,26 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
     if (ls) guardarSesion(ls, siguiente);
   }
 
+  /** Suma al tiempo de la pregunta visible lo que lleva a la vista y reinicia la cuenta. */
+  function conTiempo(s: SesionPrueba): SesionPrueba {
+    const ahoraMs = Date.now();
+    const id = s.preguntas[s.actual];
+    const desde = vistaDesde.current;
+    vistaDesde.current = ahoraMs;
+    if (id === undefined) return s;
+    return { ...s, tiempos: acumularTiempo(s.tiempos ?? {}, id, desde, ahoraMs) };
+  }
+
   function elegir(preguntaId: string, opcion: string) {
     if (terminandoRef.current) return;
-    const s = sesionRef.current;
+    const s = conTiempo(sesionRef.current);
     actualizar({ ...s, respuestas: { ...s.respuestas, [preguntaId]: opcion } });
   }
 
   function irA(indice: number) {
     if (terminandoRef.current) return;
-    const s = sesionRef.current;
-    if (indice < 0 || indice >= s.preguntas.length) return;
+    if (indice < 0 || indice >= sesionRef.current.preguntas.length) return;
+    const s = conTiempo(sesionRef.current);
     enfocarEncabezado.current = true;
     setConfirmando(false);
     actualizar({ ...s, actual: indice });
@@ -399,7 +412,7 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
     // Contra el doble toque y el fin de tiempo simultáneo: se califica una sola vez.
     if (terminandoRef.current) return;
     terminandoRef.current = true;
-    const s = sesionRef.current;
+    const s = conTiempo(sesionRef.current);
     const lista = s.preguntas.map((id) => porId.get(id)).filter((p): p is PreguntaPublica => !!p);
     const resultado = calificarPrueba(
       lista,
@@ -419,6 +432,9 @@ export function FlujoPrueba(props: PropsFlujo): JSX.Element {
         instante: momento.getTime(),
         modo,
         sesion: s.id,
+        ...(duracionValida(s.tiempos?.[p.id] ?? 0)
+          ? { duracionMs: Math.round(s.tiempos![p.id]) }
+          : {}),
       }));
     // Del diagnóstico se guarda también el resultado por componente, con las omitidas en el total,
     // para que Mi ruta muestre el mismo porcentaje que la pantalla de resultado (R1 de los residuales).
