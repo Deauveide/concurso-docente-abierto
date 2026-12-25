@@ -318,3 +318,4 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .barra-dominio { height: 0.5rem; margin-top: 0.25rem; background: var(--borde); border-radius: 0.25rem; overflow: hidden; }
 .barra-dominio span { display: block; height: 100%; background: var(--acento); }
 .mi-ruta .botones-accion { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0; }
+.mi-ruta .archivo-copia { min-height: 44px; max-width: 100%; padding: 0.5rem 0; font: inherit; }

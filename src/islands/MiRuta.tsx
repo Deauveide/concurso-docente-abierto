@@ -30,8 +30,15 @@ import {
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
 import { almacenLocal, cargarBancos } from './Prueba';
 import { borrarSesiones } from '../lib/sesion-prueba';
+import { crearRespaldo, leerRespaldo, restaurarLocal } from '../lib/respaldo-progreso';
 
 const RUTA_CALCULO_RAPIDO = '/entrenar/calculo-rapido/';
+
+const ERRORES_RESPALDO = {
+  'no-es-respaldo': 'Ese archivo no es una copia de tu progreso. Busca el que descargaste con «Guardar una copia».',
+  'otro-concurso': 'Esa copia es de otro concurso. Cárgala en el sitio de ese concurso.',
+  version: 'Esa copia se hizo con una versión más nueva del sitio. Recarga la página e inténtalo de nuevo.',
+} as const;
 
 interface Carga {
   almacen: AlmacenProgreso;
@@ -114,6 +121,41 @@ export function MiRuta(): JSX.Element {
     }
     return lista.sort((a, b) => a.porcentaje - b.porcentaje);
   }, [intentos, carga]);
+
+  function guardarCopia() {
+    if (!carga) return;
+    const texto = crearRespaldo(carga.almacen, almacenLocal(), new Date());
+    const url = URL.createObjectURL(new Blob([texto], { type: 'application/json' }));
+    const descarga = document.createElement('a');
+    descarga.href = url;
+    descarga.download = `progreso-${PAQUETE.almacen.prefijoClaves}-${carga.hoy}.json`;
+    descarga.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setMensaje('Se descargó una copia de tu progreso. Pásala a tu otro dispositivo y cárgala allí.');
+  }
+
+  async function cargarCopia(entrada: HTMLInputElement) {
+    const archivo = entrada.files?.[0];
+    if (!carga || !archivo) return;
+    const leido = await archivo.text().then(leerRespaldo, () => ({ ok: false, motivo: 'no-es-respaldo' }) as const);
+    // Vacía el campo para poder elegir otra vez el mismo archivo.
+    entrada.value = '';
+    if (!leido.ok) {
+      setMensaje(ERRORES_RESPALDO[leido.motivo]);
+      return;
+    }
+    const antes = carga.almacen.intentos().length;
+    await carga.almacen.combinar(leido.datos);
+    restaurarLocal(almacenLocal(), leido.datos.local);
+    setIntentos(carga.almacen.intentos());
+    setDiagnosticos(carga.almacen.diagnosticos());
+    setPendientes(
+      tarjetasPendientes(carga.idsTarjetas, carga.almacen.tarjetas(), new Date(), NUEVAS_POR_DIA).length
+    );
+    setPersistente(carga.almacen.persistente);
+    const nuevas = carga.almacen.intentos().length - antes;
+    setMensaje(`Copia cargada: ${nuevas} ${nuevas === 1 ? 'respuesta nueva' : 'respuestas nuevas'}. Lo que ya tenías aquí se conserva.`);
+  }
 
   async function borrar() {
     if (!carga || borrando) return;
@@ -252,6 +294,25 @@ export function MiRuta(): JSX.Element {
       <section aria-labelledby="mr-progreso">
         <h2 id="mr-progreso">Tu progreso en este dispositivo</h2>
         <p>Tus respuestas y repasos se guardan solo en este navegador; no se envían a ningún servidor.</p>
+        <p>
+          Para seguir en otro dispositivo, guarda una copia aquí y cárgala allá. También te sirve por si borras los datos
+          del navegador.
+        </p>
+        <div class="botones-accion">
+          <button type="button" onClick={guardarCopia}>
+            Guardar una copia
+          </button>
+        </div>
+        <div class="campo">
+          <label for="mr-copia">Cargar una copia</label>
+          <input
+            id="mr-copia"
+            class="archivo-copia"
+            type="file"
+            accept=".json,application/json"
+            onChange={(e) => void cargarCopia(e.currentTarget)}
+          />
+        </div>
         <div class="botones-accion">
           {!confirmando ? (
             <button type="button" onClick={() => { setMensaje(''); setConfirmando(true); }}>
