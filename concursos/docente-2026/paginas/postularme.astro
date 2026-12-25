@@ -1,0 +1,99 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@motor/layouts/Base.astro';
+import { enlace } from '@motor/lib/rutas';
+import BuscadorCargos from '../islas/BuscadorCargos';
+import cargos from '../datos/opec-cargos.json';
+import type { DatosCargos } from '../lib/postularse';
+
+const datos = cargos as unknown as DatosCargos;
+const slugsConFicha = (await getCollection('fichas')).map((f) => f.data.slug);
+---
+<Base
+  titulo="¿A qué puedo postularme?"
+  descripcion="Escribe tu título y mira a qué cargos docentes y directivos del concurso 2026 puedes postularte, con cuántas vacantes y en qué lugares."
+>
+  <h1>¿A qué puedo postularme?</h1>
+  <p>
+    Escribe tu título y mira qué cargos docentes y directivos lo admiten, con cuántas vacantes y en qué lugares. Solo
+    puedes inscribirte en un empleo, así que vale la pena comparar.
+  </p>
+  <noscript>
+    <p class="aviso-sin-js">
+      El buscador necesita JavaScript. Mientras tanto, la lección
+      <a href={enlace('/ruta/requisitos-minimos/')}>Requisitos mínimos</a> explica cómo revisar si tu título habilita.
+    </p>
+  </noscript>
+  <BuscadorCargos client:load datos={datos} slugsConFicha={slugsConFicha} />
+
+  <h2>Antes de decidir</h2>
+  <ul>
+    <li>
+      <strong>Esta página no reemplaza la verificación de requisitos mínimos.</strong> Muestra lo que dice la OPEC en
+      SIMO. Si la OPEC y el Manual difieren, prevalece el Manual (Acuerdo, art. 8, parágrafo primero). Contrasta el resultado con el
+      simulador de la CNSC: la lección <a href={enlace('/ruta/inscripcion-simo/')}>Inscripción en SIMO</a> dice dónde está.
+    </li>
+    <li>
+      <strong>Si no eres licenciado,</strong> al terminar el período de prueba debes acreditar un posgrado en educación o
+      un programa de pedagogía. Lo explica la lección <a href={enlace('/ruta/no-licenciados/')}>Si no eres licenciado</a>.
+    </li>
+    <li>
+      <strong>Para rector, director rural y coordinador,</strong> la experiencia como docente cuenta si fue en cargos «de
+      tiempo completo en cualquier nivel educativo». Revisa que tu certificación lo diga.
+    </li>
+    <li>
+      <strong>Un departamento agrupa a sus municipios no certificados.</strong> El colegio se escoge al final, en
+      audiencia pública y en orden de mérito. Lo explica la lección
+      <a href={enlace('/ruta/elegir-opec/')}>Cómo elegir la entidad</a>.
+    </li>
+    <li>
+      <strong>Las vacantes reservadas</strong> son para personas con discapacidad que acrediten su certificado.
+    </li>
+  </ul>
+  <p class="fuente-bloque">
+    Fuentes: SIMO, OPEC de los Procesos de Selección 2917 a 3006 de 2026, consultada el 25 de diciembre de 2026; Res.
+    MEN 3842 de 2022, numerales 1.2.2, 1.3.2, 2.1.4 y 2.2.4; Anexo Técnico, numeral 4.
+  </p>
+</Base>
+
+<style is:global>
+  .buscador-cargos .lista-cargos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .buscador-cargos .cargo {
+    border: 1px solid var(--borde);
+    border-radius: 0.25rem;
+    padding: 0.75rem 1rem;
+    margin: 0 0 1rem;
+    overflow-wrap: anywhere;
+  }
+  .buscador-cargos .cargo h4 {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+  .buscador-cargos .cargo p {
+    margin: 0.5rem 0;
+  }
+  .buscador-cargos .cargo summary {
+    min-height: 44px;
+    padding: 0.5rem 0;
+    cursor: pointer;
+  }
+  .buscador-cargos .cargo button {
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    font: inherit;
+    font-weight: 600;
+    color: var(--acento);
+    background: var(--fondo);
+    border: 2px solid var(--acento);
+    border-radius: 0.25rem;
+    cursor: pointer;
+  }
+  .buscador-cargos .grupo-parecido {
+    border-left: 6px solid var(--aviso-borde);
+    padding-left: 1rem;
+  }
+</style>

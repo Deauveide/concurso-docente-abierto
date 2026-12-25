@@ -18,11 +18,13 @@
     { "patron": "/", "archivo": "paginas/index.astro" },
     { "patron": "/acerca/", "archivo": "paginas/acerca.astro" },
     { "patron": "/herramientas/antecedentes/", "archivo": "paginas/herramientas/antecedentes.astro" },
+    { "patron": "/postularme/", "archivo": "paginas/postularme.astro" },
     { "patron": "/entidades/", "archivo": "paginas/entidades/index.astro" },
     { "patron": "/entidades/[slug]/", "archivo": "paginas/entidades/[slug].astro" }
   ],
   "navegacion": [
     { "texto": "Inicio", "ruta": "/" },
+    { "texto": "¿A qué puedo postularme?", "ruta": "/postularme/" },
     { "texto": "Entrenar", "ruta": "/entrenar/" },
     { "texto": "Aprende", "ruta": "/aprende/" },
     { "texto": "Ruta del concurso", "ruta": "/ruta/" },
