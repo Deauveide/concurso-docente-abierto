@@ -8,16 +8,25 @@ import {
   clavesHermanas,
   enlaceSimo,
   entradasBusqueda,
+  lugaresDe,
+  segunFormacion,
   sugerir,
   type FiltroEmpleos,
+  type MiFormacion,
   type NbcIndice,
 } from '../lib/buscador';
 import { agruparRutas, etiquetaCorporacion, etiquetaOpcion, textoConteo, textoDisciplinas, textoReserva, textoRuta } from '../lib/buscador-vista';
 import { almacenLocal, cargarBusqueda, guardarBusqueda } from '../lib/busqueda-almacen';
-import { slugCorporacion, type EmpleoIndice, type IndiceEmpleos } from '../lib/opec';
+import { slugCorporacion, type EmpleoIndice, type IndiceEmpleos, type NivelEstudio } from '../lib/opec';
 import FichaEmpleo from './FichaEmpleo';
 
 const FILTRO_VACIO: FiltroEmpleos = { nivel: null, corporacion: null, departamento: null, vacantesMin: 0 };
+const FORMACION_VACIA: MiFormacion = { nivel: null, disciplina: null };
+const NIVELES_ESTUDIO: { valor: NivelEstudio; texto: string }[] = [
+  { valor: 'profesional', texto: 'Carrera profesional' },
+  { valor: 'tecnologico', texto: 'Carrera tecnológica' },
+  { valor: 'tecnico-profesional', texto: 'Carrera técnica profesional' },
+];
 const POR_PAGINA = 30;
 const SNIES = 'https://hecaa.mineducacion.gov.co/consultaspublicas/programas';
 const SIMO = 'https://simo.cnsc.gov.co/#ofertaEmpleo';
@@ -67,6 +76,7 @@ export default function BuscadorEmpleos() {
   const [texto, setTexto] = useState('');
   const [nbc, setNbc] = useState<string | null>(null);
   const [filtro, setFiltro] = useState<FiltroEmpleos>(FILTRO_VACIO);
+  const [formacion, setFormacion] = useState<MiFormacion>(FORMACION_VACIA);
   const [abierto, setAbierto] = useState(false);
   const [activo, setActivo] = useState(-1);
   const [hash, setHash] = useState('');
@@ -133,14 +143,15 @@ export default function BuscadorEmpleos() {
     if (almacen) guardarBusqueda(almacen, { nbc, filtro });
   }, [restaurado, nbc, filtro]);
 
-  useEffect(() => setVisibles(POR_PAGINA), [nbc, filtro]);
+  useEffect(() => setVisibles(POR_PAGINA), [nbc, filtro, formacion]);
+  useEffect(() => setFormacion(FORMACION_VACIA), [nbc]);
 
   const sugerencias = useMemo(() => (elegido && texto === elegido.nombre ? [] : sugerir(texto, disponibles)), [texto, disponibles, elegido]);
   const expandido = abierto && sugerencias.length > 0;
   const sinSugerencias = indice !== null && elegido === null && texto.trim() !== '' && sugerencias.length === 0;
   const pares = expandido ? paresHermanos(sugerencias) : [];
   const hermanas = elegido ? clavesHermanas(elegido.clave, disponibles) : [];
-  const resultado = useMemo(() => (indice && nbc ? buscarPorNbc(empleos, nbc, filtro) : null), [indice, nbc, filtro]);
+  const resultado = useMemo(() => (indice && nbc ? buscarPorNbc(empleos, [nbc, ...clavesHermanas(nbc, disponibles).map((h) => h.clave)], filtro) : null), [indice, nbc, filtro]);
 
   const opecFicha = opecDelAncla(hash);
   const empleoFicha = opecFicha === null ? null : (empleos.find((e) => e.opec === opecFicha) ?? null);
@@ -247,8 +258,10 @@ export default function BuscadorEmpleos() {
     );
   }
 
-  const coincidencias = resultado?.coincidencias ?? [];
+  const coincidencias = segunFormacion(resultado?.coincidencias ?? [], formacion);
+  const disciplinas = elegido ? ordenadas([elegido, ...hermanas].flatMap((n) => n.disciplinas)) : [];
   const porRevisar = resultado?.porRevisar ?? [];
+  const lugares = lugaresDe(coincidencias.map((c) => c.empleo));
 
   return (
     <div class="buscador-empleos" id="buscador" data-listo={listo ? 'true' : 'false'}>
@@ -302,7 +315,7 @@ export default function BuscadorEmpleos() {
           </ul>
           {pares.map(([a, b]) => (
             <p class="nota-hermanas" key={`${a.clave}|${b.clave}`}>
-              «{a.nombre}» y «{b.nombre}» tienen nombres casi iguales en SIMO: revisa los empleos de los dos.
+              «{a.nombre}» y «{b.nombre}» tienen nombres casi iguales en SIMO: con cualquiera verás los empleos de los dos.
             </p>
           ))}
           <p role="status" class="solo-lectores">
@@ -326,13 +339,50 @@ export default function BuscadorEmpleos() {
           <div class="nota-hermanas">
             {hermanas.map((h) => (
               <p key={h.clave}>
-                SIMO también usa «{h.nombre}», un nombre casi igual. Revisa también esos empleos.{' '}
-                <button type="button" class="boton-secundario" onClick={() => elegir(h)}>
-                  Ver los empleos de «{h.nombre}»
-                </button>
+                SIMO también usa «{h.nombre}», un nombre casi igual: los resultados incluyen los dos.
               </p>
             ))}
           </div>
+        )}
+
+        {elegido && disciplinas.length > 0 && (
+          <fieldset class="grupo-filtros">
+            <legend>Tu formación</legend>
+            <p class="ayuda ayuda-formacion">
+              Algunos empleos nombran este núcleo, pero solo admiten ciertas carreras. Dinos la tuya para quitar los que
+              no te sirven.
+            </p>
+            <div class="campo">
+              <label for="mi-disciplina">Tu carrera</label>
+              <select
+                id="mi-disciplina"
+                value={formacion.disciplina ?? ''}
+                onChange={(e) => setFormacion({ ...formacion, disciplina: e.currentTarget.value || null })}
+              >
+                <option value="">Todas las del núcleo</option>
+                {disciplinas.map((d) => (
+                  <option key={d} value={d}>
+                    {d}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div class="campo">
+              <label for="mi-formacion">Tipo de carrera</label>
+              <select
+                id="mi-formacion"
+                value={formacion.nivel ?? ''}
+                onChange={(e) => setFormacion({ ...formacion, nivel: (e.currentTarget.value || null) as NivelEstudio | null })}
+              >
+                <option value="">Todos</option>
+                {NIVELES_ESTUDIO.map((n) => (
+                  <option key={n.valor} value={n.valor}>
+                    {n.texto}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </fieldset>
         )}
 
         <fieldset class="grupo-filtros">
@@ -413,17 +463,49 @@ export default function BuscadorEmpleos() {
               ? 'Escribe tu título y elige una opción de la lista para ver los empleos.'
               : `${textoConteo(coincidencias.map((c) => c.empleo))}${porRevisar.length > 0 ? ` Además, ${plural(porRevisar.length, 'empleo', 'empleos')} para revisar en SIMO.` : ''}`}
         </p>
+        {lugares.length > 0 && (
+          <>
+            <h3 id="titulo-lugares">En qué lugares</h3>
+            <div class="tabla-desplazable" role="region" aria-labelledby="titulo-lugares" tabIndex={0}>
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Corporación</th>
+                    <th scope="col">Municipios</th>
+                    <th scope="col">Empleos</th>
+                    <th scope="col">Vacantes abiertas</th>
+                    <th scope="col">Reservadas (discapacidad)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {lugares.map((l) => (
+                    <tr key={l.corporacion} data-corporacion={slugCorporacion(l.corporacion)}>
+                      <th scope="row">{etiquetaCorporacion(l.corporacion)}</th>
+                      <td>
+                        {l.municipios.join(', ')} ({l.departamentos.join(', ')})
+                      </td>
+                      <td class="numero">{l.empleos}</td>
+                      <td class="numero">{l.abiertas}</td>
+                      <td class="numero">{l.reservadas}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <h3>Los empleos</h3>
+          </>
+        )}
         {coincidencias.length > 0 && (
           <ol class="lista-empleos">
             {coincidencias.slice(0, visibles).map(({ empleo: e, rutas }) => (
               <li key={e.opec} id={`empleo-${e.opec}`} class="empleo" data-opec={e.opec} data-vacantes={e.vacantes}>
-                <h3>{e.denominacion}</h3>
+                <h4>{e.denominacion}</h4>
                 <MarcaReserva empleo={e} />
                 <p class="datos-empleo">
                   OPEC {e.opec} · Código {e.codigo}, grado {e.grado} · Nivel {e.nivel} · {plural(e.vacantes, 'vacante', 'vacantes')}
                 </p>
                 <p class="datos-empleo">
-                  {e.corporacion} · {e.departamentos.join(', ')}
+                  {e.corporacion} · {e.municipios.join(', ')} ({e.departamentos.join(', ')})
                 </p>
                 {agruparRutas(rutas).map((g) => (
                   <div class="coincide" key={g.clave}>
@@ -438,6 +520,7 @@ export default function BuscadorEmpleos() {
                         );
                       })}
                     </ul>
+                    <p class="requiere-ademas">Experiencia: {g.rutas[0]!.opcion.experiencia}</p>
                     {g.requisitoAdicional && <p class="requiere-ademas">Requiere además: {g.requisitoAdicional}</p>}
                   </div>
                 ))}

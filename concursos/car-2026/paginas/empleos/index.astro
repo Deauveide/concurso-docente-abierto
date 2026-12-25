@@ -100,6 +100,10 @@ import BuscadorEmpleos from '../../islas/BuscadorEmpleos';
   .buscador-empleos .aviso-opec a {
     color: var(--aviso-texto);
   }
+  /* El formulario va apilado: la rejilla de `.filtros` es para tres campos sueltos. */
+  .buscador-empleos form.filtros {
+    display: block;
+  }
   .buscador-empleos .grupo-filtros {
     border: 1px solid var(--borde);
     border-radius: 0.25rem;
@@ -137,7 +141,8 @@ import BuscadorEmpleos from '../../islas/BuscadorEmpleos';
     margin: 0 0 1rem;
     overflow-wrap: anywhere;
   }
-  .buscador-empleos .empleo h3 {
+  .buscador-empleos .empleo h3,
+  .buscador-empleos .empleo h4 {
     margin: 0 0 0.25rem;
   }
   .buscador-empleos .datos-empleo {
@@ -200,6 +205,9 @@ import BuscadorEmpleos from '../../islas/BuscadorEmpleos';
       grid-template-columns: 1fr 1fr;
       gap: 0 1rem;
       align-items: end;
+    }
+    .buscador-empleos .ayuda-formacion {
+      grid-column: 1 / -1;
     }
   }
 </style>
