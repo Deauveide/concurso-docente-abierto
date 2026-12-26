@@ -1,0 +1,21 @@
+titulo: "Ni fútbol ni teatro"
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+contextos: [urbano]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+dificultad: 2
+enunciado: "En un grupo de 35 estudiantes de Soacha, 20 van a fútbol y 18 van a teatro; de ellos, 8 van a las dos actividades. ¿Cuántos no van a ninguna? (Datos ficticios)."
+opciones:
+  - id: a
+    texto: "3 estudiantes"
+    justificacion: "Suma 20 + 18 = 38 y resta 35. Ese 3 no cuenta a nadie: aparece porque los 8 que van a las dos actividades se sumaron dos veces. Los que van al menos a una son 20 + 18 − 8 = 30, y quedan 35 − 30 = 5."
+  - id: b
+    texto: "13 estudiantes"
+    justificacion: "Resta dos veces a los 8 que van a ambas: 20 + 18 − 16 = 22, y 35 − 22 = 13. Eso deja por fuera a quienes hacen las dos actividades. Se restan una sola vez: 30 van al menos a una, y 35 − 30 = 5."
+  - id: c
+    texto: "5 estudiantes"
+    justificacion: "Los 8 que van a las dos actividades están contados en los 20 y en los 18, así que se restan una vez: 20 + 18 − 8 = 30 van al menos a una. Quedan 35 − 30 = 5."
+clave: c

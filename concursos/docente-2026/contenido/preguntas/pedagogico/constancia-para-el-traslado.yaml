@@ -1,0 +1,21 @@
+titulo: "La constancia para el traslado"
+componente: pedagogico
+ejes: [comunicacion-institucional]
+contextos: [rural, frontera]
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+dificultad: 2
+enunciado: "Una madre se muda de Arauca a Yopal en agosto y pide la constancia de desempeño de su hijo, que va perdiendo dos áreas de 7.°. Le preocupa que el nuevo colegio lo reciba mal. ¿Qué debe decir la constancia? (Situación ficticia)."
+opciones:
+  - id: a
+    texto: "Los resultados de sus informes periódicos, incluidas las dos áreas que va perdiendo."
+    justificacion: "En las constancias de desempeño «se consignarán los resultados de los informes periódicos» (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17). Con esa información, el colegio que lo recibe puede darle los apoyos que necesite."
+  - id: b
+    texto: "Solo las áreas que va ganando, con una nota sobre sus cualidades, para que empiece de cero y sin prejuicios en el nuevo colegio."
+    justificacion: "Omitir las dos áreas parece protegerlo, pero el nuevo colegio no sabría en qué apoyarlo. La norma pide consignar los resultados de los informes periódicos, sin escoger cuáles (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17)."
+  - id: c
+    texto: "Nada por ahora: se entrega en noviembre, cuando el año termine y haya notas definitivas."
+    justificacion: "El colegio debe emitirla a solicitud del padre de familia, con los resultados de los informes periódicos (Decreto 1075 de 2015, art. 2.3.3.3.3.17; Decreto 1290 de 2009, art. 17). Los informes de los períodos que ya terminaron existen y se pueden certificar."
+clave: a

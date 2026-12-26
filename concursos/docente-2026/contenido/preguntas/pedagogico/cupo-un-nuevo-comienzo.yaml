@@ -1,0 +1,21 @@
+titulo: "Un nuevo comienzo"
+componente: pedagogico
+ejes: [participacion-y-seguimiento-de-procesos-institucionales, comunicacion-institucional]
+contextos: [urbano]
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+dificultad: 2
+enunciado: "En un colegio oficial de Neiva, Julián no fue promovido a 10.°. Un docente propone hablar con la familia para que lo matriculen en otro colegio. ¿Qué es correcto? (Situación ficticia)."
+opciones:
+  - id: a
+    texto: "Proponerlo con tacto, porque un ambiente distinto puede darle un nuevo comienzo sin la carga de repetir frente a sus compañeros."
+    justificacion: "Aunque suene considerado, empuja al estudiante a irse. Cuando un colegio decide no promover a un estudiante, «debe garantizarle, en todos los casos, el cupo para que continúe con su proceso formativo» (Decreto 1075 de 2015, art. 2.3.3.3.3.6; Decreto 1290 de 2009, art. 6)."
+  - id: b
+    texto: "Garantizarle el cupo en el colegio, porque la norma lo ordena en todos los casos en que un estudiante no es promovido."
+    justificacion: "El colegio «debe garantizarle, en todos los casos, el cupo para que continúe con su proceso formativo» (Decreto 1075 de 2015, art. 2.3.3.3.3.6; Decreto 1290 de 2009, art. 6). Si la familia quiere un traslado, es decisión suya, no una salida que le proponga el colegio."
+  - id: c
+    texto: "Esperar a que el consejo directivo decida, según su comportamiento, si le conserva el cupo."
+    justificacion: "El cupo de quien no es promovido no depende de esa votación ni de su comportamiento: la norma pide garantizarlo «en todos los casos» (Decreto 1075 de 2015, art. 2.3.3.3.3.6; Decreto 1290 de 2009, art. 6)."
+clave: b

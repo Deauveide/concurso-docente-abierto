@@ -1,0 +1,22 @@
+titulo: "El rango de los préstamos"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [urbano, etnico-raizal]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: razonamiento-cuantitativo/los-prestamos-de-la-biblioteca
+dificultad: 1
+enunciado: "¿Cuál es el rango de los préstamos mensuales en ese período?"
+opciones:
+  - id: a
+    texto: "8 préstamos"
+    justificacion: "Resta el primer mes del último: 48 − 40 = 8. El rango no depende del orden de los meses: es la diferencia entre el dato mayor y el menor, 90 − 40 = 50."
+  - id: b
+    texto: "62 préstamos"
+    justificacion: "Es la media: (40 + 60 + 90 + 72 + 48) ÷ 5 = 310 ÷ 5 = 62. El rango mide qué tan separados están los extremos: 90 − 40 = 50."
+  - id: c
+    texto: "50 préstamos"
+    justificacion: "El rango es la diferencia entre el dato mayor y el menor: 90 en abril y 40 en febrero. 90 − 40 = 50."
+clave: c

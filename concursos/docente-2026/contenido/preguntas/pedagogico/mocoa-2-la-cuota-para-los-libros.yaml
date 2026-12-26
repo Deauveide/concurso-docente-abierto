@@ -1,0 +1,22 @@
+titulo: "La cuota para los libros"
+componente: pedagogico
+ejes: [interaccion-con-la-comunidad-y-el-entorno, participacion-y-seguimiento-de-procesos-institucionales]
+contextos: [urbano, discapacidad-inclusion, migracion]
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: pedagogico/junio-en-el-colegio-de-mocoa
+dificultad: 3
+enunciado: "¿Qué debe responder Édinson sobre la cuota?"
+opciones:
+  - id: a
+    texto: "Que la recoge con gusto, siempre que cada familia aporte lo que pueda y nadie se sienta obligado, porque es para el bien de todos."
+    justificacion: "Volverla flexible no la hace válida. A las asociaciones de padres les está prohibido solicitar a sus asociados, «con destino al establecimiento educativo, bonos, contribuciones, donaciones, cuotas» o «cualquier forma de aporte en dinero o en especie» (Decreto 1075 de 2015, art. 2.3.4.12, lit. a)."
+  - id: b
+    texto: "Que no puede recogerla, porque a la asociación le está prohibido pedir a sus asociados aportes con destino al colegio."
+    justificacion: "La norma les prohíbe a las asociaciones de padres solicitar a los asociados o aprobar a cargo de ellos, con destino al colegio, cuotas, donaciones o «cualquier forma de aporte en dinero o en especie» (Decreto 1075 de 2015, art. 2.3.4.12, lit. a). La asociación sí puede apoyar el PEI y el plan de mejoramiento de otras formas (art. 2.3.4.10, lit. a)."
+  - id: c
+    texto: "Que la recoge si el rector firma una circular, porque la asamblea ya la aprobó por mayoría."
+    justificacion: "Ni la votación ni una circular levantan la prohibición: la norma dice que las asociaciones no pueden solicitar esos aportes ni «aprobar a cargo de éstos» cuotas con destino al colegio (Decreto 1075 de 2015, art. 2.3.4.12, lit. a)."
+clave: b

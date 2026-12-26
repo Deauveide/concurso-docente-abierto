@@ -1,0 +1,21 @@
+titulo: "Los errores de Andrés"
+componente: pedagogico
+ejes: [pedagogia-y-didactica, evaluacion-del-aprendizaje]
+contextos: [urbano]
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+dificultad: 1
+enunciado: "Andrés, de 6.°, escribe un cuento con buenas ideas, pero casi sin puntos y con los tiempos verbales mezclados. Es tímido y se desanima con facilidad. ¿Qué comentario de su profesor le ayuda más a mejorar la escritura? (Situación ficticia)."
+opciones:
+  - id: a
+    texto: "«¡Qué gran imaginación! Me encantó tu cuento. No le cambies nada y sigue escribiendo con esa alegría.»"
+    justificacion: "Lo anima, pero le dice que no hay nada que mejorar y le oculta las dos dificultades. El estudiante tiene derecho a conocer los resultados de su evaluación y a la asesoría de los docentes para superar sus debilidades (Decreto 1075 de 2015, art. 2.3.3.3.3.12, nums. 3 y 4)."
+  - id: b
+    texto: "«Tiene 23 errores. Están marcados en rojo; corríjalos todos y pase el cuento en limpio para mañana.»"
+    justificacion: "Señala cada error, pero no explica cuáles se repiten ni cómo resolverlos, y pasar en limpio no enseña a puntuar. La norma habla de asesoría y acompañamiento para superar las debilidades (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 4)."
+  - id: c
+    texto: "«Faltan puntos y el verbo cambia de tiempo. Corrige el primer párrafo como el ejemplo y tráelo el jueves.»"
+    justificacion: "Nombra las dos dificultades que más se repiten, da un ejemplo y pide una nueva versión con fecha. Así la evaluación da información para mejorar (Decreto 1075 de 2015, art. 2.3.3.3.3.3, num. 2) y acompaña al estudiante para superar sus debilidades (art. 2.3.3.3.3.12, num. 4)."
+clave: c

@@ -1,0 +1,9 @@
+titulo: "Función PROMEDIO (ayuda de Excel)"
+tipo: sitio-oficial
+emisor: Microsoft
+anio: 2026
+url: https://support.microsoft.com/es-es/excel/functions/average-function
+consultado_en: 2026-12-25
+notas: >-
+  Página de ayuda sin fecha de publicación visible; el año es el de la consulta. Lo que usa la plataforma: PROMEDIO pasa
+  por alto las celdas vacías de un rango y sí incluye las celdas con el valor cero.

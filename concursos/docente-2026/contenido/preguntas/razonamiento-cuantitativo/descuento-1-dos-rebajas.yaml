@@ -1,0 +1,21 @@
+titulo: "Dos rebajas seguidas"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [urbano]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+dificultad: 2
+enunciado: "Una librería de Pasto le rebaja a un colegio el 20 % en un diccionario de $50.000 y, por pagar de contado, otro 10 % sobre el precio ya rebajado. ¿Cuánto paga el colegio por cada diccionario? (Datos ficticios)."
+opciones:
+  - id: a
+    texto: "$36.000"
+    justificacion: "La primera rebaja deja el precio en 50.000 × 0,80 = 40.000. La segunda se aplica sobre ese valor: 40.000 × 0,90 = 36.000."
+  - id: b
+    texto: "$35.000"
+    justificacion: "Suma los dos porcentajes y rebaja el 30 % de una vez: 50.000 × 0,70 = 35.000. La segunda rebaja se calcula sobre 40.000, no sobre 50.000: son 4.000 pesos, y quedan 36.000."
+  - id: c
+    texto: "$45.000"
+    justificacion: "Aplica solo la rebaja del 10 %: 50.000 × 0,90 = 45.000. Antes hay que descontar el 20 %, que deja el precio en 40.000; el 10 % de ese valor son 4.000, y quedan 36.000."
+clave: a

@@ -1,0 +1,21 @@
+titulo: "Quiénes respondieron la encuesta"
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+contextos: [urbano]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+dificultad: 3
+enunciado: "En un colegio de Montería con 600 estudiantes, el comité de lectura encuestó a 50 que estaban en la biblioteca durante el descanso. De ellos, 45 dijeron que leen todos los días. El comité concluye que el 90 % del colegio lee todos los días. ¿Qué se puede decir de esa conclusión? (Datos ficticios)."
+opciones:
+  - id: a
+    texto: "Es válida: 45 de 50 es el 90 %, y el 90 % de 600 son 540 estudiantes."
+    justificacion: "Las cuentas están bien, pero el problema es a quiénes se encuestó. Quien pasa el descanso en la biblioteca quizá lee más que los demás, así que ese 90 % describe a los 50 encuestados y no permite afirmar nada sobre los 600."
+  - id: b
+    texto: "No es válida: para hablar del colegio hay que encuestar a los 600 estudiantes."
+    justificacion: "No hace falta preguntarles a todos. Una muestra permite estimar lo que pasa en el colegio si se elige bien, por ejemplo, al azar entre los 600. Lo que falla aquí es que solo se encuestó a quienes ya estaban en la biblioteca."
+  - id: c
+    texto: "No es válida: se encuestó solo a quienes estaban en la biblioteca."
+    justificacion: "La muestra se tomó en un lugar al que es más probable que vayan quienes leen, y por eso no representa a los 600 estudiantes. Una muestra al azar entre todos, aun del mismo tamaño, daría una mejor estimación."
+clave: c
