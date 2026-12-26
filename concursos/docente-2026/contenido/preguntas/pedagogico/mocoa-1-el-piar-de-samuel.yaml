@@ -1,0 +1,22 @@
+titulo: "El PIAR de Samuel"
+componente: pedagogico
+ejes: [planeacion-y-organizacion]
+contextos: [urbano, discapacidad-inclusion, migracion]
+fuentes: [decreto-1421-2017, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: pedagogico/junio-en-el-colegio-de-mocoa
+dificultad: 3
+enunciado: "¿Qué corresponde hacer con el PIAR de Samuel?"
+opciones:
+  - id: a
+    texto: "Elaborarlo en un plazo máximo de treinta días, con la familia, el estudiante y la docente de apoyo, y firmar el acta de acuerdo."
+    justificacion: "Cuando un estudiante se vincula de manera extemporánea, hay «un término no mayor a treinta (30) días para la elaboración de los PIAR y la firma del acta de acuerdo» (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, par. 1, subrogado por el Decreto 1421 de 2017, art. 1). Lo lideran los docentes de aula con el docente de apoyo, la familia y el estudiante (mismo artículo)."
+  - id: b
+    texto: "Darle el resto del año para que se adapte sin presiones a su nuevo colegio y elaborarlo con calma en el primer trimestre del año siguiente."
+    justificacion: "La intención es cuidarlo, pero lo deja un semestre sin los ajustes que necesita para participar. El primer trimestre es el plazo ordinario; para quien llega durante el año, el término es de no más de treinta días (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5 y su par. 1, subrogado por el Decreto 1421 de 2017, art. 1)."
+  - id: c
+    texto: "Pedirle a la secretaría de educación que lo elabore, porque el estudiante viene de otro país y no trae historia escolar."
+    justificacion: "El PIAR lo lideran los docentes de aula con el docente de apoyo, la familia y el estudiante, no la secretaría. La llegada durante el año no cambia eso: solo fija un término de no más de treinta días (Decreto 1075 de 2015, art. 2.3.3.5.2.3.5 y su par. 1, subrogado por el Decreto 1421 de 2017, art. 1)."
+clave: a

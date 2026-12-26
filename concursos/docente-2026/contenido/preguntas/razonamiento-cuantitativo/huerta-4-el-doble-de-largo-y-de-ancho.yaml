@@ -1,0 +1,22 @@
+titulo: "El doble de largo y de ancho"
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+contextos: [rural, ambiental]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: razonamiento-cuantitativo/la-huerta-de-la-sede
+dificultad: 3
+enunciado: "Para preparar todo el lote, incluido el camino, se usaron 2 kg de abono por metro cuadrado. Otra sede tiene un lote con el doble de largo y el doble de ancho y quiere usar la misma cantidad por metro cuadrado. Un docente dice que basta con pedir el doble de abono. ¿Tiene razón?"
+opciones:
+  - id: a
+    texto: "Sí: como el lote mide el doble, se pasa de 192 kg a 384 kg."
+    justificacion: "Al duplicar el largo y también el ancho, el área no se duplica: se multiplica por 2 × 2 = 4. El lote nuevo tiene 24 × 16 = 384 m² y necesita 384 × 2 = 768 kg. Con 384 kg solo alcanza para la mitad."
+  - id: b
+    texto: "No: necesita cuatro veces esa cantidad, es decir, 768 kg."
+    justificacion: "El primer lote mide 12 × 8 = 96 m² y usó 192 kg. El otro mide 24 × 16 = 384 m², cuatro veces esa área, y necesita 384 × 2 = 768 kg, que es 4 × 192."
+  - id: c
+    texto: "No: necesita ocho veces esa cantidad, es decir, 1.536 kg."
+    justificacion: "Multiplicar por ocho corresponde a duplicar tres medidas, como en el volumen de una caja. Aquí se duplican solo dos, el largo y el ancho: 2 × 2 = 4, y 4 × 192 = 768 kg."
+clave: b

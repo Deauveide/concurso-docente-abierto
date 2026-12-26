@@ -1,0 +1,21 @@
+titulo: "La celda vacía"
+componente: pedagogico
+ejes: [ofimatica, evaluacion-del-aprendizaje]
+contextos: [rural]
+fuentes: [microsoft-funcion-promedio, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+dificultad: 2
+enunciado: "Una profesora de una vereda de Nariño lleva cinco notas por estudiante en una hoja de cálculo de Excel y saca la definitiva con la función PROMEDIO. Leidy faltó con excusa médica a la tercera actividad y la presentará la otra semana. ¿Qué conviene hacer con esa celda mientras tanto? (Situación ficticia)."
+opciones:
+  - id: a
+    texto: "Escribir 5,0, para que la enfermedad no la perjudique, y dejar esa nota si después no alcanza a presentar la actividad."
+    justificacion: "Registra un resultado que no existe y sube el promedio sin ninguna evidencia. El estudiante tiene derecho a ser evaluado de manera integral (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 1), y eso se logra valorando la actividad cuando la presente."
+  - id: b
+    texto: "Dejarla vacía y anotar que está pendiente, porque la función PROMEDIO no tiene en cuenta las celdas vacías."
+    justificacion: "La función PROMEDIO pasa por alto las celdas vacías (ayuda de Microsoft), así que por ahora calcula con las cuatro notas que sí existen. La anotación evita que se olvide la actividad pendiente, que se registra cuando Leidy la presente."
+  - id: c
+    texto: "Escribir 0 y cambiarlo cuando la presente, porque la función PROMEDIO no tiene en cuenta los ceros."
+    justificacion: "Es al revés: PROMEDIO incluye las celdas con valor cero y pasa por alto las vacías (ayuda de Microsoft). Con cuatro notas de 4,0 y un 0, el promedio baja a 3,2, y si la familia consulta la planilla esa semana verá una nota que no corresponde."
+clave: b

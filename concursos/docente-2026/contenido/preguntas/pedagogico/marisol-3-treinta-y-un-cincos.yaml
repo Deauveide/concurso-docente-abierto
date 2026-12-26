@@ -1,0 +1,22 @@
+titulo: "Treinta y un cincos"
+componente: pedagogico
+ejes: [evaluacion-del-aprendizaje]
+contextos: [urbano, etnico-afro]
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: pedagogico/el-segundo-periodo-de-marisol
+dificultad: 2
+enunciado: "¿Qué debe hacer Marisol con las autoevaluaciones?"
+opciones:
+  - id: a
+    texto: "Devolverlas para que cada estudiante justifique su nota con la rúbrica del área y con trabajos suyos del período."
+    justificacion: "La autoevaluación es un proceso del SIEE (Decreto 1075 de 2015, art. 2.3.3.3.3.4, num. 5), y el de este colegio dice que se hace con la rúbrica. Contrastar la nota con criterios y trabajos concretos le da a cada estudiante información para reconocer qué ha logrado y qué le falta."
+  - id: b
+    texto: "Aceptarlas como están, porque la autoevaluación es la voz de los estudiantes y corregirla les quitaría la confianza que ha construido con ellos."
+    justificacion: "Pedir razones no quita la voz: es lo que hace útil la autoevaluación. El SIEE del colegio exige usar la rúbrica, y la evaluación busca dar información para reorientar los procesos y apoyar a quien lo necesita (Decreto 1075 de 2015, art. 2.3.3.3.3.3, nums. 2 y 3). Un 5,0 sin criterios no da esa información."
+  - id: c
+    texto: "Reemplazarlas por la nota que ella considere justa, porque conoce el trabajo de cada estudiante durante el período."
+    justificacion: "Una nota puesta por la docente deja de ser autoevaluación, que es uno de los procesos que el SIEE debe contener (Decreto 1075 de 2015, art. 2.3.3.3.3.4, num. 5; Decreto 1290 de 2009, art. 4). Lo que ella sabe del trabajo de cada uno ya entra en la nota de clase."
+clave: a

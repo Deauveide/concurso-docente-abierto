@@ -1,0 +1,22 @@
+titulo: "Los días de riego"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [rural, ambiental]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: razonamiento-cuantitativo/la-huerta-de-la-sede
+dificultad: 2
+enunciado: "Si el tanque está lleno y no vuelve a llover, ¿para cuántos días de riego alcanza?"
+opciones:
+  - id: a
+    texto: "Para 18 días"
+    justificacion: "Suma las tres medidas, 2 + 1,5 + 1 = 4,5, y toma 4.500 litros. El volumen de una caja se obtiene multiplicándolas: 2 × 1,5 × 1 = 3 m³, es decir, 3.000 litros, que alcanzan para 12 días."
+  - id: b
+    texto: "Para 8 días"
+    justificacion: "Olvida el ancho: 2 × 1 = 2, y 2.000 ÷ 250 = 8. El tanque tiene tres medidas: 2 × 1,5 × 1 = 3 m³, o 3.000 litros, y 3.000 ÷ 250 = 12 días."
+  - id: c
+    texto: "Para 12 días"
+    justificacion: "El tanque guarda 2 × 1,5 × 1 = 3 m³, que son 3.000 litros. Con un gasto de 250 litros al día, 3.000 ÷ 250 = 12 días."
+clave: c

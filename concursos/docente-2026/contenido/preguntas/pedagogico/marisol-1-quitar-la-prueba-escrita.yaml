@@ -1,0 +1,22 @@
+titulo: "Quitar la prueba escrita"
+componente: pedagogico
+ejes: [participacion-y-seguimiento-de-procesos-institucionales, evaluacion-del-aprendizaje]
+contextos: [urbano, etnico-afro]
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: pedagogico/el-segundo-periodo-de-marisol
+dificultad: 3
+enunciado: "Todo el grupo votó por reemplazar la prueba escrita por un pódcast desde el próximo período. A Marisol le parece una buena idea. ¿Qué debe hacer?"
+opciones:
+  - id: a
+    texto: "Adoptar el cambio con su grupo, porque los estudiantes lo decidieron juntos y participar en la evaluación es uno de sus derechos."
+    justificacion: "Un acuerdo de grupo no cambia el SIEE. Los estudiantes participan en su construcción (Decreto 1075 de 2015, art. 2.3.3.3.3.4, num. 11), pero para modificarlo hay que seguir el mismo procedimiento con que se creó, que incluye socializarlo y aprobarlo en el consejo directivo (art. 2.3.3.3.3.8 y su parágrafo; Decreto 1290 de 2009, art. 8)."
+  - id: b
+    texto: "Pedirle a coordinación una autorización escrita para que 8.° tenga sus propios porcentajes durante el resto del año escolar."
+    justificacion: "Coordinación no puede autorizar una excepción al SIEE para un grupo. La modificación sigue el procedimiento de creación: definir, socializar, aprobar en sesión del consejo directivo con acta, incorporar al PEI y divulgar (Decreto 1075 de 2015, art. 2.3.3.3.3.8 y su parágrafo; Decreto 1290 de 2009, art. 8)."
+  - id: c
+    texto: "Mantener la prueba y proponer el cambio por el procedimiento del SIEE, que exige la aprobación del consejo directivo."
+    justificacion: "Cuando el colegio considera necesario modificar el SIEE, debe seguir el procedimiento con que lo creó, que incluye la socialización con la comunidad y la aprobación en sesión del consejo directivo (Decreto 1075 de 2015, art. 2.3.3.3.3.8, num. 3 y parágrafo; Decreto 1290 de 2009, art. 8). Mientras tanto rige el SIEE vigente."
+clave: c

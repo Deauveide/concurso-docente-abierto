@@ -1,0 +1,22 @@
+titulo: "El área que se siembra"
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+contextos: [rural, ambiental]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: razonamiento-cuantitativo/la-huerta-de-la-sede
+dificultad: 2
+enunciado: "¿Cuántos metros cuadrados quedan para sembrar?"
+opciones:
+  - id: a
+    texto: "60 m²"
+    justificacion: "El camino ocupa 1 m en cada borde, así que quita 2 m al largo y 2 m al ancho: 12 − 2 = 10 y 8 − 2 = 6. El área sembrada es 10 × 6 = 60 m²."
+  - id: b
+    texto: "77 m²"
+    justificacion: "Quita 1 m a cada medida, 11 × 7 = 77, como si hubiera camino en un solo extremo. El camino va por los cuatro bordes: se quitan 2 m al largo y 2 m al ancho, y quedan 10 × 6 = 60 m²."
+  - id: c
+    texto: "56 m²"
+    justificacion: "Resta el perímetro al área: 96 − 40 = 56. Así las cuatro esquinas del camino, de 1 m² cada una, se descuentan dos veces. El camino mide 36 m² y quedan 96 − 36 = 60 m²."
+clave: a

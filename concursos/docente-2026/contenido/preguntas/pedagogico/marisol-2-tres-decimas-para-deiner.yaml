@@ -1,0 +1,22 @@
+titulo: "Tres décimas para Deiner"
+componente: pedagogico
+ejes: [evaluacion-del-aprendizaje]
+contextos: [urbano, etnico-afro]
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: pedagogico/el-segundo-periodo-de-marisol
+dificultad: 2
+enunciado: "Deiner reclama por su nota de 2,7 y cuenta que su mamá ha estado enferma. Marisol revisa las tres evidencias y la nota está bien calculada. ¿Qué respuesta corresponde?"
+opciones:
+  - id: a
+    texto: "Subirle la nota a 3,0, para reconocer su esfuerzo y no sumarle otra preocupación en un momento tan difícil para su familia."
+    justificacion: "La nota diría que alcanzó lo que todavía no ha alcanzado, y lo dejaría sin el plan de apoyo. El estudiante tiene derecho a la asesoría y el acompañamiento de los docentes para superar sus debilidades (Decreto 1075 de 2015, art. 2.3.3.3.3.12, num. 4), y el SIEE debe incluir estrategias de apoyo para las situaciones pendientes (art. 2.3.3.3.3.4, num. 6)."
+  - id: b
+    texto: "Explicarle por escrito cómo se calculó, mantener el 2,7 y acordar con él las fechas del plan de apoyo y de la nueva valoración."
+    justificacion: "El estudiante tiene derecho a recibir oportunamente respuesta a sus inquietudes sobre los resultados y al acompañamiento para superar sus debilidades (Decreto 1075 de 2015, art. 2.3.3.3.3.12, nums. 3 y 4). La situación familiar se tiene en cuenta al acordar las fechas y el acompañamiento, no cambiando lo que muestran las evidencias."
+  - id: c
+    texto: "Enviar el reclamo al consejo directivo para que decida, ya que el colegio responde por esa instancia los reclamos sobre evaluación."
+    justificacion: "El consejo directivo sí sirve de instancia para decidir reclamaciones sobre evaluación (Decreto 1075 de 2015, art. 2.3.3.3.3.11, num. 7), pero el SIEE define las instancias y los procedimientos (art. 2.3.3.3.3.4, num. 10), y el de este colegio dice que primero responde el docente, por escrito y en tres días hábiles."
+clave: b

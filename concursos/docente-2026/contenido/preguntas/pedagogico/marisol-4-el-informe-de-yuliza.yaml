@@ -1,0 +1,22 @@
+titulo: "El informe de Yuliza"
+componente: pedagogico
+ejes: [comunicacion-institucional]
+contextos: [urbano, etnico-afro]
+fuentes: [decreto-1290-2009, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: pedagogico/el-segundo-periodo-de-marisol
+dificultad: 1
+enunciado: "Marisol escribe el comentario de Yuliza para el informe del período que recibe la familia. ¿Cuál es el más adecuado?"
+opciones:
+  - id: a
+    texto: "«Yuliza es una niña maravillosa, participa con entusiasmo y va muy bien. ¡Felicitaciones a la familia, sigan así!»"
+    justificacion: "Es cálido, pero le oculta a la familia que Yuliza lee con mucha dificultad los textos del grado, y así no puede apoyarla. Los informes deben ser «claros, comprensibles» y dar «información integral del avance en la formación» (Decreto 1075 de 2015, art. 2.3.3.3.3.4, num. 9)."
+  - id: b
+    texto: "«Yuliza presenta desempeño inferior al esperado en el componente de comprensión e interpretación textual del grado.»"
+    justificacion: "Es cierto, pero no dice qué logra, qué le cuesta en concreto ni qué sigue, y usa términos que una familia no tiene por qué conocer. Los informes deben ser «claros, comprensibles» (Decreto 1075 de 2015, art. 2.3.3.3.3.4, num. 9)."
+  - id: c
+    texto: "«Yuliza cuenta bien lo que oye leer. Aún no entiende sola los textos de 8.°. Desde julio leerá con apoyo dos veces por semana.»"
+    justificacion: "Dice qué logra, qué le falta y qué hará el colegio, en palabras que la familia entiende. Los informes deben ser «claros, comprensibles» y dar «información integral del avance en la formación» (Decreto 1075 de 2015, art. 2.3.3.3.3.4, num. 9), y el colegio debe presentarle a la familia el plan de apoyo (art. 2.3.3.3.3.11, num. 4)."
+clave: c

@@ -1,0 +1,21 @@
+titulo: "Tres en vez de cuatro"
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+contextos: [rural, conflicto-posconflicto]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+dificultad: 2
+enunciado: "En una vereda de Caquetá, cuatro personas calculan que pintarían el mural de la memoria en 6 días. Al final solo pueden ir tres, que trabajan al mismo ritmo y las mismas horas. ¿Cuántos días tardan? (Datos ficticios)."
+opciones:
+  - id: a
+    texto: "4,5 días"
+    justificacion: "Usa una proporción directa: 6 × 3 ÷ 4 = 4,5. Eso diría que con menos gente se termina antes. El trabajo total son 4 × 6 = 24 jornadas, y entre tres personas son 24 ÷ 3 = 8 días."
+  - id: b
+    texto: "8 días"
+    justificacion: "El mural pide 4 × 6 = 24 jornadas de una persona. Repartidas entre tres, 24 ÷ 3 = 8 días. Es una proporción inversa: menos personas, más días."
+  - id: c
+    texto: "7 días"
+    justificacion: "Supone que una persona menos equivale a un día más. Con 7 días habría 3 × 7 = 21 jornadas y el mural pide 4 × 6 = 24. Se necesitan 24 ÷ 3 = 8 días."
+clave: b

@@ -1,0 +1,22 @@
+titulo: "Los rollos de malla"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [rural, ambiental]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: razonamiento-cuantitativo/la-huerta-de-la-sede
+dificultad: 1
+enunciado: "¿Cuántos rollos de malla hay que comprar, como mínimo, para cercar todo el lote?"
+opciones:
+  - id: a
+    texto: "2 rollos"
+    justificacion: "Dos rollos dan 30 m y el borde mide 2 × (12 + 8) = 40 m. La división 40 ÷ 15 ≈ 2,67 se redondea hacia arriba, porque con 2 rollos faltan 10 m de cerca. Se necesitan 3."
+  - id: b
+    texto: "3 rollos"
+    justificacion: "El borde del lote mide 2 × (12 + 8) = 40 m, y 40 ÷ 15 ≈ 2,67. Como los rollos se venden completos, se compran 3, que dan 45 m: alcanzan y sobran 5 m."
+  - id: c
+    texto: "7 rollos"
+    justificacion: "Resulta de dividir el área, y no el borde: 12 × 8 = 96, y 96 ÷ 15 = 6,4, que sube a 7. Una cerca recorre el perímetro, que es de 40 m; con 3 rollos basta."
+clave: b

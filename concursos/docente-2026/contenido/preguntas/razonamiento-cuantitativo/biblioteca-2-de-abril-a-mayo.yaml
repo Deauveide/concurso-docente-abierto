@@ -1,0 +1,22 @@
+titulo: "La caída de abril a mayo"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [urbano, etnico-raizal]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: razonamiento-cuantitativo/los-prestamos-de-la-biblioteca
+dificultad: 2
+enunciado: "¿En qué porcentaje disminuyeron los préstamos de abril a mayo?"
+opciones:
+  - id: a
+    texto: "En un 20 %"
+    justificacion: "Bajaron 90 − 72 = 18 préstamos. El cambio se compara con el mes de partida, abril: 18 ÷ 90 = 0,20, es decir, 20 %."
+  - id: b
+    texto: "En un 25 %"
+    justificacion: "Divide la diferencia entre el mes de llegada: 18 ÷ 72 = 0,25. La base de una disminución es el valor inicial, el de abril: 18 ÷ 90 = 0,20, es decir, 20 %."
+  - id: c
+    texto: "En un 18 %"
+    justificacion: "Toma los 18 préstamos de diferencia como si fueran el porcentaje. Eso solo coincide cuando la base es 100. Aquí la base es 90: 18 ÷ 90 = 0,20, es decir, 20 %."
+clave: a

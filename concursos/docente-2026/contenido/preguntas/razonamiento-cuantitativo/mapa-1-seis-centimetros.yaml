@@ -1,0 +1,21 @@
+titulo: "Seis centímetros en el mapa"
+componente: razonamiento-cuantitativo
+ejes: [pensamiento-numerico]
+contextos: [rural, etnico-indigena]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+dificultad: 1
+enunciado: "En un mapa a escala 1:25.000, la distancia en línea recta entre la escuela de un resguardo del Vaupés y la maloca es de 6 cm. ¿Cuál es la distancia real? (Datos ficticios)."
+opciones:
+  - id: a
+    texto: "1,5 km"
+    justificacion: "Cada centímetro del mapa son 25.000 cm reales, es decir, 250 m. Entonces 6 × 250 = 1.500 m, o 1,5 km."
+  - id: b
+    texto: "15 km"
+    justificacion: "Los 6 cm equivalen a 6 × 25.000 = 150.000 cm. Al pasar a kilómetros se divide entre 100.000, porque 1 km tiene 100.000 cm: 150.000 ÷ 100.000 = 1,5 km. El error está en dividir entre 10.000."
+  - id: c
+    texto: "150 m"
+    justificacion: "Los 6 cm equivalen a 150.000 cm. Para pasar a metros se divide entre 100, no entre 1.000: 150.000 ÷ 100 = 1.500 m, es decir, 1,5 km."
+clave: a

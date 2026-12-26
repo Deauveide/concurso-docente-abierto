@@ -1,0 +1,22 @@
+titulo: "La meta de julio"
+componente: razonamiento-cuantitativo
+ejes: [razonamiento-matematico]
+contextos: [urbano, etnico-raizal]
+fuentes: [icfes-marco-razonamiento-cuantitativo-2023]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: razonamiento-cuantitativo/los-prestamos-de-la-biblioteca
+dificultad: 3
+enunciado: "Shirley quiere que, al sumar julio, la media de los seis meses sea de 65 préstamos. ¿Cuántos préstamos se necesitan en julio?"
+opciones:
+  - id: a
+    texto: "65 préstamos"
+    justificacion: "Con 65 en julio, el total sería 310 + 65 = 375 y la media, 375 ÷ 6 = 62,5. Para subir la media hasta 65, julio debe quedar por encima de ese valor. Se necesitan 6 × 65 − 310 = 80."
+  - id: b
+    texto: "80 préstamos"
+    justificacion: "Una media de 65 en seis meses exige un total de 6 × 65 = 390. Los cinco primeros meses suman 40 + 60 + 90 + 72 + 48 = 310. Faltan 390 − 310 = 80."
+  - id: c
+    texto: "68 préstamos"
+    justificacion: "Promedia la media actual, 62, con el dato de julio: (62 + 68) ÷ 2 = 65. Pero 62 resume cinco meses y julio es uno solo, así que no pesan igual. Con 68, la media sería 378 ÷ 6 = 63. Se necesitan 80."
+clave: b

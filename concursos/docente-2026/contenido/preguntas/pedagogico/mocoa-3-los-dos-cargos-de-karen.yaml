@@ -1,0 +1,22 @@
+titulo: "Los dos cargos de Karen"
+componente: pedagogico
+ejes: [participacion-y-seguimiento-de-procesos-institucionales]
+contextos: [urbano, discapacidad-inclusion, migracion]
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-25
+elaborado_con: ia
+caso: pedagogico/junio-en-el-colegio-de-mocoa
+dificultad: 3
+enunciado: "¿Puede Karen ser también la representante de los estudiantes ante el consejo directivo?"
+opciones:
+  - id: a
+    texto: "Sí, si los estudiantes la eligen en una votación abierta a todos los grados, porque son ellos quienes deciden quién los representa."
+    justificacion: "El voto de los estudiantes no elimina la incompatibilidad: el cargo de personero «es incompatible con el de representante de los estudiantes ante el Consejo Directivo» (Decreto 1075 de 2015, art. 2.3.3.1.5.11). Además, al representante lo elige el consejo de estudiantes (art. 2.3.3.1.5.12, lit. b)."
+  - id: b
+    texto: "Sí, de manera provisional, si el rector la encarga por escrito mientras termina el año, para que el puesto no siga vacío."
+    justificacion: "Estos artículos no prevén que el rector encargue ese puesto. Los dos cargos son incompatibles (Decreto 1075 de 2015, art. 2.3.3.1.5.11), y elegir al representante le corresponde al consejo de estudiantes (art. 2.3.3.1.5.12, lit. b)."
+  - id: c
+    texto: "No: los dos cargos son incompatibles, y al representante lo elige el consejo de estudiantes."
+    justificacion: "El ejercicio del cargo de personero «es incompatible con el de representante de los estudiantes ante el Consejo Directivo» (Decreto 1075 de 2015, art. 2.3.3.1.5.11). El consejo de estudiantes debe elegir a otra persona como representante (art. 2.3.3.1.5.12, lit. b)."
+clave: c
