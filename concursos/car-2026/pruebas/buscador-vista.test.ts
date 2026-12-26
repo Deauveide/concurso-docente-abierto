@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { buscarPorNbc, CLAVE_BACHILLERATO, clavesHermanas, entradasBusqueda, nbcDisponibles, sugerir, type FiltroEmpleos } from '../lib/buscador';
+import { buscarPorNbc, CLAVE_BACHILLERATO, clavesHermanas, entradasBusqueda, lugaresDe, nbcDisponibles, segunFormacion, sugerir, type FiltroEmpleos } from '../lib/buscador';
 import { agruparRutas, etiquetaCorporacion, etiquetaOpcion, textoConteo, textoDisciplinas, textoReserva, textoRuta } from '../lib/buscador-vista';
 import { esquemaDatosOpecCar, type NbcLeido } from '../lib/opec';
 
@@ -111,6 +111,29 @@ describe('dos claves para un mismo NBC, con datos reales', () => {
     expect(a.map((e) => e.opec)).toEqual([251069, 251073, 251091, 251113]);
     expect(b.map((e) => e.opec)).toEqual([251071, 251074]);
     expect([...a, ...b].reduce((s, e) => s + e.vacantes, 0)).toBe(29);
+  });
+
+  it('con las dos claves a la vez, cada empleo sale una vez y los lugares suman lo mismo', () => {
+    const dos = buscarPorNbc(datos.empleos, ['ARQUITECTURA Y AFINES', 'ARQUITECTURA'], SIN_FILTRO).coincidencias;
+    const opecs = dos.map((c) => c.empleo.opec);
+    expect(new Set(opecs).size).toBe(opecs.length);
+    const lugares = lugaresDe(dos.map((c) => c.empleo));
+    expect(lugares[0]).toMatchObject({ corporacion: 'CORPORACIÓN AUTÓNOMA REGIONAL DEL VALLE DEL CAUCA', empleos: 6, abiertas: 29, reservadas: 0 });
+    expect(lugares.reduce((s, l) => s + l.empleos, 0)).toBe(opecs.length);
+    expect(lugares.reduce((s, l) => s + l.abiertas + l.reservadas, 0)).toBe(dos.reduce((s, c) => s + c.empleo.vacantes, 0));
+  });
+
+  it('segunFormacion quita los empleos que solo admiten otra disciplina o una carrera técnica', () => {
+    const dos = buscarPorNbc(datos.empleos, ['ARQUITECTURA Y AFINES', 'ARQUITECTURA'], SIN_FILTRO).coincidencias;
+    const suyos = segunFormacion(dos, { nivel: 'profesional', disciplina: 'ARQUITECTURA' });
+    const opecs = suyos.map((c) => c.empleo.opec);
+    // 251188 pide dibujo arquitectónico; 261425, una carrera técnica profesional; 249048, ingeniería financiera.
+    for (const ajeno of [251188, 261425, 249048]) {
+      expect(dos.map((c) => c.empleo.opec)).toContain(ajeno);
+      expect(opecs).not.toContain(ajeno);
+    }
+    expect(opecs).toEqual(expect.arrayContaining([251069, 251071, 251074]));
+    expect(segunFormacion(dos, { nivel: null, disciplina: null })).toEqual(dos);
   });
 });
 

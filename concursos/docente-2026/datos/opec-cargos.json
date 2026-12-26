@@ -1,0 +1,8579 @@
+{
+ "consultado_en": "2026-12-25",
+ "fuente": "simo-opec-cargos-2026",
+ "total_abiertas": 28952,
+ "total_reservadas": 2259,
+ "cargos": [
+  {
+   "id": "preescolar",
+   "nombre": "Docente de preescolar",
+   "tipo": "aula",
+   "numeral": "2.1.4.1",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN PREESCOLAR (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN INFANTIL (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PEDAGOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA PARA LA EDUCACIÓN DE LA PRIMERA INFANCIA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PSICOPEDAGOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN ESPECIAL O NECESIDADES EDUCATIVAS ESPECIALES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA CON ÉNFASIS EN EDUCACIÓN ESPECIAL",
+     "cualquiera": false
+    },
+    {
+     "via": "normalista",
+     "texto": "NORMALISTA SUPERIOR",
+     "cualquiera": false
+    },
+    {
+     "via": "tecnologia",
+     "texto": "TECNOLOGÍA EN EDUCACIÓN",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "primaria",
+   "nombre": "Docente de primaria",
+   "tipo": "aula",
+   "numeral": "2.1.4.2",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN, CUALQUIERA SEA SU ÁREA DE CONOCIMIENTO",
+     "cualquiera": true
+    },
+    {
+     "via": "normalista",
+     "texto": "NORMALISTA SUPERIOR",
+     "cualquiera": false
+    },
+    {
+     "via": "tecnologia",
+     "texto": "TECNOLOGÍA EN EDUCACIÓN",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "matematicas",
+   "nombre": "Docente de matemáticas",
+   "tipo": "aula",
+   "numeral": "2.1.4.3",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN MATEMÁTICAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN O EN EDUCACIÓN BÁSICA CON ÉNFASIS EN MATEMÁTICAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ETNOEDUCACIÓN PARA BÁSICA CON ÉNFASIS EN MATEMÁTICAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FÍSICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MATEMÁTICAS, ESTADÍSTICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FÍSICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INGENIERÍAS",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "ciencias-sociales",
+   "nombre": "Docente de ciencias sociales",
+   "tipo": "aula",
+   "numeral": "2.1.4.4",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS SOCIALES (SOLO O CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN HISTORIA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN GEOGRAFÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FILOSOFÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA CON ÉNFASIS EN CIENCIAS SOCIALES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN COMUNITARIA (SOLO O CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PEDAGOGÍA Y SOCIALES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS O ESPECIALIDAD EN CIENCIAS SOCIALES (SOLO, CON OTRA OPCIÓN O ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ETNOEDUCACIÓN (SOLO O CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS ECONÓMICAS Y POLÍTICAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN HUMANIDADES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ESTUDIOS SOCIALES Y HUMANOS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN PARA LA DEMOCRACIA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PEDAGOGÍA Y/O DIDÁCTICA DE LAS CIENCIAS SOCIALES (SOLO O CON OTRA OPCIÓN, CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "SOCIOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "GEOGRAFÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "HISTORIA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CIENCIAS SOCIALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CIENCIAS POLÍTICAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTES LIBERALES EN CIENCIAS SOCIALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FILOSOFÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ANTROPOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARQUEOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ESTUDIOS POLÍTICOS Y RESOLUCIÓN DE CONFLICTOS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ESTUDIOS POLÍTICOS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "TRABAJO SOCIAL",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "lengua-castellana",
+   "nombre": "Docente de humanidades y lengua castellana",
+   "tipo": "aula",
+   "numeral": "2.1.4.5",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN LENGUA CASTELLANA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN LITERATURA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA CON ÉNFASIS EN HUMANIDADES O LENGUA CASTELLANA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA CON ÉNFASIS EN ESPAÑOL Y LITERATURA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN LINGÜÍSTICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN LENGUAJE (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FILOLOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FILOSOFÍA Y LETRAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN LENGUAS MODERNAS ESPAÑOL (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN IDIOMAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS O ESPECIALIDAD EN ESPAÑOL (HUMANIDADES, CASTELLANO LENGUA MATERNA; SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ESPAÑOL (LITERATURA, HUMANIDADES, CASTELLANO LENGUA MATERNA; SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS EN HUMANIDADES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ETNOEDUCACIÓN PARA BÁSICA CON ÉNFASIS EN LENGUA CASTELLANA Y BILINGÜISMO",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ETNOEDUCACIÓN CON ÉNFASIS EN COMUNICACIÓN Y LINGÜÍSTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ENSEÑANZA DE LA LENGUA (CON ÉNFASIS EN INGLÉS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN HUMANIDADES, CASTELLANO LENGUA MATERNA; SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN HUMANIDADES Y LENGUA CASTELLANA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ESPAÑOL Y FILOSOFÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ESPAÑOL E INGLÉS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN LENGUAS EXTRANJERAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ESPAÑOL Y LENGUAS EXTRANJERAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FILOLOGÍA E IDIOMAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN BILINGÜISMO",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ESPAÑOL-LITERATURA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ESTUDIOS LITERARIOS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FILOLOGÍA E IDIOMAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "LENGUAJES Y ESTUDIOS SOCIOCULTURALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "LETRAS – FILOLOGÍA HISPÁNICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "LENGUAS MODERNAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "LINGÜÍSTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "LITERATURA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FILOSOFÍA Y LETRAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "COMUNICACIÓN SOCIAL",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "ciencias-naturales",
+   "nombre": "Docente de ciencias naturales y educación ambiental",
+   "tipo": "aula",
+   "numeral": "2.1.4.6",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS NATURALES: FÍSICA, QUÍMICA Y BIOLOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS NATURALES Y EDUCACIÓN AMBIENTAL",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN AMBIENTAL (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN BIOLOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN QUÍMICA (SOLO O CON OTRA OPCIÓN, CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FÍSICA (SOLO O CON OTRA OPCIÓN, CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS EN BIOLOGÍA Y/O QUÍMICA; QUÍMICA Y/O FÍSICA; MATEMÁTICA Y/O FÍSICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA O BÁSICA PRIMARIA CON ÉNFASIS EN CIENCIAS NATURALES Y/O EDUCACIÓN AMBIENTAL",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PEDAGOGÍA Y/O DIDÁCTICA DE LAS CIENCIAS NATURALES (SOLO O CON OTRA OPCIÓN, CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PRODUCCIÓN AGROPECUARIA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS O ESPECIALIDAD EN CIENCIAS NATURALES (SOLO O CON OTRA OPCIÓN)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS AGROPECUARIAS (SOLO O CON OTRA OPCIÓN, CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS O ESPECIALIDAD EN QUÍMICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ETNOEDUCACIÓN PARA BÁSICA CON ÉNFASIS EN CIENCIAS NATURALES Y EDUCACIÓN AMBIENTAL",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN INFANTIL CON ÉNFASIS EN CIENCIAS NATURALES O EDUCACIÓN AMBIENTAL",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PEDAGOGÍA Y DIDÁCTICA DE LAS CIENCIAS NATURALES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS NATURALES (SOLO O CON OTRA OPCIÓN)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ECOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "AGRONOMÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "BIOINGENIERÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "BIOLOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MICROBIOLOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CIENCIAS AMBIENTALES Y/O ECOLÓGICAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "QUÍMICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INGENIERÍAS: BIOQUÍMICA, SANITARIA Y AMBIENTAL, EN PROCESOS AGROINDUSTRIALES, GEOGRÁFICA Y AMBIENTAL, AGROFORESTAL, AGRÍCOLA, AGROPECUARIA, AGRONÓMICA, AGROINDUSTRIAL, FORESTAL, PETROQUÍMICA, DE PETRÓLEOS, QUÍMICA, AGROINDUSTRIAL, AGRONÓMICA, AMBIENTAL, DEL DESARROLLO AMBIENTAL Y DEL MEDIO AMBIENTE (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ADMINISTRACIÓN AMBIENTAL Y/O DEL MEDIO AMBIENTE",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INGENIERÍA EN PRODUCCIÓN ANIMAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INGENIERÍA AGROECOLÓGICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INGENIERÍA EN PRODUCCIÓN AGROINDUSTRIAL",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "quimica",
+   "nombre": "Docente de química",
+   "tipo": "aula",
+   "numeral": "2.1.4.7",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN QUÍMICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN BIOLOGÍA Y QUÍMICA; FÍSICA Y QUÍMICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS NATURALES: FÍSICA, QUÍMICA Y BIOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS O ESPECIALIDAD EN QUÍMICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "QUÍMICA Y AFINES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "BIOLOGÍA, MICROBIOLOGÍA Y AFINES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "BACTERIOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "QUÍMICA FARMACÉUTICA O AMBIENTAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INGENIERÍAS: QUÍMICA Y AFINES, AGROINDUSTRIAL, ALIMENTOS Y AFINES, BIOQUÍMICA, BIOTECNOLÓGICA Y BIOMÉDICA",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "fisica",
+   "nombre": "Docente de física",
+   "tipo": "aula",
+   "numeral": "2.1.4.8",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FÍSICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN MATEMÁTICAS Y FÍSICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS NATURALES: FÍSICA, QUÍMICA Y BIOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS EN FÍSICA Y AFINES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FÍSICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INGENIERÍAS: MECÁNICA, MECATRÓNICA, ELECTROMECÁNICA, FÍSICA, EN NANOTECNOLOGÍA, EN INSTRUMENTACIÓN Y CONTROL, EN ENERGÍAS, GEOLÓGICA, CIVIL, DE MATERIALES, DE PETRÓLEOS, PETROQUÍMICA, METALÚRGICA, ELÉCTRICA, BIOLÓGICA, ELECTRÓNICA (SOLA O CON OTRA OPCIÓN), DE AUTOMATIZACIÓN ELECTRÓNICA, DE SONIDO, DE TELECOMUNICACIONES, GEOLÓGICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "GEOLOGÍA",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "tecnologia-e-informatica",
+   "nombre": "Docente de tecnología e informática",
+   "tipo": "aula",
+   "numeral": "2.1.4.9",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN TECNOLOGÍA E INFORMÁTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN INFORMÁTICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN DISEÑO TECNOLÓGICO (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ELECTRÓNICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ELECTRICIDAD",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN MECÁNICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN TECNOLÓGICA, EN TECNOLOGÍA O EN ENSEÑANZA DE LAS TECNOLOGÍAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PEDAGOGÍA Y/O DIDÁCTICA ELECTRÓNICA (SOLA O CON OTRA OPCIÓN)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN INDUSTRIAL",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN DOCENCIA DE LOS COMPUTADORES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN TECNOLOGÍA EDUCATIVA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN MATEMÁTICAS Y COMPUTACIÓN",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN O EDUCACIÓN BÁSICA CON ÉNFASIS EN TECNOLOGÍA Y/O INFORMÁTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INGENIERÍAS: DE SISTEMAS, EN INFORMÁTICA, EN TELEINFORMÁTICA O TELEMÁTICA, MECATRÓNICA, MECÁNICA, ELECTRÓNICA, ELÉCTRICA AERONÁUTICA, DE TELECOMUNICACIONES, Y DE DISEÑO Y AUTOMATIZACIÓN ELECTRÓNICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ADMINISTRACIÓN DE SISTEMAS DE INFORMACIÓN O DE INFORMÁTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "DISEÑO MULTIMEDIAL (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "DISEÑO INDUSTRIAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ADMINISTRACIÓN COMERCIAL Y DE SISTEMAS",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "ingles",
+   "nombre": "Docente de inglés",
+   "tipo": "aula",
+   "numeral": "2.1.4.10",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BILINGÜE (SOLO O CON ÉNFASIS EN INGLÉS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ENSEÑANZA DE LA LENGUA INGLESA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN INGLÉS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN LENGUAS EXTRANJERAS O LENGUAS MODERNAS (SOLO O CON LA OPCIÓN DE INGLÉS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FILOLOGÍA E IDIOMAS O LENGUAS MODERNAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN IDIOMAS ESPAÑOL- INGLÉS, EN IDIOMAS - INGLES, EN INGLÉS – ESPAÑOL O EN INGLÉS COMO LENGUA EXTRANJERA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN LENGUA CASTELLANA E INGLÉS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN LENGUA INGLESA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA CON ÉNFASIS EN HUMANIDADES – INGLÉS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN O EDUCACIÓN BÁSICA CON ÉNFASIS EN INGLÉS O EN LENGUAS EXTRANJERAS (SOLO O CON LA OPCIÓN DE INGLÉS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN HUMANIDADES E IDIOMAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ESPECIALIDAD EN INGLÉS (IDIOMAS, LENGUAS EXTRANJERAS; SOLO O CON OTRA OPCIÓN)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN IDIOMAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FILOLOGÍA E IDIOMAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "IDIOMAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "LENGUAS MODERNAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "LENGUAS EXTRANJERAS INGLÉS – FRANCÉS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "PROFESIONAL EN LENGUAS EXTRANJERAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "NEGOCIOS INTERNACIONALES Y LENGUAS EXTRANJERAS",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "religion",
+   "nombre": "Docente de educación religiosa",
+   "tipo": "aula",
+   "numeral": "2.1.4.11",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN RELIGIOSA O CIENCIAS RELIGIOSAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA CON ÉNFASIS EN EDUCACIÓN RELIGIOSA, ÉTICA O VALORES HUMANOS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS EN EDUCACIÓN RELIGIOSA, TEOLOGÍA, FILOSOFÍA O RELIGIÓN",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ÉTICA Y FORMACIÓN RELIGIOSA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN TEOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FILOSOFÍA (SOLO O CON OTRA OPCIÓN O CON ALGÚN ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ESTUDIOS BÍBLICOS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ÉTICA (SOLO O CON OTRA OPCIÓN O CON ALGÚN ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA CON ÉNFASIS EN EDUCACIÓN RELIGIOSA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "TEOLOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CIENCIAS BÍBLICAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CIENCIAS RELIGIOSAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FILOSOFÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ESTUDIOS RELIGIOSOS",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "danzas",
+   "nombre": "Docente de educación artística: danzas",
+   "tipo": "aula",
+   "numeral": "2.1.4.12",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTE O BELLAS ARTES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTE Y FOLKLORE Y CULTURA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN ARTÍSTICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN MÚSICA Y/O DANZA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN O EDUCACIÓN BÁSICA CON ÉNFASIS EN EDUCACIÓN ARTÍSTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FORMACIÓN ESTÉTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTE DRAMÁTICO",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTES ESCÉNICAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTE TEATRAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTES ESCÉNICAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "BELLAS ARTES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTE DANZARIO O DANZAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MAESTRO DE DANZA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTE DRAMÁTICO",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "artes-plasticas",
+   "nombre": "Docente de educación artística: artes plásticas",
+   "tipo": "aula",
+   "numeral": "2.1.4.13",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTES O BELLAS ARTES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTE, FOLKLORE Y/O CULTURA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTES PLÁSTICAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN ARTÍSTICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FORMACIÓN ESTÉTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EDUCACIÓN O EDUCACIÓN BÁSICA CON ÉNFASIS EN EDUCACIÓN ARTÍSTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIADO EN ARTES VISUALES (SOLO O CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "MAESTRO EN ARTES (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTE O BELLAS ARTES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTES PLÁSTICAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTES VISUALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MAESTRO EN ARTES (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARQUITECTURA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "DISEÑO GRÁFICO",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MEDIOS AUDIOVISUALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CONSTRUCCIÓN",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "artes-escenicas",
+   "nombre": "Docente de educación artística: artes escénicas",
+   "tipo": "aula",
+   "numeral": "2.1.4.14",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTES O BELLAS ARTES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTE, FOLKLORE Y/O CULTURAS",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTES DRAMÁTICO",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTES ESCÉNICAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTE TEATRAL",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTES VISUALES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FORMACIÓN ESTÉTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN O EDUCACIÓN BÁSICA CON ÉNFASIS EN EDUCACIÓN ARTÍSTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN ARTÍSTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN TEATRO",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN MUSICAL",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN DANZAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTE",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTES VISUALES (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTES ESCÉNICAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTE DRAMÁTICO",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "BELLAS ARTES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CINE Y TELEVISIÓN",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MAESTRO DE ARTES ESCÉNICAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "musica",
+   "nombre": "Docente de educación artística: música",
+   "tipo": "aula",
+   "numeral": "2.1.4.15",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN MUSICAL (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN MÚSICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ARTE, FOLKLORE Y/O CULTURA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN O EN EDUCACIÓN BÁSICA CON ÉNFASIS EN EDUCACIÓN ARTÍSTICA O MÚSICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN ARTÍSTICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PREESCOLAR MUSICAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MÚSICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "BELLAS ARTES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ARTES MUSICALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ESTUDIOS MUSICALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FORMACIÓN MUSICAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INTERPRETACIÓN MUSICAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "DIRECCIÓN DE BANDA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MÚSICA INSTRUMENTAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MEDIOS AUDIOVISUALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "MAESTRO DE MÚSICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "educacion-fisica",
+   "nombre": "Docente de educación física, recreación y deporte",
+   "tipo": "aula",
+   "numeral": "2.1.4.16",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN FÍSICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN DEPORTE (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN RECREACIÓN (SÓLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CULTURA FÍSICA (SÓLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIADO EN EDUCACIÓN BÁSICA CON ÉNFASIS EN EDUCACIÓN FÍSICA, RECREACIÓN Y/O DEPORTES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PEDAGOGÍA Y DIDÁCTICA DE LA EDUCACIÓN FÍSICA, RECREACIÓN Y DEPORTE",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS DEL DEPORTE Y LA EDUCACIÓN FÍSICA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA Y MEDIA VOCACIONAL ÁREA EDUCACIÓN FÍSICA, RECREACIÓN Y DEPORTES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ACTIVIDAD FÍSICA Y DEPORTE",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CIENCIAS DEL DEPORTE (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CULTURA FÍSICA Y DEPORTE",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "DEPORTE (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "DEPORTOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "EDUCACIÓN FÍSICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ENTRENAMIENTO DEPORTIVO O ADMINISTRACIÓN DEPORTIVA",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "etica",
+   "nombre": "Docente de educación ética y valores humanos",
+   "tipo": "aula",
+   "numeral": "2.1.4.17",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ÉTICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN INFANTIL CON ÉNFASIS EN EDUCACIÓN ÉTICA Y VALORES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN BÁSICA CON ÉNFASIS EN VALORES HUMANOS Y EDUCACIÓN RELIGIOSA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS EN HUMANIDADES",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FILOSOFÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS SOCIALES (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN HUMANIDADES (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS O EDUCACIÓN RELIGIOSA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PSICOPEDAGOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN TEOLOGÍA (SOLO O CON OTRA OPCIÓN, CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FILOSOFÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "TEOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CIENCIAS RELIGIOSAS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ESTUDIOS RELIGIOSOS",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "ciencias-economicas",
+   "nombre": "Docente de ciencias económicas y políticas",
+   "tipo": "aula",
+   "numeral": "2.1.4.18",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FILOSOFÍA (SOLO, CON OTRA OPCIÓN O CON OTRO ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS ECONÓMICAS (SOLO, CON OTRA OPCIÓN O CON OTRO ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ETNOEDUCACIÓN Y DESARROLLO COMUNITARIO",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS SOCIALES (SOLO, CON OTRA OPCIÓN O ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN HISTORIA Y/O GEOGRAFÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS EN CIENCIAS ECONÓMICAS Y/O SOCIALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ADMINISTRACIÓN (DE NEGOCIOS, PÚBLICA O FINANCIERA) (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ADMINISTRACIÓN DE EMPRESAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CONTADURÍA PÚBLICA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FINANZAS (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "CIENCIA POLÍTICA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ESTUDIOS POLÍTICOS Y RESOLUCIÓN DE CONFLICTOS",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ANTROPOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "SOCIOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "INGENIERÍA COMERCIAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "POLÍTICA Y/O RELACIONES O NEGOCIOS INTERNACIONALES (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ECONOMÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "GOBIERNO (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "GEOGRAFÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "HISTORIA",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "filosofia",
+   "nombre": "Docente de filosofía",
+   "tipo": "aula",
+   "numeral": "2.1.4.19",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN FILOSOFÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN EDUCACIÓN CON ÉNFASIS EN FILOSOFÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN CIENCIAS SOCIALES CON PROFUNDIZACIÓN EN FILOSOFÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN TEOLOGÍA (SOLO O CON OTRA OPCIÓN, CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "FILOSOFÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "TEOLOGÍA",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "ESTUDIOS EN FILOSOFÍA",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "orientador",
+   "nombre": "Docente orientador",
+   "tipo": "orientador",
+   "numeral": "2.2.4",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PSICOLOGÍA Y PEDAGOGÍA O PSICOPEDAGOGÍA (SOLA O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN PEDAGOGÍA (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIATURA EN ORIENTACIÓN (SOLO, CON OTRA OPCIÓN O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "PSICOLOGÍA (SOLO O CON ÉNFASIS)",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "TRABAJO SOCIAL",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "TERAPIAS PSICOSOCIALES",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "DESARROLLO FAMILIAR",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "TERAPIA OCUPACIONAL",
+     "cualquiera": false
+    }
+   ],
+   "experiencia": null
+  },
+  {
+   "id": "rector",
+   "nombre": "Rector",
+   "tipo": "directivo",
+   "numeral": "1.2.2.1",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIADO EN EDUCACIÓN",
+     "cualquiera": true
+    },
+    {
+     "via": "profesional",
+     "texto": "PROFESIONAL NO LICENCIADO EN CUALQUIER ÁREA DE CONOCIMIENTO",
+     "cualquiera": true
+    }
+   ],
+   "experiencia": "SEIS (6) AÑOS DE EXPERIENCIA PROFESIONAL CON RECONOCIDA TRAYECTORIA EN MATERIA EDUCATIVA, LA CUAL SE PODRÁ ACREDITAR DE LA SIGUIENTE FORMA:\n1. SEIS (6) AÑOS EN CARGOS DE DIRECTIVO DOCENTE (ARTÍCULO 129 DE LA LEY 115 DE 1994 O ARTÍCULO 6 DEL DECRETO LEY 1278 DE 2002) O EN CARGOS DE DOCENTE DE TIEMPO COMPLETO EN CUALQUIER NIVEL EDUCATIVO Y TIPO DE ESTABLECIMIENTO EDUCATIVO, OFICIAL O PRIVADO, O,\n2. CINCO (5) AÑOS EN CARGOS DE DIRECTIVO DOCENTE (ARTÍCULO 129 DE LA LEY 115 DE 1994 O ARTÍCULO 6 DEL DECRETO LEY 1278 DE 2002) O EN CARGOS DE DOCENTE DE TIEMPO COMPLETO EN CUALQUIER NIVEL EDUCATIVO Y TIPO DE INSTITUCIÓN OFICIAL O PRIVADA, Y,\nUN (1) AÑO EN OTRO TIPO DE CARGOS EN LOS QUE HAYA CUMPLIDO FUNCIONES DE ADMINISTRACIÓN DE PERSONAL, FINANZAS O PLANEACIÓN DE INSTITUCIONES EDUCATIVAS, OFICIALES O PRIVADAS, DE CUALQUIER NIVEL EDUCATIVO O DEL SECTOR EDUCATIVO\n3. CUATRO (4) AÑOS EN CARGOS DE DIRECTIVO DOCENTE (ARTÍCULO 129 DE LA LEY 115 DE 1994 O ARTÍCULO. 6 DEL DECRETO LEY 1278 DE 2002), O EN CARGOS DE DOCENTE DE TIEMPO COMPLETO EN CUALQUIER NIVEL EDUCATIVO Y TIPO DE INSTITUCIÓN OFICIAL O PRIVADA Y,\nDOS (2) AÑOS DE EXPERIENCIA EN OTRO TIPO DE CARGOS DOCENTES EN LOS QUE HAYA CUMPLIDO FUNCIONES DE ADMINISTRACIÓN DE PERSONAL, FINANZAS O PLANEACIÓN DE INSTITUCIONES EDUCATIVAS OFICIALES O PRIVADAS DE CUALQUIER NIVEL EDUCATIVO O DEL SECTOR EDUCATIVO."
+  },
+  {
+   "id": "director-rural",
+   "nombre": "Director rural",
+   "tipo": "directivo",
+   "numeral": "1.2.2.2",
+   "titulos": [
+    {
+     "via": "normalista",
+     "texto": "NORMALISTA SUPERIOR",
+     "cualquiera": false
+    },
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIADO EN EDUCACIÓN",
+     "cualquiera": true
+    },
+    {
+     "via": "tecnologia",
+     "texto": "TECNÓLOGO EN EDUCACIÓN",
+     "cualquiera": false
+    },
+    {
+     "via": "profesional",
+     "texto": "PROFESIONAL NO LICENCIADO EN CUALQUIER ÁREA DE CONOCIMIENTO",
+     "cualquiera": true
+    }
+   ],
+   "experiencia": "CUATRO (4) AÑOS DE EXPERIENCIA PROFESIONAL CON RECONOCIDA TRAYECTORIA EN MATERIA EDUCATIVA, LA CUAL SE PODRÁ ACREDITAR DE LA SIGUIENTE FORMA:\n1.CUATRO (4) AÑOS EN CARGOS DE DIRECTIVO DOCENTE (ARTÍCULO 129 DE LA LEY 115 DE 1994 O DECRETO LEY 1278 DE 2002) O EN CARGOS DE DOCENTE DE TIEMPO COMPLETO EN CUALQUIER NIVEL EDUCATIVO Y TIPO DE INSTITUCIÓN EDUCATIVA, OFICIAL O PRIVADA, O,\n2. TRES (3) AÑOS EN CARGOS DE DIRECTIVO DOCENTE (ARTÍCULO 129 DE LA LEY 115 DE 1994 O ARTÍCULO 6 DEL DECRETO LEY 1278 DE 2002) O EN CARGOS DE DOCENTE DE TIEMPO COMPLETO EN CUALQUIER NIVEL EDUCATIVO Y TIPO DE INSTITUCIÓN OFICIAL O PRIVADA, Y\nUN (1) AÑO EN OTRO TIPO DE CARGOS EN LOS QUE HAYA CUMPLIDO FUNCIONES DE ADMINISTRACIÓN DE PERSONAL, FINANZAS O PLANEACIÓN DE INSTITUCIONES EDUCATIVAS OFICIALES O PRIVADAS DE CUALQUIER NIVEL EDUCATIVO O DEL SECTOR EDUCATIVO."
+  },
+  {
+   "id": "coordinador",
+   "nombre": "Coordinador",
+   "tipo": "directivo",
+   "numeral": "1.3.2",
+   "titulos": [
+    {
+     "via": "licenciatura",
+     "texto": "LICENCIADO EN EDUCACIÓN",
+     "cualquiera": true
+    },
+    {
+     "via": "profesional",
+     "texto": "PROFESIONAL NO LICENCIADO CUALQUIERA SEA SU ÁREA DE FORMACIÓN",
+     "cualquiera": true
+    }
+   ],
+   "experiencia": "CINCO (5) AÑOS DE EXPERIENCIA PROFESIONAL CON RECONOCIDA TRAYECTORIA EN MATERIA EDUCATIVA, LA CUAL SE PODRÁ ACREDITAR DE LA SIGUIENTE FORMA:\n1. CINCO (5) AÑOS EN CARGOS DE DIRECTIVO DOCENTE (ARTÍCULO 129 DE LA LEY 115 DE 1994 O DECRETO LEY 1278 DE 2002) O EN UN CARGO DE DOCENTE DE TIEMPO COMPLETO EN CUALQUIER NIVEL EDUCATIVO Y TIPO DE INSTITUCIÓN EDUCATIVA, OFICIAL O PRIVADA, O,\n2. CUATRO (4) AÑOS EN CARGOS DE DIRECTIVO DOCENTE (ARTÍCULO 129 DE LA LEY 115 DE 1994 O ARTÍCULO 6 DEL DECRETO LEY 1278 DE 2002) O CARGOS DE DOCENTE DE TIEMPO COMPLETO EN CUALQUIER NIVEL EDUCATIVO Y TIPO DE INSTITUCIÓN OFICIAL O PRIVADA, Y, \nUN (1) AÑO EN OTRO TIPO DE CARGOS EN LOS QUE HAYA CUMPLIDO FUNCIONES DE ADMINISTRACIÓN DE PERSONAL, FINANZAS O PLANEACIÓN DE INSTITUCIONES EDUCATIVAS OFICIALES O PRIVADAS DE CUALQUIER NIVEL EDUCATIVO O DEL SECTOR EDUCATIVO."
+  }
+ ],
+ "entidades": [
+  {
+   "slug": "amazonas",
+   "entidad": "Secretaría de Educación de Amazonas",
+   "departamento": "Amazonas",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_amazonas_acuerdo-no.242.pdf",
+   "cargos": {
+    "ingles": [
+     3,
+     1
+    ],
+    "preescolar": [
+     20,
+     1
+    ],
+    "orientador": [
+     6,
+     1
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ],
+    "ciencias-sociales": [
+     1,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "primaria": [
+     1,
+     0
+    ],
+    "coordinador": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "antioquia",
+   "entidad": "Secretaría de Educación de Antioquia",
+   "departamento": "Antioquia",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_antioquia_acuerdo-no.259.pdf",
+   "cargos": {
+    "rector": [
+     63,
+     5
+    ],
+    "coordinador": [
+     117,
+     9
+    ],
+    "filosofia": [
+     16,
+     1
+    ],
+    "danzas": [
+     19,
+     1
+    ],
+    "religion": [
+     18,
+     1
+    ],
+    "preescolar": [
+     77,
+     6
+    ],
+    "etica": [
+     16,
+     1
+    ],
+    "musica": [
+     29,
+     2
+    ],
+    "fisica": [
+     26,
+     2
+    ],
+    "artes-plasticas": [
+     23,
+     2
+    ],
+    "ingles": [
+     73,
+     6
+    ],
+    "educacion-fisica": [
+     55,
+     4
+    ],
+    "primaria": [
+     688,
+     52
+    ],
+    "matematicas": [
+     229,
+     17
+    ],
+    "lengua-castellana": [
+     129,
+     10
+    ],
+    "ciencias-naturales": [
+     113,
+     8
+    ],
+    "tecnologia-e-informatica": [
+     107,
+     8
+    ],
+    "orientador": [
+     99,
+     8
+    ],
+    "ciencias-sociales": [
+     117,
+     9
+    ],
+    "quimica": [
+     62,
+     5
+    ]
+   }
+  },
+  {
+   "slug": "apartado",
+   "entidad": "Secretaría de Educación de Apartadó",
+   "departamento": "Antioquia",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-no.234-del-21-de-octubre-del-2026-apartado.pdf",
+   "cargos": {
+    "orientador": [
+     8,
+     1
+    ],
+    "quimica": [
+     2,
+     1
+    ],
+    "primaria": [
+     13,
+     1
+    ],
+    "ciencias-naturales": [
+     2,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "arauca",
+   "entidad": "Secretaría de Educación de Arauca",
+   "departamento": "Arauca",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_arauca_acuerdo-no-233.pdf",
+   "cargos": {
+    "ciencias-sociales": [
+     16,
+     5
+    ],
+    "lengua-castellana": [
+     19,
+     4
+    ],
+    "ingles": [
+     19,
+     5
+    ],
+    "matematicas": [
+     18,
+     4
+    ],
+    "tecnologia-e-informatica": [
+     16,
+     2
+    ],
+    "ciencias-naturales": [
+     11,
+     0
+    ],
+    "fisica": [
+     11,
+     0
+    ],
+    "quimica": [
+     6,
+     0
+    ],
+    "artes-plasticas": [
+     7,
+     0
+    ],
+    "danzas": [
+     8,
+     0
+    ],
+    "musica": [
+     6,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     16,
+     0
+    ],
+    "preescolar": [
+     113,
+     0
+    ],
+    "filosofia": [
+     2,
+     0
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "coordinador": [
+     6,
+     0
+    ],
+    "rector": [
+     7,
+     0
+    ],
+    "orientador": [
+     16,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "director-rural": [
+     1,
+     0
+    ],
+    "artes-escenicas": [
+     3,
+     0
+    ],
+    "primaria": [
+     110,
+     12
+    ]
+   }
+  },
+  {
+   "slug": "armenia",
+   "entidad": "Secretaría de Educación de Armenia",
+   "departamento": "Quindío",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_armenia_acuerdo-no.279.pdf",
+   "cargos": {
+    "primaria": [
+     49,
+     5
+    ],
+    "lengua-castellana": [
+     12,
+     1
+    ],
+    "preescolar": [
+     32,
+     2
+    ],
+    "coordinador": [
+     17,
+     1
+    ],
+    "ciencias-sociales": [
+     9,
+     1
+    ],
+    "ingles": [
+     5,
+     1
+    ],
+    "matematicas": [
+     7,
+     1
+    ],
+    "fisica": [
+     5,
+     0
+    ],
+    "orientador": [
+     2,
+     0
+    ],
+    "rector": [
+     2,
+     0
+    ],
+    "ciencias-naturales": [
+     5,
+     0
+    ],
+    "musica": [
+     2,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     2,
+     0
+    ],
+    "danzas": [
+     3,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "atlantico",
+   "entidad": "Secretaría de Educación de Atlántico",
+   "departamento": "Atlántico",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_atlantico_acuerdo-no-243.pdf",
+   "cargos": {
+    "primaria": [
+     239,
+     18
+    ],
+    "preescolar": [
+     214,
+     16
+    ],
+    "ciencias-sociales": [
+     25,
+     2
+    ],
+    "quimica": [
+     12,
+     1
+    ],
+    "rector": [
+     11,
+     1
+    ],
+    "ingles": [
+     20,
+     2
+    ],
+    "fisica": [
+     9,
+     1
+    ],
+    "coordinador": [
+     13,
+     2
+    ],
+    "religion": [
+     3,
+     1
+    ],
+    "orientador": [
+     13,
+     2
+    ],
+    "artes-plasticas": [
+     2,
+     1
+    ],
+    "musica": [
+     3,
+     1
+    ],
+    "educacion-fisica": [
+     4,
+     1
+    ],
+    "filosofia": [
+     2,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     10,
+     1
+    ],
+    "ciencias-naturales": [
+     10,
+     1
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "danzas": [
+     1,
+     0
+    ],
+    "etica": [
+     3,
+     0
+    ],
+    "lengua-castellana": [
+     9,
+     1
+    ],
+    "matematicas": [
+     21,
+     2
+    ]
+   }
+  },
+  {
+   "slug": "barrancabermeja",
+   "entidad": "Secretaría de Educación de Barrancabermeja",
+   "departamento": "Santander",
+   "tipo_etc": "distrito",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-no-264-del-21-de-octubre-2026-barrancabermeja.pdf",
+   "cargos": {
+    "ingles": [
+     11,
+     2
+    ],
+    "lengua-castellana": [
+     2,
+     2
+    ],
+    "matematicas": [
+     1,
+     3
+    ],
+    "tecnologia-e-informatica": [
+     11,
+     0
+    ],
+    "quimica": [
+     8,
+     0
+    ],
+    "ciencias-naturales": [
+     6,
+     0
+    ],
+    "educacion-fisica": [
+     6,
+     0
+    ],
+    "fisica": [
+     4,
+     0
+    ],
+    "ciencias-sociales": [
+     8,
+     0
+    ],
+    "coordinador": [
+     9,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "preescolar": [
+     4,
+     0
+    ],
+    "primaria": [
+     12,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "musica": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "barranquilla",
+   "entidad": "Secretaría de Educación de Barranquilla",
+   "departamento": "Atlántico",
+   "tipo_etc": "distrito",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_barranquilla_acuerdo-no.239.pdf",
+   "cargos": {
+    "tecnologia-e-informatica": [
+     30,
+     10
+    ],
+    "artes-plasticas": [
+     4,
+     7
+    ],
+    "religion": [
+     5,
+     3
+    ],
+    "danzas": [
+     2,
+     4
+    ],
+    "rector": [
+     31,
+     0
+    ],
+    "orientador": [
+     8,
+     0
+    ],
+    "primaria": [
+     255,
+     0
+    ],
+    "ingles": [
+     75,
+     5
+    ],
+    "ciencias-sociales": [
+     57,
+     0
+    ],
+    "ciencias-naturales": [
+     43,
+     0
+    ],
+    "preescolar": [
+     64,
+     0
+    ],
+    "fisica": [
+     4,
+     9
+    ],
+    "etica": [
+     3,
+     4
+    ],
+    "quimica": [
+     4,
+     8
+    ],
+    "educacion-fisica": [
+     8,
+     0
+    ],
+    "matematicas": [
+     30,
+     0
+    ],
+    "coordinador": [
+     27,
+     0
+    ],
+    "lengua-castellana": [
+     13,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "bello",
+   "entidad": "Secretaría de Educación de Bello",
+   "departamento": "Antioquia",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_bello_acuerdono235.pdf",
+   "cargos": {
+    "primaria": [
+     46,
+     4
+    ],
+    "ciencias-naturales": [
+     12,
+     0
+    ],
+    "artes-plasticas": [
+     7,
+     4
+    ],
+    "rector": [
+     7,
+     0
+    ],
+    "preescolar": [
+     41,
+     3
+    ],
+    "coordinador": [
+     1,
+     0
+    ],
+    "orientador": [
+     5,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     5,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "fisica": [
+     2,
+     0
+    ],
+    "ciencias-sociales": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "bogota",
+   "entidad": "Secretaría de Educación de Bogotá",
+   "departamento": "Bogotá D.C.",
+   "tipo_etc": "distrito",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_bogota_acuerdo-no.270.pdf",
+   "cargos": {
+    "preescolar": [
+     317,
+     24
+    ],
+    "ingles": [
+     368,
+     28
+    ],
+    "orientador": [
+     271,
+     20
+    ],
+    "primaria": [
+     401,
+     35
+    ],
+    "educacion-fisica": [
+     179,
+     13
+    ],
+    "matematicas": [
+     171,
+     13
+    ],
+    "ciencias-naturales": [
+     143,
+     11
+    ],
+    "tecnologia-e-informatica": [
+     144,
+     11
+    ],
+    "lengua-castellana": [
+     119,
+     9
+    ],
+    "musica": [
+     81,
+     6
+    ],
+    "danzas": [
+     75,
+     6
+    ],
+    "artes-plasticas": [
+     70,
+     5
+    ],
+    "quimica": [
+     33,
+     3
+    ],
+    "ciencias-sociales": [
+     59,
+     4
+    ],
+    "artes-escenicas": [
+     24,
+     2
+    ],
+    "rector": [
+     36,
+     1
+    ],
+    "fisica": [
+     39,
+     3
+    ],
+    "ciencias-economicas": [
+     8,
+     1
+    ],
+    "filosofia": [
+     7,
+     1
+    ],
+    "coordinador": [
+     97,
+     2
+    ],
+    "etica": [
+     3,
+     1
+    ],
+    "religion": [
+     5,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "bolivar",
+   "entidad": "Secretaría de Educación de Bolívar",
+   "departamento": "Bolívar",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_bolivar_acuerdo-no-262.pdf",
+   "cargos": {
+    "quimica": [
+     46,
+     4
+    ],
+    "orientador": [
+     63,
+     4
+    ],
+    "rector": [
+     16,
+     2
+    ],
+    "coordinador": [
+     50,
+     10
+    ],
+    "ciencias-naturales": [
+     23,
+     2
+    ],
+    "ciencias-sociales": [
+     61,
+     5
+    ],
+    "lengua-castellana": [
+     56,
+     5
+    ],
+    "ingles": [
+     52,
+     5
+    ],
+    "preescolar": [
+     59,
+     7
+    ],
+    "primaria": [
+     258,
+     17
+    ],
+    "matematicas": [
+     88,
+     6
+    ],
+    "artes-plasticas": [
+     10,
+     0
+    ],
+    "educacion-fisica": [
+     19,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     38,
+     0
+    ],
+    "ciencias-economicas": [
+     4,
+     0
+    ],
+    "religion": [
+     5,
+     0
+    ],
+    "artes-escenicas": [
+     8,
+     0
+    ],
+    "danzas": [
+     10,
+     0
+    ],
+    "musica": [
+     5,
+     0
+    ],
+    "filosofia": [
+     3,
+     0
+    ],
+    "etica": [
+     2,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "boyaca",
+   "entidad": "Secretaría de Educación de Boyacá",
+   "departamento": "Boyacá",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_boyaca_acuerdo-no.266.pdf",
+   "cargos": {
+    "rector": [
+     7,
+     1
+    ],
+    "coordinador": [
+     27,
+     3
+    ],
+    "primaria": [
+     254,
+     6
+    ],
+    "preescolar": [
+     22,
+     2
+    ],
+    "fisica": [
+     3,
+     1
+    ],
+    "quimica": [
+     22,
+     2
+    ],
+    "ciencias-naturales": [
+     30,
+     3
+    ],
+    "ciencias-sociales": [
+     53,
+     7
+    ],
+    "artes-plasticas": [
+     7,
+     2
+    ],
+    "danzas": [
+     3,
+     2
+    ],
+    "musica": [
+     3,
+     2
+    ],
+    "etica": [
+     3,
+     1
+    ],
+    "ingles": [
+     54,
+     6
+    ],
+    "matematicas": [
+     32,
+     4
+    ],
+    "tecnologia-e-informatica": [
+     35,
+     4
+    ],
+    "orientador": [
+     8,
+     2
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     11,
+     1
+    ],
+    "artes-escenicas": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     6,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "bucaramanga",
+   "entidad": "Secretaría de Educación de Bucaramanga",
+   "departamento": "Santander",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-248-del-21-de-octubre-del-2026-bucaramanga.pdf",
+   "cargos": {
+    "ciencias-naturales": [
+     9,
+     1
+    ],
+    "fisica": [
+     10,
+     1
+    ],
+    "ciencias-sociales": [
+     11,
+     1
+    ],
+    "artes-plasticas": [
+     4,
+     1
+    ],
+    "lengua-castellana": [
+     13,
+     1
+    ],
+    "matematicas": [
+     13,
+     1
+    ],
+    "preescolar": [
+     38,
+     3
+    ],
+    "primaria": [
+     75,
+     6
+    ],
+    "ingles": [
+     10,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     8,
+     1
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "quimica": [
+     7,
+     0
+    ],
+    "musica": [
+     3,
+     0
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ],
+    "danzas": [
+     1,
+     1
+    ],
+    "orientador": [
+     5,
+     0
+    ],
+    "director-rural": [
+     1,
+     0
+    ],
+    "rector": [
+     3,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "coordinador": [
+     14,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "caldas",
+   "entidad": "Secretaría de Educación de Caldas",
+   "departamento": "Caldas",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-315-del-21-de-octubre-del-2026-caldas.pdf",
+   "cargos": {
+    "primaria": [
+     179,
+     14
+    ],
+    "orientador": [
+     37,
+     1
+    ],
+    "ingles": [
+     32,
+     1
+    ],
+    "quimica": [
+     29,
+     3
+    ],
+    "matematicas": [
+     33,
+     3
+    ],
+    "ciencias-naturales": [
+     16,
+     3
+    ],
+    "ciencias-sociales": [
+     21,
+     5
+    ],
+    "lengua-castellana": [
+     13,
+     2
+    ],
+    "coordinador": [
+     13,
+     1
+    ],
+    "rector": [
+     6,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     6,
+     1
+    ],
+    "filosofia": [
+     4,
+     2
+    ],
+    "etica": [
+     1,
+     1
+    ],
+    "musica": [
+     47,
+     1
+    ],
+    "preescolar": [
+     45,
+     0
+    ],
+    "fisica": [
+     4,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     9,
+     0
+    ],
+    "religion": [
+     2,
+     0
+    ],
+    "danzas": [
+     4,
+     0
+    ],
+    "artes-escenicas": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "caqueta",
+   "entidad": "Secretaría de Educación de Caquetá",
+   "departamento": "Caquetá",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-246-del-21-de-octubre-del-2026-caqueta.pdf",
+   "cargos": {
+    "primaria": [
+     314,
+     2
+    ],
+    "matematicas": [
+     53,
+     1
+    ],
+    "ciencias-sociales": [
+     20,
+     7
+    ],
+    "lengua-castellana": [
+     32,
+     4
+    ],
+    "ciencias-naturales": [
+     22,
+     4
+    ],
+    "ingles": [
+     22,
+     2
+    ],
+    "preescolar": [
+     57,
+     16
+    ],
+    "tecnologia-e-informatica": [
+     10,
+     6
+    ],
+    "quimica": [
+     16,
+     1
+    ],
+    "rector": [
+     8,
+     1
+    ],
+    "educacion-fisica": [
+     20,
+     4
+    ],
+    "religion": [
+     0,
+     1
+    ],
+    "orientador": [
+     80,
+     2
+    ],
+    "filosofia": [
+     0,
+     1
+    ],
+    "musica": [
+     22,
+     1
+    ],
+    "danzas": [
+     34,
+     2
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "director-rural": [
+     3,
+     0
+    ],
+    "ciencias-economicas": [
+     2,
+     0
+    ],
+    "coordinador": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "cartagena",
+   "entidad": "Secretaría de Educación de Cartagena",
+   "departamento": "Bolívar",
+   "tipo_etc": "distrito",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cartagena_acuerdo-no.273.pdf",
+   "cargos": {
+    "ciencias-sociales": [
+     29,
+     2
+    ],
+    "coordinador": [
+     26,
+     2
+    ],
+    "quimica": [
+     16,
+     1
+    ],
+    "rector": [
+     18,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     11,
+     2
+    ],
+    "artes-plasticas": [
+     7,
+     2
+    ],
+    "preescolar": [
+     52,
+     4
+    ],
+    "religion": [
+     7,
+     0
+    ],
+    "orientador": [
+     2,
+     0
+    ],
+    "etica": [
+     6,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "danzas": [
+     1,
+     0
+    ],
+    "musica": [
+     2,
+     0
+    ],
+    "ciencias-naturales": [
+     6,
+     0
+    ],
+    "primaria": [
+     84,
+     7
+    ],
+    "matematicas": [
+     29,
+     2
+    ],
+    "fisica": [
+     11,
+     1
+    ],
+    "ingles": [
+     9,
+     1
+    ],
+    "lengua-castellana": [
+     9,
+     1
+    ],
+    "educacion-fisica": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "cartago",
+   "entidad": "Secretaría de Educación de Cartago",
+   "departamento": "Valle del Cauca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cartago_acuerdono245.pdf",
+   "cargos": {
+    "lengua-castellana": [
+     6,
+     1
+    ],
+    "ciencias-sociales": [
+     4,
+     1
+    ],
+    "ciencias-naturales": [
+     1,
+     1
+    ],
+    "preescolar": [
+     11,
+     0
+    ],
+    "coordinador": [
+     7,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "primaria": [
+     6,
+     0
+    ],
+    "orientador": [
+     2,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "artes-escenicas": [
+     1,
+     1
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "ingles": [
+     1,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "casanare",
+   "entidad": "Secretaría de Educación de Casanare",
+   "departamento": "Casanare",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_casanare_acuerdono306.pdf",
+   "cargos": {
+    "lengua-castellana": [
+     20,
+     2
+    ],
+    "ingles": [
+     12,
+     2
+    ],
+    "coordinador": [
+     11,
+     1
+    ],
+    "orientador": [
+     10,
+     1
+    ],
+    "ciencias-sociales": [
+     6,
+     1
+    ],
+    "ciencias-naturales": [
+     2,
+     2
+    ],
+    "preescolar": [
+     36,
+     2
+    ],
+    "primaria": [
+     34,
+     2
+    ],
+    "director-rural": [
+     1,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "quimica": [
+     3,
+     0
+    ],
+    "musica": [
+     3,
+     0
+    ],
+    "danzas": [
+     9,
+     0
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ],
+    "matematicas": [
+     3,
+     0
+    ],
+    "rector": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "cauca",
+   "entidad": "Secretaría de Educación de Cauca",
+   "departamento": "Cauca",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20211011_cauca_acuerdo-no.281.pdf",
+   "cargos": {
+    "primaria": [
+     261,
+     2
+    ],
+    "matematicas": [
+     93,
+     0
+    ],
+    "ingles": [
+     68,
+     0
+    ],
+    "ciencias-naturales": [
+     52,
+     0
+    ],
+    "ciencias-sociales": [
+     33,
+     10
+    ],
+    "quimica": [
+     50,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     37,
+     9
+    ],
+    "preescolar": [
+     164,
+     6
+    ],
+    "coordinador": [
+     13,
+     8
+    ],
+    "orientador": [
+     92,
+     23
+    ],
+    "lengua-castellana": [
+     49,
+     8
+    ],
+    "educacion-fisica": [
+     37,
+     0
+    ],
+    "etica": [
+     6,
+     0
+    ],
+    "danzas": [
+     11,
+     0
+    ],
+    "ciencias-economicas": [
+     2,
+     1
+    ],
+    "fisica": [
+     13,
+     0
+    ],
+    "rector": [
+     13,
+     0
+    ],
+    "artes-plasticas": [
+     12,
+     2
+    ],
+    "musica": [
+     23,
+     10
+    ],
+    "filosofia": [
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "cesar",
+   "entidad": "Secretaría de Educación de Cesar",
+   "departamento": "Cesar",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cesar_acuerdo-no.257.pdf",
+   "cargos": {
+    "orientador": [
+     38,
+     0
+    ],
+    "ciencias-naturales": [
+     33,
+     6
+    ],
+    "ingles": [
+     8,
+     1
+    ],
+    "coordinador": [
+     17,
+     3
+    ],
+    "quimica": [
+     12,
+     2
+    ],
+    "ciencias-economicas": [
+     3,
+     1
+    ],
+    "etica": [
+     3,
+     0
+    ],
+    "filosofia": [
+     3,
+     0
+    ],
+    "primaria": [
+     84,
+     0
+    ],
+    "matematicas": [
+     14,
+     6
+    ],
+    "preescolar": [
+     87,
+     0
+    ],
+    "lengua-castellana": [
+     15,
+     3
+    ],
+    "educacion-fisica": [
+     13,
+     0
+    ],
+    "musica": [
+     5,
+     0
+    ],
+    "danzas": [
+     11,
+     0
+    ],
+    "ciencias-sociales": [
+     12,
+     3
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     22,
+     4
+    ],
+    "rector": [
+     3,
+     1
+    ],
+    "artes-plasticas": [
+     6,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "chia",
+   "entidad": "Secretaría de Educación de Chía",
+   "departamento": "Cundinamarca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_chia_acuerdono252.pdf",
+   "cargos": {
+    "primaria": [
+     26,
+     2
+    ],
+    "matematicas": [
+     11,
+     3
+    ],
+    "ingles": [
+     8,
+     2
+    ],
+    "ciencias-naturales": [
+     7,
+     1
+    ],
+    "preescolar": [
+     39,
+     1
+    ],
+    "coordinador": [
+     4,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     3,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "orientador": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     4,
+     0
+    ],
+    "fisica": [
+     4,
+     0
+    ],
+    "lengua-castellana": [
+     3,
+     0
+    ],
+    "rector": [
+     1,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "ciencias-sociales": [
+     5,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "cienaga",
+   "entidad": "Secretaría de Educación de Ciénaga",
+   "departamento": "Magdalena",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cienaga_acuerdo-no-250.pdf",
+   "cargos": {
+    "primaria": [
+     45,
+     3
+    ],
+    "orientador": [
+     9,
+     2
+    ],
+    "ingles": [
+     9,
+     1
+    ],
+    "ciencias-naturales": [
+     10,
+     1
+    ],
+    "lengua-castellana": [
+     13,
+     1
+    ],
+    "rector": [
+     5,
+     1
+    ],
+    "educacion-fisica": [
+     4,
+     1
+    ],
+    "matematicas": [
+     17,
+     1
+    ],
+    "ciencias-sociales": [
+     6,
+     1
+    ],
+    "preescolar": [
+     48,
+     3
+    ],
+    "quimica": [
+     5,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ],
+    "director-rural": [
+     1,
+     0
+    ],
+    "coordinador": [
+     2,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "religion": [
+     3,
+     0
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "cordoba",
+   "entidad": "Secretaría de Educación de Córdoba",
+   "departamento": "Córdoba",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cordoba_acuerdo-no.319.pdf",
+   "cargos": {
+    "quimica": [
+     25,
+     1
+    ],
+    "ciencias-naturales": [
+     30,
+     3
+    ],
+    "lengua-castellana": [
+     49,
+     5
+    ],
+    "ciencias-sociales": [
+     36,
+     4
+    ],
+    "rector": [
+     16,
+     1
+    ],
+    "religion": [
+     8,
+     2
+    ],
+    "fisica": [
+     12,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     13,
+     5
+    ],
+    "matematicas": [
+     30,
+     5
+    ],
+    "etica": [
+     4,
+     2
+    ],
+    "educacion-fisica": [
+     9,
+     2
+    ],
+    "orientador": [
+     65,
+     10
+    ],
+    "coordinador": [
+     5,
+     1
+    ],
+    "primaria": [
+     140,
+     10
+    ],
+    "ingles": [
+     48,
+     0
+    ],
+    "preescolar": [
+     188,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "director-rural": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "cucuta",
+   "entidad": "Secretaría de Educación de Cúcuta",
+   "departamento": "Norte de Santander",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_san-jose-de-cucuta_acuerdo-no244.pdf",
+   "cargos": {
+    "primaria": [
+     83,
+     6
+    ],
+    "tecnologia-e-informatica": [
+     27,
+     2
+    ],
+    "coordinador": [
+     27,
+     2
+    ],
+    "matematicas": [
+     26,
+     2
+    ],
+    "quimica": [
+     24,
+     3
+    ],
+    "ciencias-sociales": [
+     21,
+     2
+    ],
+    "ingles": [
+     14,
+     2
+    ],
+    "filosofia": [
+     7,
+     1
+    ],
+    "preescolar": [
+     47,
+     4
+    ],
+    "ciencias-naturales": [
+     4,
+     1
+    ],
+    "educacion-fisica": [
+     18,
+     0
+    ],
+    "orientador": [
+     4,
+     0
+    ],
+    "fisica": [
+     5,
+     0
+    ],
+    "artes-plasticas": [
+     3,
+     0
+    ],
+    "religion": [
+     2,
+     0
+    ],
+    "rector": [
+     3,
+     0
+    ],
+    "lengua-castellana": [
+     7,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "cundinamarca",
+   "entidad": "Secretaría de Educación de Cundinamarca",
+   "departamento": "Cundinamarca",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cundinamarca_acuerdo-no-253.pdf",
+   "cargos": {
+    "primaria": [
+     232,
+     0
+    ],
+    "ingles": [
+     72,
+     10
+    ],
+    "matematicas": [
+     76,
+     10
+    ],
+    "orientador": [
+     56,
+     6
+    ],
+    "ciencias-naturales": [
+     49,
+     6
+    ],
+    "tecnologia-e-informatica": [
+     41,
+     6
+    ],
+    "quimica": [
+     42,
+     6
+    ],
+    "ciencias-sociales": [
+     60,
+     8
+    ],
+    "coordinador": [
+     42,
+     0
+    ],
+    "lengua-castellana": [
+     34,
+     4
+    ],
+    "filosofia": [
+     10,
+     1
+    ],
+    "educacion-fisica": [
+     11,
+     1
+    ],
+    "artes-plasticas": [
+     13,
+     2
+    ],
+    "artes-escenicas": [
+     3,
+     0
+    ],
+    "religion": [
+     4,
+     0
+    ],
+    "fisica": [
+     12,
+     1
+    ],
+    "danzas": [
+     5,
+     0
+    ],
+    "musica": [
+     5,
+     0
+    ],
+    "preescolar": [
+     14,
+     0
+    ],
+    "etica": [
+     2,
+     0
+    ],
+    "rector": [
+     14,
+     0
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "dosquebradas",
+   "entidad": "Secretaría de Educación de Dosquebradas",
+   "departamento": "Risaralda",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_dosquebradas_acuerdo-no-312.pdf",
+   "cargos": {
+    "primaria": [
+     16,
+     3
+    ],
+    "coordinador": [
+     14,
+     1
+    ],
+    "lengua-castellana": [
+     2,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     4,
+     1
+    ],
+    "preescolar": [
+     11,
+     1
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     4,
+     0
+    ],
+    "ingles": [
+     15,
+     0
+    ],
+    "rector": [
+     1,
+     0
+    ],
+    "musica": [
+     1,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "religion": [
+     2,
+     0
+    ],
+    "danzas": [
+     2,
+     0
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "duitama",
+   "entidad": "Secretaría de Educación de Duitama",
+   "departamento": "Boyacá",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_duitama_acuerdo-no.258.pdf",
+   "cargos": {
+    "primaria": [
+     16,
+     1
+    ],
+    "coordinador": [
+     5,
+     1
+    ],
+    "ingles": [
+     3,
+     1
+    ],
+    "preescolar": [
+     19,
+     0
+    ],
+    "quimica": [
+     1,
+     1
+    ],
+    "ciencias-sociales": [
+     2,
+     1
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "musica": [
+     1,
+     0
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     2,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     1,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "rector": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "envigado",
+   "entidad": "Secretaría de Educación de Envigado",
+   "departamento": "Antioquia",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-254-del-21-de-octubre-del-2026-envigado.pdf",
+   "cargos": {
+    "primaria": [
+     18,
+     0
+    ],
+    "artes-plasticas": [
+     4,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "ingles": [
+     4,
+     1
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "fisica": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ],
+    "rector": [
+     1,
+     1
+    ],
+    "preescolar": [
+     12,
+     0
+    ],
+    "ciencias-sociales": [
+     4,
+     1
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "orientador": [
+     5,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "facatativa",
+   "entidad": "Secretaría de Educación de Facatativá",
+   "departamento": "Cundinamarca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_facatativa_acuerdo-no-277.pdf",
+   "cargos": {
+    "coordinador": [
+     6,
+     0
+    ],
+    "ciencias-naturales": [
+     2,
+     0
+    ],
+    "ciencias-sociales": [
+     3,
+     2
+    ],
+    "danzas": [
+     1,
+     0
+    ],
+    "rector": [
+     4,
+     0
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     2,
+     0
+    ],
+    "orientador": [
+     2,
+     0
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "ingles": [
+     1,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ],
+    "primaria": [
+     10,
+     1
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "preescolar": [
+     15,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "florencia",
+   "entidad": "Secretaría de Educación de Florencia",
+   "departamento": "Caquetá",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-269-del-21-de-octubre-del-2026-florencia.pdf",
+   "cargos": {
+    "quimica": [
+     4,
+     0
+    ],
+    "ciencias-sociales": [
+     11,
+     0
+    ],
+    "ingles": [
+     16,
+     0
+    ],
+    "matematicas": [
+     10,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     3,
+     0
+    ],
+    "danzas": [
+     2,
+     0
+    ],
+    "ciencias-naturales": [
+     6,
+     1
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     4,
+     0
+    ],
+    "preescolar": [
+     6,
+     0
+    ],
+    "primaria": [
+     11,
+     6
+    ],
+    "rector": [
+     6,
+     0
+    ],
+    "orientador": [
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "floridablanca",
+   "entidad": "Secretaría de Educación de Floridablanca",
+   "departamento": "Santander",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-289-del-21-de-octubre-2026-floridablanca.pdf",
+   "cargos": {
+    "primaria": [
+     10,
+     1
+    ],
+    "coordinador": [
+     4,
+     1
+    ],
+    "ingles": [
+     5,
+     1
+    ],
+    "ciencias-naturales": [
+     6,
+     1
+    ],
+    "ciencias-sociales": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "matematicas": [
+     2,
+     0
+    ],
+    "lengua-castellana": [
+     4,
+     0
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "orientador": [
+     2,
+     0
+    ],
+    "preescolar": [
+     9,
+     0
+    ],
+    "danzas": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "funza",
+   "entidad": "Secretaría de Educación de Funza",
+   "departamento": "Cundinamarca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_funza_acuerdo-no.260.pdf",
+   "cargos": {
+    "lengua-castellana": [
+     3,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "ciencias-sociales": [
+     4,
+     1
+    ],
+    "ingles": [
+     4,
+     1
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ],
+    "orientador": [
+     1,
+     0
+    ],
+    "matematicas": [
+     2,
+     0
+    ],
+    "coordinador": [
+     1,
+     0
+    ],
+    "preescolar": [
+     1,
+     0
+    ],
+    "primaria": [
+     7,
+     0
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "filosofia": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "fusagasuga",
+   "entidad": "Secretaría de Educación de Fusagasugá",
+   "departamento": "Cundinamarca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-291-del-21-de-octubre-del-2026-fusagasuga.pdf",
+   "cargos": {
+    "primaria": [
+     13,
+     1
+    ],
+    "lengua-castellana": [
+     11,
+     1
+    ],
+    "ciencias-sociales": [
+     3,
+     1
+    ],
+    "educacion-fisica": [
+     3,
+     0
+    ],
+    "rector": [
+     3,
+     0
+    ],
+    "preescolar": [
+     6,
+     0
+    ],
+    "danzas": [
+     1,
+     0
+    ],
+    "orientador": [
+     2,
+     0
+    ],
+    "matematicas": [
+     1,
+     1
+    ],
+    "ingles": [
+     9,
+     1
+    ],
+    "coordinador": [
+     2,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "girardot",
+   "entidad": "Secretaría de Educación de Girardot",
+   "departamento": "Cundinamarca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-283-del-21-de-octubre-del-2026-girardot.pdf",
+   "cargos": {
+    "primaria": [
+     17,
+     2
+    ],
+    "coordinador": [
+     3,
+     1
+    ],
+    "preescolar": [
+     13,
+     1
+    ],
+    "ciencias-sociales": [
+     4,
+     0
+    ],
+    "lengua-castellana": [
+     3,
+     0
+    ],
+    "ingles": [
+     3,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ],
+    "orientador": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "musica": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "giron",
+   "entidad": "Secretaría de Educación de Girón",
+   "departamento": "Santander",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-274-del-21-de-octubre-del-2026-giron.pdf",
+   "cargos": {
+    "orientador": [
+     8,
+     1
+    ],
+    "primaria": [
+     14,
+     1
+    ],
+    "rector": [
+     1,
+     1
+    ],
+    "ciencias-naturales": [
+     7,
+     1
+    ],
+    "ciencias-sociales": [
+     3,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     6,
+     0
+    ],
+    "educacion-fisica": [
+     6,
+     0
+    ],
+    "musica": [
+     2,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "lengua-castellana": [
+     2,
+     0
+    ],
+    "ingles": [
+     3,
+     0
+    ],
+    "preescolar": [
+     10,
+     0
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "religion": [
+     0,
+     1
+    ],
+    "coordinador": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "guadalajara-de-buga",
+   "entidad": "Secretaría de Educación de Guadalajara de Buga",
+   "departamento": "Valle del Cauca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_guadalajara-de-buga_acuerdo-no-286.pdf",
+   "cargos": {
+    "musica": [
+     1,
+     1
+    ],
+    "coordinador": [
+     4,
+     1
+    ],
+    "artes-plasticas": [
+     0,
+     1
+    ],
+    "primaria": [
+     11,
+     0
+    ],
+    "preescolar": [
+     7,
+     0
+    ],
+    "educacion-fisica": [
+     2,
+     0
+    ],
+    "ciencias-sociales": [
+     2,
+     0
+    ],
+    "ciencias-naturales": [
+     3,
+     0
+    ],
+    "ingles": [
+     1,
+     0
+    ],
+    "rector": [
+     1,
+     0
+    ],
+    "matematicas": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "guainia",
+   "entidad": "Secretaría de Educación de Guainía",
+   "departamento": "Guainía",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_guainia_acuerdo-no.298.pdf",
+   "cargos": {
+    "ciencias-sociales": [
+     3,
+     2
+    ],
+    "primaria": [
+     22,
+     1
+    ],
+    "ciencias-naturales": [
+     2,
+     1
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "ingles": [
+     2,
+     0
+    ],
+    "preescolar": [
+     7,
+     0
+    ],
+    "matematicas": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "guaviare",
+   "entidad": "Secretaría de Educación de Guaviare",
+   "departamento": "Guaviare",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-302-del-21-de-octubre-del-2026-guaviare.pdf",
+   "cargos": {
+    "primaria": [
+     28,
+     2
+    ],
+    "matematicas": [
+     12,
+     1
+    ],
+    "musica": [
+     4,
+     1
+    ],
+    "coordinador": [
+     2,
+     1
+    ],
+    "danzas": [
+     6,
+     1
+    ],
+    "preescolar": [
+     27,
+     2
+    ],
+    "orientador": [
+     22,
+     2
+    ],
+    "ciencias-sociales": [
+     10,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     3,
+     0
+    ],
+    "ciencias-naturales": [
+     2,
+     0
+    ],
+    "ingles": [
+     6,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "quimica": [
+     9,
+     0
+    ],
+    "director-rural": [
+     2,
+     0
+    ],
+    "rector": [
+     4,
+     0
+    ],
+    "lengua-castellana": [
+     10,
+     1
+    ],
+    "educacion-fisica": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "huila",
+   "entidad": "Secretaría de Educación de Huila",
+   "departamento": "Huila",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_huila_acuerdo-no-236.pdf",
+   "cargos": {
+    "orientador": [
+     82,
+     6
+    ],
+    "tecnologia-e-informatica": [
+     13,
+     2
+    ],
+    "ciencias-sociales": [
+     18,
+     4
+    ],
+    "ingles": [
+     26,
+     3
+    ],
+    "fisica": [
+     5,
+     0
+    ],
+    "religion": [
+     2,
+     1
+    ],
+    "artes-plasticas": [
+     5,
+     1
+    ],
+    "coordinador": [
+     22,
+     2
+    ],
+    "quimica": [
+     15,
+     0
+    ],
+    "ciencias-naturales": [
+     28,
+     3
+    ],
+    "danzas": [
+     5,
+     1
+    ],
+    "filosofia": [
+     2,
+     1
+    ],
+    "primaria": [
+     182,
+     11
+    ],
+    "matematicas": [
+     22,
+     4
+    ],
+    "preescolar": [
+     36,
+     0
+    ],
+    "rector": [
+     9,
+     2
+    ],
+    "artes-escenicas": [
+     3,
+     0
+    ],
+    "musica": [
+     6,
+     1
+    ],
+    "educacion-fisica": [
+     17,
+     1
+    ],
+    "lengua-castellana": [
+     14,
+     4
+    ]
+   }
+  },
+  {
+   "slug": "ibague",
+   "entidad": "Secretaría de Educación de Ibagué",
+   "departamento": "Tolima",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_ibague_acuerdo-no.280.pdf",
+   "cargos": {
+    "primaria": [
+     97,
+     8
+    ],
+    "ciencias-sociales": [
+     22,
+     3
+    ],
+    "lengua-castellana": [
+     37,
+     3
+    ],
+    "ingles": [
+     26,
+     3
+    ],
+    "ciencias-naturales": [
+     20,
+     1
+    ],
+    "preescolar": [
+     64,
+     6
+    ],
+    "matematicas": [
+     27,
+     2
+    ],
+    "coordinador": [
+     16,
+     1
+    ],
+    "educacion-fisica": [
+     14,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     11,
+     0
+    ],
+    "musica": [
+     16,
+     1
+    ],
+    "ciencias-economicas": [
+     3,
+     0
+    ],
+    "religion": [
+     4,
+     0
+    ],
+    "orientador": [
+     3,
+     0
+    ],
+    "artes-plasticas": [
+     3,
+     0
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "rector": [
+     3,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "ipiales",
+   "entidad": "Secretaría de Educación de Ipiales",
+   "departamento": "Nariño",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_ipiales_acuerdo-no-307.pdf",
+   "cargos": {
+    "primaria": [
+     11,
+     3
+    ],
+    "ciencias-sociales": [
+     9,
+     5
+    ],
+    "ingles": [
+     11,
+     0
+    ],
+    "quimica": [
+     7,
+     0
+    ],
+    "lengua-castellana": [
+     9,
+     0
+    ],
+    "orientador": [
+     5,
+     0
+    ],
+    "ciencias-naturales": [
+     8,
+     0
+    ],
+    "matematicas": [
+     12,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     4,
+     0
+    ],
+    "preescolar": [
+     6,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "religion": [
+     2,
+     0
+    ],
+    "filosofia": [
+     3,
+     0
+    ],
+    "musica": [
+     3,
+     0
+    ],
+    "fisica": [
+     4,
+     0
+    ],
+    "ciencias-economicas": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     3,
+     0
+    ],
+    "coordinador": [
+     2,
+     0
+    ],
+    "rector": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "itagui",
+   "entidad": "Secretaría de Educación de Itagüí",
+   "departamento": "Antioquia",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_itagui_acuerdo-no.267.pdf",
+   "cargos": {
+    "artes-plasticas": [
+     6,
+     1
+    ],
+    "quimica": [
+     4,
+     1
+    ],
+    "ciencias-sociales": [
+     3,
+     1
+    ],
+    "ingles": [
+     3,
+     1
+    ],
+    "matematicas": [
+     2,
+     1
+    ],
+    "lengua-castellana": [
+     1,
+     1
+    ],
+    "coordinador": [
+     8,
+     2
+    ],
+    "preescolar": [
+     32,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     4,
+     0
+    ],
+    "rector": [
+     3,
+     0
+    ],
+    "primaria": [
+     27,
+     0
+    ],
+    "educacion-fisica": [
+     4,
+     0
+    ],
+    "danzas": [
+     1,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "la-estrella",
+   "entidad": "Secretaría de Educación de La Estrella",
+   "departamento": "Antioquia",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-237-del-21-de-octubre-2026-la-estrella.pdf",
+   "cargos": {
+    "ingles": [
+     4,
+     0
+    ],
+    "primaria": [
+     5,
+     0
+    ],
+    "matematicas": [
+     2,
+     0
+    ],
+    "ciencias-sociales": [
+     2,
+     0
+    ],
+    "ciencias-naturales": [
+     2,
+     0
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "etica": [
+     2,
+     0
+    ],
+    "preescolar": [
+     2,
+     0
+    ],
+    "coordinador": [
+     1,
+     1
+    ],
+    "religion": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "la-guajira",
+   "entidad": "Secretaría de Educación de La Guajira",
+   "departamento": "La Guajira",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-301-del-21-de-octubre-del-2026-la-guajira.pdf",
+   "cargos": {
+    "orientador": [
+     20,
+     3
+    ],
+    "religion": [
+     4,
+     3
+    ],
+    "artes-plasticas": [
+     5,
+     1
+    ],
+    "lengua-castellana": [
+     7,
+     1
+    ],
+    "ciencias-sociales": [
+     6,
+     2
+    ],
+    "tecnologia-e-informatica": [
+     5,
+     2
+    ],
+    "coordinador": [
+     1,
+     1
+    ],
+    "ingles": [
+     13,
+     0
+    ],
+    "fisica": [
+     5,
+     0
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     5,
+     0
+    ],
+    "danzas": [
+     9,
+     0
+    ],
+    "educacion-fisica": [
+     6,
+     0
+    ],
+    "director-rural": [
+     3,
+     0
+    ],
+    "rector": [
+     2,
+     0
+    ],
+    "primaria": [
+     80,
+     4
+    ],
+    "etica": [
+     6,
+     1
+    ],
+    "matematicas": [
+     14,
+     1
+    ],
+    "preescolar": [
+     47,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "lorica",
+   "entidad": "Secretaría de Educación de Lorica",
+   "departamento": "Córdoba",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_santa-cruz-de-lorica_acuerdo-no.265.pdf",
+   "cargos": {
+    "primaria": [
+     36,
+     1
+    ],
+    "ciencias-naturales": [
+     5,
+     1
+    ],
+    "ingles": [
+     6,
+     1
+    ],
+    "matematicas": [
+     8,
+     1
+    ],
+    "fisica": [
+     4,
+     1
+    ],
+    "lengua-castellana": [
+     6,
+     1
+    ],
+    "ciencias-sociales": [
+     5,
+     1
+    ],
+    "orientador": [
+     9,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     3,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "religion": [
+     3,
+     0
+    ],
+    "coordinador": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "magangue",
+   "entidad": "Secretaría de Educación de Magangué",
+   "departamento": "Bolívar",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_magangue_acuerdo-no263.pdf",
+   "cargos": {
+    "primaria": [
+     8,
+     1
+    ],
+    "matematicas": [
+     11,
+     1
+    ],
+    "coordinador": [
+     4,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     3,
+     1
+    ],
+    "ciencias-naturales": [
+     4,
+     1
+    ],
+    "lengua-castellana": [
+     6,
+     1
+    ],
+    "ciencias-sociales": [
+     5,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "etica": [
+     2,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "ingles": [
+     4,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "rector": [
+     1,
+     0
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     2,
+     0
+    ],
+    "orientador": [
+     1,
+     0
+    ],
+    "preescolar": [
+     10,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "magdalena",
+   "entidad": "Secretaría de Educación de Magdalena",
+   "departamento": "Magdalena",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_magdalena_acuerdo-no-271.pdf",
+   "cargos": {
+    "matematicas": [
+     93,
+     7
+    ],
+    "lengua-castellana": [
+     64,
+     17
+    ],
+    "ciencias-sociales": [
+     46,
+     14
+    ],
+    "ingles": [
+     86,
+     7
+    ],
+    "educacion-fisica": [
+     16,
+     12
+    ],
+    "quimica": [
+     28,
+     2
+    ],
+    "fisica": [
+     26,
+     2
+    ],
+    "rector": [
+     39,
+     3
+    ],
+    "orientador": [
+     14,
+     1
+    ],
+    "artes-plasticas": [
+     8,
+     5
+    ],
+    "coordinador": [
+     91,
+     7
+    ],
+    "ciencias-naturales": [
+     30,
+     13
+    ],
+    "danzas": [
+     0,
+     2
+    ],
+    "musica": [
+     0,
+     1
+    ],
+    "etica": [
+     1,
+     2
+    ],
+    "religion": [
+     2,
+     1
+    ],
+    "filosofia": [
+     1,
+     2
+    ],
+    "tecnologia-e-informatica": [
+     31,
+     8
+    ],
+    "ciencias-economicas": [
+     6,
+     2
+    ],
+    "preescolar": [
+     200,
+     0
+    ],
+    "primaria": [
+     630,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "maicao",
+   "entidad": "Secretaría de Educación de Maicao",
+   "departamento": "La Guajira",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_maicao_acuerdo-no-308.pdf",
+   "cargos": {
+    "etica": [
+     1,
+     4
+    ],
+    "preescolar": [
+     46,
+     4
+    ],
+    "religion": [
+     5,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     3,
+     0
+    ],
+    "ciencias-naturales": [
+     3,
+     0
+    ],
+    "coordinador": [
+     5,
+     0
+    ],
+    "ciencias-sociales": [
+     9,
+     0
+    ],
+    "ingles": [
+     2,
+     0
+    ],
+    "primaria": [
+     15,
+     0
+    ],
+    "educacion-fisica": [
+     2,
+     0
+    ],
+    "lengua-castellana": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "malambo",
+   "entidad": "Secretaría de Educación de Malambo",
+   "departamento": "Atlántico",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20211021_malambo_acuerdono299.pdf",
+   "cargos": {
+    "matematicas": [
+     0,
+     1
+    ],
+    "quimica": [
+     0,
+     1
+    ],
+    "primaria": [
+     4,
+     0
+    ],
+    "lengua-castellana": [
+     0,
+     1
+    ],
+    "coordinador": [
+     4,
+     0
+    ],
+    "preescolar": [
+     27,
+     0
+    ],
+    "rector": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "manizales",
+   "entidad": "Secretaría de Educación de Manizales",
+   "departamento": "Caldas",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_manizales_acuerdo-no-321.pdf",
+   "cargos": {
+    "ingles": [
+     7,
+     1
+    ],
+    "ciencias-sociales": [
+     7,
+     2
+    ],
+    "artes-escenicas": [
+     1,
+     1
+    ],
+    "lengua-castellana": [
+     3,
+     1
+    ],
+    "preescolar": [
+     16,
+     0
+    ],
+    "matematicas": [
+     15,
+     0
+    ],
+    "educacion-fisica": [
+     10,
+     0
+    ],
+    "coordinador": [
+     5,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     5,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "musica": [
+     3,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "orientador": [
+     2,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "primaria": [
+     55,
+     6
+    ]
+   }
+  },
+  {
+   "slug": "medellin",
+   "entidad": "Secretaría de Educación de Medellín",
+   "departamento": "Antioquia",
+   "tipo_etc": "distrito",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_medellin_acuerdo-no-294.pdf",
+   "cargos": {
+    "primaria": [
+     252,
+     18
+    ],
+    "tecnologia-e-informatica": [
+     51,
+     4
+    ],
+    "ingles": [
+     51,
+     4
+    ],
+    "matematicas": [
+     68,
+     4
+    ],
+    "preescolar": [
+     42,
+     3
+    ],
+    "educacion-fisica": [
+     17,
+     2
+    ],
+    "ciencias-naturales": [
+     19,
+     2
+    ],
+    "lengua-castellana": [
+     22,
+     2
+    ],
+    "filosofia": [
+     9,
+     1
+    ],
+    "coordinador": [
+     20,
+     2
+    ],
+    "artes-plasticas": [
+     8,
+     1
+    ],
+    "etica": [
+     7,
+     1
+    ],
+    "rector": [
+     7,
+     1
+    ],
+    "ciencias-sociales": [
+     24,
+     2
+    ],
+    "quimica": [
+     7,
+     0
+    ],
+    "director-rural": [
+     3,
+     0
+    ],
+    "danzas": [
+     5,
+     1
+    ],
+    "musica": [
+     4,
+     0
+    ],
+    "religion": [
+     4,
+     0
+    ],
+    "fisica": [
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "meta",
+   "entidad": "Secretaría de Educación de Meta",
+   "departamento": "Meta",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_meta_acuerdo-no-287.pdf",
+   "cargos": {
+    "orientador": [
+     39,
+     5
+    ],
+    "primaria": [
+     157,
+     18
+    ],
+    "matematicas": [
+     52,
+     4
+    ],
+    "lengua-castellana": [
+     35,
+     3
+    ],
+    "ingles": [
+     24,
+     2
+    ],
+    "quimica": [
+     11,
+     1
+    ],
+    "ciencias-naturales": [
+     19,
+     2
+    ],
+    "ciencias-sociales": [
+     17,
+     2
+    ],
+    "tecnologia-e-informatica": [
+     18,
+     1
+    ],
+    "artes-plasticas": [
+     8,
+     0
+    ],
+    "rector": [
+     0,
+     1
+    ],
+    "educacion-fisica": [
+     10,
+     1
+    ],
+    "etica": [
+     2,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "preescolar": [
+     105,
+     0
+    ],
+    "coordinador": [
+     9,
+     0
+    ],
+    "fisica": [
+     2,
+     0
+    ],
+    "danzas": [
+     3,
+     0
+    ],
+    "musica": [
+     6,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "monteria",
+   "entidad": "Secretaría de Educación de Montería",
+   "departamento": "Córdoba",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_monteria_acuerdo-no-313.pdf",
+   "cargos": {
+    "primaria": [
+     73,
+     6
+    ],
+    "ciencias-naturales": [
+     11,
+     2
+    ],
+    "coordinador": [
+     8,
+     1
+    ],
+    "matematicas": [
+     6,
+     1
+    ],
+    "religion": [
+     4,
+     1
+    ],
+    "rector": [
+     5,
+     1
+    ],
+    "ciencias-sociales": [
+     13,
+     1
+    ],
+    "musica": [
+     8,
+     1
+    ],
+    "fisica": [
+     5,
+     1
+    ],
+    "quimica": [
+     2,
+     1
+    ],
+    "preescolar": [
+     67,
+     0
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     6,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "orientador": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "mosquera",
+   "entidad": "Secretaría de Educación de Mosquera",
+   "departamento": "Cundinamarca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_mosquera_acuerdo-no-318.pdf",
+   "cargos": {
+    "matematicas": [
+     11,
+     1
+    ],
+    "ingles": [
+     8,
+     1
+    ],
+    "ciencias-sociales": [
+     9,
+     1
+    ],
+    "lengua-castellana": [
+     7,
+     1
+    ],
+    "ciencias-naturales": [
+     4,
+     1
+    ],
+    "primaria": [
+     38,
+     3
+    ],
+    "coordinador": [
+     4,
+     1
+    ],
+    "etica": [
+     3,
+     0
+    ],
+    "educacion-fisica": [
+     6,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     4,
+     0
+    ],
+    "fisica": [
+     2,
+     0
+    ],
+    "danzas": [
+     3,
+     0
+    ],
+    "religion": [
+     4,
+     0
+    ],
+    "filosofia": [
+     3,
+     0
+    ],
+    "preescolar": [
+     3,
+     0
+    ],
+    "rector": [
+     2,
+     0
+    ],
+    "orientador": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "musica": [
+     2,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "narino",
+   "entidad": "Secretaría de Educación de Nariño",
+   "departamento": "Nariño",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_narino_acuerdo-no-290.pdf",
+   "cargos": {
+    "rector": [
+     31,
+     3
+    ],
+    "primaria": [
+     71,
+     1
+    ],
+    "matematicas": [
+     37,
+     1
+    ],
+    "coordinador": [
+     21,
+     3
+    ],
+    "quimica": [
+     22,
+     1
+    ],
+    "educacion-fisica": [
+     20,
+     2
+    ],
+    "lengua-castellana": [
+     20,
+     1
+    ],
+    "ingles": [
+     30,
+     2
+    ],
+    "orientador": [
+     113,
+     6
+    ],
+    "tecnologia-e-informatica": [
+     21,
+     2
+    ],
+    "ciencias-sociales": [
+     22,
+     1
+    ],
+    "ciencias-naturales": [
+     12,
+     1
+    ],
+    "preescolar": [
+     29,
+     1
+    ],
+    "musica": [
+     7,
+     3
+    ],
+    "ciencias-economicas": [
+     4,
+     1
+    ],
+    "filosofia": [
+     3,
+     1
+    ],
+    "fisica": [
+     4,
+     1
+    ],
+    "religion": [
+     1,
+     1
+    ],
+    "danzas": [
+     2,
+     2
+    ],
+    "etica": [
+     0,
+     1
+    ],
+    "artes-plasticas": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "neiva",
+   "entidad": "Secretaría de Educación de Neiva",
+   "departamento": "Huila",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_neiva_acuerdo-no-304.pdf",
+   "cargos": {
+    "matematicas": [
+     16,
+     2
+    ],
+    "lengua-castellana": [
+     19,
+     3
+    ],
+    "ciencias-naturales": [
+     10,
+     1
+    ],
+    "educacion-fisica": [
+     12,
+     1
+    ],
+    "ciencias-sociales": [
+     18,
+     4
+    ],
+    "quimica": [
+     5,
+     1
+    ],
+    "fisica": [
+     5,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     7,
+     1
+    ],
+    "coordinador": [
+     8,
+     1
+    ],
+    "filosofia": [
+     3,
+     2
+    ],
+    "artes-escenicas": [
+     2,
+     1
+    ],
+    "musica": [
+     3,
+     1
+    ],
+    "primaria": [
+     101,
+     0
+    ],
+    "ingles": [
+     16,
+     0
+    ],
+    "orientador": [
+     5,
+     0
+    ],
+    "rector": [
+     4,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "preescolar": [
+     6,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "norte-de-santander",
+   "entidad": "Secretaría de Educación de Norte de Santander",
+   "departamento": "Norte de Santander",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-293-del-21-de-octubre-del-2026-norte-de-santander.pdf",
+   "cargos": {
+    "primaria": [
+     459,
+     33
+    ],
+    "orientador": [
+     135,
+     9
+    ],
+    "matematicas": [
+     93,
+     7
+    ],
+    "lengua-castellana": [
+     82,
+     6
+    ],
+    "preescolar": [
+     332,
+     24
+    ],
+    "ingles": [
+     57,
+     4
+    ],
+    "tecnologia-e-informatica": [
+     37,
+     3
+    ],
+    "ciencias-sociales": [
+     56,
+     4
+    ],
+    "educacion-fisica": [
+     32,
+     2
+    ],
+    "quimica": [
+     32,
+     3
+    ],
+    "coordinador": [
+     46,
+     4
+    ],
+    "ciencias-naturales": [
+     32,
+     3
+    ],
+    "rector": [
+     25,
+     2
+    ],
+    "fisica": [
+     10,
+     1
+    ],
+    "filosofia": [
+     2,
+     1
+    ],
+    "religion": [
+     7,
+     1
+    ],
+    "artes-plasticas": [
+     2,
+     1
+    ],
+    "artes-escenicas": [
+     2,
+     1
+    ],
+    "danzas": [
+     9,
+     1
+    ],
+    "musica": [
+     27,
+     2
+    ],
+    "ciencias-economicas": [
+     5,
+     1
+    ],
+    "etica": [
+     2,
+     0
+    ],
+    "director-rural": [
+     12,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "palmira",
+   "entidad": "Secretaría de Educación de Palmira",
+   "departamento": "Valle del Cauca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_palmira_acuerdo-no.240.pdf",
+   "cargos": {
+    "primaria": [
+     17,
+     3
+    ],
+    "coordinador": [
+     5,
+     1
+    ],
+    "ciencias-sociales": [
+     4,
+     1
+    ],
+    "etica": [
+     1,
+     1
+    ],
+    "matematicas": [
+     9,
+     1
+    ],
+    "religion": [
+     5,
+     1
+    ],
+    "fisica": [
+     4,
+     0
+    ],
+    "ciencias-naturales": [
+     6,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "preescolar": [
+     22,
+     0
+    ],
+    "musica": [
+     2,
+     0
+    ],
+    "lengua-castellana": [
+     4,
+     0
+    ],
+    "ingles": [
+     2,
+     0
+    ],
+    "rector": [
+     3,
+     0
+    ],
+    "orientador": [
+     13,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "pereira",
+   "entidad": "Secretaría de Educación de Pereira",
+   "departamento": "Risaralda",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-282-del-21-de-octubre-del-2026-pereira.pdf",
+   "cargos": {
+    "ciencias-naturales": [
+     10,
+     1
+    ],
+    "preescolar": [
+     50,
+     4
+    ],
+    "coordinador": [
+     2,
+     1
+    ],
+    "orientador": [
+     29,
+     3
+    ],
+    "matematicas": [
+     11,
+     1
+    ],
+    "primaria": [
+     14,
+     2
+    ],
+    "ciencias-sociales": [
+     4,
+     0
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     4,
+     0
+    ],
+    "lengua-castellana": [
+     6,
+     0
+    ],
+    "etica": [
+     2,
+     0
+    ],
+    "ingles": [
+     5,
+     0
+    ],
+    "educacion-fisica": [
+     3,
+     0
+    ],
+    "rector": [
+     5,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "piedecuesta",
+   "entidad": "Secretaría de Educación de Piedecuesta",
+   "departamento": "Santander",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_piedecuesta_acuerdo-no.249.pdf",
+   "cargos": {
+    "ingles": [
+     4,
+     1
+    ],
+    "matematicas": [
+     3,
+     1
+    ],
+    "educacion-fisica": [
+     3,
+     1
+    ],
+    "quimica": [
+     0,
+     1
+    ],
+    "primaria": [
+     13,
+     0
+    ],
+    "ciencias-sociales": [
+     8,
+     0
+    ],
+    "coordinador": [
+     3,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "rector": [
+     2,
+     0
+    ],
+    "preescolar": [
+     3,
+     0
+    ],
+    "ciencias-naturales": [
+     2,
+     0
+    ],
+    "musica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "pitalito",
+   "entidad": "Secretaría de Educación de Pitalito",
+   "departamento": "Huila",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-272-del-21-de-octubre-pitalito.pdf",
+   "cargos": {
+    "ingles": [
+     1,
+     1
+    ],
+    "lengua-castellana": [
+     1,
+     1
+    ],
+    "matematicas": [
+     1,
+     2
+    ],
+    "quimica": [
+     1,
+     1
+    ],
+    "primaria": [
+     40,
+     0
+    ],
+    "preescolar": [
+     15,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ],
+    "ciencias-sociales": [
+     3,
+     1
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ],
+    "coordinador": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "orientador": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "popayan",
+   "entidad": "Secretaría de Educación de Popayán",
+   "departamento": "Cauca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_popayan_acuerdo-no.305.pdf",
+   "cargos": {
+    "primaria": [
+     35,
+     1
+    ],
+    "ciencias-sociales": [
+     7,
+     2
+    ],
+    "ciencias-naturales": [
+     18,
+     2
+    ],
+    "matematicas": [
+     6,
+     1
+    ],
+    "lengua-castellana": [
+     10,
+     2
+    ],
+    "ingles": [
+     9,
+     2
+    ],
+    "musica": [
+     3,
+     1
+    ],
+    "orientador": [
+     18,
+     1
+    ],
+    "coordinador": [
+     3,
+     1
+    ],
+    "preescolar": [
+     37,
+     0
+    ],
+    "etica": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     8,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "putumayo",
+   "entidad": "Secretaría de Educación de Putumayo",
+   "departamento": "Putumayo",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261022_putumayo_acuerdo-no-322.pdf",
+   "cargos": {
+    "primaria": [
+     204,
+     15
+    ],
+    "orientador": [
+     79,
+     7
+    ],
+    "coordinador": [
+     31,
+     2
+    ],
+    "matematicas": [
+     40,
+     3
+    ],
+    "ingles": [
+     30,
+     3
+    ],
+    "lengua-castellana": [
+     28,
+     3
+    ],
+    "quimica": [
+     21,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     13,
+     4
+    ],
+    "ciencias-sociales": [
+     23,
+     3
+    ],
+    "educacion-fisica": [
+     21,
+     1
+    ],
+    "ciencias-naturales": [
+     12,
+     2
+    ],
+    "musica": [
+     17,
+     1
+    ],
+    "rector": [
+     22,
+     1
+    ],
+    "filosofia": [
+     2,
+     2
+    ],
+    "danzas": [
+     18,
+     1
+    ],
+    "director-rural": [
+     2,
+     0
+    ],
+    "preescolar": [
+     74,
+     0
+    ],
+    "fisica": [
+     9,
+     0
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "quindio",
+   "entidad": "Secretaría de Educación de Quindío",
+   "departamento": "Quindío",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-284-21-del-de-octubre-de-2026-quindio.pdf",
+   "cargos": {
+    "preescolar": [
+     22,
+     0
+    ],
+    "quimica": [
+     3,
+     0
+    ],
+    "ciencias-naturales": [
+     7,
+     2
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "danzas": [
+     4,
+     0
+    ],
+    "musica": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     2,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     0
+    ],
+    "coordinador": [
+     15,
+     0
+    ],
+    "matematicas": [
+     4,
+     2
+    ],
+    "lengua-castellana": [
+     3,
+     2
+    ],
+    "primaria": [
+     34,
+     4
+    ],
+    "ciencias-sociales": [
+     5,
+     0
+    ],
+    "ingles": [
+     7,
+     0
+    ],
+    "orientador": [
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "riohacha",
+   "entidad": "Secretaría de Educación de Riohacha",
+   "departamento": "La Guajira",
+   "tipo_etc": "distrito",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_riohacha_acuerdo-no-303.pdf",
+   "cargos": {
+    "quimica": [
+     4,
+     0
+    ],
+    "ciencias-naturales": [
+     4,
+     0
+    ],
+    "religion": [
+     2,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "ingles": [
+     1,
+     0
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "ciencias-sociales": [
+     10,
+     1
+    ],
+    "primaria": [
+     12,
+     1
+    ],
+    "preescolar": [
+     30,
+     4
+    ],
+    "matematicas": [
+     3,
+     0
+    ],
+    "coordinador": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "rionegro",
+   "entidad": "Secretaría de Educación de Rionegro",
+   "departamento": "Antioquia",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_rionegro_acuerdo-no.251.pdf",
+   "cargos": {
+    "ingles": [
+     5,
+     2
+    ],
+    "coordinador": [
+     3,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     3,
+     1
+    ],
+    "ciencias-naturales": [
+     5,
+     1
+    ],
+    "rector": [
+     1,
+     0
+    ],
+    "orientador": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     3,
+     0
+    ],
+    "ciencias-sociales": [
+     2,
+     0
+    ],
+    "etica": [
+     2,
+     0
+    ],
+    "primaria": [
+     17,
+     0
+    ],
+    "preescolar": [
+     20,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "risaralda",
+   "entidad": "Secretaría de Educación de Risaralda",
+   "departamento": "Risaralda",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_risaralda_no-295.pdf",
+   "cargos": {
+    "ciencias-sociales": [
+     50,
+     1
+    ],
+    "matematicas": [
+     22,
+     1
+    ],
+    "ciencias-naturales": [
+     13,
+     1
+    ],
+    "ingles": [
+     11,
+     1
+    ],
+    "quimica": [
+     6,
+     1
+    ],
+    "educacion-fisica": [
+     5,
+     1
+    ],
+    "lengua-castellana": [
+     4,
+     1
+    ],
+    "rector": [
+     4,
+     1
+    ],
+    "religion": [
+     2,
+     1
+    ],
+    "musica": [
+     6,
+     1
+    ],
+    "preescolar": [
+     16,
+     1
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     4,
+     0
+    ],
+    "coordinador": [
+     1,
+     0
+    ],
+    "orientador": [
+     6,
+     1
+    ],
+    "danzas": [
+     2,
+     0
+    ],
+    "primaria": [
+     60,
+     4
+    ],
+    "tecnologia-e-informatica": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "sabaneta",
+   "entidad": "Secretaría de Educación de Sabaneta",
+   "departamento": "Antioquia",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_sabaneta_acuerdo-no.238.pdf",
+   "cargos": {
+    "coordinador": [
+     2,
+     1
+    ],
+    "matematicas": [
+     5,
+     1
+    ],
+    "preescolar": [
+     19,
+     1
+    ],
+    "ciencias-sociales": [
+     2,
+     1
+    ],
+    "artes-plasticas": [
+     0,
+     1
+    ],
+    "primaria": [
+     13,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     1,
+     0
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "rector": [
+     2,
+     0
+    ],
+    "orientador": [
+     4,
+     0
+    ],
+    "ciencias-naturales": [
+     2,
+     0
+    ],
+    "ingles": [
+     3,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "musica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "sahagun",
+   "entidad": "Secretaría de Educación de Sahagún",
+   "departamento": "Córdoba",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-297-del-21-de-octubre-del-2026-sahagun.pdf",
+   "cargos": {
+    "quimica": [
+     1,
+     1
+    ],
+    "ciencias-sociales": [
+     5,
+     1
+    ],
+    "coordinador": [
+     1,
+     1
+    ],
+    "primaria": [
+     1,
+     0
+    ],
+    "matematicas": [
+     2,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     3,
+     0
+    ],
+    "preescolar": [
+     13,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "musica": [
+     1,
+     0
+    ],
+    "ingles": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "san-juan-de-pasto",
+   "entidad": "Secretaría de Educación de San Juan de Pasto",
+   "departamento": "Nariño",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_pasto_acuerdo-no.316.pdf",
+   "cargos": {
+    "coordinador": [
+     11,
+     2
+    ],
+    "ciencias-sociales": [
+     16,
+     3
+    ],
+    "ingles": [
+     3,
+     1
+    ],
+    "quimica": [
+     3,
+     1
+    ],
+    "religion": [
+     1,
+     1
+    ],
+    "ciencias-naturales": [
+     4,
+     1
+    ],
+    "matematicas": [
+     15,
+     2
+    ],
+    "lengua-castellana": [
+     5,
+     3
+    ],
+    "primaria": [
+     85,
+     0
+    ],
+    "preescolar": [
+     31,
+     0
+    ],
+    "rector": [
+     1,
+     0
+    ],
+    "danzas": [
+     2,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     1,
+     0
+    ],
+    "musica": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     3,
+     0
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "orientador": [
+     1,
+     0
+    ],
+    "filosofia": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "santa-marta",
+   "entidad": "Secretaría de Educación de Santa Marta",
+   "departamento": "Magdalena",
+   "tipo_etc": "distrito",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_santa-marta_acuerdo-no-311.pdf",
+   "cargos": {
+    "primaria": [
+     251,
+     20
+    ],
+    "preescolar": [
+     65,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     34,
+     1
+    ],
+    "matematicas": [
+     64,
+     6
+    ],
+    "ingles": [
+     35,
+     6
+    ],
+    "lengua-castellana": [
+     57,
+     4
+    ],
+    "educacion-fisica": [
+     40,
+     3
+    ],
+    "artes-plasticas": [
+     14,
+     1
+    ],
+    "ciencias-sociales": [
+     46,
+     4
+    ],
+    "ciencias-naturales": [
+     36,
+     6
+    ],
+    "rector": [
+     13,
+     1
+    ],
+    "coordinador": [
+     18,
+     1
+    ],
+    "orientador": [
+     27,
+     1
+    ],
+    "quimica": [
+     8,
+     1
+    ],
+    "ciencias-economicas": [
+     7,
+     0
+    ],
+    "religion": [
+     9,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "musica": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "director-rural": [
+     1,
+     0
+    ],
+    "fisica": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "santander",
+   "entidad": "Secretaría de Educación de Santander",
+   "departamento": "Santander",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_santander_acuerdo-no.261.pdf",
+   "cargos": {
+    "artes-plasticas": [
+     10,
+     4
+    ],
+    "primaria": [
+     302,
+     13
+    ],
+    "matematicas": [
+     130,
+     10
+    ],
+    "orientador": [
+     84,
+     7
+    ],
+    "ingles": [
+     74,
+     6
+    ],
+    "rector": [
+     74,
+     6
+    ],
+    "lengua-castellana": [
+     67,
+     5
+    ],
+    "ciencias-naturales": [
+     68,
+     5
+    ],
+    "ciencias-sociales": [
+     55,
+     5
+    ],
+    "coordinador": [
+     56,
+     7
+    ],
+    "quimica": [
+     54,
+     5
+    ],
+    "tecnologia-e-informatica": [
+     37,
+     3
+    ],
+    "musica": [
+     41,
+     7
+    ],
+    "filosofia": [
+     15,
+     2
+    ],
+    "religion": [
+     7,
+     1
+    ],
+    "fisica": [
+     6,
+     2
+    ],
+    "artes-escenicas": [
+     17,
+     5
+    ],
+    "educacion-fisica": [
+     26,
+     0
+    ],
+    "preescolar": [
+     90,
+     0
+    ],
+    "etica": [
+     6,
+     0
+    ],
+    "director-rural": [
+     3,
+     0
+    ],
+    "ciencias-economicas": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "cali",
+   "entidad": "Secretaría de Educación de Santiago de Cali",
+   "departamento": "Valle del Cauca",
+   "tipo_etc": "distrito",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_cali_acuerdo-no-300.pdf",
+   "cargos": {
+    "coordinador": [
+     6,
+     1
+    ],
+    "primaria": [
+     53,
+     6
+    ],
+    "matematicas": [
+     23,
+     2
+    ],
+    "ingles": [
+     33,
+     1
+    ],
+    "lengua-castellana": [
+     10,
+     1
+    ],
+    "filosofia": [
+     4,
+     2
+    ],
+    "religion": [
+     3,
+     1
+    ],
+    "etica": [
+     2,
+     1
+    ],
+    "musica": [
+     0,
+     1
+    ],
+    "ciencias-sociales": [
+     19,
+     2
+    ],
+    "ciencias-naturales": [
+     18,
+     2
+    ],
+    "preescolar": [
+     6,
+     0
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "fisica": [
+     4,
+     0
+    ],
+    "quimica": [
+     6,
+     0
+    ],
+    "educacion-fisica": [
+     11,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     9,
+     0
+    ],
+    "orientador": [
+     35,
+     0
+    ],
+    "rector": [
+     10,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "sincelejo",
+   "entidad": "Secretaría de Educación de Sincelejo",
+   "departamento": "Sucre",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-288-del-21-de-octubre-sincelejo.pdf",
+   "cargos": {
+    "coordinador": [
+     13,
+     1
+    ],
+    "ciencias-sociales": [
+     9,
+     3
+    ],
+    "orientador": [
+     2,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     2,
+     1
+    ],
+    "fisica": [
+     3,
+     0
+    ],
+    "matematicas": [
+     3,
+     0
+    ],
+    "lengua-castellana": [
+     2,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "preescolar": [
+     25,
+     0
+    ],
+    "ciencias-naturales": [
+     3,
+     0
+    ],
+    "artes-plasticas": [
+     3,
+     0
+    ],
+    "rector": [
+     4,
+     0
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "soacha",
+   "entidad": "Secretaría de Educación de Soacha",
+   "departamento": "Cundinamarca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_soacha_acuerdono320.pdf",
+   "cargos": {
+    "primaria": [
+     71,
+     6
+    ],
+    "ciencias-sociales": [
+     16,
+     1
+    ],
+    "orientador": [
+     18,
+     3
+    ],
+    "preescolar": [
+     23,
+     2
+    ],
+    "quimica": [
+     6,
+     0
+    ],
+    "ciencias-economicas": [
+     7,
+     0
+    ],
+    "fisica": [
+     2,
+     0
+    ],
+    "artes-plasticas": [
+     4,
+     0
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     5,
+     0
+    ],
+    "ingles": [
+     12,
+     1
+    ],
+    "matematicas": [
+     11,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     11,
+     1
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "coordinador": [
+     10,
+     0
+    ],
+    "rector": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     10,
+     1
+    ],
+    "etica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "sogamoso",
+   "entidad": "Secretaría de Educación de Sogamoso",
+   "departamento": "Boyacá",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_sogamoso_acuerdo-no.317.pdf",
+   "cargos": {
+    "primaria": [
+     23,
+     3
+    ],
+    "coordinador": [
+     4,
+     1
+    ],
+    "artes-plasticas": [
+     2,
+     1
+    ],
+    "musica": [
+     1,
+     1
+    ],
+    "ciencias-sociales": [
+     15,
+     0
+    ],
+    "rector": [
+     4,
+     0
+    ],
+    "ingles": [
+     3,
+     0
+    ],
+    "matematicas": [
+     5,
+     0
+    ],
+    "fisica": [
+     2,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "preescolar": [
+     7,
+     0
+    ],
+    "orientador": [
+     3,
+     0
+    ],
+    "ciencias-naturales": [
+     2,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     1,
+     0
+    ],
+    "lengua-castellana": [
+     2,
+     0
+    ],
+    "danzas": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "soledad",
+   "entidad": "Secretaría de Educación de Soledad",
+   "departamento": "Atlántico",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_soledad_acuerdo-no.256.pdf",
+   "cargos": {
+    "coordinador": [
+     3,
+     1
+    ],
+    "ciencias-naturales": [
+     5,
+     1
+    ],
+    "ciencias-sociales": [
+     14,
+     1
+    ],
+    "lengua-castellana": [
+     22,
+     2
+    ],
+    "primaria": [
+     30,
+     3
+    ],
+    "rector": [
+     8,
+     0
+    ],
+    "orientador": [
+     4,
+     0
+    ],
+    "quimica": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "musica": [
+     2,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "ingles": [
+     3,
+     0
+    ],
+    "preescolar": [
+     1,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "sucre",
+   "entidad": "Secretaría de Educación de Sucre",
+   "departamento": "Sucre",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_sucre_acuerdo-no.274.pdf",
+   "cargos": {
+    "primaria": [
+     51,
+     3
+    ],
+    "ciencias-sociales": [
+     37,
+     3
+    ],
+    "matematicas": [
+     25,
+     2
+    ],
+    "lengua-castellana": [
+     16,
+     1
+    ],
+    "orientador": [
+     43,
+     4
+    ],
+    "coordinador": [
+     20,
+     2
+    ],
+    "educacion-fisica": [
+     12,
+     1
+    ],
+    "quimica": [
+     16,
+     1
+    ],
+    "ingles": [
+     8,
+     1
+    ],
+    "ciencias-naturales": [
+     18,
+     1
+    ],
+    "rector": [
+     15,
+     1
+    ],
+    "fisica": [
+     1,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     4,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "danzas": [
+     19,
+     1
+    ],
+    "musica": [
+     18,
+     2
+    ],
+    "artes-escenicas": [
+     1,
+     0
+    ],
+    "artes-plasticas": [
+     4,
+     0
+    ],
+    "filosofia": [
+     3,
+     0
+    ],
+    "preescolar": [
+     9,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "tolima",
+   "entidad": "Secretaría de Educación de Tolima",
+   "departamento": "Tolima",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_tolima_acuerdo-no-285.pdf",
+   "cargos": {
+    "primaria": [
+     383,
+     29
+    ],
+    "orientador": [
+     99,
+     8
+    ],
+    "ingles": [
+     60,
+     5
+    ],
+    "ciencias-sociales": [
+     59,
+     5
+    ],
+    "ciencias-naturales": [
+     43,
+     3
+    ],
+    "tecnologia-e-informatica": [
+     41,
+     3
+    ],
+    "quimica": [
+     26,
+     2
+    ],
+    "educacion-fisica": [
+     22,
+     2
+    ],
+    "matematicas": [
+     50,
+     4
+    ],
+    "fisica": [
+     10,
+     1
+    ],
+    "artes-plasticas": [
+     9,
+     1
+    ],
+    "danzas": [
+     12,
+     1
+    ],
+    "musica": [
+     19,
+     2
+    ],
+    "etica": [
+     5,
+     1
+    ],
+    "preescolar": [
+     116,
+     6
+    ],
+    "rector": [
+     18,
+     1
+    ],
+    "coordinador": [
+     43,
+     3
+    ],
+    "lengua-castellana": [
+     32,
+     3
+    ],
+    "filosofia": [
+     2,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "tulua",
+   "entidad": "Secretaría de Educación de Tuluá",
+   "departamento": "Valle del Cauca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_tulua_no.268.pdf",
+   "cargos": {
+    "coordinador": [
+     7,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "ciencias-naturales": [
+     2,
+     1
+    ],
+    "ciencias-sociales": [
+     8,
+     1
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     3,
+     0
+    ],
+    "preescolar": [
+     3,
+     0
+    ],
+    "primaria": [
+     7,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     1,
+     0
+    ],
+    "orientador": [
+     13,
+     3
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "matematicas": [
+     2,
+     0
+    ],
+    "lengua-castellana": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "tunja",
+   "entidad": "Secretaría de Educación de Tunja",
+   "departamento": "Boyacá",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_tunja_acuerdono309.pdf",
+   "cargos": {
+    "tecnologia-e-informatica": [
+     5,
+     1
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     3,
+     0
+    ],
+    "ciencias-sociales": [
+     1,
+     0
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "musica": [
+     1,
+     1
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "rector": [
+     2,
+     1
+    ],
+    "orientador": [
+     5,
+     0
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "primaria": [
+     3,
+     0
+    ],
+    "coordinador": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "ingles": [
+     9,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "turbo",
+   "entidad": "Secretaría de Educación de Turbo",
+   "departamento": "Antioquia",
+   "tipo_etc": "distrito",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_turbo_acuerdo-no-292.pdf",
+   "cargos": {
+    "orientador": [
+     13,
+     1
+    ],
+    "matematicas": [
+     3,
+     1
+    ],
+    "primaria": [
+     5,
+     1
+    ],
+    "rector": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "educacion-fisica": [
+     3,
+     0
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "coordinador": [
+     2,
+     0
+    ],
+    "preescolar": [
+     4,
+     0
+    ],
+    "ciencias-economicas": [
+     1,
+     0
+    ],
+    "ingles": [
+     1,
+     0
+    ],
+    "fisica": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "valle-del-cauca",
+   "entidad": "Secretaría de Educación de Valle del Cauca",
+   "departamento": "Valle del Cauca",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_valle-del-cauca_acuerdo-no-296.pdf",
+   "cargos": {
+    "quimica": [
+     24,
+     1
+    ],
+    "fisica": [
+     8,
+     1
+    ],
+    "ciencias-sociales": [
+     28,
+     7
+    ],
+    "orientador": [
+     19,
+     0
+    ],
+    "educacion-fisica": [
+     14,
+     2
+    ],
+    "ciencias-economicas": [
+     2,
+     0
+    ],
+    "lengua-castellana": [
+     43,
+     4
+    ],
+    "ingles": [
+     13,
+     2
+    ],
+    "preescolar": [
+     108,
+     0
+    ],
+    "primaria": [
+     288,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     31,
+     3
+    ],
+    "coordinador": [
+     25,
+     1
+    ],
+    "rector": [
+     5,
+     0
+    ],
+    "ciencias-naturales": [
+     10,
+     1
+    ],
+    "artes-plasticas": [
+     2,
+     2
+    ],
+    "musica": [
+     0,
+     1
+    ],
+    "etica": [
+     0,
+     3
+    ],
+    "religion": [
+     0,
+     12
+    ],
+    "filosofia": [
+     0,
+     4
+    ],
+    "danzas": [
+     28,
+     3
+    ],
+    "matematicas": [
+     24,
+     4
+    ]
+   }
+  },
+  {
+   "slug": "valledupar",
+   "entidad": "Secretaría de Educación de Valledupar",
+   "departamento": "Cesar",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-255-del-21-de-octubre-del-2026-valledupar.pdf",
+   "cargos": {
+    "ciencias-economicas": [
+     1,
+     1
+    ],
+    "ciencias-naturales": [
+     20,
+     2
+    ],
+    "etica": [
+     3,
+     3
+    ],
+    "tecnologia-e-informatica": [
+     8,
+     1
+    ],
+    "coordinador": [
+     2,
+     1
+    ],
+    "rector": [
+     1,
+     0
+    ],
+    "fisica": [
+     2,
+     0
+    ],
+    "quimica": [
+     4,
+     0
+    ],
+    "artes-plasticas": [
+     2,
+     0
+    ],
+    "danzas": [
+     4,
+     0
+    ],
+    "educacion-fisica": [
+     1,
+     0
+    ],
+    "religion": [
+     5,
+     2
+    ],
+    "ingles": [
+     10,
+     2
+    ],
+    "ciencias-sociales": [
+     9,
+     1
+    ],
+    "lengua-castellana": [
+     13,
+     0
+    ],
+    "matematicas": [
+     23,
+     0
+    ],
+    "preescolar": [
+     20,
+     0
+    ],
+    "primaria": [
+     25,
+     0
+    ],
+    "orientador": [
+     15,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "vichada",
+   "entidad": "Secretaría de Educación de Vichada",
+   "departamento": "Vichada",
+   "tipo_etc": "departamento",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-11/acuerdo-310-del-21-de-octubre-2026-vichada.pdf",
+   "cargos": {
+    "director-rural": [
+     4,
+     1
+    ],
+    "artes-plasticas": [
+     0,
+     2
+    ],
+    "danzas": [
+     3,
+     2
+    ],
+    "orientador": [
+     23,
+     2
+    ],
+    "tecnologia-e-informatica": [
+     0,
+     1
+    ],
+    "ingles": [
+     5,
+     0
+    ],
+    "ciencias-sociales": [
+     6,
+     0
+    ],
+    "coordinador": [
+     2,
+     0
+    ],
+    "quimica": [
+     7,
+     0
+    ],
+    "ciencias-naturales": [
+     6,
+     0
+    ],
+    "educacion-fisica": [
+     2,
+     0
+    ],
+    "lengua-castellana": [
+     12,
+     0
+    ],
+    "preescolar": [
+     16,
+     0
+    ],
+    "matematicas": [
+     9,
+     0
+    ],
+    "primaria": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "villavicencio",
+   "entidad": "Secretaría de Educación de Villavicencio",
+   "departamento": "Meta",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_villavicencio_acuerdo-no-275.pdf",
+   "cargos": {
+    "primaria": [
+     55,
+     5
+    ],
+    "orientador": [
+     8,
+     1
+    ],
+    "tecnologia-e-informatica": [
+     8,
+     1
+    ],
+    "rector": [
+     2,
+     1
+    ],
+    "musica": [
+     2,
+     1
+    ],
+    "ciencias-naturales": [
+     7,
+     1
+    ],
+    "ingles": [
+     3,
+     1
+    ],
+    "ciencias-sociales": [
+     7,
+     1
+    ],
+    "preescolar": [
+     41,
+     0
+    ],
+    "danzas": [
+     2,
+     0
+    ],
+    "etica": [
+     3,
+     0
+    ],
+    "artes-plasticas": [
+     3,
+     0
+    ],
+    "religion": [
+     1,
+     0
+    ],
+    "matematicas": [
+     9,
+     0
+    ],
+    "educacion-fisica": [
+     6,
+     0
+    ],
+    "quimica": [
+     2,
+     0
+    ],
+    "lengua-castellana": [
+     6,
+     1
+    ],
+    "coordinador": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "yopal",
+   "entidad": "Secretaría de Educación de Yopal",
+   "departamento": "Casanare",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_yopal_acuerdono314.pdf",
+   "cargos": {
+    "tecnologia-e-informatica": [
+     9,
+     2
+    ],
+    "ciencias-naturales": [
+     9,
+     1
+    ],
+    "artes-plasticas": [
+     3,
+     1
+    ],
+    "musica": [
+     1,
+     1
+    ],
+    "ciencias-sociales": [
+     4,
+     1
+    ],
+    "ingles": [
+     4,
+     1
+    ],
+    "lengua-castellana": [
+     2,
+     1
+    ],
+    "orientador": [
+     27,
+     0
+    ],
+    "ciencias-economicas": [
+     2,
+     0
+    ],
+    "rector": [
+     5,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "preescolar": [
+     29,
+     0
+    ],
+    "educacion-fisica": [
+     4,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "coordinador": [
+     2,
+     0
+    ],
+    "primaria": [
+     8,
+     1
+    ]
+   }
+  },
+  {
+   "slug": "yumbo",
+   "entidad": "Secretaría de Educación de Yumbo",
+   "departamento": "Valle del Cauca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_yumbo_acuerdo-no.278.pdf",
+   "cargos": {
+    "lengua-castellana": [
+     2,
+     0
+    ],
+    "preescolar": [
+     4,
+     0
+    ],
+    "filosofia": [
+     1,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     4,
+     0
+    ],
+    "coordinador": [
+     4,
+     1
+    ],
+    "rector": [
+     2,
+     0
+    ],
+    "matematicas": [
+     3,
+     1
+    ],
+    "ingles": [
+     3,
+     1
+    ],
+    "quimica": [
+     5,
+     1
+    ],
+    "primaria": [
+     6,
+     0
+    ],
+    "orientador": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "zipaquira",
+   "entidad": "Secretaría de Educación de Zipaquirá",
+   "departamento": "Cundinamarca",
+   "tipo_etc": "municipio",
+   "acuerdo_url": "https://www.cnsc.gov.co/sites/default/files/2026-10/20261021_zipaquira_acuerdono.276.pdf",
+   "cargos": {
+    "ingles": [
+     4,
+     1
+    ],
+    "orientador": [
+     1,
+     1
+    ],
+    "ciencias-sociales": [
+     4,
+     2
+    ],
+    "lengua-castellana": [
+     1,
+     0
+    ],
+    "matematicas": [
+     1,
+     0
+    ],
+    "filosofia": [
+     2,
+     0
+    ],
+    "primaria": [
+     10,
+     0
+    ],
+    "preescolar": [
+     15,
+     0
+    ],
+    "fisica": [
+     1,
+     0
+    ],
+    "ciencias-naturales": [
+     1,
+     0
+    ],
+    "danzas": [
+     1,
+     0
+    ],
+    "tecnologia-e-informatica": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "slug": "colegio-de-boyaca",
+   "entidad": "Colegio de Boyacá",
+   "departamento": "Boyacá",
+   "tipo_etc": "colegio",
+   "acuerdo_url": null,
+   "cargos": {
+    "tecnologia-e-informatica": [
+     1,
+     2
+    ],
+    "orientador": [
+     4,
+     2
+    ],
+    "matematicas": [
+     6,
+     0
+    ],
+    "ciencias-sociales": [
+     6,
+     0
+    ],
+    "ingles": [
+     4,
+     0
+    ],
+    "fisica": [
+     3,
+     0
+    ],
+    "ciencias-naturales": [
+     5,
+     0
+    ],
+    "lengua-castellana": [
+     8,
+     0
+    ],
+    "filosofia": [
+     2,
+     0
+    ],
+    "educacion-fisica": [
+     3,
+     0
+    ],
+    "preescolar": [
+     1,
+     0
+    ],
+    "primaria": [
+     3,
+     0
+    ],
+    "artes-plasticas": [
+     1,
+     0
+    ],
+    "etica": [
+     1,
+     0
+    ],
+    "coordinador": [
+     1,
+     0
+    ]
+   }
+  }
+ ]
+}

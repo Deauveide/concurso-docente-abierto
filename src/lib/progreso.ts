@@ -156,6 +156,38 @@ export function limpiarTarjetas(crudo: unknown): Record<string, RegistroTarjeta>
   return validos;
 }
 
+export interface DatosProgreso {
+  intentos: readonly Intento[];
+  tarjetas: Readonly<Record<string, RegistroTarjeta>>;
+  diagnosticos: readonly ResultadoDiagnostico[];
+}
+
+/** Une sin repetir y en orden de tiempo. */
+function unir<T extends { instante: number }>(a: readonly T[], b: readonly T[], clave: (x: T) => string): T[] {
+  const porClave = new Map([...b, ...a].map((x) => [clave(x), x]));
+  return [...porClave.values()].sort((x, y) => x.instante - y.instante);
+}
+
+const claveIntento = (i: Intento) => [i.preguntaId, i.instante, i.modo, i.sesion ?? ''].join('|');
+
+/** El momento del último repaso: la fecha más reciente del estado, sin contar cuándo vence. */
+function ultimoRepaso({ estado }: RegistroTarjeta): number {
+  const fechas = Object.entries(estado).flatMap(([k, v]) => (k !== 'dueAt' && v instanceof Date ? [v.getTime()] : []));
+  return Math.max(0, ...fechas);
+}
+
+function unirTarjetas(
+  a: Readonly<Record<string, RegistroTarjeta>>,
+  b: Readonly<Record<string, RegistroTarjeta>>
+): Record<string, RegistroTarjeta> {
+  const unidas = { ...a };
+  for (const [id, r] of Object.entries(b)) {
+    const actual = unidas[id];
+    if (!actual || ultimoRepaso(r) > ultimoRepaso(actual)) unidas[id] = r;
+  }
+  return unidas;
+}
+
 export interface AlmacenProgreso {
   readonly persistente: boolean;
   intentos(): readonly Intento[];
@@ -164,6 +196,8 @@ export interface AlmacenProgreso {
   registrarIntentos(nuevos: readonly Intento[]): Promise<void>;
   registrarDiagnostico(resultado: ResultadoDiagnostico): Promise<void>;
   guardarTarjeta(id: string, registro: RegistroTarjeta): Promise<void>;
+  /** Une el progreso de un respaldo con el de este dispositivo, sin duplicar ni borrar nada. */
+  combinar(otro: DatosProgreso): Promise<void>;
   borrarTodo(): Promise<void>;
 }
 
@@ -264,6 +298,23 @@ export async function abrirProgreso(opciones?: {
             ...limpiarTarjetas(anterior),
             [id]: registro,
           }));
+        } catch {
+          persistente = false;
+          respaldo = respaldoMemoria();
+        }
+      }
+    },
+    async combinar(otro: DatosProgreso): Promise<void> {
+      const unirIntentos = (x: readonly Intento[]) => unir(x, otro.intentos, claveIntento);
+      const unirDiagnosticos = (x: readonly ResultadoDiagnostico[]) => unir(x, otro.diagnosticos, (d) => d.sesion);
+      intentosMemoria = unirIntentos(intentosMemoria);
+      tarjetasMemoria = unirTarjetas(tarjetasMemoria, otro.tarjetas);
+      diagnosticosMemoria = unirDiagnosticos(diagnosticosMemoria);
+      if (persistente) {
+        try {
+          await respaldo.actualizar(CLAVES_PROGRESO.intentos, (x) => unirIntentos(limpiarIntentos(x)));
+          await respaldo.actualizar(CLAVES_PROGRESO.tarjetas, (x) => unirTarjetas(limpiarTarjetas(x), otro.tarjetas));
+          await respaldo.actualizar(CLAVES_PROGRESO.diagnosticos, (x) => unirDiagnosticos(limpiarDiagnosticos(x)));
         } catch {
           persistente = false;
           respaldo = respaldoMemoria();

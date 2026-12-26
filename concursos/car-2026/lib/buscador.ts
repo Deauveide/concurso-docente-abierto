@@ -1,5 +1,5 @@
 import { clave } from '../../../scripts/opec-car/leer-requisito.mjs';
-import { slugCorporacion, type EmpleoIndice, type NbcLeido, type OpcionRequisito } from './opec';
+import { slugCorporacion, type EmpleoIndice, type NbcLeido, type NivelEstudio, type OpcionRequisito } from './opec';
 
 /** Los filtros del buscador. `corporacion` es el slug de `slugCorporacion` (el de `#corporacion=cvc`). */
 export interface FiltroEmpleos {
@@ -162,14 +162,15 @@ export interface Coincidencia {
  * coincidencias parciales, por sinónimo o por título. Cada coincidencia trae todas las rutas (opción × NBC leído)
  * que llevan a ese NBC; las opciones `revisar-en-simo` no aportan rutas. Un empleo sin coincidencia que tenga
  * alguna opción `revisar-en-simo` va a `porRevisar`. Las equivalencias no se usan. Con `CLAVE_BACHILLERATO`, coincide
- * la opción leída que pide bachillerato, con las mismas reglas.
+ * la opción leída que pide bachillerato, con las mismas reglas. Con varias claves (las de `clavesHermanas`), coincide
+ * cualquiera de ellas y el empleo sale una sola vez.
  */
 export function buscarPorNbc(
   empleos: EmpleoIndice[],
-  claveNbc: string,
+  claveNbc: string | string[],
   filtro: FiltroEmpleos,
 ): { coincidencias: Coincidencia[]; porRevisar: EmpleoIndice[] } {
-  const k = clave(claveNbc);
+  const claves = [...new Set([claveNbc].flat().map(clave))];
   const coincidencias: Coincidencia[] = [];
   const porRevisar: EmpleoIndice[] = [];
   for (const e of empleos) {
@@ -177,12 +178,67 @@ export function buscarPorNbc(
     const rutas: RutaNbc[] = [];
     for (const o of e.opciones) {
       if (o.lectura.estado !== 'leido') continue;
-      for (const n of nbcDeLaOpcion(o, k)) rutas.push({ opcion: o, nbc: n, requisitoAdicional: o.lectura.requisitoAdicional });
+      for (const n of claves.flatMap((k) => nbcDeLaOpcion(o, k))) rutas.push({ opcion: o, nbc: n, requisitoAdicional: o.lectura.requisitoAdicional });
     }
     if (rutas.length > 0) coincidencias.push({ empleo: e, rutas });
     else if (e.opciones.some((o) => o.lectura.estado === 'revisar-en-simo')) porRevisar.push(e);
   }
   return { coincidencias, porRevisar };
+}
+
+/** Lo que la persona dice de su título; `null` no filtra. */
+export interface MiFormacion {
+  nivel: NivelEstudio | null;
+  /** Una disciplina del núcleo, tal como la escribe SIMO («ARQUITECTURA»). */
+  disciplina: string | null;
+}
+
+/**
+ * Deja las rutas que admiten la formación: el mismo nivel y, si la ruta restringe disciplinas, la suya. Un empleo
+ * que nombra el núcleo pero solo para otra disciplina (o para una carrera técnica) no le sirve y sale de la lista.
+ */
+export function segunFormacion(coincidencias: Coincidencia[], f: MiFormacion): Coincidencia[] {
+  return coincidencias
+    .map((c) => ({
+      ...c,
+      rutas: c.rutas.filter(
+        ({ nbc }) =>
+          (f.nivel === null || nbc.nivel === f.nivel) &&
+          (f.disciplina === null || nbc.disciplinas.length === 0 || nbc.disciplinas.includes(f.disciplina)),
+      ),
+    }))
+    .filter((c) => c.rutas.length > 0);
+}
+
+/** Los empleos de una búsqueda, reunidos por corporación. */
+export interface LugarEmpleos {
+  corporacion: string;
+  departamentos: string[];
+  municipios: string[];
+  empleos: number;
+  /** Vacantes abiertas, sin las reservadas. */
+  abiertas: number;
+  /** Vacantes reservadas para personas con discapacidad. */
+  reservadas: number;
+}
+
+/** En qué lugares están unos empleos: una fila por corporación, de más a menos vacantes abiertas. */
+export function lugaresDe(empleos: EmpleoIndice[]): LugarEmpleos[] {
+  const porCorporacion = new Map<string, EmpleoIndice[]>();
+  for (const e of empleos) porCorporacion.set(e.corporacion, [...(porCorporacion.get(e.corporacion) ?? []), e]);
+  const unicos = (valores: string[]) => [...new Set(valores)].sort((a, b) => a.localeCompare(b, 'es'));
+  const suma = (lista: EmpleoIndice[], modalidad: EmpleoIndice['modalidad']) =>
+    lista.filter((e) => e.modalidad === modalidad).reduce((s, e) => s + e.vacantes, 0);
+  return [...porCorporacion]
+    .map(([corporacion, lista]) => ({
+      corporacion,
+      departamentos: unicos(lista.flatMap((e) => e.departamentos)),
+      municipios: unicos(lista.flatMap((e) => e.municipios)),
+      empleos: lista.length,
+      abiertas: suma(lista, 'abierto'),
+      reservadas: suma(lista, 'abierto-discapacidad'),
+    }))
+    .sort((a, b) => b.abiertas - a.abiertas || a.corporacion.localeCompare(b.corporacion, 'es'));
 }
 
 const UMBRAL_DIAS = 30;

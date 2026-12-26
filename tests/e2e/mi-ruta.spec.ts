@@ -328,3 +328,22 @@ test.describe('Mi ruta sin javascript', () => {
     expect(await page.content()).toContain('Mi ruta necesita JavaScript');
   });
 });
+
+test('la copia del progreso pasa a otro dispositivo, sin borrar lo que haya', async ({ page, browser, baseURL }) => {
+  await sembrarRitmo(page, 'pedagogico', 60_000);
+  const descarga = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Guardar una copia' }).click();
+  const archivo = await (await descarga).path();
+
+  const otro = await browser.newContext({ baseURL });
+  const pagina = await otro.newPage();
+  await abrir(pagina);
+  await expect(pagina.getByText('Sin datos todavía').first()).toBeVisible();
+  await pagina.getByLabel('Cargar una copia').setInputFiles({ name: 'foto.json', mimeType: 'application/json', buffer: Buffer.from('{}') });
+  await expect(pagina.getByText('Ese archivo no es una copia de tu progreso.')).toBeVisible();
+  await pagina.getByLabel('Cargar una copia').setInputFiles(archivo);
+  await expect(pagina.getByText('Copia cargada: 6 respuestas nuevas.')).toBeVisible();
+  await pagina.reload();
+  await expect(pagina.locator('.lista-dominio')).toContainText('100 %');
+  await otro.close();
+});

@@ -70,8 +70,22 @@ test.describe('buscador de empleos CAR', () => {
       const n = await resultados(page).count();
       expect(n).toBeGreaterThan(0);
       for (let i = 0; i < n; i++) await expect(resultados(page).nth(i)).toContainText(/Coincide por: (requisito principal|alternativa \d+)/);
-      await expect(page.getByRole('button', { name: 'Ver los empleos de «ARQUITECTURA»' })).toBeVisible();
+      await expect(page.getByText('SIMO también usa «ARQUITECTURA», un nombre casi igual: los resultados incluyen los dos.')).toBeVisible();
+      await expect(page.locator('tr[data-corporacion="cvc"]')).toContainText('Tuluá');
       await sinViolaciones(page);
+    });
+
+    test('«Tu formación» quita los empleos que solo admiten otra carrera', async ({ page }) => {
+      await page.goto(`${EMPLEOS}#corporacion=corpocaldas`);
+      await listo(page);
+      await elegirNbc(page, 'Arquitecto', 'ARQUITECTURA Y AFINES');
+      expect(await opecs(page)).toEqual([251174, 251188]);
+      // En pantalla ancha los campos quedan legibles, no apretados en una columna.
+      expect((await page.getByLabel('Tu carrera').boundingBox())!.width).toBeGreaterThan(200);
+      await page.getByLabel('Tu carrera').selectOption('ARQUITECTURA');
+      await page.getByLabel('Tipo de carrera').selectOption('profesional');
+      await expect(resultados(page)).toHaveCount(1);
+      expect(await opecs(page)).toEqual([251174]);
     });
 
     test('el combobox se maneja con flechas, Enter y Escape', async ({ page }) => {
@@ -106,19 +120,13 @@ test.describe('buscador de empleos CAR', () => {
       await expect(resultados(page)).toHaveCount(0);
 
       await elegirNbc(page, 'Arquitecto', 'ARQUITECTURA Y AFINES');
-      await expect(resultados(page)).toHaveCount(4);
-      const primeras = await opecs(page);
-      const vacantesA = await resultados(page).evaluateAll((els) => els.reduce((s, e) => s + Number(e.getAttribute('data-vacantes')), 0));
+      await expect(resultados(page)).toHaveCount(6);
+      const encontradas = await opecs(page);
+      const vacantes = await resultados(page).evaluateAll((els) => els.reduce((s, e) => s + Number(e.getAttribute('data-vacantes')), 0));
 
-      await page.getByRole('button', { name: 'Ver los empleos de «ARQUITECTURA»' }).click();
-      await expect(combobox(page)).toHaveValue('ARQUITECTURA');
-      await expect(resultados(page)).toHaveCount(2);
-      const segundas = await opecs(page);
-      const vacantesB = await resultados(page).evaluateAll((els) => els.reduce((s, e) => s + Number(e.getAttribute('data-vacantes')), 0));
-
-      expect([...primeras, ...segundas].sort()).toEqual([251069, 251071, 251073, 251074, 251091, 251113]);
-      expect(vacantesA + vacantesB).toBe(29);
-      await expect(page.getByRole('status').filter({ hasText: '2 empleos' })).toContainText('19 vacantes');
+      expect(encontradas.sort()).toEqual([251069, 251071, 251073, 251074, 251091, 251113]);
+      expect(vacantes).toBe(29);
+      await expect(page.getByRole('status').filter({ hasText: '6 empleos' })).toContainText('29 vacantes');
     });
 
     test('la portada lleva a la CVC y a todas las corporaciones, que quita el filtro guardado', async ({ page }) => {
@@ -209,7 +217,7 @@ test.describe('buscador de empleos CAR', () => {
 
       await ficha.getByRole('link', { name: 'Volver a los resultados' }).click();
       await expect(page.locator('[data-opec="251069"]')).toBeVisible();
-      await expect(resultados(page)).toHaveCount(4);
+      await expect(resultados(page)).toHaveCount(6);
     });
 
     test('una ficha abierta desde la dirección, sin haber buscado', async ({ page }) => {
@@ -283,7 +291,7 @@ test.describe('buscador de empleos CAR', () => {
     await page.goto(`${EMPLEOS}#corporacion=cvc`);
     await listo(page);
     await elegirNbc(page, 'Arquitecto', 'ARQUITECTURA Y AFINES');
-    await expect(resultados(page)).toHaveCount(4);
+    await expect(resultados(page)).toHaveCount(6);
     await page.locator('[data-opec="251069"]').getByRole('link', { name: /Ver la ficha/ }).click();
     const ficha = page.getByRole('region', { name: /OPEC 251069/ });
     await expect(ficha.locator('.proposito')).not.toBeEmpty();

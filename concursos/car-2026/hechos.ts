@@ -255,12 +255,12 @@ export const HECHOS_CAR: HechosCar = {
       estado: 'aplazadas',
       texto:
         'La CNSC aplazó la etapa de adquisición de derechos de participación e inscripciones hasta que se levanten las medidas temporales del Decreto Legislativo 1384 de 2026. Según su aviso del 16 de septiembre de 2026, la vigencia de ese decreto se extiende hasta el 31 de diciembre de 2026.',
-      consultadoEn: '2026-12-07',
+      consultadoEn: '2026-12-25',
     },
     cita: 'Res. CNSC 10567 de 2026, art. 2: «Aplazar la etapa de "Adquisición de Derechos de Participación e Inscripciones"»; aviso del 16 de septiembre de 2026: «queda aplazada hasta tanto se levanten las medidas temporales».',
     fuentes: ['resolucion-10567-2026', 'avisos-car-cnsc'],
     verificado: true,
-    nota: 'El aplazamiento cubre el numeral 2 del art. 3 de los acuerdos, que incluye el ascenso (2.1). Las fechas de ascenso del aviso del 8 de septiembre (21 de septiembre a 1 de octubre de 2026) son anteriores a la resolución. Al 2026-12-07 la CNSC no ha publicado fechas nuevas: el último aviso de la sección Avisos informativos sigue siendo el del 16 de septiembre de 2026.',
+    nota: 'El aplazamiento cubre el numeral 2 del art. 3 de los acuerdos, que incluye el ascenso (2.1). Las fechas de ascenso del aviso del 8 de septiembre (21 de septiembre a 1 de octubre de 2026) son anteriores a la resolución. Al 2026-12-25 la CNSC no ha publicado fechas nuevas: el último aviso de la sección Avisos informativos sigue siendo el del 16 de septiembre de 2026.',
   },
   inscripcionUnSoloEmpleo: {
     valor: true,

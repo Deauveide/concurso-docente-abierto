@@ -1,5 +1,5 @@
 {
- "consultado_en": "2026-12-07",
+ "consultado_en": "2026-12-25",
  "fuente": "simo-opec-car-2026",
  "api": "https://simo.cnsc.gov.co/empleos/ofertaPublica/?search_convocatoria=1769658648",
  "convocatorias": [
@@ -7461,166 +7461,6 @@
     {
      "origen": "alternativa",
      "indice": 1,
-     "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: DERECHO Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ADMINISTRATIVA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRONOMICA, PECUARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA CIVIL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE MINAS, METALURGIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA MECANICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA QUIMICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: AGRONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: CONTADURIA PUBLICA.",
-     "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
-     "otros": null,
-     "lectura": {
-      "estado": "leido",
-      "bachillerato": null,
-      "nbc": [
-       {
-        "nombre": "ADMINISTRACION",
-        "clave": "ADMINISTRACION",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "ECONOMIA",
-        "clave": "ECONOMIA",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "DERECHO Y AFINES",
-        "clave": "DERECHO Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA ADMINISTRATIVA Y AFINES",
-        "clave": "INGENIERIA ADMINISTRATIVA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
-        "clave": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
-        "clave": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AGRONOMICA, PECUARIA Y AFINES",
-        "clave": "INGENIERIA AGRONOMICA, PECUARIA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA CIVIL Y AFINES",
-        "clave": "INGENIERIA CIVIL Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA DE MINAS, METALURGIA Y AFINES",
-        "clave": "INGENIERIA DE MINAS, METALURGIA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES",
-        "clave": "INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA ELECTRICA Y AFINES",
-        "clave": "INGENIERIA ELECTRICA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES",
-        "clave": "INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA INDUSTRIAL Y AFINES",
-        "clave": "INGENIERIA INDUSTRIAL Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA MECANICA Y AFINES",
-        "clave": "INGENIERIA MECANICA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA QUIMICA Y AFINES",
-        "clave": "INGENIERIA QUIMICA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "AGRONOMIA",
-        "clave": "AGRONOMIA",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "CONTADURIA PUBLICA",
-        "clave": "CONTADURIA PUBLICA",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       }
-      ],
-      "requisitoAdicional": null
-     },
-     "experienciaMeses": 12,
-     "tipoExperiencia": null
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
      "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: DERECHO Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ADMINISTRATIVA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGRONOMICA, PECUARIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA CIVIL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA DE MINAS, METALURGIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ELECTRICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA MECANICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA QUIMICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: AGRONOMIA.",
      "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
      "otros": null,
@@ -7769,6 +7609,166 @@
         "clave": "AGRONOMIA",
         "disciplinas": [],
         "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       }
+      ],
+      "requisitoAdicional": null
+     },
+     "experienciaMeses": 12,
+     "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
+     "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: DERECHO Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ADMINISTRATIVA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRONOMICA, PECUARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA CIVIL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE MINAS, METALURGIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA MECANICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA QUIMICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: AGRONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: CONTADURIA PUBLICA.",
+     "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
+     "otros": null,
+     "lectura": {
+      "estado": "leido",
+      "bachillerato": null,
+      "nbc": [
+       {
+        "nombre": "ADMINISTRACION",
+        "clave": "ADMINISTRACION",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "ECONOMIA",
+        "clave": "ECONOMIA",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "DERECHO Y AFINES",
+        "clave": "DERECHO Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA ADMINISTRATIVA Y AFINES",
+        "clave": "INGENIERIA ADMINISTRATIVA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
+        "clave": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
+        "clave": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AGRONOMICA, PECUARIA Y AFINES",
+        "clave": "INGENIERIA AGRONOMICA, PECUARIA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA CIVIL Y AFINES",
+        "clave": "INGENIERIA CIVIL Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA DE MINAS, METALURGIA Y AFINES",
+        "clave": "INGENIERIA DE MINAS, METALURGIA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES",
+        "clave": "INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA ELECTRICA Y AFINES",
+        "clave": "INGENIERIA ELECTRICA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES",
+        "clave": "INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA INDUSTRIAL Y AFINES",
+        "clave": "INGENIERIA INDUSTRIAL Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA MECANICA Y AFINES",
+        "clave": "INGENIERIA MECANICA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA QUIMICA Y AFINES",
+        "clave": "INGENIERIA QUIMICA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "AGRONOMIA",
+        "clave": "AGRONOMIA",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "CONTADURIA PUBLICA",
+        "clave": "CONTADURIA PUBLICA",
+        "disciplinas": [],
+        "nivel": "profesional",
         "forma": "aprobacion-anios",
         "anios": 3
        }
@@ -8347,6 +8347,19 @@
     {
      "origen": "alternativa",
      "indice": 1,
+     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: DERECHO Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ADMINISTRATIVA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA CIVIL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA DE MINAS, METALURGIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ELECTRICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA INDUSTRIAL Y AFINES ,Y, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGRONOMICA, PECUARIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA MECANICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA QUIMICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: AGRONOMIA.",
+     "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
+     "otros": null,
+     "lectura": {
+      "estado": "revisar-en-simo",
+      "motivo": "redacción fuera del patrón: «Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA INDUSTRIAL Y AFINES ,Y, Aprobación de Tres(3) Años de TE…»"
+     },
+     "experienciaMeses": 12,
+     "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
      "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRONOMICA, PECUARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA MECANICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA QUIMICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: DERECHO Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ADMINISTRATIVA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: AGRONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA CIVIL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE MINAS, METALURGIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES.",
      "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
      "otros": null,
@@ -8500,19 +8513,6 @@
        }
       ],
       "requisitoAdicional": null
-     },
-     "experienciaMeses": 12,
-     "tipoExperiencia": null
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
-     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: DERECHO Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ADMINISTRATIVA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA CIVIL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA DE MINAS, METALURGIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ELECTRICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA INDUSTRIAL Y AFINES ,Y, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGRONOMICA, PECUARIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA MECANICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA QUIMICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: AGRONOMIA.",
-     "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
-     "otros": null,
-     "lectura": {
-      "estado": "revisar-en-simo",
-      "motivo": "redacción fuera del patrón: «Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA INDUSTRIAL Y AFINES ,Y, Aprobación de Tres(3) Años de TE…»"
      },
      "experienciaMeses": 12,
      "tipoExperiencia": null
@@ -9725,46 +9725,6 @@
     {
      "origen": "alternativa",
      "indice": 1,
-     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION.",
-     "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
-     "otros": null,
-     "lectura": {
-      "estado": "leido",
-      "bachillerato": null,
-      "nbc": [
-       {
-        "nombre": "CONTADURIA PUBLICA",
-        "clave": "CONTADURIA PUBLICA",
-        "disciplinas": [],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "ECONOMIA",
-        "clave": "ECONOMIA",
-        "disciplinas": [],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "ADMINISTRACION",
-        "clave": "ADMINISTRACION",
-        "disciplinas": [],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       }
-      ],
-      "requisitoAdicional": null
-     },
-     "experienciaMeses": 6,
-     "tipoExperiencia": null
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
      "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA.",
      "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
      "otros": null,
@@ -9793,6 +9753,46 @@
         "clave": "ECONOMIA",
         "disciplinas": [],
         "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       }
+      ],
+      "requisitoAdicional": null
+     },
+     "experienciaMeses": 6,
+     "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
+     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION.",
+     "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
+     "otros": null,
+     "lectura": {
+      "estado": "leido",
+      "bachillerato": null,
+      "nbc": [
+       {
+        "nombre": "CONTADURIA PUBLICA",
+        "clave": "CONTADURIA PUBLICA",
+        "disciplinas": [],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "ECONOMIA",
+        "clave": "ECONOMIA",
+        "disciplinas": [],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "ADMINISTRACION",
+        "clave": "ADMINISTRACION",
+        "disciplinas": [],
+        "nivel": "tecnologico",
         "forma": "aprobacion-anios",
         "anios": 3
        }
@@ -9977,166 +9977,6 @@
     {
      "origen": "alternativa",
      "indice": 1,
-     "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: DERECHO Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ADMINISTRATIVA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRONOMICA, PECUARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA CIVIL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE MINAS, METALURGIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA MECANICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA QUIMICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: AGRONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: CONTADURIA PUBLICA.",
-     "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
-     "otros": null,
-     "lectura": {
-      "estado": "leido",
-      "bachillerato": null,
-      "nbc": [
-       {
-        "nombre": "ADMINISTRACION",
-        "clave": "ADMINISTRACION",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "ECONOMIA",
-        "clave": "ECONOMIA",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "DERECHO Y AFINES",
-        "clave": "DERECHO Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA ADMINISTRATIVA Y AFINES",
-        "clave": "INGENIERIA ADMINISTRATIVA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
-        "clave": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
-        "clave": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AGRONOMICA, PECUARIA Y AFINES",
-        "clave": "INGENIERIA AGRONOMICA, PECUARIA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA CIVIL Y AFINES",
-        "clave": "INGENIERIA CIVIL Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA DE MINAS, METALURGIA Y AFINES",
-        "clave": "INGENIERIA DE MINAS, METALURGIA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES",
-        "clave": "INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA ELECTRICA Y AFINES",
-        "clave": "INGENIERIA ELECTRICA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES",
-        "clave": "INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA INDUSTRIAL Y AFINES",
-        "clave": "INGENIERIA INDUSTRIAL Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA MECANICA Y AFINES",
-        "clave": "INGENIERIA MECANICA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA QUIMICA Y AFINES",
-        "clave": "INGENIERIA QUIMICA Y AFINES",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "AGRONOMIA",
-        "clave": "AGRONOMIA",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "CONTADURIA PUBLICA",
-        "clave": "CONTADURIA PUBLICA",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       }
-      ],
-      "requisitoAdicional": null
-     },
-     "experienciaMeses": 12,
-     "tipoExperiencia": null
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
      "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: DERECHO Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ADMINISTRATIVA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGRONOMICA, PECUARIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA CIVIL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA DE MINAS, METALURGIA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ELECTRICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA MECANICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA QUIMICA Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: AGRONOMIA.",
      "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
      "otros": null,
@@ -10285,6 +10125,166 @@
         "clave": "AGRONOMIA",
         "disciplinas": [],
         "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       }
+      ],
+      "requisitoAdicional": null
+     },
+     "experienciaMeses": 12,
+     "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
+     "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: DERECHO Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ADMINISTRATIVA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRONOMICA, PECUARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA CIVIL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE MINAS, METALURGIA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA MECANICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA QUIMICA Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: AGRONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: CONTADURIA PUBLICA.",
+     "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
+     "otros": null,
+     "lectura": {
+      "estado": "leido",
+      "bachillerato": null,
+      "nbc": [
+       {
+        "nombre": "ADMINISTRACION",
+        "clave": "ADMINISTRACION",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "ECONOMIA",
+        "clave": "ECONOMIA",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "DERECHO Y AFINES",
+        "clave": "DERECHO Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA ADMINISTRATIVA Y AFINES",
+        "clave": "INGENIERIA ADMINISTRATIVA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
+        "clave": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
+        "clave": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AGRONOMICA, PECUARIA Y AFINES",
+        "clave": "INGENIERIA AGRONOMICA, PECUARIA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA CIVIL Y AFINES",
+        "clave": "INGENIERIA CIVIL Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA DE MINAS, METALURGIA Y AFINES",
+        "clave": "INGENIERIA DE MINAS, METALURGIA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES",
+        "clave": "INGENIERIA DE SISTEMAS, TELEMATICA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA ELECTRICA Y AFINES",
+        "clave": "INGENIERIA ELECTRICA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES",
+        "clave": "INGENIERIA ELECTRONICA, TELECOMUNICACIONES Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA INDUSTRIAL Y AFINES",
+        "clave": "INGENIERIA INDUSTRIAL Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA MECANICA Y AFINES",
+        "clave": "INGENIERIA MECANICA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA QUIMICA Y AFINES",
+        "clave": "INGENIERIA QUIMICA Y AFINES",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "AGRONOMIA",
+        "clave": "AGRONOMIA",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "CONTADURIA PUBLICA",
+        "clave": "CONTADURIA PUBLICA",
+        "disciplinas": [],
+        "nivel": "profesional",
         "forma": "aprobacion-anios",
         "anios": 3
        }
@@ -14574,19 +14574,6 @@
     {
      "origen": "alternativa",
      "indice": 1,
-     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: BIBLIOTECOLOGIA, OTROS DE CIENCIAS SOCIALES Y HUMANAS ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,Y, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA.",
-     "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
-     "otros": null,
-     "lectura": {
-      "estado": "revisar-en-simo",
-      "motivo": "redacción fuera del patrón: «Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,Y, Aprobación de Tres(3) Años de TECNOLOGICA en NBC…»"
-     },
-     "experienciaMeses": 6,
-     "tipoExperiencia": null
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
      "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: BIBLIOTECOLOGIA, OTROS DE CIENCIAS SOCIALES Y HUMANAS ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION.",
      "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
      "otros": null,
@@ -14628,6 +14615,19 @@
        }
       ],
       "requisitoAdicional": null
+     },
+     "experienciaMeses": 6,
+     "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
+     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: BIBLIOTECOLOGIA, OTROS DE CIENCIAS SOCIALES Y HUMANAS ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA INDUSTRIAL Y AFINES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,Y, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA.",
+     "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
+     "otros": null,
+     "lectura": {
+      "estado": "revisar-en-simo",
+      "motivo": "redacción fuera del patrón: «Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,Y, Aprobación de Tres(3) Años de TECNOLOGICA en NBC…»"
      },
      "experienciaMeses": 6,
      "tipoExperiencia": null
@@ -15478,46 +15478,6 @@
     {
      "origen": "alternativa",
      "indice": 1,
-     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA.",
-     "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
-     "otros": null,
-     "lectura": {
-      "estado": "leido",
-      "bachillerato": null,
-      "nbc": [
-       {
-        "nombre": "ADMINISTRACION",
-        "clave": "ADMINISTRACION",
-        "disciplinas": [],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "CONTADURIA PUBLICA",
-        "clave": "CONTADURIA PUBLICA",
-        "disciplinas": [],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "ECONOMIA",
-        "clave": "ECONOMIA",
-        "disciplinas": [],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       }
-      ],
-      "requisitoAdicional": null
-     },
-     "experienciaMeses": 6,
-     "tipoExperiencia": null
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
      "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA.",
      "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
      "otros": null,
@@ -15546,6 +15506,46 @@
         "clave": "ECONOMIA",
         "disciplinas": [],
         "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       }
+      ],
+      "requisitoAdicional": null
+     },
+     "experienciaMeses": 6,
+     "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
+     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA.",
+     "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
+     "otros": null,
+     "lectura": {
+      "estado": "leido",
+      "bachillerato": null,
+      "nbc": [
+       {
+        "nombre": "ADMINISTRACION",
+        "clave": "ADMINISTRACION",
+        "disciplinas": [],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "CONTADURIA PUBLICA",
+        "clave": "CONTADURIA PUBLICA",
+        "disciplinas": [],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "ECONOMIA",
+        "clave": "ECONOMIA",
+        "disciplinas": [],
+        "nivel": "tecnologico",
         "forma": "aprobacion-anios",
         "anios": 3
        }
@@ -20132,46 +20132,6 @@
     {
      "origen": "alternativa",
      "indice": 1,
-     "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA.",
-     "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
-     "otros": null,
-     "lectura": {
-      "estado": "leido",
-      "bachillerato": null,
-      "nbc": [
-       {
-        "nombre": "ADMINISTRACION",
-        "clave": "ADMINISTRACION",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "CONTADURIA PUBLICA",
-        "clave": "CONTADURIA PUBLICA",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "ECONOMIA",
-        "clave": "ECONOMIA",
-        "disciplinas": [],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       }
-      ],
-      "requisitoAdicional": null
-     },
-     "experienciaMeses": 6,
-     "tipoExperiencia": null
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
      "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ECONOMIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION.",
      "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
      "otros": null,
@@ -20200,6 +20160,46 @@
         "clave": "ADMINISTRACION",
         "disciplinas": [],
         "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       }
+      ],
+      "requisitoAdicional": null
+     },
+     "experienciaMeses": 6,
+     "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
+     "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: CONTADURIA PUBLICA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ECONOMIA.",
+     "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
+     "otros": null,
+     "lectura": {
+      "estado": "leido",
+      "bachillerato": null,
+      "nbc": [
+       {
+        "nombre": "ADMINISTRACION",
+        "clave": "ADMINISTRACION",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "CONTADURIA PUBLICA",
+        "clave": "CONTADURIA PUBLICA",
+        "disciplinas": [],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "ECONOMIA",
+        "clave": "ECONOMIA",
+        "disciplinas": [],
+        "nivel": "profesional",
         "forma": "aprobacion-anios",
         "anios": 3
        }
@@ -26508,6 +26508,94 @@
     {
      "origen": "alternativa",
      "indice": 1,
+     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: QUIMICA Y AFINES Disciplina Académica: TECNOLOGIA EN QUIMICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: BIOLOGIA, MICROBIOLOGIA Y AFINES Disciplina Académica: TECNOLOGIA EN GESTION AMBIENTAL ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION Disciplina Académica: TECNOLOGIA EN GESTION AMBIENTAL , TECNOLOGIA EN GESTION AGROINDUSTRIAL , TECNOLOGIA EN ADMINISTRACION AGROPECUARIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: MEDICINA VETERINARIA Disciplina Académica: TECNOLOGIA VETERINARIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ARQUITECTURA Disciplina Académica: TECNOLOGIA EN SISTEMAS DE INFORMACION ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: AGRONOMIA Disciplina Académica: TECNOLOGIA EN GESTION AGROINDUSTRIAL ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: GEOLOGIA, OTROS PROGRAMAS DE CIENCIAS NATURALES Disciplina Académica: GEOTECNOLOGIA.",
+     "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
+     "otros": null,
+     "lectura": {
+      "estado": "leido",
+      "bachillerato": null,
+      "nbc": [
+       {
+        "nombre": "QUIMICA Y AFINES",
+        "clave": "QUIMICA Y AFINES",
+        "disciplinas": [
+         "TECNOLOGIA EN QUIMICA"
+        ],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "BIOLOGIA, MICROBIOLOGIA Y AFINES",
+        "clave": "BIOLOGIA, MICROBIOLOGIA Y AFINES",
+        "disciplinas": [
+         "TECNOLOGIA EN GESTION AMBIENTAL"
+        ],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "ADMINISTRACION",
+        "clave": "ADMINISTRACION",
+        "disciplinas": [
+         "TECNOLOGIA EN GESTION AMBIENTAL",
+         "TECNOLOGIA EN GESTION AGROINDUSTRIAL",
+         "TECNOLOGIA EN ADMINISTRACION AGROPECUARIA"
+        ],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "MEDICINA VETERINARIA",
+        "clave": "MEDICINA VETERINARIA",
+        "disciplinas": [
+         "TECNOLOGIA VETERINARIA"
+        ],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "ARQUITECTURA",
+        "clave": "ARQUITECTURA",
+        "disciplinas": [
+         "TECNOLOGIA EN SISTEMAS DE INFORMACION"
+        ],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "AGRONOMIA",
+        "clave": "AGRONOMIA",
+        "disciplinas": [
+         "TECNOLOGIA EN GESTION AGROINDUSTRIAL"
+        ],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "GEOLOGIA, OTROS PROGRAMAS DE CIENCIAS NATURALES",
+        "clave": "GEOLOGIA, OTROS PROGRAMAS DE CIENCIAS NATURALES",
+        "disciplinas": [
+         "GEOTECNOLOGIA"
+        ],
+        "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       }
+      ],
+      "requisitoAdicional": null
+     },
+     "experienciaMeses": 12,
+     "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
      "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: AGRONOMIA Disciplina Académica: AGRONOMIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: MEDICINA VETERINARIA Disciplina Académica: MEDICINA VETERINARIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: GEOLOGIA, OTROS PROGRAMAS DE CIENCIAS NATURALES Disciplina Académica: GEOLOGIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: BIOLOGIA, MICROBIOLOGIA Y AFINES Disciplina Académica: BIOLOGIA , MICROBIOLOGIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ADMINISTRACION Disciplina Académica: ADMINISTRACION AGROINDUSTRIAL , ADMINISTRACION AGROPECUARIA , ADMINISTRACION AMBIENTAL ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: ARQUITECTURA Y AFINES Disciplina Académica: ARQUITECTURA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: QUIMICA Y AFINES Disciplina Académica: QUIMICA.",
      "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
      "otros": null,
@@ -26585,94 +26673,6 @@
          "QUIMICA"
         ],
         "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       }
-      ],
-      "requisitoAdicional": null
-     },
-     "experienciaMeses": 12,
-     "tipoExperiencia": null
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
-     "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: QUIMICA Y AFINES Disciplina Académica: TECNOLOGIA EN QUIMICA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: BIOLOGIA, MICROBIOLOGIA Y AFINES Disciplina Académica: TECNOLOGIA EN GESTION AMBIENTAL ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ADMINISTRACION Disciplina Académica: TECNOLOGIA EN GESTION AMBIENTAL , TECNOLOGIA EN GESTION AGROINDUSTRIAL , TECNOLOGIA EN ADMINISTRACION AGROPECUARIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: MEDICINA VETERINARIA Disciplina Académica: TECNOLOGIA VETERINARIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: ARQUITECTURA Disciplina Académica: TECNOLOGIA EN SISTEMAS DE INFORMACION ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: AGRONOMIA Disciplina Académica: TECNOLOGIA EN GESTION AGROINDUSTRIAL ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: GEOLOGIA, OTROS PROGRAMAS DE CIENCIAS NATURALES Disciplina Académica: GEOTECNOLOGIA.",
-     "experiencia": "Doce(12) meses de EXPERIENCIA RELACIONADA, O, Doce(12) meses de EXPERIENCIA LABORAL",
-     "otros": null,
-     "lectura": {
-      "estado": "leido",
-      "bachillerato": null,
-      "nbc": [
-       {
-        "nombre": "QUIMICA Y AFINES",
-        "clave": "QUIMICA Y AFINES",
-        "disciplinas": [
-         "TECNOLOGIA EN QUIMICA"
-        ],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "BIOLOGIA, MICROBIOLOGIA Y AFINES",
-        "clave": "BIOLOGIA, MICROBIOLOGIA Y AFINES",
-        "disciplinas": [
-         "TECNOLOGIA EN GESTION AMBIENTAL"
-        ],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "ADMINISTRACION",
-        "clave": "ADMINISTRACION",
-        "disciplinas": [
-         "TECNOLOGIA EN GESTION AMBIENTAL",
-         "TECNOLOGIA EN GESTION AGROINDUSTRIAL",
-         "TECNOLOGIA EN ADMINISTRACION AGROPECUARIA"
-        ],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "MEDICINA VETERINARIA",
-        "clave": "MEDICINA VETERINARIA",
-        "disciplinas": [
-         "TECNOLOGIA VETERINARIA"
-        ],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "ARQUITECTURA",
-        "clave": "ARQUITECTURA",
-        "disciplinas": [
-         "TECNOLOGIA EN SISTEMAS DE INFORMACION"
-        ],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "AGRONOMIA",
-        "clave": "AGRONOMIA",
-        "disciplinas": [
-         "TECNOLOGIA EN GESTION AGROINDUSTRIAL"
-        ],
-        "nivel": "tecnologico",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "GEOLOGIA, OTROS PROGRAMAS DE CIENCIAS NATURALES",
-        "clave": "GEOLOGIA, OTROS PROGRAMAS DE CIENCIAS NATURALES",
-        "disciplinas": [
-         "GEOTECNOLOGIA"
-        ],
-        "nivel": "tecnologico",
         "forma": "aprobacion-anios",
         "anios": 3
        }
@@ -40479,44 +40479,6 @@
     {
      "origen": "alternativa",
      "indice": 1,
-     "estudio": "Título de TECNOLOGICA en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES Disciplina Académica: TECNOLOGIA EN GESTION DE RECURSOS NATURALES , TECNOLOGIA EN RECURSOS NATURALES , TECNOLOGIA EN CONTROL AMBIENTAL , TECNOLOGIA EN GESTION AMBIENTAL , TECNOLOGIA EN SANEAMIENTO AMBIENTAL ,O, NBC: INGENIERIA CIVIL Y AFINES Disciplina Académica: TECNOLOGIA EN TOPOGRAFIA.\n\nTitulo de postgrado en la modalidad de ESPECIALIZACION TECNOLOGICA.",
-     "experiencia": "NO REQUIERE EXPERIENCIA",
-     "otros": null,
-     "lectura": {
-      "estado": "leido",
-      "bachillerato": null,
-      "nbc": [
-       {
-        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "disciplinas": [
-         "TECNOLOGIA EN GESTION DE RECURSOS NATURALES",
-         "TECNOLOGIA EN RECURSOS NATURALES",
-         "TECNOLOGIA EN CONTROL AMBIENTAL",
-         "TECNOLOGIA EN GESTION AMBIENTAL",
-         "TECNOLOGIA EN SANEAMIENTO AMBIENTAL"
-        ],
-        "nivel": "tecnologico",
-        "forma": "titulo"
-       },
-       {
-        "nombre": "INGENIERIA CIVIL Y AFINES",
-        "clave": "INGENIERIA CIVIL Y AFINES",
-        "disciplinas": [
-         "TECNOLOGIA EN TOPOGRAFIA"
-        ],
-        "nivel": "tecnologico",
-        "forma": "titulo"
-       }
-      ],
-      "requisitoAdicional": "Titulo de postgrado en la modalidad de ESPECIALIZACION TECNOLOGICA."
-     },
-     "experienciaMeses": 0,
-     "tipoExperiencia": "no-requiere"
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
      "estudio": "Aprobación de Cuatro(4) Años de PROFESIONAL en NBC: ADMINISTRACION Disciplina Académica: ADMINISTRACION AMBIENTAL , ADMINISTRACION DEL MEDIO AMBIENTE ,O, Aprobación de Cuatro(4) Años de PROFESIONAL en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES Disciplina Académica: INGENIERIA AMBIENTAL , INGENIERIA SANITARIA.",
      "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
      "otros": "Tarjeta o matrícula profesional vigente en los casos requeridos por la ley.",
@@ -40551,6 +40513,44 @@
      },
      "experienciaMeses": 6,
      "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
+     "estudio": "Título de TECNOLOGICA en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES Disciplina Académica: TECNOLOGIA EN GESTION DE RECURSOS NATURALES , TECNOLOGIA EN RECURSOS NATURALES , TECNOLOGIA EN CONTROL AMBIENTAL , TECNOLOGIA EN GESTION AMBIENTAL , TECNOLOGIA EN SANEAMIENTO AMBIENTAL ,O, NBC: INGENIERIA CIVIL Y AFINES Disciplina Académica: TECNOLOGIA EN TOPOGRAFIA.\n\nTitulo de postgrado en la modalidad de ESPECIALIZACION TECNOLOGICA.",
+     "experiencia": "NO REQUIERE EXPERIENCIA",
+     "otros": null,
+     "lectura": {
+      "estado": "leido",
+      "bachillerato": null,
+      "nbc": [
+       {
+        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "disciplinas": [
+         "TECNOLOGIA EN GESTION DE RECURSOS NATURALES",
+         "TECNOLOGIA EN RECURSOS NATURALES",
+         "TECNOLOGIA EN CONTROL AMBIENTAL",
+         "TECNOLOGIA EN GESTION AMBIENTAL",
+         "TECNOLOGIA EN SANEAMIENTO AMBIENTAL"
+        ],
+        "nivel": "tecnologico",
+        "forma": "titulo"
+       },
+       {
+        "nombre": "INGENIERIA CIVIL Y AFINES",
+        "clave": "INGENIERIA CIVIL Y AFINES",
+        "disciplinas": [
+         "TECNOLOGIA EN TOPOGRAFIA"
+        ],
+        "nivel": "tecnologico",
+        "forma": "titulo"
+       }
+      ],
+      "requisitoAdicional": "Titulo de postgrado en la modalidad de ESPECIALIZACION TECNOLOGICA."
+     },
+     "experienciaMeses": 0,
+     "tipoExperiencia": "no-requiere"
     }
    ],
    "equivalencias": [],
@@ -40761,53 +40761,6 @@
     {
      "origen": "alternativa",
      "indice": 1,
-     "estudio": "Título de TECNOLOGICA en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES Disciplina Académica: TECNOLOGIA FORESTAL ,O, NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES Disciplina Académica: TECNOLOGIA EN CONTROL AMBIENTAL , TECNOLOGIA EN RECURSOS NATURALES , TECNOLOGIA EN GESTION DE RECURSOS NATURALES , TECNOLOGIA EN SANEAMIENTO AMBIENTAL , TECNOLOGIA EN GESTION AMBIENTAL ,O, NBC: ZOOTECNIA Disciplina Académica: TECNOLOGIA EN ZOOTECNIA.\n\nTitulo de postgrado en la modalidad de ESPECIALIZACION TECNOLOGICA EN AREAS RELACIONADAS CON LAS FUNCIONES DEL EMPLEO.",
-     "experiencia": "NO REQUIERE EXPERIENCIA",
-     "otros": null,
-     "lectura": {
-      "estado": "leido",
-      "bachillerato": null,
-      "nbc": [
-       {
-        "nombre": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
-        "clave": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
-        "disciplinas": [
-         "TECNOLOGIA FORESTAL"
-        ],
-        "nivel": "tecnologico",
-        "forma": "titulo"
-       },
-       {
-        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "disciplinas": [
-         "TECNOLOGIA EN CONTROL AMBIENTAL",
-         "TECNOLOGIA EN RECURSOS NATURALES",
-         "TECNOLOGIA EN GESTION DE RECURSOS NATURALES",
-         "TECNOLOGIA EN SANEAMIENTO AMBIENTAL",
-         "TECNOLOGIA EN GESTION AMBIENTAL"
-        ],
-        "nivel": "tecnologico",
-        "forma": "titulo"
-       },
-       {
-        "nombre": "ZOOTECNIA",
-        "clave": "ZOOTECNIA",
-        "disciplinas": [
-         "TECNOLOGIA EN ZOOTECNIA"
-        ],
-        "nivel": "tecnologico",
-        "forma": "titulo"
-       }
-      ],
-      "requisitoAdicional": "Titulo de postgrado en la modalidad de ESPECIALIZACION TECNOLOGICA EN AREAS RELACIONADAS CON LAS FUNCIONES DEL EMPLEO."
-     },
-     "experienciaMeses": 0,
-     "tipoExperiencia": "no-requiere"
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
      "estudio": "Aprobación de Cuatro(4) Años de PROFESIONAL en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES Disciplina Académica: INGENIERIA AMBIENTAL , INGENIERIA SANITARIA ,O, Aprobación de Cuatro(4) Años de PROFESIONAL en NBC: ZOOTECNIA Disciplina Académica: ZOOTECNIA ,O, Aprobación de Cuatro(4) Años de PROFESIONAL en NBC: ADMINISTRACION Disciplina Académica: ADMINISTRACION DEL MEDIO AMBIENTE , ADMINISTRACION AMBIENTAL ,O, Aprobación de Cuatro(4) Años de PROFESIONAL en NBC: AGRONOMIA Disciplina Académica: AGRONOMIA ,O, Aprobación de Cuatro(4) Años de PROFESIONAL en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES Disciplina Académica: INGENIERIA FORESTAL.",
      "experiencia": "Seis(6) meses de EXPERIENCIA RELACIONADA, O, Seis(6) meses de EXPERIENCIA LABORAL",
      "otros": "Tarjeta o matrícula profesional vigente en los casos requeridos por la ley.",
@@ -40872,6 +40825,53 @@
      },
      "experienciaMeses": 6,
      "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
+     "estudio": "Título de TECNOLOGICA en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES Disciplina Académica: TECNOLOGIA FORESTAL ,O, NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES Disciplina Académica: TECNOLOGIA EN CONTROL AMBIENTAL , TECNOLOGIA EN RECURSOS NATURALES , TECNOLOGIA EN GESTION DE RECURSOS NATURALES , TECNOLOGIA EN SANEAMIENTO AMBIENTAL , TECNOLOGIA EN GESTION AMBIENTAL ,O, NBC: ZOOTECNIA Disciplina Académica: TECNOLOGIA EN ZOOTECNIA.\n\nTitulo de postgrado en la modalidad de ESPECIALIZACION TECNOLOGICA EN AREAS RELACIONADAS CON LAS FUNCIONES DEL EMPLEO.",
+     "experiencia": "NO REQUIERE EXPERIENCIA",
+     "otros": null,
+     "lectura": {
+      "estado": "leido",
+      "bachillerato": null,
+      "nbc": [
+       {
+        "nombre": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
+        "clave": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
+        "disciplinas": [
+         "TECNOLOGIA FORESTAL"
+        ],
+        "nivel": "tecnologico",
+        "forma": "titulo"
+       },
+       {
+        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "disciplinas": [
+         "TECNOLOGIA EN CONTROL AMBIENTAL",
+         "TECNOLOGIA EN RECURSOS NATURALES",
+         "TECNOLOGIA EN GESTION DE RECURSOS NATURALES",
+         "TECNOLOGIA EN SANEAMIENTO AMBIENTAL",
+         "TECNOLOGIA EN GESTION AMBIENTAL"
+        ],
+        "nivel": "tecnologico",
+        "forma": "titulo"
+       },
+       {
+        "nombre": "ZOOTECNIA",
+        "clave": "ZOOTECNIA",
+        "disciplinas": [
+         "TECNOLOGIA EN ZOOTECNIA"
+        ],
+        "nivel": "tecnologico",
+        "forma": "titulo"
+       }
+      ],
+      "requisitoAdicional": "Titulo de postgrado en la modalidad de ESPECIALIZACION TECNOLOGICA EN AREAS RELACIONADAS CON LAS FUNCIONES DEL EMPLEO."
+     },
+     "experienciaMeses": 0,
+     "tipoExperiencia": "no-requiere"
     }
    ],
    "equivalencias": [],
@@ -58779,64 +58779,6 @@
     {
      "origen": "alternativa",
      "indice": 1,
-     "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES Disciplina Académica: INGENIERIA FORESTAL ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: AGRONOMIA Disciplina Académica: PROFESIONAL EN AGROINDUSTRIA , INGENIERIA AGROPECUARIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES Disciplina Académica: ADMINISTRACION DEL MEDIO AMBIENTE Y DE LOS RECURSOS NATURALES , ADMINISTRACION DE SISTEMAS DE GESTION AMBIENTAL ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES Disciplina Académica: INGENIERIA AGROINDUSTRIAL.",
-     "experiencia": "Nueve(9) meses de EXPERIENCIA RELACIONADA, O, Nueve(9) meses de EXPERIENCIA LABORAL",
-     "otros": null,
-     "lectura": {
-      "estado": "leido",
-      "bachillerato": null,
-      "nbc": [
-       {
-        "nombre": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
-        "clave": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
-        "disciplinas": [
-         "INGENIERIA FORESTAL"
-        ],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "AGRONOMIA",
-        "clave": "AGRONOMIA",
-        "disciplinas": [
-         "PROFESIONAL EN AGROINDUSTRIA",
-         "INGENIERIA AGROPECUARIA"
-        ],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
-        "disciplinas": [
-         "ADMINISTRACION DEL MEDIO AMBIENTE Y DE LOS RECURSOS NATURALES",
-         "ADMINISTRACION DE SISTEMAS DE GESTION AMBIENTAL"
-        ],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       },
-       {
-        "nombre": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
-        "clave": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
-        "disciplinas": [
-         "INGENIERIA AGROINDUSTRIAL"
-        ],
-        "nivel": "profesional",
-        "forma": "aprobacion-anios",
-        "anios": 3
-       }
-      ],
-      "requisitoAdicional": null
-     },
-     "experienciaMeses": 9,
-     "tipoExperiencia": null
-    },
-    {
-     "origen": "alternativa",
-     "indice": 2,
      "estudio": "Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES Disciplina Académica: TECNOLOGIA FORESTAL ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: AGRONOMIA Disciplina Académica: TECNOLOGIA EN GESTION AGROINDUSTRIAL , TECNOLOGIA EN GESTION AGROPECUARIA , TECNOLOGIA AGROPECUARIA ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES Disciplina Académica: TECNOLOGIA EN GESTION AMBIENTAL , TECNOLOGIA EN RECURSOS AMBIENTALES ,O, Aprobación de Tres(3) Años de TECNOLOGICA en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES Disciplina Académica: TECNOLOGIA AGROINDUSTRIAL.",
      "experiencia": "Nueve(9) meses de EXPERIENCIA RELACIONADA, O, Nueve(9) meses de EXPERIENCIA LABORAL",
      "otros": null,
@@ -58884,6 +58826,64 @@
          "TECNOLOGIA AGROINDUSTRIAL"
         ],
         "nivel": "tecnologico",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       }
+      ],
+      "requisitoAdicional": null
+     },
+     "experienciaMeses": 9,
+     "tipoExperiencia": null
+    },
+    {
+     "origen": "alternativa",
+     "indice": 2,
+     "estudio": "Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGRICOLA, FORESTAL Y AFINES Disciplina Académica: INGENIERIA FORESTAL ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: AGRONOMIA Disciplina Académica: PROFESIONAL EN AGROINDUSTRIA , INGENIERIA AGROPECUARIA ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AMBIENTAL, SANITARIA Y AFINES Disciplina Académica: ADMINISTRACION DEL MEDIO AMBIENTE Y DE LOS RECURSOS NATURALES , ADMINISTRACION DE SISTEMAS DE GESTION AMBIENTAL ,O, Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES Disciplina Académica: INGENIERIA AGROINDUSTRIAL.",
+     "experiencia": "Nueve(9) meses de EXPERIENCIA RELACIONADA, O, Nueve(9) meses de EXPERIENCIA LABORAL",
+     "otros": null,
+     "lectura": {
+      "estado": "leido",
+      "bachillerato": null,
+      "nbc": [
+       {
+        "nombre": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
+        "clave": "INGENIERIA AGRICOLA, FORESTAL Y AFINES",
+        "disciplinas": [
+         "INGENIERIA FORESTAL"
+        ],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "AGRONOMIA",
+        "clave": "AGRONOMIA",
+        "disciplinas": [
+         "PROFESIONAL EN AGROINDUSTRIA",
+         "INGENIERIA AGROPECUARIA"
+        ],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "clave": "INGENIERIA AMBIENTAL, SANITARIA Y AFINES",
+        "disciplinas": [
+         "ADMINISTRACION DEL MEDIO AMBIENTE Y DE LOS RECURSOS NATURALES",
+         "ADMINISTRACION DE SISTEMAS DE GESTION AMBIENTAL"
+        ],
+        "nivel": "profesional",
+        "forma": "aprobacion-anios",
+        "anios": 3
+       },
+       {
+        "nombre": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
+        "clave": "INGENIERIA AGROINDUSTRIAL, ALIMENTOS Y AFINES",
+        "disciplinas": [
+         "INGENIERIA AGROINDUSTRIAL"
+        ],
+        "nivel": "profesional",
         "forma": "aprobacion-anios",
         "anios": 3
        }
