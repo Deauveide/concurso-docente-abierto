@@ -13,7 +13,7 @@
     "base": "/concurso-docente-abierto/car",
     "colorTema": "#2e6b3f"
   },
-  "capacidades": { "entrenamiento": false },
+  "capacidades": { "entrenamiento": true },
   "paginas": [
     { "patron": "/", "archivo": "paginas/index.astro" },
     { "patron": "/acerca/", "archivo": "paginas/acerca.astro" },
@@ -25,6 +25,8 @@
   "navegacion": [
     { "texto": "Inicio", "ruta": "/" },
     { "texto": "Empleos", "ruta": "/empleos/" },
+    { "texto": "Entrenar", "ruta": "/entrenar/" },
+    { "texto": "Aprende", "ruta": "/aprende/" },
     { "texto": "Ruta del concurso", "ruta": "/ruta/" },
     { "texto": "Antecedentes", "ruta": "/herramientas/antecedentes/" },
     { "texto": "Acerca", "ruta": "/acerca/" }

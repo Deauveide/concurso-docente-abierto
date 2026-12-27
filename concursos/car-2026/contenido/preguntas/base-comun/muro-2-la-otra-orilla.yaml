@@ -1,0 +1,22 @@
+titulo: "La otra orilla"
+componente: base-comun
+fuentes: [ley-1523-2012]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [planeacion-y-proyectos]
+contextos: [urbano, costero]
+caso: base-comun/el-muro-de-la-ribera
+dificultad: 2
+enunciado: "¿Qué le falta al proyecto frente al barrio de la otra orilla?"
+opciones:
+  - id: a
+    texto: "Un análisis de riesgo de desastres desde la formulación, que revise si el muro traslada la inundación."
+    justificacion: "Los proyectos de inversión pública con incidencia en el territorio deben incorporar ese análisis desde las primeras etapas, para no generar nuevas condiciones de riesgo (Ley 1523 de 2012, art. 38)."
+  - id: b
+    texto: "Un plan de emergencias para ese barrio, que se prepare cuando la obra esté terminada."
+    justificacion: "Es útil, pero llega tarde: el análisis de riesgo se considera «desde las etapas primeras de formulación» (Ley 1523 de 2012, art. 38)."
+  - id: c
+    texto: "Una póliza que cubra a ese barrio si la obra le causa daños."
+    justificacion: "Una póliza paga después del daño. La ley pide analizar el riesgo al formular, para prevenirlo (Ley 1523 de 2012, art. 38)."
+clave: a

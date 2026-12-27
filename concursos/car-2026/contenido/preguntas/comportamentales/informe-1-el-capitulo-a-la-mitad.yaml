@@ -1,0 +1,22 @@
+titulo: "El capítulo a la mitad"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [trabajo-en-equipo]
+contextos: [alta-montana, etnico-indigena]
+caso: comportamentales/el-informe-de-la-cuenca
+dificultad: 1
+enunciado: "¿Qué debería hacer Camila al ver el atraso de Lina?"
+opciones:
+  - id: a
+    texto: "Terminar ella misma el capítulo esta noche, sin comentarlo, para no hacer sentir mal a Lina."
+    justificacion: "La intención es buena, pero Camila escribe sobre un tema que no es el suyo y Lina se entera cuando ya está hecho. Falta la comunicación directa que pide la competencia (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Hablar hoy con Lina y repartir lo que le falta."
+    justificacion: "Va directo a la compañera y busca cumplir la meta común. La competencia pide una «comunicación directa con los miembros del equipo» y contribuir al compromiso de todos (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Escribirle a la coordinadora para que quede claro quién se atrasó."
+    justificacion: "Escala el problema antes de hablarlo y no acerca el informe al viernes. La competencia pide primero compartir la información entre los miembros del equipo, con respeto (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: b

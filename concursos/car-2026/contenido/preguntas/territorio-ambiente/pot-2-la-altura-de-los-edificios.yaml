@@ -1,0 +1,22 @@
+titulo: "La altura de los edificios"
+componente: territorio-ambiente
+fuentes: [ley-388-1997]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [determinantes-y-pot]
+contextos: [urbano]
+caso: territorio-ambiente/la-mesa-del-pot
+dificultad: 3
+enunciado: "¿Puede la corporación objetar el proyecto por la altura de los edificios del centro?"
+opciones:
+  - id: a
+    texto: "No, porque la corporación solo opina sobre el suelo rural y el centro es suelo urbano."
+    justificacion: "El límite no es la clase de suelo, sino el tipo de asunto: la corporación concierta lo ambiental en todo el plan (Ley 388 de 1997, art. 24, num. 1)."
+  - id: b
+    texto: "No con ese sustento: concierta asuntos exclusivamente ambientales y objeta con razones técnicas y estudios."
+    justificacion: "La concertación se limita a «los asuntos exclusivamente ambientales» y el proyecto solo puede objetarse «por razones técnicas y sustentadas en estudios» (Ley 388 de 1997, art. 24, num. 1)."
+  - id: c
+    texto: "Sí, porque el paisaje es un tema ambiental y basta el criterio de la profesional que revisó."
+    justificacion: "Que el paisaje tenga relación con el ambiente no basta: toda objeción necesita razones técnicas sustentadas en estudios, y aquí no hay ninguno (Ley 388 de 1997, art. 24, num. 1)."
+clave: b

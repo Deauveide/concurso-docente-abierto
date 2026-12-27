@@ -1,0 +1,22 @@
+titulo: "¿Dos crecientes o cinco?"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [aporte-tecnico-profesional]
+contextos: [alta-montana, etnico-indigena]
+caso: comportamentales/el-informe-de-la-cuenca
+dificultad: 3
+enunciado: "¿Cómo debería tratar el informe la diferencia entre la estación y la memoria del resguardo?"
+opciones:
+  - id: a
+    texto: "Escribir que hubo cinco crecientes, por respeto a los mayores."
+    justificacion: "El respeto no consiste en adoptar una cifra sin contrastarla: el informe quedaría sin explicar los registros. La competencia pide analizar y ponderar los puntos de vista (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Usar solo los datos de la estación y mencionar en un anexo que la comunidad tiene otra versión."
+    justificacion: "Descarta de entrada una fuente sin analizarla. Asumir la interdisciplinariedad es aprender de «puntos de vista diversos y alternativos al propio», no dejarlos en un anexo (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Comparar las dos fuentes, decir en qué coinciden y explicar por qué pueden diferir."
+    justificacion: "Toma en serio los dos saberes y los somete al mismo análisis: una estación puede no registrar crecientes locales. La competencia pide asumir la interdisciplinariedad «para analizar y ponderar soluciones posibles» (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: c

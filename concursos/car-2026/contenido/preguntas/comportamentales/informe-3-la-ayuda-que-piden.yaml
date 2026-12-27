@@ -1,0 +1,22 @@
+titulo: "La ayuda que piden"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [compromiso-con-la-organizacion]
+contextos: [alta-montana, etnico-indigena]
+caso: comportamentales/el-informe-de-la-cuenca
+dificultad: 2
+enunciado: "El jueves, otra área le pide a Camila que le ayude esa tarde con unos planos que debe entregar el lunes. Su parte del informe todavía necesita unas horas. ¿Qué responde?"
+opciones:
+  - id: a
+    texto: "Que termina primero su parte del informe y el viernes, después de la entrega, les dedica un par de horas."
+    justificacion: "Colabora en un momento que todavía le sirve a la otra área y cumple lo suyo. La competencia pide colaborar con otras áreas «sin descuidar sus tareas» (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Que sí, de inmediato: una compañera siempre debe estar disponible para quien la necesita."
+    justificacion: "Es generosa, pero deja en riesgo la entrega del viernes para atender algo que vence el lunes. La conducta es colaborar sin descuidar las propias tareas (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Que los planos no están entre sus funciones de este mes."
+    justificacion: "Se niega sin buscar cómo ayudar, aunque hay tiempo hasta el lunes. El compromiso con la organización incluye tomar la iniciativa de colaborar con otras áreas (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: a

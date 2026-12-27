@@ -1,0 +1,22 @@
+titulo: "Cuál va primero"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [permisos-y-seguimiento]
+contextos: [rural, etnico-afro]
+caso: base-comun/el-agua-del-acueducto
+dificultad: 1
+enunciado: "¿Qué solicitud tiene prioridad para el agua disponible?"
+opciones:
+  - id: a
+    texto: "Ninguna: el caudal se reparte por mitades para tratarlas igual."
+    justificacion: "La norma no reparte en partes iguales: fija un orden de prioridades según el uso y pone el consumo humano primero (Decreto 1076 de 2015, art. 2.2.3.2.7.6)."
+  - id: b
+    texto: "La de la empresa, por haberse radicado primero."
+    justificacion: "El orden para otorgar concesiones depende del uso, no de la fecha en que llegó la solicitud (Decreto 1076 de 2015, art. 2.2.3.2.7.6)."
+  - id: c
+    texto: "La del consejo comunitario, por el uso al que se destina."
+    justificacion: "El consumo humano, colectivo o comunitario, urbano o rural, ocupa el primer lugar del orden de prioridades; los usos industriales van después (Decreto 1076 de 2015, art. 2.2.3.2.7.6)."
+clave: c

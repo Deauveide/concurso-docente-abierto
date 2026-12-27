@@ -1,0 +1,22 @@
+titulo: "Cinco visitas pendientes"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [orientacion-a-resultados]
+contextos: [rural]
+caso: comportamentales/las-visitas-del-mes
+dificultad: 3
+enunciado: "Con una semana por delante y dos vías cerradas, no alcanza a hacer las cinco visitas que faltan. ¿Qué debería hacer?"
+opciones:
+  - id: a
+    texto: "Esperar al informe mensual para explicar que las lluvias impidieron cumplir la meta."
+    justificacion: "La explicación es cierta, pero llega cuando ya no se puede hacer nada. Orientarse a resultados incluye evaluar el avance y tomar medidas para minimizar los riesgos (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Cambiar las cinco por los predios más cercanos a la sede, aunque sean de bajo riesgo, para llegar a doce."
+    justificacion: "Alcanza la cifra y deja sin revisar los predios que importaban. La competencia mide los resultados frente a los objetivos, no solo el número (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Priorizar por riesgo las que sí puede hacer y avisar hoy cuáles no alcanzan y para cuándo quedan."
+    justificacion: "Ajusta el plan a lo posible, cuida lo más importante y permite que otros reaccionen a tiempo. Es trabajar con objetivos realistas y adoptar medidas para minimizar riesgos (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: c

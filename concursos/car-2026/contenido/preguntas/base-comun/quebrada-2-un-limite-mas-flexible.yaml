@@ -1,0 +1,22 @@
+titulo: "Un límite más flexible"
+componente: base-comun
+fuentes: [ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [marco-institucional]
+contextos: [rural]
+caso: base-comun/la-quebrada-de-dos-municipios
+dificultad: 2
+enunciado: "¿Puede la corporación adoptar el límite de descarga más flexible que propone el alcalde?"
+opciones:
+  - id: a
+    texto: "No: sus límites pueden igualar o superar la exigencia del Ministerio, pero no quedar por debajo."
+    justificacion: "La corporación fija límites de descarga en su jurisdicción, pero en ningún caso menos estrictos que los definidos por el Ministerio (Ley 99 de 1993, art. 31, num. 10)."
+  - id: b
+    texto: "No: solo el Ministerio puede fijar límites, y la corporación los aplica tal como están."
+    justificacion: "La primera palabra es cierta y la razón no: la corporación sí puede fijar límites en su jurisdicción, siempre que no sean menos estrictos (Ley 99 de 1993, art. 31, num. 10)."
+  - id: c
+    texto: "Sí, si los dos municipios lo acuerdan por escrito y la medida es temporal."
+    justificacion: "Un acuerdo entre municipios no rebaja el mínimo nacional, ni siquiera por un tiempo (Ley 99 de 1993, art. 31, num. 10)."
+clave: a

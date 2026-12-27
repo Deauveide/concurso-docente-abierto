@@ -1,0 +1,22 @@
+titulo: "Las solicitudes que llegan"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [cuencas]
+contextos: [alta-montana, etnico-indigena]
+caso: territorio-ambiente/el-plan-de-la-cuenca
+dificultad: 2
+enunciado: "¿Qué debe hacer la corporación con las solicitudes de concesión mientras formula el plan?"
+opciones:
+  - id: a
+    texto: "Otorgarlas con la garantía de que el plan no las cambiará, para dar seguridad a los usuarios."
+    justificacion: "La corporación no puede prometer eso: aprobado el plan, las autorizaciones otorgadas deberán ajustarse a lo que disponga (Decreto 1076 de 2015, art. 2.2.3.1.6.2)."
+  - id: b
+    texto: "Tramitarlas con las normas vigentes: si las otorga, después deberán ajustarse al plan aprobado."
+    justificacion: "Entre la declaratoria y la aprobación, la autoridad puede otorgar permisos y concesiones; una vez aprobado el plan, deben ajustarse a él (Decreto 1076 de 2015, art. 2.2.3.1.6.2)."
+  - id: c
+    texto: "Suspenderlas todas hasta que el plan se apruebe, para no comprometer el agua de la cuenca."
+    justificacion: "Parece prudente, pero la norma permite seguir otorgando autorizaciones durante la formulación, conforme a las reglas vigentes (Decreto 1076 de 2015, art. 2.2.3.1.6.2)."
+clave: b

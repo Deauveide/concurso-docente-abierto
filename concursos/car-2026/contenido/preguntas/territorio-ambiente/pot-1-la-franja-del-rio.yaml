@@ -1,0 +1,22 @@
+titulo: "La franja del río"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015, ley-388-1997]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [determinantes-y-pot]
+contextos: [urbano]
+caso: territorio-ambiente/la-mesa-del-pot
+dificultad: 1
+enunciado: "¿Qué valor tiene para el POT la ronda hídrica que acotó la corporación?"
+opciones:
+  - id: a
+    texto: "Es una determinante ambiental que el municipio debe respetar."
+    justificacion: "La ronda hídrica «se constituye en una norma de superior jerarquía y determinante ambiental» (Decreto 1076 de 2015, art. 2.2.3.2.3A.1), y los municipios deben tener en cuenta las determinantes en su POT (Ley 388 de 1997, art. 10)."
+  - id: b
+    texto: "Es una recomendación técnica que el concejo puede acoger o no."
+    justificacion: "No es una sugerencia: las determinantes son normas de superior jerarquía para el POT (Ley 388 de 1997, art. 10; Decreto 1076 de 2015, art. 2.2.3.2.3A.1)."
+  - id: c
+    texto: "Es obligatoria solo si los dueños de los predios la aceptan."
+    justificacion: "La determinante no depende del acuerdo de los propietarios: obliga al municipio cuando elabora y adopta su plan (Ley 388 de 1997, art. 10)."
+clave: a

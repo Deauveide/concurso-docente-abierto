@@ -1,0 +1,22 @@
+titulo: "El rótulo borrado"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [gestion-de-procedimientos]
+contextos: [rural]
+caso: comportamentales/las-visitas-del-mes
+dificultad: 1
+enunciado: "Al terminar una visita, Andrés ve que el agua borró el rótulo de una de las tres muestras. Todavía está en el predio. ¿Qué hace?"
+opciones:
+  - id: a
+    texto: "Repite esa muestra, la rotula y lo anota en el acta."
+    justificacion: "Corrige el error dentro del protocolo y deja el rastro. La competencia pide desarrollar las actividades «de acuerdo con las pautas y protocolos definidos» (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Envía al laboratorio las otras dos y no menciona la tercera, para no enredar el informe."
+    justificacion: "Falta una muestra y nadie sabrá por qué. Seguir los protocolos incluye dejar constancia de lo que no salió según lo previsto, y aquí todavía se puede repetir (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Escribe de nuevo el rótulo, porque recuerda bien de qué punto era."
+    justificacion: "El rótulo tendría un dato reconstruido de memoria, justo lo que el protocolo busca evitar. La competencia pide seguir las pautas y los criterios de calidad establecidos (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: a

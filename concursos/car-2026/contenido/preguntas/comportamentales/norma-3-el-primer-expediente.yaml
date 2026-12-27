@@ -1,0 +1,22 @@
+titulo: "El primer expediente"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [trabajo-en-equipo]
+contextos: [costero, etnico-indigena]
+caso: comportamentales/la-norma-que-cambio
+dificultad: 3
+enunciado: "Wilson debe acompañar a Daniela en sus primeras semanas. ¿Cuál es la mejor manera?"
+opciones:
+  - id: a
+    texto: "Entregarle la lista de chequeo y las normas, y pedirle que pregunte si algo no le queda claro."
+    justificacion: "Le da material útil, pero la deja sola para descubrir qué no sabe. Integrar a los nuevos miembros exige acompañar su apropiación del trabajo (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Hacer un expediente con ella y dejar que haga el siguiente."
+    justificacion: "Daniela aprende haciendo, con apoyo cercano y responsabilidad creciente. La competencia pide integrar a los nuevos miembros y facilitar la «apropiación de las actividades a cargo del equipo» (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Hacerle él los expedientes del primer mes, para que se adapte sin presiones."
+    justificacion: "Es considerado, pero ella llega al segundo mes sin haber hecho ninguno. La conducta es facilitar que se apropie de las actividades, no hacerlas en su lugar (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: b

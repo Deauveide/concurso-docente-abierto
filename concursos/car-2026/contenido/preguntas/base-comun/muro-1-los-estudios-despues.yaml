@@ -1,0 +1,22 @@
+titulo: "Los estudios después"
+componente: base-comun
+fuentes: [ley-80-1993, ley-1474-2011]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [contratacion-y-supervision]
+contextos: [urbano, costero]
+caso: base-comun/el-muro-de-la-ribera
+dificultad: 1
+enunciado: "¿Es posible abrir la selección y dejar los estudios para la etapa de obra?"
+opciones:
+  - id: a
+    texto: "Sí, si el contratista se compromete por escrito a entregarlos en el primer mes."
+    justificacion: "El compromiso del contratista no reemplaza el deber de la entidad de tener los estudios antes de abrir el proceso (Ley 80 de 1993, art. 25, num. 12)."
+  - id: b
+    texto: "Sí, porque proteger a la comunidad de una inundación es más importante que un requisito."
+    justificacion: "El propósito es legítimo, pero sin estudios el muro puede fallar. La ley los exige antes de abrir la selección (Ley 80 de 1993, art. 25, num. 12)."
+  - id: c
+    texto: "No: los estudios y diseños que requiere la obra van antes de abrir la selección."
+    justificacion: "«Previo a la apertura de un proceso de selección» deben elaborarse los estudios, diseños y proyectos requeridos (Ley 80 de 1993, art. 25, num. 12, modificado por la Ley 1474 de 2011, art. 87)."
+clave: c

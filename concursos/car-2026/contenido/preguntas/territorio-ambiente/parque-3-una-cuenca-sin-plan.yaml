@@ -1,0 +1,22 @@
+titulo: "Una cuenca sin plan"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [cuencas]
+contextos: [costero, urbano]
+caso: territorio-ambiente/el-parque-junto-al-cano
+dificultad: 2
+enunciado: "La alcaldía sostiene que, sin plan de la cuenca, la corporación no puede imponer medidas de protección para el caño. ¿Es cierto?"
+opciones:
+  - id: a
+    texto: "No, pero las medidas deben esperar a que el Ministerio las apruebe una por una."
+    justificacion: "La norma le asigna la tarea directamente a la corporación y no menciona esa aprobación (Decreto 1076 de 2015, art. 2.2.3.1.5.3, par.)."
+  - id: b
+    texto: "No: donde no se ha iniciado la ordenación, la corporación debe establecer medidas de conservación."
+    justificacion: "En esas cuencas, las corporaciones «establecerán las medidas de conservación y protección del medio ambiente y de los recursos naturales renovables» (Decreto 1076 de 2015, art. 2.2.3.1.5.3, par.)."
+  - id: c
+    texto: "Sí: hasta que el plan se apruebe, la protección del caño queda a cargo del municipio y de los vecinos."
+    justificacion: "La falta de plan no deja la cuenca sin autoridad ambiental: la norma ordena a la corporación establecer medidas mientras tanto (Decreto 1076 de 2015, art. 2.2.3.1.5.3, par.)."
+clave: b

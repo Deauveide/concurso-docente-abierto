@@ -1,0 +1,22 @@
+titulo: "Cuántas casas por hectárea"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015, ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [suelo-rural-y-suburbano]
+contextos: [rural]
+caso: territorio-ambiente/las-casas-de-fin-de-semana
+dificultad: 3
+enunciado: "El municipio va a corregir su POT y fijará cuántas viviendas campestres caben por hectárea. ¿Qué límite tiene?"
+opciones:
+  - id: a
+    texto: "El que decida el concejo, ya que reglamentar los usos del suelo es una competencia municipal."
+    justificacion: "La competencia municipal existe, pero en esto debe ajustarse a las densidades máximas de la corporación (Decreto 1077 de 2015, art. 2.2.6.2.2; Ley 99 de 1993, art. 31, num. 31)."
+  - id: b
+    texto: "Las densidades máximas de la corporación, que deben ser menores que las del suelo suburbano."
+    justificacion: "Los municipios se ajustan a las densidades máximas que define la corporación, «inferiores a aquellas establecidas para el suelo suburbano» (Decreto 1077 de 2015, art. 2.2.6.2.2)."
+  - id: c
+    texto: "Las mismas densidades del suelo suburbano, porque en los dos casos hay vivienda en suelo rural."
+    justificacion: "La norma las distingue: en la vivienda campestre la densidad debe ser inferior a la del suelo suburbano (Decreto 1077 de 2015, art. 2.2.6.2.2)."
+clave: b

@@ -245,43 +245,43 @@ describe('INTERMEDIA_POR_AUDITAR', () => {
   });
 });
 
+type PiezaSemilla = { componente?: string; dificultad?: number; contextos?: string[]; ejes?: string[] };
+
+/** Mínimos del contenido semilla de un componente de un paquete. */
+function metaSemilla(idPaquete: string, componente: string, meta: { preguntas: number; tarjetas: number; contextos: number }): void {
+  const { preguntas, casos, tarjetas } = piezasDe(idPaquete);
+  const paquete = PAQUETES.find((p) => p.id === idPaquete);
+  if (!paquete) throw new Error(`falta el paquete ${idPaquete} en concursos/`);
+  const { EJES_REFERENCIA } = paquete.entrenamiento;
+  it(`semilla de ${componente}`, () => {
+    const delComponente = (registros: Registro[]) =>
+      registros.map((r) => r.datos as PiezaSemilla).filter((d) => d.componente === componente);
+    const propias = delComponente(preguntas);
+    expect(propias.length, `${componente}: preguntas`).toBeGreaterThanOrEqual(meta.preguntas);
+    for (const nivel of [1, 2, 3]) {
+      const n = propias.filter((p) => p.dificultad === nivel).length;
+      expect(n, `${componente}: preguntas de dificultad ${nivel}`).toBeGreaterThanOrEqual(3);
+    }
+    expect(delComponente(tarjetas).length, `${componente}: tarjetas`).toBeGreaterThanOrEqual(meta.tarjetas);
+    const contextos = new Set([...propias, ...delComponente(casos)].flatMap((p) => p.contextos ?? []));
+    expect(contextos.size, `${componente}: contextos distintos`).toBeGreaterThanOrEqual(meta.contextos);
+    const ejesCubiertos = new Set(propias.flatMap((p) => p.ejes ?? []));
+    for (const eje of EJES_REFERENCIA.porComponente[componente] ?? []) {
+      expect(ejesCubiertos.has(eje.id), `${componente}: ninguna pregunta cubre el eje "${eje.id}"`).toBe(true);
+    }
+    expect(
+      existsSync(`${contenidoDe(idPaquete)}/lecciones/aprende/${componente}/que-evalua.mdx`),
+      `${componente}: falta la lección aprende/${componente}/que-evalua.mdx`
+    ).toBe(true);
+  });
+}
+
 // Solo del docente: sus fichas de entidades salen de la OPEC de Lengua Castellana y su contenido semilla
 // tiene mínimos por componente (proceso común de las Tasks 10 a 14).
 describe('docente-2026: OPEC y contenido semilla', () => {
-  const docente = PAQUETES.find((p) => p.id === 'docente-2026');
-  if (!docente) throw new Error('falta el paquete docente-2026 en concursos/');
-  const CONTENIDO = contenidoDe('docente-2026');
-  const { EJES_REFERENCIA } = docente.entrenamiento;
-  const { fichas, preguntas, casos, tarjetas } = piezasDe('docente-2026');
+  const { fichas } = piezasDe('docente-2026');
   const opec = JSON.parse(readFileSync('concursos/docente-2026/datos/opec-lengua-castellana.json', 'utf8')) as DatosOpec;
   const slugsOpec = new Set(opec.entidades.map((e) => e.slug));
-
-  type PiezaSemilla = { componente?: string; dificultad?: number; contextos?: string[]; ejes?: string[] };
-
-  /** Mínimos del contenido semilla de un componente. */
-  function metaSemilla(componente: string, meta: { preguntas: number; tarjetas: number; contextos: number }): void {
-    it(`semilla de ${componente}`, () => {
-      const delComponente = (registros: Registro[]) =>
-        registros.map((r) => r.datos as PiezaSemilla).filter((d) => d.componente === componente);
-      const propias = delComponente(preguntas);
-      expect(propias.length, `${componente}: preguntas`).toBeGreaterThanOrEqual(meta.preguntas);
-      for (const nivel of [1, 2, 3]) {
-        const n = propias.filter((p) => p.dificultad === nivel).length;
-        expect(n, `${componente}: preguntas de dificultad ${nivel}`).toBeGreaterThanOrEqual(3);
-      }
-      expect(delComponente(tarjetas).length, `${componente}: tarjetas`).toBeGreaterThanOrEqual(meta.tarjetas);
-      const contextos = new Set([...propias, ...delComponente(casos)].flatMap((p) => p.contextos ?? []));
-      expect(contextos.size, `${componente}: contextos distintos`).toBeGreaterThanOrEqual(meta.contextos);
-      const ejesCubiertos = new Set(propias.flatMap((p) => p.ejes ?? []));
-      for (const eje of EJES_REFERENCIA.porComponente[componente]) {
-        expect(ejesCubiertos.has(eje.id), `${componente}: ninguna pregunta cubre el eje "${eje.id}"`).toBe(true);
-      }
-      expect(
-        existsSync(`${CONTENIDO}/lecciones/aprende/${componente}/que-evalua.mdx`),
-        `${componente}: falta la lección aprende/${componente}/que-evalua.mdx`
-      ).toBe(true);
-    });
-  }
 
   it('todo slug de ficha existe en los datos de la OPEC', () => {
     for (const { id, datos } of fichas) {
@@ -290,9 +290,28 @@ describe('docente-2026: OPEC y contenido semilla', () => {
     }
   });
 
-  metaSemilla('lectura-critica', { preguntas: 12, tarjetas: 5, contextos: 3 });
-  metaSemilla('razonamiento-cuantitativo', { preguntas: 26, tarjetas: 5, contextos: 4 });
-  metaSemilla('competencias-blandas', { preguntas: 12, tarjetas: 5, contextos: 5 });
-  metaSemilla('pedagogico', { preguntas: 33, tarjetas: 10, contextos: 5 });
-  metaSemilla('disciplinar', { preguntas: 12, tarjetas: 10, contextos: 4 });
+  metaSemilla('docente-2026', 'lectura-critica', { preguntas: 12, tarjetas: 5, contextos: 3 });
+  metaSemilla('docente-2026', 'razonamiento-cuantitativo', { preguntas: 26, tarjetas: 5, contextos: 4 });
+  metaSemilla('docente-2026', 'competencias-blandas', { preguntas: 12, tarjetas: 5, contextos: 5 });
+  metaSemilla('docente-2026', 'pedagogico', { preguntas: 33, tarjetas: 10, contextos: 5 });
+  metaSemilla('docente-2026', 'disciplinar', { preguntas: 12, tarjetas: 10, contextos: 4 });
+});
+
+describe('car-2026: contenido semilla', () => {
+  metaSemilla('car-2026', 'comportamentales', { preguntas: 24, tarjetas: 10, contextos: 3 });
+  metaSemilla('car-2026', 'base-comun', { preguntas: 24, tarjetas: 15, contextos: 3 });
+  metaSemilla('car-2026', 'territorio-ambiente', { preguntas: 18, tarjetas: 10, contextos: 3 });
+
+  // Las diez competencias del Decreto 815 de 2018 (comunes y del nivel profesional) se practican todas.
+  it('cada competencia comportamental tiene al menos dos preguntas', () => {
+    const { preguntas } = piezasDe('car-2026');
+    const cuenta = new Map<string, number>();
+    for (const { datos } of preguntas) {
+      const p = datos as { componente: string; ejes?: string[] };
+      if (p.componente !== 'comportamentales') continue;
+      for (const eje of p.ejes ?? []) cuenta.set(eje, (cuenta.get(eje) ?? 0) + 1);
+    }
+    expect(cuenta.size).toBe(10);
+    for (const [eje, n] of cuenta) expect(n, eje).toBeGreaterThanOrEqual(2);
+  });
 });

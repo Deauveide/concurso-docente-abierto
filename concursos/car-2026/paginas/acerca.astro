@@ -46,6 +46,14 @@ const consultaOpec = formatearFecha(new Date(DATOS_OPEC_CAR.consultado_en));
     cuáles siguen en borrador.
   </p>
 
+  <h2 id="practica">De dónde sale la práctica</h2>
+  <p>
+    Los casos y las preguntas de <a href={enlace('/entrenar/')}>Entrenar</a> son originales: no se copian de la CNSC, de
+    otras plataformas ni de cursos. Cada justificación cita la norma. Los temas de la prueba funcional los dedujo este
+    sitio de las funciones de los empleos profesionales, porque la CNSC no ha publicado los ejes temáticos. El formato
+    también es provisional. Un buen resultado aquí no predice tu puntaje en el concurso.
+  </p>
+
   <h2 id="licencias">Licencias</h2>
   <ul>
     <li>
@@ -82,6 +90,8 @@ const consultaOpec = formatearFecha(new Date(DATOS_OPEC_CAR.consultado_en));
     No hay cuentas ni servidor. Lo que escribas en las herramientas del sitio se guarda solo en tu dispositivo y no se
     envía a ninguna parte: el <a href={enlace('/empleos/')}>buscador de empleos</a> guarda tu búsqueda, y la
     <a href={enlace('/herramientas/antecedentes/')}>calculadora de antecedentes</a>, el último empleo que elegiste y lo
-    que escribes de tu educación y tu experiencia. Puedes borrarlo borrando los datos del navegador.
+    que escribes de tu educación y tu experiencia. La práctica guarda tus respuestas y tu avance; en
+    <a href={enlace('/entrenar/')}>Mi ruta</a> puedes exportarlos o borrarlos. También se borra todo
+    al borrar los datos del navegador.
   </p>
 </Base>

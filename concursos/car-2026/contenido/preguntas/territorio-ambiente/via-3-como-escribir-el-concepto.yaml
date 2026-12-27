@@ -1,0 +1,22 @@
+titulo: "Cómo escribir el concepto"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [periurbano, etnico-afro]
+caso: territorio-ambiente/la-via-de-la-vereda
+dificultad: 2
+enunciado: "¿Cuál de estas conclusiones es la más adecuada para el concepto de Fabio?"
+opciones:
+  - id: a
+    texto: "«La propuesta es inconveniente y afectaría de forma grave la tranquilidad de la vereda y su forma de vida, por lo que no se recomienda»."
+    justificacion: "Puede ser cierto, pero ofrece una valoración sin evidencia ni norma. Quien lo lea no puede verificar por qué no es viable, y la regla aplicable existe (Decreto 1077 de 2015, art. 2.2.2.2.2.2)."
+  - id: b
+    texto: "«La vía es de tercer orden según el inventario vial consultado. La norma excluye esas vías, por lo que la propuesta no es viable»."
+    justificacion: "Presenta el hecho con su fuente, la regla y la conclusión, y permite que otra persona la verifique. La regla es la del Decreto 1077 de 2015, art. 2.2.2.2.2.2."
+  - id: c
+    texto: "«Revisada la documentación, se emite concepto desfavorable»."
+    justificacion: "Dice la conclusión y omite las razones. El municipio no sabría qué corregir ni cómo discutirla (Decreto 1077 de 2015, art. 2.2.2.2.2.2)."
+clave: b

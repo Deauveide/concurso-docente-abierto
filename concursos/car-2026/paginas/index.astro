@@ -39,6 +39,19 @@ const miles = (n: number) => n.toLocaleString('es-CO');
   <h2>Estado de las inscripciones</h2>
   <DatoCar hecho={inscripciones} texto={textoInscripciones(inscripciones)} />
 
+  <h2>Entrena para las pruebas escritas</h2>
+  <p>
+    En <a href={enlace('/entrenar/')}>Entrenar</a> practicas con casos originales de las dos pruebas escritas: las
+    competencias comportamentales y, para la funcional, lo que comparten los empleos profesionales de una corporación y
+    un componente de territorio y ambiente. Cada opción trae su justificación y la norma. No es el temario oficial, que
+    la CNSC no ha publicado.
+  </p>
+  <ul>
+    <li><a href={enlace('/entrenar/diagnostico/')}>Empieza con un diagnóstico</a></li>
+    <li><a href={enlace('/entrenar/simulacro/')}>Haz un simulacro con tiempo</a></li>
+    <li><a href={enlace('/aprende/')}>Lee qué evalúa cada prueba y cómo prepararte</a></li>
+  </ul>
+
   <h2>Entiende el concurso paso a paso</h2>
   <p>
     La <a href={enlace('/ruta/')}>Ruta del concurso</a> explica en lecciones cortas las etapas, la inscripción en
@@ -66,8 +79,9 @@ const miles = (n: number) => n.toLocaleString('es-CO');
 
   <h2>Lo que hay por ahora</h2>
   <p>
-    El sitio está empezando. Por ahora reúne los datos verificados del concurso, la Ruta del concurso, el buscador de
-    empleos y la calculadora de antecedentes; llegarán más herramientas. En
+    El sitio está empezando. Por ahora reúne los datos verificados del concurso, la práctica para las pruebas escritas, la
+    Ruta del concurso, el buscador de empleos y la calculadora de antecedentes. La práctica está pensada para el nivel
+    profesional. En
     <a href={enlace('/acerca/')}>Acerca de este sitio</a> se explica de dónde salen los datos, con qué licencia se comparten y qué guarda el sitio en tu dispositivo.
   </p>
 </Base>

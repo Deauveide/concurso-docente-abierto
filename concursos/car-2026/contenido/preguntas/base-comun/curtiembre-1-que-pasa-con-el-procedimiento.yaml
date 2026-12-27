@@ -1,0 +1,22 @@
+titulo: "Qué pasa con el procedimiento"
+componente: base-comun
+fuentes: [ley-1333-2009, ley-2387-2024]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [sancionatorio-ambiental]
+contextos: [urbano]
+caso: base-comun/la-propuesta-de-la-curtiembre
+dificultad: 3
+enunciado: "¿Qué permite la ley frente a esa propuesta?"
+opciones:
+  - id: a
+    texto: "Archivarlo de una vez, porque la empresa reconoció el daño y ofrece repararlo."
+    justificacion: "La propuesta no basta para terminar: primero se ejecutan las medidas y la autoridad verifica el resultado (Ley 1333 de 2009, art. 18A)."
+  - id: b
+    texto: "Suspender el procedimiento, con garantía, y terminarlo solo si se verifica la corrección."
+    justificacion: "La autoridad puede suspenderlo a petición del presunto infractor si las medidas son viables; exige garantía y declara la terminación anticipada cuando verifica que se corrigió o compensó (Ley 1333 de 2009, art. 18A, adicionado por la Ley 2387 de 2024, art. 10)."
+  - id: c
+    texto: "Continuarlo sin cambios y tener en cuenta la propuesta solo como atenuante al fijar la multa."
+    justificacion: "Desconoce la figura que la ley agregó en 2024: antes de decidir la responsabilidad, el procedimiento se puede suspender (Ley 1333 de 2009, art. 18A)."
+clave: b

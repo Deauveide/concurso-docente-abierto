@@ -1,0 +1,22 @@
+titulo: "Sesenta diapositivas"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [comunicacion-efectiva]
+contextos: [costero, etnico-afro]
+caso: comportamentales/la-audiencia-en-el-puerto
+dificultad: 1
+enunciado: "Nelson tiene quince minutos. ¿Qué presenta?"
+opciones:
+  - id: a
+    texto: "Las sesenta diapositivas, para que nadie diga que se ocultó información."
+    justificacion: "En quince minutos no se comprende ninguna. La transparencia se cumple mejor publicando el informe completo y explicando con claridad lo principal (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Un mapa de lo sembrado y los resultados que más afectan a los asistentes, con palabras corrientes."
+    justificacion: "Elige según quién escucha y se hace entender. La competencia pide usar los canales «con claridad, precisión y tono agradable para el receptor» (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Fotografías de los talleres y un agradecimiento a la comunidad, sin cifras que cansen o generen discusión."
+    justificacion: "Es cordial, pero no informa resultados en una audiencia convocada para eso. La competencia pide un tono agradable y también precisión (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: b

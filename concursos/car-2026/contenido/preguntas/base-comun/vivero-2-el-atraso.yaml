@@ -1,0 +1,22 @@
+titulo: "El atraso"
+componente: base-comun
+fuentes: [ley-99-1993, ley-1474-2011]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [contratacion-y-supervision]
+contextos: [etnico-indigena, rural]
+caso: base-comun/el-vivero-comunitario
+dificultad: 2
+enunciado: "El atraso pone en riesgo el cumplimiento del contrato. ¿Cuál es el deber de la supervisora?"
+opciones:
+  - id: a
+    texto: "Esperar al informe final, que es el momento de evaluar si hubo incumplimiento."
+    justificacion: "Omitir el deber de informar los hechos que ponen en riesgo el contrato también es falta gravísima; no se espera al final (Ley 1474 de 2011, art. 84, par. 1)."
+  - id: b
+    texto: "Acordar con el contratista un plazo nuevo y anotarlo en el acta de la visita."
+    justificacion: "La supervisora hace seguimiento e informa. Cambiar el plazo modifica el contrato, y eso le corresponde a quien lo celebra (Ley 99 de 1993, art. 29, num. 5)."
+  - id: c
+    texto: "Pedir explicaciones al contratista e informar a la entidad la situación, aunque confíe en que se resolverá."
+    justificacion: "La supervisión puede solicitar informes y explicaciones, y responde por mantener informada a la entidad de lo que ponga en riesgo el cumplimiento (Ley 1474 de 2011, art. 84)."
+clave: c

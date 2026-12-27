@@ -1,0 +1,22 @@
+titulo: "Un parámetro exagerado"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [compromiso-con-la-organizacion]
+contextos: [costero, etnico-indigena]
+caso: comportamentales/la-norma-que-cambio
+dificultad: 2
+enunciado: "La resolución está vigente y la corporación adoptó el parámetro nuevo. Wilson sigue pensando que es exagerado. ¿Qué hace?"
+opciones:
+  - id: a
+    texto: "Aplicarlo, y explicarles a los solicitantes que él tampoco está de acuerdo, para que no se molesten con el área."
+    justificacion: "Busca caer bien a costa de la entidad: quien pide el permiso queda sin saber a qué atenerse. La competencia incluye mostrar «sentido de pertenencia en todas sus actuaciones» (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Usar el parámetro anterior en los casos dudosos."
+    justificacion: "Aplica reglas distintas a personas en la misma situación y desconoce una norma adoptada. La competencia pide respetar las normas de la organización (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Aplicarlo a todas las solicitudes y enviar sus objeciones, con datos, por el canal interno."
+    justificacion: "Cumple y no se calla. La competencia pide promover las metas de la organización y respetar sus normas (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018); objetar con datos por el canal interno es compatible con eso."
+clave: c

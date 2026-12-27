@@ -1,0 +1,22 @@
+titulo: "La captura del sábado"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [aprendizaje-continuo]
+contextos: [costero, etnico-indigena]
+caso: comportamentales/la-norma-que-cambio
+dificultad: 1
+enunciado: "¿Qué debe hacer Wilson con la captura?"
+opciones:
+  - id: a
+    texto: "Buscar el texto oficial, ver desde cuándo rige y qué cambia, y contárselo al equipo."
+    justificacion: "Acude a una fuente confiable y comparte lo que aprende. Son dos conductas de la competencia: gestionar «fuentes de información confiable» y compartir los saberes con los compañeros (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Seguir con la lista actual hasta que el área jurídica envíe una circular."
+    justificacion: "Deja su actualización en manos de otros, cuando puede consultar la norma el lunes. La competencia pide gestionar las propias fuentes de información (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Reenviarla enseguida a todos los compañeros, para que nadie se quede sin saberlo."
+    justificacion: "Quiere ayudar, pero difunde algo sin comprobar. Una captura puede ser un proyecto, estar incompleta o no regir todavía; la competencia habla de información confiable (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: a

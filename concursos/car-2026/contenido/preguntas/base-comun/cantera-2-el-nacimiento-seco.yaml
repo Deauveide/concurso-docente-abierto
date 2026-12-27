@@ -1,0 +1,22 @@
+titulo: "El nacimiento seco"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [permisos-y-seguimiento]
+contextos: [alta-montana]
+caso: base-comun/la-cantera-con-licencia
+dificultad: 3
+enunciado: "La empresa alega que cumple todo lo que dice su licencia y que nada más se le puede exigir. ¿Qué puede hacer la corporación frente al nacimiento?"
+opciones:
+  - id: a
+    texto: "Imponerle, en el seguimiento, medidas adicionales por ese impacto no previsto."
+    justificacion: "El control y seguimiento permite imponer medidas adicionales para prevenir, mitigar o corregir impactos «no previstos en los estudios ambientales del proyecto» (Decreto 1076 de 2015, art. 2.2.2.3.9.1, num. 8)."
+  - id: b
+    texto: "Pedirle un arreglo voluntario, porque la licencia fija lo máximo que se puede exigir."
+    justificacion: "La licencia no es un tope: la norma prevé medidas adicionales cuando aparece un impacto que los estudios no anticiparon (Decreto 1076 de 2015, art. 2.2.2.3.9.1, num. 8)."
+  - id: c
+    texto: "Esperar a que se decida la modificación de la licencia y, si se aprueba, incluir allí la obligación."
+    justificacion: "La ampliación es otro trámite y puede tardar o negarse. El seguimiento ya permite exigir medidas por el impacto actual (Decreto 1076 de 2015, art. 2.2.2.3.9.1, num. 8)."
+clave: a

@@ -1,0 +1,22 @@
+titulo: "El estudio que falta"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [gestion-del-riesgo]
+contextos: [urbano, alta-montana]
+caso: territorio-ambiente/la-ladera-habitada
+dificultad: 2
+enunciado: "¿Basta el estudio básico para decidir qué casas se quedan?"
+opciones:
+  - id: a
+    texto: "Sí, porque ya mostró que la amenaza es alta, y ante la duda lo más seguro para todos es el traslado."
+    justificacion: "Proteger la vida es la prioridad, pero la amenaza no dice qué tan vulnerables son las casas ni si hay medidas posibles. Eso lo evalúa el estudio detallado (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.1)."
+  - id: b
+    texto: "No: hace falta el estudio detallado, que evalúa la vulnerabilidad, el riesgo y las medidas de mitigación."
+    justificacion: "El estudio básico delimita y zonifica (Decreto 1077 de 2015, art. 2.2.2.1.3.1.3). El detallado analiza la amenaza a fondo, la vulnerabilidad, el riesgo y la mitigación (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.1)."
+  - id: c
+    texto: "Sí, si lo confirma una visita de los bomberos."
+    justificacion: "La visita ayuda en una emergencia, pero no reemplaza los contenidos del estudio detallado (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.1)."
+clave: b

@@ -1,0 +1,22 @@
+titulo: "El informe en la bandeja"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [permisos-y-seguimiento]
+contextos: [alta-montana]
+caso: base-comun/la-cantera-con-licencia
+dificultad: 1
+enunciado: "¿Qué debe hacer la corporación con el ICA que recibió?"
+opciones:
+  - id: a
+    texto: "Archivarlo como constancia: responde la empresa por su contenido."
+    justificacion: "El informe es insumo del control y seguimiento. La autoridad debe pronunciarse sobre él, no solo guardarlo (Decreto 1076 de 2015, art. 2.2.2.3.9.1, num. 9)."
+  - id: b
+    texto: "Pronunciarse sobre él en un plazo máximo de tres meses."
+    justificacion: "Allegados los informes de cumplimiento ambiental, la autoridad debe pronunciarse en un término no mayor a tres meses (Decreto 1076 de 2015, art. 2.2.2.3.9.1, num. 9)."
+  - id: c
+    texto: "Revisarlo cuando la empresa pida renovar o modificar la licencia."
+    justificacion: "El seguimiento no espera a otro trámite: la norma fija tres meses para pronunciarse (Decreto 1076 de 2015, art. 2.2.2.3.9.1, num. 9)."
+clave: b

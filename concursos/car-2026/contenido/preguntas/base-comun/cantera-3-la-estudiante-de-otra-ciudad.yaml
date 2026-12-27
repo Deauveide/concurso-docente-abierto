@@ -1,0 +1,22 @@
+titulo: "La estudiante de otra ciudad"
+componente: base-comun
+fuentes: [ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [marco-institucional]
+contextos: [alta-montana]
+caso: base-comun/la-cantera-con-licencia
+dificultad: 2
+enunciado: "¿Puede la estudiante intervenir en el trámite de modificación?"
+opciones:
+  - id: a
+    texto: "Solo si reúne la firma de cien personas que la respalden."
+    justificacion: "Las cien personas se exigen para solicitar una audiencia pública (Ley 99 de 1993, art. 72), no para intervenir en el trámite (Ley 99 de 1993, art. 69)."
+  - id: b
+    texto: "Sí, sin demostrar un interés jurídico ni vivir en la zona."
+    justificacion: "Cualquier persona puede intervenir en los trámites de permisos o licencias que puedan afectar el ambiente, «sin necesidad de demostrar interés jurídico alguno» (Ley 99 de 1993, art. 69)."
+  - id: c
+    texto: "No, pero puede enviar una petición aparte y la corporación debe responderla."
+    justificacion: "Puede presentar peticiones, pero además tiene derecho a intervenir en el trámite mismo, sin demostrar interés jurídico (Ley 99 de 1993, art. 69)."
+clave: b

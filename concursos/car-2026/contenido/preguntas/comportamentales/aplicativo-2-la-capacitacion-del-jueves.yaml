@@ -1,0 +1,22 @@
+titulo: "La capacitación del jueves"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [aprendizaje-continuo]
+contextos: [rural]
+caso: comportamentales/el-aplicativo-nuevo
+dificultad: 2
+enunciado: "La visita y la capacitación coinciden, y nadie más puede hacer la visita. ¿Qué debería hacer Marleny?"
+opciones:
+  - id: a
+    texto: "Cancelar la visita, porque la capacitación es obligatoria."
+    justificacion: "El aprendizaje no exige incumplirle a la vereda: el manual se puede estudiar otro día y la visita no la puede hacer nadie más. Además, atender de forma oportuna a los ciudadanos es parte de otra competencia común (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Hacer la visita, estudiar después el manual y la grabación, y practicar con un expediente real esa misma semana."
+    justificacion: "Cumple lo acordado y se hace cargo de su propio aprendizaje. La competencia incluye gestionar «sus propias fuentes de información confiable» y mantener las competencias al día según los cambios de la administración (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Hacer la visita y pedirle a Édgar que cargue los expedientes de ella mientras programan otra capacitación."
+    justificacion: "Traslada su tarea a un compañero y deja su aprendizaje para cuando alguien lo organice. La competencia pide gestionar las propias fuentes de información, no esperar a que lleguen (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: b

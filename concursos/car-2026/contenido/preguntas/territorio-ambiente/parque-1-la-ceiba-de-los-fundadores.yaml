@@ -1,0 +1,22 @@
+titulo: "La ceiba de los fundadores"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [costero, urbano]
+caso: territorio-ambiente/el-parque-junto-al-cano
+dificultad: 3
+enunciado: "¿Qué debe hacer Ingrid con lo que le cuentan los vecinos?"
+opciones:
+  - id: a
+    texto: "Negar la tala de esa ceiba, porque su valor para el barrio es suficiente por sí solo."
+    justificacion: "El valor cultural se valora junto con la necesidad de la obra; no decide el caso de forma automática. Además, el concepto sustenta la decisión, no la reemplaza (Decreto 1076 de 2015, art. 2.2.1.1.9.4)."
+  - id: b
+    texto: "Dejarlo por fuera, porque el concepto solo trata del estado de los árboles."
+    justificacion: "La norma pide más que el estado del árbol: hay que valorar razones históricas, culturales o paisajísticas (Decreto 1076 de 2015, art. 2.2.1.1.9.4, par.)."
+  - id: c
+    texto: "Incluirlo en el concepto, junto con la revisión de si la tala es necesaria."
+    justificacion: "La visita verifica la necesidad de la tala, y la autoridad debe valorar además las razones de orden histórico, cultural o paisajístico (Decreto 1076 de 2015, art. 2.2.1.1.9.4 y su parágrafo)."
+clave: c

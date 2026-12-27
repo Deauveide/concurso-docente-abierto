@@ -55,6 +55,8 @@ export interface Paquete {
   contextos: readonly { id: string; nombre: string }[];
   almacen: { progreso: string; prefijoClaves: string };
   prueba: {
+    /** Título del dominio en Mi ruta cuando no todas las pruebas que se practican son eliminatorias. */
+    titulo?: string;
     pesoEscrita: number | null;
     examenEstimadoInicio: string | null;
     /** Puntaje mínimo para aprobar la prueba eliminatoria, sobre 100, y la norma que lo fija. */

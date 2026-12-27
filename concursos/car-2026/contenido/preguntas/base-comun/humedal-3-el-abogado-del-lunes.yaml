@@ -1,0 +1,22 @@
+titulo: "El abogado del lunes"
+componente: base-comun
+fuentes: [ley-1333-2009, ley-1437-2011, ley-2387-2024]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [sancionatorio-ambiental]
+contextos: [periurbano]
+caso: base-comun/el-relleno-del-humedal
+dificultad: 3
+enunciado: "El lunes, el abogado de la obra apela la medida preventiva y pide reanudar el relleno mientras se decide si hubo culpa. ¿Qué respuesta es correcta?"
+opciones:
+  - id: a
+    texto: "No procede: al imponerse la medida ya quedó declarada la responsabilidad de la obra."
+    justificacion: "La primera parte es cierta, pero la medida es preventiva y transitoria: no declara responsabilidad (Ley 1333 de 2009, art. 32), que se decide al final del procedimiento."
+  - id: b
+    texto: "Procede: la medida queda suspendida hasta resolver el recurso, como con cualquier acto administrativo."
+    justificacion: "El efecto suspensivo es la regla general de los recursos (Ley 1437 de 2011, art. 79), pero la ley sancionatoria ambiental excluye el recurso contra las medidas preventivas (Ley 1333 de 2009, art. 32)."
+  - id: c
+    texto: "No procede: contra la medida no hay recurso y rige de inmediato, sin que se decida aún la responsabilidad."
+    justificacion: "Las medidas preventivas «son de ejecución inmediata» y contra ellas «no procede recurso alguno» (Ley 1333 de 2009, art. 32). La responsabilidad se define después, en el procedimiento."
+clave: c

@@ -1,0 +1,22 @@
+titulo: "El campo que falta"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [adaptacion-al-cambio]
+contextos: [rural]
+caso: comportamentales/el-aplicativo-nuevo
+dificultad: 1
+enunciado: "El primer día, Marleny nota que el aplicativo no tiene dónde escribir una referencia del predio que ella siempre anota. ¿Qué es lo más adecuado?"
+opciones:
+  - id: a
+    texto: "Llevar una hoja de cálculo propia hasta que sistemas agregue el campo."
+    justificacion: "Conserva el dato, pero mantiene por su cuenta la forma de trabajo anterior y deja los expedientes fuera de la herramienta común. La competencia pide responder al cambio con flexibilidad (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Pedirle a su jefa que la sede empiece a usar el aplicativo cuando esté completo, para no cargar expedientes con vacíos."
+    justificacion: "Aplaza el cambio de toda la sede por un detalle que se puede resolver en las observaciones. La adaptación al cambio pide apoyar a la entidad en las nuevas decisiones (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Usar el aplicativo, dejar la referencia en las observaciones y reportar el campo que falta."
+    justificacion: "Trabaja con la herramienta nueva sin perder el dato y ayuda a mejorarla. Son conductas de la adaptación al cambio: responder con flexibilidad y cooperar «activamente en la implementación de nuevos objetivos, forma de trabajo y procedimientos» (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: c

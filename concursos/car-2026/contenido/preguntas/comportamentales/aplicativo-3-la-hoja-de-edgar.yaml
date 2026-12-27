@@ -1,0 +1,22 @@
+titulo: "La hoja de Édgar"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [adaptacion-al-cambio]
+contextos: [rural]
+caso: comportamentales/el-aplicativo-nuevo
+dificultad: 3
+enunciado: "Dos semanas después, Édgar sigue con su hoja de cálculo: dice que a él nadie le consultó el cambio. ¿Qué puede hacer Marleny, que es su compañera y no su jefa?"
+opciones:
+  - id: a
+    texto: "Cargarle los expedientes atrasados sin decir nada, para que no tenga problemas al cierre del trimestre."
+    justificacion: "Es un gesto amable que resuelve el atraso, pero Édgar sigue fuera del cambio y el próximo trimestre estará igual. La competencia habla de promover que el grupo se adapte, no de reemplazarlo (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Proponerle que carguen juntos dos expedientes de él."
+    justificacion: "Lo acompaña a dar el paso sin hacerlo por él. Es la conducta de promover «al grupo para que se adapten en las nuevas condiciones» (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Dejarlo tranquilo: cada quien responde por su trabajo."
+    justificacion: "Se desentiende de un cambio que es de todo el equipo. La adaptación al cambio incluye promover al grupo para que se adapte a las nuevas condiciones (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: b

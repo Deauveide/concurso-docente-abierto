@@ -1,0 +1,22 @@
+titulo: "El método que fracasó"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [aporte-tecnico-profesional]
+contextos: [alta-montana, etnico-indigena]
+caso: comportamentales/el-viernes-de-lucia
+dificultad: 2
+enunciado: "¿Qué debería hacer Lucía en el comité?"
+opciones:
+  - id: a
+    texto: "Contar qué falló en la otra cuenca, con los datos que tenga, y sugerir una prueba pequeña antes de decidir."
+    justificacion: "Aporta experiencia y una salida. La competencia pide informar la «experiencia específica en el proceso de toma de decisiones» y aportar soluciones alternativas (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Guardarse el comentario, para no desanimar a quienes prepararon el proyecto con tanto esfuerzo."
+    justificacion: "Cuida los ánimos y deja al comité sin una información que cambia la decisión. Anticipar los problemas previsibles es parte de la competencia (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Pedir que se descarte el proyecto, porque ese método no funciona."
+    justificacion: "Convierte un caso en regla general: lo que falló en una cuenca puede funcionar en otra. La competencia pide analizar y ponderar soluciones posibles (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: a
