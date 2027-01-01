@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { crearRespaldo, leerRespaldo, restaurarLocal } from '../../src/lib/respaldo-progreso';
 import { abrirProgreso, respaldoMemoria, type Intento, type ResultadoDiagnostico } from '../../src/lib/progreso';
+import { calcularMemoria, memoriaDe } from '../../src/lib/memoria';
 import { crearPlanificador } from '../../src/lib/repaso';
 
 const intento = (n: number): Intento => ({
@@ -29,6 +30,45 @@ const almacenLocal = (inicial: Record<string, string> = {}) => {
 const AHORA = new Date('2026-12-25T15:00:00Z');
 
 describe('respaldo del progreso en un archivo', () => {
+  // El texto está escrito a mano, como lo guardaba el sitio antes de la entrega 7.
+  it('una copia de antes de la entrega 7 se carga completa y alimenta la memoria', async () => {
+    const respuesta = (id: string, correcta: boolean, instante: number) => ({
+      preguntaId: `pedagogico/${id}`,
+      componente: 'pedagogico',
+      opcion: 'b',
+      correcta,
+      fecha: '2026-12-20',
+      instante,
+      modo: 'practica',
+    });
+    const intentos = [respuesta('p-1', true, 1001), respuesta('p-2', false, 1002), respuesta('p-3', true, 1003)];
+    const tarjeta = (await crearPlanificador()).calificar(undefined, 'bien', AHORA);
+    const fechas = Object.entries(tarjeta).map(([k, v]) => [k, v instanceof Date ? { $fecha: v.toISOString() } : v]);
+    const leido = leerRespaldo(
+      JSON.stringify({
+        tipo: 'respaldo-progreso',
+        concurso: 'cd',
+        version: 1,
+        creado: '2026-12-25T15:00:00.000Z',
+        intentos,
+        diagnosticos: [diagnostico],
+        tarjetas: { 'pedagogico/t1': Object.fromEntries(fechas) },
+        local: {},
+      })
+    );
+    if (!leido.ok) throw new Error(leido.motivo);
+    const almacen = await abrir();
+    await almacen.combinar(leido.datos);
+    expect(almacen.intentos()).toEqual(intentos);
+    expect(almacen.diagnosticos()).toEqual([diagnostico]);
+    expect(almacen.tarjetas()).toEqual({ 'pedagogico/t1': tarjeta });
+
+    const memoria = calcularMemoria(almacen.intentos(), '2026-12-25');
+    expect(memoriaDe(memoria, 'pedagogico/p-1')).toMatchObject({ estado: 'repaso', escalon: 2, atraso: 2 });
+    expect(memoriaDe(memoria, 'pedagogico/p-2')).toMatchObject({ estado: 'fallada' });
+    expect(memoriaDe(memoria, 'pedagogico/p-3')).toMatchObject({ estado: 'repaso' });
+  });
+
   it('va y vuelve entero a un dispositivo vacío, con las tarjetas listas para seguir', async () => {
     const plan = await crearPlanificador();
     const a = await abrir();
