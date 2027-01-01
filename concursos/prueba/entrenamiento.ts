@@ -45,6 +45,8 @@ export const UMBRAL_REPASO_EJE = 2 / 3;
 
 export const MINUTOS_POR_PREGUNTA = 2;
 
+export const PRACTICA = { tamanos: [2, 4] as const, tamanoInicial: 2 };
+
 export const CUESTIONARIO = { tamanos: [2, 4] as const, tamanoInicial: 2 };
 
-export const DOMINIO = { ventana: 4, minimo: 2 } as const;
+export const DOMINIO = { ventana: 4, minimo: 2, minimoPorEje: 2 } as const;

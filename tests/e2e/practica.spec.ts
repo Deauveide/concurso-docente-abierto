@@ -1,7 +1,6 @@
 import { test, expect } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
 import { TEXTO_SIN_PERSISTENCIA } from '../../src/lib/progreso';
-import { usarBancoDePrueba } from './ayudas';
+import { abrirPractica, elegirOpcion, intentosGuardados, practicar, responder, sinViolaciones, usarBancoDePrueba } from './ayudas';
 import { BANCO_PRUEBA } from './datos/banco-prueba';
 
 test.describe('práctica por componente', () => {
@@ -128,34 +127,17 @@ test.describe('práctica por componente', () => {
     // La etiqueta dice la acción; con aria-pressed el lector de pantalla leería el estado al revés.
     await expect(boton).not.toHaveAttribute('aria-pressed');
 
-    const resultado = await new AxeBuilder({ page })
-      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-      .analyze();
-    expect(resultado.violations).toEqual([]);
+    await sinViolaciones(page);
 
     await page.waitForTimeout(150);
     await page.getByRole('radio').first().click();
     await page.getByRole('button', { name: 'Responder' }).click();
     await expect(page.getByText(/¡Correcto!|Incorrecto/)).toBeVisible();
 
-    await expect
-      .poll(async () => {
-        const intentos = await page.evaluate(
-          () =>
-            new Promise<{ duracionMs?: number }[]>((resolve, reject) => {
-              const pedido = indexedDB.open('cd-progreso');
-              pedido.onerror = () => reject(pedido.error);
-              pedido.onsuccess = () => {
-                const lectura = pedido.result.transaction('datos').objectStore('datos').get('intentos:v1');
-                lectura.onsuccess = () => resolve(lectura.result ?? []);
-                lectura.onerror = () => reject(lectura.error);
-              };
-            })
-        );
-        return intentos.at(-1)?.duracionMs ?? 0;
-      })
-      .toBeGreaterThan(0);
+    await expect.poll(async () => (await intentosGuardados(page)).at(-1)?.duracionMs ?? 0).toBeGreaterThan(0);
 
+    // Con la ronda guardada, al recargar se vuelve a la pregunta respondida, que ya no muestra cronómetro.
+    await page.getByRole('button', { name: 'Siguiente pregunta' }).click();
     await page.reload();
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
     await page.getByRole('button', { name: 'Ocultar cronómetro' }).click();
@@ -183,11 +165,7 @@ test.describe('práctica por componente', () => {
     await page.locator('input[type="radio"]').first().click();
     await page.getByRole('button', { name: 'Responder' }).click();
 
-    const resultado = await new AxeBuilder({ page })
-      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-      .analyze();
-
-    expect(resultado.violations).toEqual([]);
+    await sinViolaciones(page);
   });
 
   test('sin IndexedDB la práctica funciona y avisa', async ({ page }) => {
@@ -216,6 +194,157 @@ test.describe('práctica por componente', () => {
     await expect(
       page.getByText('Todavía no hay preguntas de este componente')
     ).toBeVisible();
+  });
+
+  test('recargar con la retroalimentación a la vista no pierde ni duplica', async ({ page }) => {
+    await abrirPractica(page, 'lectura-critica');
+    await expect(page.getByText('Sigues donde ibas.')).toHaveCount(0);
+    await responder(page, true);
+    await expect.poll(async () => (await intentosGuardados(page)).length).toBe(1);
+
+    await page.reload();
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 3');
+    await expect(page.getByText('¡Correcto!')).toBeVisible();
+    await expect(page.getByText('Sigues donde ibas.')).toBeVisible();
+    expect(await intentosGuardados(page)).toHaveLength(1);
+
+    await page.getByRole('button', { name: 'Siguiente pregunta' }).click();
+    await page.reload();
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 2 de 3');
+    await expect(page.getByRole('button', { name: 'Responder' })).toBeVisible();
+    expect(await intentosGuardados(page)).toHaveLength(1);
+  });
+
+  test('la pregunta abierta al recargar no guarda su duración', async ({ page }) => {
+    await abrirPractica(page, 'lectura-critica');
+    await page.waitForTimeout(150);
+    await responder(page, true);
+    await page.getByRole('button', { name: 'Siguiente pregunta' }).click();
+    await page.reload();
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 2 de 3');
+    await page.waitForTimeout(150);
+    await responder(page, true);
+    await page.getByRole('button', { name: 'Siguiente pregunta' }).click();
+    await page.waitForTimeout(150);
+    await responder(page, true);
+
+    await expect.poll(async () => (await intentosGuardados(page)).length).toBe(3);
+    const intentos = await intentosGuardados(page);
+    expect(intentos.map((i) => (i.duracionMs ?? 0) > 0)).toEqual([true, false, true]);
+    expect(intentos[0].sesion).toBeTruthy();
+    expect(new Set(intentos.map((i) => i.sesion)).size).toBe(1);
+  });
+
+  test('«Empezar otra ronda» descarta la guardada', async ({ page }) => {
+    await abrirPractica(page, 'lectura-critica');
+    // Fallada, para que la ronda siguiente traiga otra vez las tres: una acertada de un caso no vuelve ese día.
+    await responder(page, false);
+    await page.getByRole('button', { name: 'Siguiente pregunta' }).click();
+    await page.reload();
+    await page.getByRole('button', { name: 'Empezar otra ronda' }).click();
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 3');
+    await expect(page.getByRole('heading', { level: 2 })).toBeFocused();
+    await expect(page.getByText('Sigues donde ibas.')).toHaveCount(0);
+
+    await page.reload();
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 3');
+    await expect(page.getByText('Sigues donde ibas.')).toHaveCount(0);
+  });
+
+  test('al terminar, la ronda deja de estar guardada', async ({ page }) => {
+    await practicar(page, 'lectura-critica', true);
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Resultado de la ronda');
+    await expect(page.getByRole('heading', { level: 2 })).toBeFocused();
+    await page.reload();
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 3');
+    await expect(page.getByText('Sigues donde ibas.')).toHaveCount(0);
+  });
+
+  test('cambiar el tamaño o el contexto descarta la ronda guardada', async ({ page }) => {
+    await abrirPractica(page, 'lectura-critica');
+    await responder(page, false);
+    await page.getByLabel('Contexto de los casos').focus();
+    await page.getByLabel('Contexto de los casos').selectOption({ label: 'Rural' });
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 2');
+    await expect(page.getByLabel('Contexto de los casos')).toBeFocused();
+    await page.reload();
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 3');
+    await expect(page.getByText('Sigues donde ibas.')).toHaveCount(0);
+  });
+
+  test('con localStorage bloqueado se practica igual', async ({ page }) => {
+    await page.addInitScript(() => {
+      Object.defineProperty(window, 'localStorage', {
+        configurable: true,
+        get() {
+          throw new DOMException('bloqueado', 'SecurityError');
+        },
+      });
+    });
+    await abrirPractica(page, 'lectura-critica');
+    await responder(page, true);
+    await page.getByRole('button', { name: 'Siguiente pregunta' }).click();
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 2 de 3');
+    await expect.poll(async () => (await intentosGuardados(page)).length).toBe(1);
+  });
+
+  test('el resultado dice qué corregir y arma esa ronda', async ({ page }) => {
+    await abrirPractica(page, 'pedagogico');
+    for (let n = 1; n <= 3; n++) {
+      const suelta = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta')) === 'pedagogico/suelta-1';
+      await responder(page, !suelta);
+      await page.getByRole('button', { name: n === 3 ? 'Ver resultado' : 'Siguiente pregunta' }).click();
+    }
+    await expect(page.getByText('Acertaste 2 de 3 preguntas.')).toBeVisible();
+    const ejes = page.getByRole('list', { name: 'Aciertos por eje' }).getByRole('listitem');
+    await expect(ejes).toHaveText(['Evaluación del aprendizaje: 2 de 2', 'Pedagogía y didáctica: 0 de 1']);
+
+    await expect(page.getByRole('heading', { level: 3, name: 'Para corregir (1)' })).toBeVisible();
+    const revision = page.locator('details.revision-pregunta');
+    await expect(revision).toHaveCount(1);
+    await expect(revision.locator('ul.justificaciones')).toBeHidden();
+    await revision.locator('summary').first().click();
+    await expect(revision.locator('ul.justificaciones li')).toHaveCount(3);
+    await expect(revision.getByText(/^Tu respuesta: /)).toBeVisible();
+    await sinViolaciones(page);
+
+    await page.getByRole('button', { name: 'Corregir esta ahora' }).click();
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 1');
+    await expect(page.getByRole('heading', { level: 2 })).toBeFocused();
+    await expect(page.locator('article[data-pregunta="pedagogico/suelta-1"]')).toBeVisible();
+    await expect(page.getByText(/^Esta ronda trae/)).toHaveCount(0);
+  });
+
+  test('sin fallos no ofrece corregir', async ({ page }) => {
+    await practicar(page, 'lectura-critica', true);
+    await expect(page.getByText('Acertaste 3 de 3 preguntas.')).toBeVisible();
+    await expect(page.getByText(/Para corregir/)).toHaveCount(0);
+    await expect(page.getByRole('button', { name: /Corregir/ })).toHaveCount(0);
+    await expect(page.getByRole('button', { name: 'Otra ronda', exact: true })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Volver a Mi ruta' })).toBeVisible();
+  });
+
+  test('una ronda más corta que lo pedido lo dice', async ({ page }) => {
+    await abrirPractica(page, 'lectura-critica');
+    const tamano = page.getByLabel('Preguntas por ronda');
+    await expect(tamano).toHaveValue('10');
+    await expect(tamano.locator('option')).toHaveText(['5', '10', '20', 'Todas']);
+    await expect(page.getByText('Esta ronda trae 3 preguntas de las 10 que pediste.')).toBeVisible();
+    await tamano.selectOption('Todas');
+    await expect(page.getByText(/^Esta ronda trae/)).toHaveCount(0);
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('Pregunta 1 de 3');
+  });
+
+  test('un doble toque en Responder guarda un solo intento', async ({ page }) => {
+    await abrirPractica(page, 'lectura-critica');
+    await elegirOpcion(page, true);
+    await page.getByRole('button', { name: 'Responder' }).evaluate((b: HTMLButtonElement) => {
+      b.click();
+      b.click();
+    });
+    await expect(page.locator('.retroalimentacion')).toBeVisible();
+    await page.waitForTimeout(300);
+    expect(await intentosGuardados(page)).toHaveLength(1);
   });
 });
 

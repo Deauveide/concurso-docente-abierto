@@ -57,9 +57,9 @@ export default defineConfig({
         // Sin respaldo de navegación: si no, el worker sirve la portada en cualquier URL fuera del precaché
         // (una dirección sin barra final, con parámetros o inexistente). Esas navegaciones van a la red.
         navigateFallback: null,
-        // El cuestionario recibe el componente y el eje en la dirección ("Ejes por repasar", acción del día).
+        // El cuestionario recibe el componente, el eje y el modo en la dirección ("Ejes por repasar", acción del día).
         // Se ignoran al buscar en el precaché para que esa página abra sin conexión.
-        ignoreURLParametersMatching: [/^utm_/, /^fbclid$/, /^componente$/, /^eje$/],
+        ignoreURLParametersMatching: [/^utm_/, /^fbclid$/, /^componente$/, /^eje$/, /^modo$/],
         // Apagado siempre: el docente y el CAR se publican en el mismo origen y el CAR vive dentro del alcance
         // docente (car/). La limpieza de Workbox borra al activarse todo caché "-precache-" cuyo nombre contenga
         // el alcance del worker, y el nombre del precaché CAR contiene el alcance docente: activar el worker

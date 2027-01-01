@@ -251,6 +251,13 @@ th {
 .boton-orden { min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-weight: 700; color: var(--enlace); text-align: left; text-decoration: underline; cursor: pointer; }
 .boton-orden:disabled { color: var(--texto); text-decoration: none; cursor: default; }
 td.numero { text-align: right; font-variant-numeric: tabular-nums; }
+/* En el celular las cuatro columnas del resultado caben sin deslizar. */
+@media (max-width: 30rem) {
+  .resultado-prueba .tabla-desplazable table { font-size: 0.875rem; }
+  .resultado-prueba .tabla-desplazable :is(th, td) { padding: 0.5rem 0.25rem; }
+  .resultado-prueba .tabla-desplazable th { overflow-wrap: anywhere; hyphens: auto; }
+  .resultado-prueba .tabla-desplazable td.numero { white-space: nowrap; }
+}
 @media (min-width: 40rem) {
   .filtros { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 0 1rem; align-items: end; }
 }
@@ -282,8 +289,17 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .retro-acierto { color: #03543f; font-weight: 700; font-size: 1.2rem; margin-top: 0; }
 .retro-error { color: #9b1c1c; font-weight: 700; font-size: 1.2rem; margin-top: 0; }
 .justificaciones { list-style: none; padding: 0; margin: 0.5rem 0; display: flex; flex-direction: column; gap: 0.5rem; }
-.filtro-contexto-grupo { margin: 1rem 0; }
-.filtro-contexto-grupo select { width: 100%; min-height: 44px; font: inherit; padding: 0.5rem; border: 2px solid var(--texto); border-radius: 0.25rem; }
+.practica-contenedor .botones-accion { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0; }
+.boton-secundario { min-height: 44px; padding: 0.25rem 0.75rem; font: inherit; background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 0.25rem; cursor: pointer; }
+.ronda-retomada { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1rem; margin: 1rem 0; }
+.ronda-retomada p { margin: 0; font-weight: 600; }
+.lista-por-corregir { list-style: none; margin: 1rem 0; padding: 0; }
+.lista-por-corregir li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--borde); }
+.lista-correccion { list-style: none; margin: 0; padding: 0; }
+.revision-pregunta { border-bottom: 1px solid var(--borde); }
+.revision-pregunta summary { min-height: 44px; padding: 0.5rem 0; cursor: pointer; }
+.ajustes-ronda { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.5rem 1rem; margin: 1rem 0; }
+.ajuste-ronda select { width: 100%; min-height: 44px; font: inherit; padding: 0.5rem; border: 2px solid var(--texto); border-radius: 0.25rem; }
 
 
 /* Diagnóstico, simulacro y cuestionario */
@@ -299,10 +315,8 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .mapa-preguntas button.respondida { background: var(--fondo-suave); border-color: var(--acento); }
 .mapa-preguntas button[aria-current] { outline: 3px solid var(--acento); outline-offset: 2px; }
 .confirmacion { border-left: 6px solid var(--aviso-borde); background: var(--aviso-fondo); color: var(--aviso-texto); padding: 0.75rem 1rem; margin: 1rem 0; }
-.lista-errores { padding-left: 1.25rem; }
-.lista-errores > li { margin: 1.5rem 0; padding-bottom: 1rem; border-bottom: 1px solid var(--borde); }
-.lista-errores details { margin: 0.5rem 0; }
-.lista-errores summary { min-height: 44px; cursor: pointer; }
+.aciertos { margin: 1rem 0; }
+.aciertos > summary { min-height: 44px; padding: 0.5rem 0; font-weight: 700; cursor: pointer; }
 .grupo-componente { border: 1px solid var(--borde); border-radius: 0.25rem; margin: 0.75rem 0; padding: 0.25rem 0.75rem 0.5rem; }
 .grupo-componente legend { font-weight: 700; padding: 0 0.25rem; }
 .lista-ejes { list-style: none; margin: 0; padding: 0 0 0 1.5rem; }

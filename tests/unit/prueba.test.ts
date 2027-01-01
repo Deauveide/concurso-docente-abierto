@@ -4,6 +4,7 @@ import {
   calificarPrueba,
   duracionMinutos,
   formatearReloj,
+  minutosProporcionales,
   textoAciertos,
   tiempoRestante,
 } from '../../src/lib/prueba';
@@ -81,6 +82,12 @@ describe('tiempo de la prueba', () => {
     expect(duracionMinutos(80, 'sin-limite')).toBeNull();
   });
 
+  it('da a una prueba más corta los minutos que le tocan', () => {
+    expect(minutosProporcionales(80, 37, 40)).toBe(74);
+    expect(minutosProporcionales(80, 15, 40)).toBe(30);
+    expect(minutosProporcionales(54, 27, 27)).toBe(54);
+  });
+
   it('calcula el tiempo restante sin bajar de 0', () => {
     expect(tiempoRestante(0, 80, 80 * 60_000 + 5)).toBe(0);
     expect(tiempoRestante(0, 80, 60_000)).toBe(79 * 60_000);
@@ -147,7 +154,13 @@ describe('calificarPrueba por eje', () => {
       ['lectura-critica', 'lectura-critica'],
       ['pedagogico', 'evaluacion-del-aprendizaje'],
     ]);
-    expect(porEje.every((f) => f.repasar)).toBe(true);
+  });
+
+  it('una prueba solo manda a repasar un eje con 2 preguntas o más', () => {
+    const una = [conEjes(pe[0], 'e1', evaluacion)];
+    const dos = [...una, conEjes(pe[0], 'e2', evaluacion)];
+    expect(calificarPrueba(una, {}, null).porEje[0]).toMatchObject({ correctas: 0, total: 1, repasar: false });
+    expect(calificarPrueba(dos, {}, null).porEje[0]).toMatchObject({ correctas: 0, total: 2, repasar: true });
   });
 });
 

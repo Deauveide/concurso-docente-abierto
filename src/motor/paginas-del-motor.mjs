@@ -14,6 +14,7 @@ const PAGINAS_DE_ENTRENAMIENTO = [
   ['/entrenar/diagnostico/', 'entrenar/diagnostico.astro'],
   ['/entrenar/simulacro/', 'entrenar/simulacro.astro'],
   ['/entrenar/repaso/', 'entrenar/repaso.astro'],
+  ['/entrenar/errores/', 'entrenar/errores.astro'],
   ['/entrenar/cuestionario/', 'entrenar/cuestionario.astro'],
   ['/aprende/', 'aprende/index.astro'],
   ['/aprende/[...slug]/', 'aprende/[...slug].astro'],

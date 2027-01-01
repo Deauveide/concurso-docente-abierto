@@ -1,7 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
 import { EJES_REFERENCIA } from '@concurso/entrenamiento';
-import { usarBancoDePrueba } from './ayudas';
+import { intentosGuardados, responder, sinViolaciones, usarBancoDePrueba } from './ayudas';
 import { BANCO_PRUEBA } from './datos/banco-prueba';
 
 // El banco de prueba da 3 preguntas por componente (15 en total). En cada componente, las dos del
@@ -38,28 +37,6 @@ async function preguntaEnPantalla(page: Page) {
   const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
   const sufijo = id.split('/')[1];
   return { sufijo, datos: BANCO_PRUEBA.preguntas.find((p) => p.id.split('/')[1] === sufijo)! };
-}
-
-async function sinViolaciones(page: Page) {
-  const resultado = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-    .analyze();
-  expect(resultado.violations).toEqual([]);
-}
-
-async function intentosGuardados(page: Page): Promise<{ modo: string }[]> {
-  return page.evaluate(
-    () =>
-      new Promise((resolve, reject) => {
-        const pedido = indexedDB.open('cd-progreso');
-        pedido.onerror = () => reject(pedido.error);
-        pedido.onsuccess = () => {
-          const lectura = pedido.result.transaction('datos').objectStore('datos').get('intentos:v1');
-          lectura.onsuccess = () => resolve(lectura.result ?? []);
-          lectura.onerror = () => reject(lectura.error);
-        };
-      })
-  );
 }
 
 test.describe('cuestionario a medida', () => {
@@ -202,31 +179,45 @@ test.describe('cuestionario a medida', () => {
     expect(intentos[0].modo).toBe('cuestionario');
   });
 
+  test('la ronda con retroalimentación termina también con el análisis de errores', async ({ page }) => {
+    await abrir(page);
+    await soloComponente(page, 'Pedagogía y normativa');
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    for (let n = 1; n <= 3; n++) {
+      await responder(page, n === 1);
+      await page.getByRole('button', { name: n === 3 ? 'Ver resultado' : 'Siguiente pregunta' }).click();
+    }
+    await expect(page.getByRole('heading', { level: 2, name: 'Análisis de errores' })).toBeVisible();
+    await expect(page.locator('li[data-error]')).toHaveCount(2);
+    await expect(page.locator('li[data-acierto]')).toHaveCount(1);
+    await sinViolaciones(page);
+  });
+
   test('un eje con menos de 2/3 de aciertos dice Repasa este eje', async ({ page }) => {
     await abrir(page);
     await soloComponente(page, 'Pedagogía y normativa');
     await page.getByRole('radio', { name: 'Prueba escrita' }).check();
     await page.getByRole('button', { name: 'Empezar' }).click();
 
-    // Las dos del caso (Evaluación del aprendizaje) bien; la suelta (Pedagogía y didáctica) mal.
+    // Las dos del caso (Evaluación del aprendizaje) mal; la suelta (Pedagogía y didáctica) bien.
     for (let i = 1; i <= 3; i++) {
       await expect(page.getByRole('heading', { level: 2, name: `Pregunta ${i} de 3` })).toBeVisible();
       const { sufijo, datos } = await preguntaEnPantalla(page);
       const opcion =
         sufijo === 'suelta-1'
-          ? datos.opciones.find((o) => o.id !== datos.clave)!
-          : datos.opciones.find((o) => o.id === datos.clave)!;
+          ? datos.opciones.find((o) => o.id === datos.clave)!
+          : datos.opciones.find((o) => o.id !== datos.clave)!;
       await page.getByRole('radio', { name: opcion.texto }).check();
       if (i < 3) await page.getByRole('button', { name: 'Siguiente' }).click();
     }
     await page.getByRole('button', { name: 'Terminar y calificar' }).click();
 
     const tabla = page.getByRole('table', { name: 'Resultado por eje' });
-    const bien = tabla.getByRole('row').filter({ hasText: 'Evaluación del aprendizaje' });
-    const mal = tabla.getByRole('row').filter({ hasText: 'Pedagogía y didáctica' });
-    await expect(bien.getByRole('cell')).toHaveText(['2', '2', '100 %']);
+    const bien = tabla.getByRole('row').filter({ hasText: 'Pedagogía y didáctica' });
+    const mal = tabla.getByRole('row').filter({ hasText: 'Evaluación del aprendizaje' });
+    await expect(bien.getByRole('cell')).toHaveText(['1', '1', '100 %']);
     await expect(bien.getByRole('link', { name: /Repasa este eje/ })).toHaveCount(0);
-    await expect(mal.getByRole('cell')).toHaveText(['0', '1', '0 %']);
+    await expect(mal.getByRole('cell')).toHaveText(['0', '2', '0 %']);
     await expect(mal.getByRole('link', { name: /Repasa este eje/ })).toHaveAttribute(
       'href',
       /\/aprende\/pedagogico\/que-evalua\/$/

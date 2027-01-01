@@ -73,7 +73,7 @@ Exporta `PAQUETE = definirPaquete({ … })` (`@motor/motor/paquete`), que cumple
 
 ## `entrenamiento.ts`
 
-Con entrenamiento, exporta cada campo de `EntrenamientoPaquete<C>` (`@motor/motor/entrenamiento`), con `C` las ids de sus componentes: `AREA_ACTIVA`, `FORMATO_PRUEBA`, `FORMATO_SIMULACRO`, `FORMATO_DIAGNOSTICO`, `NUEVAS_POR_DIA`, `EJES_REFERENCIA`, `UMBRAL_REPASO_EJE`, `MINUTOS_POR_PREGUNTA`, `CUESTIONARIO` y `DOMINIO`. Un formato o unos ejes que ninguna fuente primaria confirma llevan `oficial: false` y una etiqueta que lo dice.
+Con entrenamiento, exporta cada campo de `EntrenamientoPaquete<C>` (`@motor/motor/entrenamiento`), con `C` las ids de sus componentes: `AREA_ACTIVA`, `FORMATO_PRUEBA`, `FORMATO_SIMULACRO`, `FORMATO_DIAGNOSTICO`, `NUEVAS_POR_DIA`, `EJES_REFERENCIA`, `UMBRAL_REPASO_EJE`, `MINUTOS_POR_PREGUNTA`, `PRACTICA`, `CUESTIONARIO` y `DOMINIO`. Un formato o unos ejes que ninguna fuente primaria confirma llevan `oficial: false` y una etiqueta que lo dice.
 
 **Advertencia.** El `entrenamiento.ts` de un paquete no importa tipos del motor que dependan de `@concurso`, como `ComponentePractica` de `@motor/lib/esquemas`: en `tsconfig` y en Vitest `@concurso` apunta siempre al docente, así que esos tipos serían los del docente y el paquete se revisaría contra otro concurso. Las ids salen del propio paquete:
 

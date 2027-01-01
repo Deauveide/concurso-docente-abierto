@@ -2,20 +2,22 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { JSX } from 'preact';
 import {
   cargarBanco,
+  casoDe,
   ordenOpciones,
   type BancoComponente,
-  type CasoPublico,
   type PreguntaPublica,
 } from '../lib/banco';
 import { crearAzar, semillaNueva } from '../lib/azar';
 import { seleccionarDiagnostico, seleccionarPrueba } from '../lib/seleccion';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../lib/esquemas';
 import { nombreComponente } from '../lib/nombres';
+import { nombreEje } from '../lib/ejes';
 import { obtenerProgreso, type AlmacenProgreso, type Intento } from '../lib/progreso';
 import {
   calificarPrueba,
   duracionMinutos,
   formatearReloj,
+  minutosProporcionales,
   textoAciertos,
   tiempoRestante,
   type AjusteTiempo,
@@ -41,14 +43,8 @@ import { acumularTiempo, duracionValida } from '../lib/tiempo';
 import { formatearNumero } from '../lib/numeros';
 import { enlace, enlaceRepaso } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
-import { EnlaceAporte, ProcedenciaPieza } from './partes/Procedencia';
-import {
-  ListaFuentes,
-  ListaJustificaciones,
-  TextoCaso,
-  VistaPregunta,
-  letraDe,
-} from './partes/VistaPregunta';
+import { AnalisisErrores } from './partes/AnalisisErrores';
+import { VistaPregunta } from './partes/VistaPregunta';
 
 /** localStorage puede lanzar en modo privado o con el almacenamiento bloqueado. */
 export function almacenLocal(): Storage | null {
@@ -65,6 +61,11 @@ export function cargarBancos(): Promise<BancoComponente[]> {
 
 export function idsDeBancos(bancos: readonly BancoComponente[]): Set<string> {
   return new Set(bancos.flatMap((b) => b.preguntas.map((p) => p.id)));
+}
+
+/** Las preguntas que ya se respondieron en cualquier modo. */
+function idsRespondidas(almacen: AlmacenProgreso): Set<string> {
+  return new Set(almacen.intentos().map((i) => i.preguntaId));
 }
 
 export function nuevaSesion(
@@ -130,15 +131,6 @@ function textoFaltan(k: number): string {
   return k === 1
     ? 'Te falta 1 pregunta sin responder.'
     : `Te faltan ${k} preguntas sin responder.`;
-}
-
-function casoDe(bancos: readonly BancoComponente[], p: PreguntaPublica): CasoPublico | null {
-  if (!p.caso) return null;
-  return bancos.find((b) => b.componente === p.componente)?.casos[p.caso] ?? null;
-}
-
-function nombreEje(componente: ComponentePractica, eje: string): string {
-  return EJES_REFERENCIA.porComponente[componente]?.find((e) => e.id === eje)?.nombre ?? eje;
 }
 
 /** Tabla por componente y, debajo, el autodiagnóstico por eje (Decisión 17). */
@@ -220,64 +212,6 @@ export function TablasResultado(props: {
         </div>
       )}
     </>
-  );
-}
-
-function AnalisisErrores(props: {
-  bancos: readonly BancoComponente[];
-  preguntas: readonly PreguntaPublica[];
-  respuestas: Readonly<Record<string, string>>;
-  semilla: number;
-  urlPagina: string;
-}): JSX.Element {
-  const errores = props.preguntas
-    .map((p, i) => ({ p, numero: i + 1 }))
-    .filter(({ p }) => props.respuestas[p.id] !== p.clave);
-
-  return (
-    <section class="analisis-errores" aria-labelledby="analisis-titulo">
-      <h2 id="analisis-titulo">Análisis de errores</h2>
-      {errores.length === 0 ? (
-        <p>No tuviste errores.</p>
-      ) : (
-        <ol class="lista-errores">
-          {errores.map(({ p, numero }) => {
-            const opciones = ordenOpciones(p, props.semilla);
-            const elegida = props.respuestas[p.id];
-            const opcionElegida = opciones.find((o) => o.id === elegida);
-            const correcta = opciones.find((o) => o.id === p.clave);
-            const caso = casoDe(props.bancos, p);
-            return (
-              <li key={p.id} data-error={p.id}>
-                <h3>Pregunta {numero}</h3>
-                {caso && (
-                  <details>
-                    <summary>Ver el caso: {caso.titulo}</summary>
-                    <TextoCaso caso={caso} />
-                  </details>
-                )}
-                <p class="enunciado">{p.enunciado}</p>
-                <p>
-                  {opcionElegida
-                    ? `Tu respuesta: ${letraDe(opciones, opcionElegida.id)}. ${opcionElegida.texto}`
-                    : 'Sin responder'}
-                </p>
-                <p>
-                  Respuesta correcta: {letraDe(opciones, p.clave)}. {correcta?.texto}
-                </p>
-                <ListaJustificaciones opciones={opciones} clave={p.clave} />
-                <ListaFuentes fuentes={p.fuentes} />
-                <ProcedenciaPieza procedencia={p.procedencia} />
-                {caso && <ProcedenciaPieza procedencia={caso.procedencia} />}
-                <p>
-                  <EnlaceAporte id={p.id} titulo={p.titulo} url={props.urlPagina} />
-                </p>
-              </li>
-            );
-          })}
-        </ol>
-      )}
-    </section>
   );
 }
 
@@ -641,6 +575,8 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
   const [ajuste, setAjuste] = useState<AjusteTiempo>('normal');
   const [sesion, setSesion] = useState<SesionPrueba | null>(null);
   const [recienEmpezada, setRecienEmpezada] = useState(false);
+  // Se leen al elegir la semilla y no en cada render: si cambiaran al calificar, cambiaría la prueba en pantalla.
+  const [vistas, setVistas] = useState<ReadonlySet<string>>(new Set());
 
   useEffect(() => {
     let cancelado = false;
@@ -649,6 +585,7 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
         if (cancelado) return;
         setBancos(lista);
         setAlmacen(prog);
+        setVistas(idsRespondidas(prog));
         setPersistente(prog.persistente);
         const ls = almacenLocal();
         const guardada = ls ? cargarSesion(ls, modo, idsDeBancos(lista)) : null;
@@ -678,15 +615,16 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
     () =>
       modo === 'diagnostico'
         ? seleccionarDiagnostico(bancos, FORMATO_DIAGNOSTICO, crearAzar(semilla))
-        : seleccionarPrueba(bancos, cuota, crearAzar(semilla)),
-    [bancos, semilla, modo]
+        : seleccionarPrueba(bancos, cuota, crearAzar(semilla), vistas),
+    [bancos, semilla, modo, vistas]
   );
+  const cupo = COMPONENTES_PRACTICA.reduce((n, c) => n + cuota(c), 0);
+  const minutosBase = minutosProporcionales(FORMATO_SIMULACRO.minutos, seleccion.length, cupo);
+  const minutos = duracionMinutos(minutosBase, ajuste);
 
   function empezar() {
     if (seleccion.length === 0) return;
-    const minutos =
-      modo === 'simulacro' ? duracionMinutos(FORMATO_SIMULACRO.minutos, ajuste) : null;
-    const nueva = nuevaSesion(modo, semilla, seleccion, minutos);
+    const nueva = nuevaSesion(modo, semilla, seleccion, modo === 'simulacro' ? minutos : null);
     const ls = almacenLocal();
     if (ls) guardarSesion(ls, nueva);
     setRecienEmpezada(true);
@@ -694,6 +632,7 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
   }
 
   function otra() {
+    if (almacen) setVistas(idsRespondidas(almacen));
     setSemilla(semillaNueva());
     setSesion(null);
   }
@@ -734,12 +673,25 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
           ) : (
             <>
               <p class="formato">{FORMATO_PRUEBA.etiqueta}</p>
-              <SelectorTiempo
-                id="tiempo-simulacro"
-                base={FORMATO_SIMULACRO.minutos}
-                ajuste={ajuste}
-                onCambio={setAjuste}
-              />
+              {seleccion.length > 0 && (
+                <>
+                  <p>
+                    <strong>
+                      {seleccion.length} {seleccion.length === 1 ? 'pregunta' : 'preguntas'} ·{' '}
+                      {minutos === null ? 'sin límite de tiempo' : `${minutos} minutos`}
+                    </strong>
+                  </p>
+                  {seleccion.length < cupo && (
+                    <p>El banco todavía no alcanza para las {cupo} de un simulacro completo.</p>
+                  )}
+                  <SelectorTiempo
+                    id="tiempo-simulacro"
+                    base={minutosBase}
+                    ajuste={ajuste}
+                    onCambio={setAjuste}
+                  />
+                </>
+              )}
             </>
           )}
 

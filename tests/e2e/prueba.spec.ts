@@ -1,10 +1,11 @@
 import { test, expect, type Page } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
-import { EJES_REFERENCIA, FORMATO_PRUEBA, FORMATO_SIMULACRO } from '@concurso/entrenamiento';
-import { usarBancoDePrueba } from './ayudas';
+import { EJES_REFERENCIA, FORMATO_PRUEBA } from '@concurso/entrenamiento';
+import { elegirOpcion, intentosGuardados, sinViolaciones, usarBancoDePrueba } from './ayudas';
 
 // El banco de prueba da 3 preguntas por componente: 15 en total.
 const TOTAL = 15;
+// A una prueba de 15 preguntas, de las 40 del simulacro docente, le tocan 30 de sus 80 minutos.
+const MINUTOS = 30;
 
 async function abrir(page: Page, ruta: string) {
   await page.goto(ruta);
@@ -17,30 +18,6 @@ async function responderTodas(page: Page, total: number) {
     await page.locator('article[data-pregunta] input[type="radio"]').first().check();
     if (i < total) await page.getByRole('button', { name: 'Siguiente' }).click();
   }
-}
-
-async function sinViolaciones(page: Page) {
-  const resultado = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-    .analyze();
-  expect(resultado.violations).toEqual([]);
-}
-
-/** Lee los intentos guardados en IndexedDB (la misma base que usa progreso.ts). */
-async function intentosGuardados(page: Page): Promise<{ modo: string; sesion?: string }[]> {
-  return page.evaluate(
-    () =>
-      new Promise((resolve, reject) => {
-        const pedido = indexedDB.open('cd-progreso');
-        pedido.onerror = () => reject(pedido.error);
-        pedido.onsuccess = () => {
-          const bd = pedido.result;
-          const lectura = bd.transaction('datos').objectStore('datos').get('intentos:v1');
-          lectura.onsuccess = () => resolve(lectura.result ?? []);
-          lectura.onerror = () => reject(lectura.error);
-        };
-      })
-  );
 }
 
 test.describe('diagnóstico y simulacro', () => {
@@ -107,10 +84,12 @@ test.describe('diagnóstico y simulacro', () => {
   test('el simulacro muestra el formato y el ajuste de tiempo', async ({ page }) => {
     await abrir(page, './entrenar/simulacro/');
     await expect(page.locator('p.formato')).toHaveText(FORMATO_PRUEBA.etiqueta);
+    await expect(page.getByText('15 preguntas · 30 minutos')).toBeVisible();
+    await expect(page.getByText('El banco todavía no alcanza para las 40 de un simulacro completo.')).toBeVisible();
     const tiempo = page.getByRole('radiogroup', { name: 'Tiempo' });
-    await expect(tiempo.getByRole('radio', { name: `${FORMATO_SIMULACRO.minutos} minutos`, exact: true })).toBeChecked();
+    await expect(tiempo.getByRole('radio', { name: `${MINUTOS} minutos`, exact: true })).toBeChecked();
     await expect(
-      tiempo.getByRole('radio', { name: `${Math.ceil(FORMATO_SIMULACRO.minutos * 1.5)} minutos (tiempo adicional)` })
+      tiempo.getByRole('radio', { name: '45 minutos (tiempo adicional)' })
     ).toBeVisible();
     await expect(tiempo.getByRole('radio', { name: 'Sin límite de tiempo' })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Empezar el simulacro' })).toBeEnabled();
@@ -158,6 +137,57 @@ test.describe('diagnóstico y simulacro', () => {
     await expect(page.getByRole('button', { name: 'Hacer otro simulacro' })).toBeVisible();
   });
 
+  test('el resultado pone primero lo que falta corregir y pliega lo acertado', async ({ page }) => {
+    await abrir(page, './entrenar/diagnostico/');
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    const acertada = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+    await elegirOpcion(page, true);
+    await page.getByRole('button', { name: 'Siguiente' }).click();
+    const fallada = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+    await elegirOpcion(page, false);
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+
+    const analisis = page.locator('.analisis-errores');
+    await expect(analisis.locator('li[data-error]')).toHaveCount(TOTAL - 1);
+    const error = analisis.locator(`li[data-error="${fallada}"]`);
+    await expect(error.locator('ul.justificaciones')).toBeHidden();
+    await error.locator('summary').first().click();
+    await expect(error.locator('ul.justificaciones')).toBeVisible();
+
+    const acierto = analisis.locator('li[data-acierto]');
+    await expect(acierto).toHaveCount(1);
+    await expect(acierto).toHaveAttribute('data-acierto', acertada);
+    await expect(acierto).toBeHidden();
+    await analisis.getByText('Ver también las que acertaste (1)').click();
+    await expect(acierto).toBeVisible();
+    await sinViolaciones(page);
+  });
+
+  test('la procedencia sale una vez si el caso y la pregunta tienen la misma', async ({ page }) => {
+    await abrir(page, './entrenar/diagnostico/');
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+    const lineas = (id: string) => page.locator(`li[data-error="${id}"]`).getByText(/^Elaborado con/);
+    await expect(lineas('pedagogico/rio-1')).toHaveCount(1);
+    // La segunda del caso es un borrador y el caso está verificado: son dos procedencias.
+    await expect(lineas('pedagogico/rio-2')).toHaveCount(2);
+  });
+
+  test('a 375 px las tablas del resultado caben sin deslizar', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await abrir(page, './entrenar/diagnostico/');
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+    const tablas = page.locator('.resultado-prueba .tabla-desplazable');
+    await expect(tablas).toHaveCount(2);
+    const sobra = await tablas.evaluateAll((ts) => ts.map((t) => t.scrollWidth - t.clientWidth));
+    for (const s of sobra) expect(s).toBeLessThanOrEqual(1);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+  });
+
   test('el tiempo agotado califica lo respondido', async ({ page }) => {
     await page.clock.install();
     await abrir(page, './entrenar/simulacro/');
@@ -165,7 +195,7 @@ test.describe('diagnóstico y simulacro', () => {
     await page.locator('article[data-pregunta] input[type="radio"]').first().check();
     await expect(page.getByRole('button', { name: 'Pregunta 1, respondida' })).toBeVisible();
 
-    await page.clock.fastForward((FORMATO_SIMULACRO.minutos + 1) * 60_000);
+    await page.clock.fastForward((MINUTOS + 1) * 60_000);
     await expect(page.getByText(/^Puntaje del simulacro:/)).toBeVisible();
     const filas = page.getByRole('table', { name: 'Resultado por componente' }).locator('tbody tr');
     // Una sola pregunta respondida: las demás aparecen sin responder.
@@ -183,7 +213,7 @@ test.describe('diagnóstico y simulacro', () => {
     await abrir(page, './entrenar/simulacro/');
     await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
     await expect(page.getByRole('timer')).toBeVisible();
-    await page.clock.fastForward((FORMATO_SIMULACRO.minutos - 10) * 60_000);
+    await page.clock.fastForward((MINUTOS - 10) * 60_000);
     await expect(page.getByRole('status').filter({ hasText: 'Quedan 10 minutos.' })).toBeVisible();
     await page.clock.fastForward(9 * 60_000);
     await expect(page.getByRole('status').filter({ hasText: 'Queda 1 minuto.' })).toBeVisible();
@@ -195,6 +225,32 @@ test.describe('diagnóstico y simulacro', () => {
     await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
     await expect(page.getByRole('heading', { level: 2, name: /^Pregunta 1 de/ })).toBeVisible();
     await expect(page.getByRole('timer')).toHaveCount(0);
+  });
+
+  test('otro simulacro prefiere las preguntas que no salieron', async ({ page }) => {
+    // Ocho sueltas más por componente: cada simulacro toma 8 de 11.
+    await usarBancoDePrueba(page, (b) => {
+      const suelta = b.preguntas.find((p) => !p.caso)!;
+      const extra = [2, 3, 4, 5, 6, 7, 8, 9].map((n) => ({ ...suelta, id: `${b.componente}/suelta-${n}` }));
+      return { ...b, preguntas: [...b.preguntas, ...extra] };
+    });
+    await abrir(page, './entrenar/simulacro/');
+    await expect(page.getByText('40 preguntas · 80 minutos')).toBeVisible();
+    await expect(page.getByText(/El banco todavía no alcanza/)).toHaveCount(0);
+
+    const simulacro = async () => {
+      await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
+      await responderTodas(page, 40);
+      await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+      await expect(page.getByRole('heading', { level: 2, name: 'Resultado' })).toBeVisible();
+    };
+    await simulacro();
+    await expect.poll(async () => (await intentosGuardados(page)).length).toBe(40);
+    await page.getByRole('button', { name: 'Hacer otro simulacro' }).click();
+    await simulacro();
+    await expect.poll(async () => (await intentosGuardados(page)).length).toBe(80);
+    // Entre los dos salen las 11 de cada componente.
+    expect(new Set((await intentosGuardados(page)).map((i) => i.preguntaId)).size).toBe(55);
   });
 
   test('banco vacío no deja empezar', async ({ page }) => {

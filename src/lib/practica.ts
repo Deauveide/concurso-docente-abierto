@@ -22,6 +22,19 @@ export const ESTADO_INICIAL_PRACTICA: EstadoPractica = {
   aciertos: 0,
 };
 
+/** El estado de una ronda guardada: si la actual ya se respondió, vuelve a su retroalimentación. */
+export function retomarPractica(
+  preguntas: readonly PreguntaPublica[],
+  respuestas: Readonly<Record<string, string>>,
+  indice: number
+): EstadoPractica {
+  const aciertos = preguntas.filter((p) => respuestas[p.id] === p.clave).length;
+  const actual = preguntas[indice];
+  const elegida = actual ? respuestas[actual.id] : undefined;
+  if (elegida === undefined) return { fase: 'preguntando', indice, elegida: null, aciertos };
+  return { fase: 'respondida', indice, elegida, correcta: elegida === actual.clave, aciertos };
+}
+
 export function pasoPractica(
   estado: EstadoPractica,
   accion: AccionPractica,

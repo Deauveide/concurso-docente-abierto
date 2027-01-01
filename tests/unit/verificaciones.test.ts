@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  enlacesPegados,
   enlacesRotos,
   faltanEnPrecache,
   noServiblesEnPrecache,
@@ -71,6 +72,17 @@ describe('enlacesRotos', () => {
 
   it('no mira los enlaces externos', () => {
     expect(enlacesRotos(pagina('<a href="https://github.com/x">G</a>'), archivos, BASE, ORIGEN)).toEqual([]);
+  });
+});
+
+describe('enlacesPegados', () => {
+  it('nombra los enlaces y códigos pegados a la palabra de al lado', () => {
+    const html =
+      '<body><p>tal como<a href="x">aquí</a>. Usa<code>x</code>ya, (<a href="y">bien</a>) y <strong>bien</strong>.</p><script>a<b</script></body>';
+    const motivos = enlacesPegados([{ ruta: 'a/index.html', html }]);
+    expect(motivos).toHaveLength(3); // «como<a», «Usa<code» y «</code>ya»
+    expect(motivos[0]).toContain('a/index.html');
+    expect(motivos[0]).toContain('tal como');
   });
 });
 

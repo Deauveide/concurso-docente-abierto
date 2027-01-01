@@ -22,6 +22,7 @@ import {
 } from '@concurso/entrenamiento';
 import { fechaColombia } from '../lib/fechas';
 import { duracionValida } from '../lib/tiempo';
+import { AnalisisErrores } from './partes/AnalisisErrores';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
 import { Cronometro } from './partes/Cronometro';
 import { VistaPregunta } from './partes/VistaPregunta';
@@ -320,6 +321,13 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
           {textoAciertos(resultado.correctas, resultado.total)}
         </p>
         <TablasResultado resultado={resultado} componentesConLeccion={componentesConLeccion} />
+        <AnalisisErrores
+          bancos={bancos}
+          preguntas={ronda.preguntas}
+          respuestas={ronda.respuestas}
+          semilla={ronda.semilla}
+          urlPagina={urlPagina}
+        />
         <div class="botones-accion">
           <button type="button" onClick={otro}>
             Hacer otro cuestionario

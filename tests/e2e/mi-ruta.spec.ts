@@ -1,7 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
 import type { BancoComponente } from '../../src/lib/banco';
-import { usarBancoDePrueba } from './ayudas';
+import { practicar, sembrarRespuestas, sinViolaciones, usarBancoDePrueba } from './ayudas';
 import { bancoPara } from './datos/banco-prueba';
 
 const EJE_A_REPASAR = { id: 'pedagogia-y-didactica', nombre: 'Pedagogía y didáctica' };
@@ -17,22 +16,6 @@ function ampliar(b: BancoComponente): BancoComponente {
 async function abrir(page: Page) {
   await page.goto('./entrenar/');
   await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
-}
-
-/** Responde la práctica del componente: bien o mal todas las preguntas, según `acertar`. */
-async function practicar(page: Page, componente: string, acertar: boolean) {
-  await page.goto(`./entrenar/practica/${componente}/`);
-  await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
-  const banco = ampliar(bancoPara(componente as never));
-  for (let n = 0; n < banco.preguntas.length; n++) {
-    const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
-    const p = banco.preguntas.find((x) => x.id === id)!;
-    const opcion = p.opciones.find((o) => (o.id === p.clave) === acertar)!;
-    await page.getByRole('radio', { name: new RegExp(opcion.texto.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) }).click();
-    await page.getByRole('button', { name: 'Responder' }).click();
-    const ultima = n === banco.preguntas.length - 1;
-    await page.getByRole('button', { name: ultima ? 'Ver resultado' : 'Siguiente pregunta' }).click();
-  }
 }
 
 /** Siembra en IndexedDB 6 intentos de `componente` de `ms` milisegundos y el diagnóstico hecho, y recarga. */
@@ -71,13 +54,6 @@ async function sembrarRitmo(page: Page, componente: string, ms: number) {
   await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
 }
 
-async function sinViolaciones(page: Page) {
-  const resultado = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-    .analyze();
-  expect(resultado.violations).toEqual([]);
-}
-
 test.describe('Mi ruta', () => {
   test.use({ serviceWorkers: 'block' });
 
@@ -96,11 +72,32 @@ test.describe('Mi ruta', () => {
     ).toBeVisible();
     await expect(page.getByRole('heading', { level: 3, name: 'Ejes por repasar' })).toBeVisible();
     await expect(
-      page.getByText('Ningún eje por debajo de 2/3 de aciertos, o aún no hay datos suficientes.')
+      page.getByText('Responde más preguntas para ver aquí qué ejes conviene repasar.')
     ).toBeVisible();
     await expect(page.getByRole('heading', { level: 2, name: 'Trámites' })).toBeVisible();
     await expect(page.getByRole('heading', { level: 2, name: 'Tu progreso en este dispositivo' })).toBeVisible();
     await sinViolaciones(page);
+  });
+
+  test('cuenta los errores aunque no haya diagnóstico', async ({ page }) => {
+    await abrir(page);
+    await expect(page.getByRole('link', { name: /por corregir/ })).toHaveCount(0);
+
+    await sembrarRespuestas(page, [
+      { preguntaId: 'pedagogico/suelta-1', correcta: false },
+      { preguntaId: 'lectura-critica/rio-2', correcta: false },
+      // Ya no está en el banco: no cuenta.
+      { preguntaId: 'pedagogico/retirada', correcta: false },
+    ]);
+    await abrir(page);
+    const primera = page.locator('.acciones-hoy').getByRole('listitem').first().getByRole('link');
+    await expect(primera).toHaveText('Tienes 2 preguntas por corregir');
+    await expect(primera).toHaveAttribute('href', /\/entrenar\/errores\/$/);
+    await expect(page.getByRole('link', { name: /Haz el diagnóstico/ })).toBeVisible();
+
+    await sembrarRespuestas(page, [{ preguntaId: 'pedagogico/suelta-1', correcta: true }]);
+    await abrir(page);
+    await expect(primera).toHaveText('Tienes 1 pregunta por corregir');
   });
 
   test('después de practicar se ve el avance', async ({ page }) => {
@@ -197,6 +194,13 @@ test.describe('Mi ruta', () => {
     ).toBeVisible();
   });
 
+  test('con los ejes bien respondidos lo dice', async ({ page }) => {
+    await practicar(page, 'pedagogico', true);
+    await abrir(page);
+    await expect(page.getByText('Ningún eje con datos está por debajo de 2/3 de aciertos.')).toBeVisible();
+    await expect(page.getByRole('list', { name: 'Ejes por repasar' })).toHaveCount(0);
+  });
+
   test('un eje fallado en 5 preguntas aparece en "Ejes por repasar" y abre el cuestionario con él marcado', async ({
     page,
   }) => {
@@ -206,6 +210,9 @@ test.describe('Mi ruta', () => {
     await expect(pedagogia).toContainText('0 %');
 
     const ejes = page.getByRole('list', { name: 'Ejes por repasar' });
+    await expect(ejes.getByRole('listitem').filter({ hasText: 'Evaluación del aprendizaje' })).toHaveText(
+      'Evaluación del aprendizaje: 0 de 2 (Pedagogía y normativa)'
+    );
     const enlaceEje = ejes.getByRole('link', { name: new RegExp(EJE_A_REPASAR.nombre) });
     await expect(enlaceEje).toBeVisible();
     await expect(enlaceEje).toHaveAttribute(

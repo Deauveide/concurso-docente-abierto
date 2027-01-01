@@ -1,17 +1,17 @@
-# Graph Report - CoNCursoDocente  (2026-12-27)
+# Graph Report - CoNCursoDocente  (2027-01-01)
 
 ## Corpus Check
-- 697 files · ~814,840 words
+- 713 files · ~824,355 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 4 file(s) not represented in the graph (top: (none) 3, .css 1)
 
 ## Summary
-- 6202 nodes · 8085 edges · 425 communities (415 shown, 10 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 32 edges (avg confidence: 0.86)
+- 6296 nodes · 8509 edges · 426 communities (417 shown, 9 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 36 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `85451caf`
+- Built from commit: `c17f18bb`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -39,10 +39,10 @@
 - apodo-2-por-que-tipo-i.yaml
 - apodo-3-los-mediadores.yaml
 - desplegar.yml
-- integridad.test.ts
+- fechas.ts
 - package.json
-- esquemas.ts
-- Cuestionario.tsx
+- integridad.test.ts
+- ronda.test.ts
 - BuscadorEmpleos.tsx
 - antecedentes-car.ts
 - progreso.ts
@@ -121,7 +121,7 @@
 - equipos-5-el-registro-del-caso.yaml
 - el-apodo-en-el-descanso.yaml
 - MiRuta.tsx
-- revision.astro
+- docente-2026/islas/SeccionTramites.tsx
 - los-equipos-de-la-clase.yaml
 - una-propuesta-para-el-manual.yaml
 - aviso-semana-de-la-lectura-accesible.yaml
@@ -236,7 +236,7 @@
 - basico/que-evalua.mdx
 - calculo-rapido.test.ts
 - ref_node_fs
-- Prueba.tsx
+- banco.ts
 - busqueda-almacen.ts
 - sesion-prueba.ts
 - lista-4-de-vuelta-a-quinto.yaml
@@ -257,13 +257,14 @@
 - car-2026/contenido/lecciones/ruta/etapas.mdx
 - pruebas.mdx
 - agua-3-la-copia-del-expediente.yaml
+- calculadora.spec.ts
 - apodo-5-lo-que-agrega-el-tipo-ii.yaml
 - RecuadroCorporacion.astro
 - diario-1-lo-que-pide-yuliana.yaml
 - diario-2-el-consejo-de-un-colega.yaml
 - adelanto-pasar-a-septimo.yaml
 - diario-3-en-la-sala-de-profesores.yaml
-- banco.test.ts
+- antecedentes.ts
 - diario-4-tres-dias-sin-venir.yaml
 - Cuestionario.tsx
 - calculo-rapido.ts
@@ -279,7 +280,7 @@
 - curtiembre-1-que-pasa-con-el-procedimiento.yaml
 - buscador.spec.ts
 - porcentajeSucesivo
-- CalculoRapido.tsx
+- Errores.tsx
 - marisol-3-treinta-y-un-cincos.yaml
 - opec-docente/generar.mjs
 - curtiembre-2-un-acto-mal-notificado.yaml
@@ -287,7 +288,7 @@
 - marisol-4-el-informe-de-yuliza.yaml
 - paginas-html.mjs
 - curtiembre-3-contra-la-decision.yaml
-- Leccion.astro
+- [slug].astro
 - mocoa-1-el-piar-de-samuel.yaml
 - mocoa-2-la-cuota-para-los-libros.yaml
 - promedioSimple
@@ -317,9 +318,10 @@
 - junio-en-el-colegio-de-mocoa.yaml
 - la-huerta-de-la-sede.yaml
 - los-prestamos-de-la-biblioteca.yaml
-- cuestionario.spec.ts
+- AlertaFormacion.tsx
 - @axe-core/playwright
 - muro-1-los-estudios-despues.yaml
+- AlmacenProgreso
 - muro-2-la-otra-orilla.yaml
 - muro-3-una-meta-que-se-pueda-medir.yaml
 - plan-1-el-plan-de-largo-plazo.yaml
@@ -373,7 +375,7 @@
 - via-1-una-via-de-tercer-orden.yaml
 - via-2-dos-kilometros-mas.yaml
 - via-3-como-escribir-el-concepto.yaml
-- pistas.ts
+- hechos.test.ts
 - el-agua-del-acueducto.yaml
 - el-muro-de-la-ribera.yaml
 - el-plan-y-la-plaza.yaml
@@ -396,7 +398,7 @@
 - la-mesa-del-pot.yaml
 - la-via-de-la-vereda.yaml
 - las-casas-de-fin-de-semana.yaml
-- elegir
+- esquema-paquete.mjs
 - autoridad-ambiental.yaml
 - cargos-y-descargos.yaml
 - director-y-consejo.yaml
@@ -436,27 +438,28 @@
 - comportamentales/que-evalua.mdx
 - territorio-ambiente/que-evalua.mdx
 - armar
+- mi-ruta.spec.ts
 
 ## God Nodes (most connected - your core abstractions)
-1. `vitest` - 51 edges
+1. `vitest` - 55 edges
 2. `enlace()` - 51 edges
-3. `ComponentePractica` - 40 edges
-4. `Cuestionario()` - 38 edges
+3. `ComponentePractica` - 45 edges
+4. `Cuestionario()` - 39 edges
 5. `BuscadorEmpleos()` - 33 edges
-6. `PAQUETE` - 30 edges
-7. `@playwright/test` - 30 edges
-8. `MiRuta()` - 27 edges
-9. `FlujoPrueba()` - 27 edges
-10. `formatearNumero()` - 27 edges
+6. `PAQUETE` - 32 edges
+7. `@playwright/test` - 31 edges
+8. `MiRuta()` - 30 edges
+9. `PreguntaPublica` - 30 edges
+10. `preact` - 29 edges
 
 ## Surprising Connections (you probably didn't know these)
 - ``entrenamiento.ts`` --references--> `ComponentePractica`  [INFERRED]
   concursos/README.md → src/lib/esquemas.ts
 - ``paginas/` y `contenido/`` --references--> `enlace()`  [INFERRED]
   concursos/README.md → src/lib/rutas.ts
-- ``paquete.ts`` --references--> `PaqueteJson`  [INFERRED]
-  concursos/README.md → src/motor/paquete.ts
 - ``paquete.ts`` --references--> `Paquete`  [INFERRED]
+  concursos/README.md → src/motor/paquete.ts
+- ``paquete.ts`` --references--> `PaqueteJson`  [INFERRED]
   concursos/README.md → src/motor/paquete.ts
 - `buscarPorNbc()` --indirect_call--> `clave()`  [INFERRED]
   concursos/car-2026/lib/buscador.ts → scripts/opec-car/leer-requisito.mjs
@@ -464,19 +467,19 @@
 ## Import Cycles
 - None detected.
 
-## Communities (425 total, 10 thin omitted)
+## Communities (426 total, 9 thin omitted)
 
 ### Community 1 - "tsconfig.json"
 Cohesion: 0.18
 Nodes (10): astro/tsconfigs/strict, compilerOptions, jsx, jsxImportSource, paths, exclude, extends, include (+2 more)
 
 ### Community 2 - "enlace"
-Cohesion: 0.10
-Nodes (21): datos, slugsConFicha, TEXTO_TIPO, datos, slugsConFicha, PAQUETE, Props, Props (+13 more)
+Cohesion: 0.15
+Nodes (16): PAQUETE, Props, Props, enlace(), enlaceRepaso(), unirRuta(), esQueEvalua(), lecciones (+8 more)
 
 ### Community 4 - "prueba/entrenamiento.ts"
 Cohesion: 0.10
-Nodes (21): Componente, Componente, AREA_ACTIVA, Componente, CUESTIONARIO, DOMINIO, EJES_REFERENCIA, Entrenamiento (+13 more)
+Nodes (20): Componente, Componente, AREA_ACTIVA, Componente, CUESTIONARIO, DOMINIO, EJES_REFERENCIA, Entrenamiento (+12 more)
 
 ### Community 5 - "boga-1-por-que-escribe-asi.yaml"
 Cohesion: 0.11
@@ -495,8 +498,8 @@ Cohesion: 0.11
 Nodes (17): area, caso, clave, componente, contextos, dificultad, ejes, elaborado_con (+9 more)
 
 ### Community 10 - "CalculadoraAntecedentesCar.tsx"
-Cohesion: 0.06
-Nodes (52): CalculadoraAntecedentesCar(), actualizar(), cambiarNumero(), cambiarTitulo(), Campo, CampoNumero(), CampoProps, CAMPOS (+44 more)
+Cohesion: 0.07
+Nodes (46): CalculadoraAntecedentesCar(), actualizar(), cambiarNumero(), cambiarTitulo(), Campo, CampoNumero(), CampoProps, CAMPOS (+38 more)
 
 ### Community 11 - "emisora-1-para-el-oido.yaml"
 Cohesion: 0.11
@@ -550,33 +553,33 @@ Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con,
 Cohesion: 0.06
 Nodes (35): concurrency, cancel-in-progress, group, needs, runs-on, steps, environment, needs (+27 more)
 
-### Community 24 - "integridad.test.ts"
-Cohesion: 0.18
-Nodes (18): datos, slugs, TIPOS_ETC, EntrenamientoDelPaquete, INTERMEDIA_POR_AUDITAR, metaSemilla(), PaqueteConContenido, piezasDe() (+10 more)
+### Community 24 - "fechas.ts"
+Cohesion: 0.15
+Nodes (17): aUTC(), diasEntre(), estadoCierre(), formato, formatoColombia, atrasoEn(), calcularMemoria(), DIAS_POR_ESCALON (+9 more)
 
 ### Community 25 - "package.json"
 Cohesion: 0.10
-Nodes (24): devDependencies, @astrojs/check@^0.9.12, fake-indexeddb@^6.2.8, @playwright/test@^1.65.1, @types/node@^24.19.2, typescript@^6.0.3, vite@^8.3.8, @vite-pwa/assets-generator@^2.0.0 (+16 more)
+Nodes (26): devDependencies, @astrojs/check@^0.9.12, fake-indexeddb@^6.2.8, @playwright/test@^1.65.1, @types/node@^24.19.2, typescript@^6.0.3, vite@^8.3.8, @vite-pwa/assets-generator@^2.0.0 (+18 more)
 
-### Community 26 - "esquemas.ts"
-Cohesion: 0.08
-Nodes (29): casos, collections, fichas, fuentes, lecciones, preguntas, tarjetas, COMPONENTES (+21 more)
+### Community 26 - "integridad.test.ts"
+Cohesion: 0.06
+Nodes (46): datos, slugs, casos, collections, fichas, fuentes, lecciones, preguntas (+38 more)
 
-### Community 27 - "Cuestionario.tsx"
-Cohesion: 0.10
-Nodes (36): Ronda, reiniciar(), Props, barajar(), crearAzar(), hashTexto(), cargarBanco(), FuentePublica (+28 more)
+### Community 27 - "ronda.test.ts"
+Cohesion: 0.09
+Nodes (38): barajar(), BancoComponente, seleccionarCuestionario(), MemoriaPregunta, armarRonda(), armarRondaDeErrores(), Candidata, contarErrores() (+30 more)
 
 ### Community 28 - "BuscadorEmpleos.tsx"
 Cohesion: 0.07
 Nodes (66): BuscadorEmpleos(), alEscribir(), alTeclear(), elegir(), Carga, corporacionDelAncla(), empleoDelAncla(), FILTRO_VACIO (+58 more)
 
 ### Community 29 - "antecedentes-car.ts"
-Cohesion: 0.11
-Nodes (35): acuerdoDe(), avisoEjecucion(), calcularAntecedentesCar(), CONDUCTORES, denominacionDeTabla(), EmpleoParaCalculo, empleoParaCalculo(), escalon() (+27 more)
+Cohesion: 0.09
+Nodes (41): HechosCar, acuerdoDe(), avisoEjecucion(), calcularAntecedentesCar(), CONDUCTORES, denominacionDeTabla(), EmpleoParaCalculo, empleoParaCalculo() (+33 more)
 
 ### Community 30 - "progreso.ts"
-Cohesion: 0.04
-Nodes (59): idb-keyval@6.3.0, idb-keyval, Carga, borrar(), cargarCopia(), guardarCopia(), Props, Repaso() (+51 more)
+Cohesion: 0.05
+Nodes (60): NUEVAS_POR_DIA, idb-keyval@6.3.0, idb-keyval, enlaceDeAccion(), MiRuta(), borrar(), cargarCopia(), guardarCopia() (+52 more)
 
 ### Community 31 - "apodo-4-cuando-se-repite.yaml"
 Cohesion: 0.12
@@ -855,8 +858,8 @@ Cohesion: 0.17
 Nodes (11): A quién se aplica, Cuándo termina el período de prueba, Cuánto dura, El programa de pedagogía, Puedes hacerlo antes del nombramiento, Quién puede ofrecerlo, Qué debe lograr, Qué debes acreditar al terminar el período de prueba (+3 more)
 
 ### Community 100 - "BuscadorCargos.tsx"
-Cohesion: 0.11
-Nodes (27): BuscadorCargos(), GRUPOS, plural(), Props, TITULO_GRUPO, aciertos(), buscarCargos(), Busqueda (+19 more)
+Cohesion: 0.10
+Nodes (29): BuscadorCargos(), GRUPOS, plural(), Props, TITULO_GRUPO, aciertos(), buscarCargos(), Busqueda (+21 more)
 
 ### Community 101 - "Paquetes de concurso"
 Cohesion: 0.18
@@ -875,12 +878,12 @@ Cohesion: 0.18
 Nodes (10): atribucion, componente, contextos, ejes, elaborado_con, estado, fuentes, texto (+2 more)
 
 ### Community 105 - "MiRuta.tsx"
-Cohesion: 0.08
-Nodes (46): CUESTIONARIO, DOMINIO, EJES_REFERENCIA, Entrenamiento, FORMATO_DIAGNOSTICO, FORMATO_PRUEBA, FORMATO_SIMULACRO, MINUTOS_POR_PREGUNTA (+38 more)
+Cohesion: 0.05
+Nodes (68): AREA_ACTIVA, CUESTIONARIO, DOMINIO, EJES_REFERENCIA, Entrenamiento, FORMATO_DIAGNOSTICO, FORMATO_PRUEBA, FORMATO_SIMULACRO (+60 more)
 
-### Community 106 - "revision.astro"
-Cohesion: 0.40
-Nodes (4): ESTADOS, colecciones, filas, NOMBRES
+### Community 106 - "docente-2026/islas/SeccionTramites.tsx"
+Cohesion: 0.23
+Nodes (11): leerRangoAntecedentes(), SeccionTramites(), PerfilAntecedentes, rangoAntecedentes(), anios, cargarPerfil(), CLAVE_PERFIL, esquemaPerfil (+3 more)
 
 ### Community 107 - "los-equipos-de-la-clase.yaml"
 Cohesion: 0.18
@@ -967,8 +970,8 @@ Cohesion: 0.20
 Nodes (9): anverso, area, componente, ejes, elaborado_con, estado, fuentes, reverso (+1 more)
 
 ### Community 128 - "ComparadorEntidades.tsx"
-Cohesion: 0.15
-Nodes (19): ComparadorEntidades(), Criterio, Props, TEXTO_TIPO, Tipo, TIPOS, DatosOpec, Entidad (+11 more)
+Cohesion: 0.13
+Nodes (21): ComparadorEntidades(), Criterio, Props, TEXTO_TIPO, Tipo, TIPOS, DatosOpec, Entidad (+13 more)
 
 ### Community 129 - "coherencia-y-cohesion.yaml"
 Cohesion: 0.20
@@ -1259,8 +1262,8 @@ Cohesion: 0.33
 Nodes (5): Cómo prepararse, Cómo se pregunta, Docencia responsable, Para practicar, Qué evalúa
 
 ### Community 201 - "ayudas.ts"
-Cohesion: 0.17
-Nodes (11): TarjetaPublica, TEXTO_SIN_PERSISTENCIA, usarBancoDePrueba(), BANCO_PRUEBA, bancoPara(), TARJETAS_PRUEBA, abrir(), ampliar() (+3 more)
+Cohesion: 0.13
+Nodes (15): abrirPractica(), elegirOpcion(), intentosGuardados(), practicar(), responder(), sembrarRespuestas(), sinViolaciones(), usarBancoDePrueba() (+7 more)
 
 ### Community 202 - "cali.mdx"
 Cohesion: 0.50
@@ -1291,16 +1294,16 @@ Cohesion: 0.50
 Nodes (3): Cómo usa este formato la plataforma, Lo que dice la convocatoria de 2026, Lo que mostró el concurso anterior (referencia)
 
 ### Community 209 - "opec.ts"
-Cohesion: 0.09
-Nodes (22): DATOS_OPEC_CAR, DatosOpecCar, DetalleEmpleo, detallesPorCorporacion(), empleo, esquemaDatosOpecCar, FormaEstudio, Igual (+14 more)
+Cohesion: 0.10
+Nodes (22): HECHOS_CAR, DATOS_OPEC_CAR, DatosOpecCar, detallesPorCorporacion(), empleo, esquemaDatosOpecCar, FormaEstudio, Igual (+14 more)
 
 ### Community 210 - "manual-5-quien-avisa-a-la-policia.yaml"
 Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
 ### Community 211 - "CalculadoraAntecedentes.tsx"
-Cohesion: 0.07
-Nodes (47): AlertaFormacion(), Props, almacenLocal(), alternar(), CalculadoraAntecedentes(), actualizar(), cambiarNumero(), CampoNumerico (+39 more)
+Cohesion: 0.18
+Nodes (18): almacenLocal(), alternar(), CalculadoraAntecedentes(), actualizar(), cambiarNumero(), CampoNumerico, CampoNumero(), CampoProps (+10 more)
 
 ### Community 212 - "agua-1-cual-va-primero.yaml"
 Cohesion: 0.12
@@ -1323,28 +1326,28 @@ Cohesion: 0.25
 Nodes (7): anverso, componente, ejes, elaborado_con, estado, fuentes, reverso
 
 ### Community 218 - "hechos.ts"
-Cohesion: 0.05
-Nodes (53): dato, Props, Props, { provisional }, ACUERDOS, ACUERDOS_CON_EJECUCION, Cupo, Escalon (+45 more)
+Cohesion: 0.06
+Nodes (41): dato, Props, Props, { provisional }, ACUERDOS, ACUERDOS_CON_EJECUCION, Cupo, Escalon (+33 more)
 
 ### Community 220 - "calculo-rapido.test.ts"
-Cohesion: 0.08
-Nodes (26): Ejercicio, fraccionDe(), media(), mediaPonderada(), METAS_CALCULO, NivelCalculo, porcentajeDe(), ProgresoCalculo (+18 more)
+Cohesion: 0.09
+Nodes (20): Ejercicio, generarEjercicio(), METAS_CALCULO, NivelCalculo, ProgresoCalculo, siguienteNivel(), TipoCalculo, TIPOS_CALCULO (+12 more)
 
 ### Community 221 - "ref_node_fs"
-Cohesion: 0.21
-Nodes (9): compilar(), construir(), main(), planDePublicacion(), PUBLICACION, RAIZ, revisarColisiones(), basesReales() (+1 more)
+Cohesion: 0.29
+Nodes (8): compilar(), construir(), main(), planDePublicacion(), PUBLICACION, RAIZ, revisarColisiones(), basesReales()
 
-### Community 222 - "Prueba.tsx"
-Cohesion: 0.15
-Nodes (23): preact, vitest, EnlaceAporte(), ProcedenciaPieza(), letraDe(), LETRAS_VISIBLES, ListaFuentes(), ListaJustificaciones() (+15 more)
+### Community 222 - "banco.ts"
+Cohesion: 0.10
+Nodes (39): preact, vitest, Props, AnalisisErrores(), EnlaceAporte(), ProcedenciaDePregunta(), ProcedenciaPieza(), RevisionPregunta() (+31 more)
 
 ### Community 223 - "busqueda-almacen.ts"
-Cohesion: 0.27
-Nodes (8): FiltroEmpleos, BusquedaGuardada, busquedaVacia(), cargarBusqueda(), CLAVE_BUSQUEDA, esquemaBusqueda, conFiltros, VACIA
+Cohesion: 0.29
+Nodes (7): BusquedaGuardada, busquedaVacia(), cargarBusqueda(), CLAVE_BUSQUEDA, esquemaBusqueda, conFiltros, VACIA
 
 ### Community 224 - "sesion-prueba.ts"
-Cohesion: 0.16
-Nodes (21): Cronometro(), alternar(), guardarOculto(), leerOculto(), PropsFlujo, claveCalculo(), ModoPrueba, borrarSesion() (+13 more)
+Cohesion: 0.11
+Nodes (31): abrirAlmacen(), CalculoRapido(), otraRonda(), siguiente(), sePuedeGuardar(), Cronometro(), alternar(), guardarOculto() (+23 more)
 
 ### Community 225 - "lista-4-de-vuelta-a-quinto.yaml"
 Cohesion: 0.12
@@ -1355,8 +1358,8 @@ Cohesion: 0.33
 Nodes (5): Atajos de porcentajes y fracciones, Cuándo no hace falta la cuenta exacta, Descarta lo imposible, Estima antes de calcular, Para practicar
 
 ### Community 227 - "car-2026/entrenamiento.ts"
-Cohesion: 0.12
-Nodes (16): Componente, AREA_ACTIVA, Componente, CUESTIONARIO, DOMINIO, EJES_REFERENCIA, Entrenamiento, FORMATO_DIAGNOSTICO (+8 more)
+Cohesion: 0.16
+Nodes (13): AREA_ACTIVA, Componente, CUESTIONARIO, DOMINIO, EJES_REFERENCIA, Entrenamiento, FORMATO_DIAGNOSTICO, FORMATO_PRUEBA (+5 more)
 
 ### Community 228 - "generar.mjs"
 Cohesion: 0.09
@@ -1414,6 +1417,10 @@ Nodes (6): Cuánto pesa cada prueba, El día de la prueba, Qué hacer ahora, Qu�
 Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
+### Community 243 - "calculadora.spec.ts"
+Cohesion: 0.20
+Nodes (3): @axe-core/playwright@^4.14.0, @axe-core/playwright, paginas
+
 ### Community 244 - "apodo-5-lo-que-agrega-el-tipo-ii.yaml"
 Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
@@ -1434,9 +1441,9 @@ Nodes (15): clave, componente, contextos, dificultad, ejes, elaborado_con, enunc
 Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
-### Community 250 - "banco.test.ts"
-Cohesion: 0.14
-Nodes (11): AREA_ACTIVA, construirBanco(), construirTarjetas(), EntradasBanco, Caso, Pregunta, Tarjeta, NOMBRES_AREA (+3 more)
+### Community 250 - "antecedentes.ts"
+Cohesion: 0.20
+Nodes (12): anios(), calcularAntecedentes(), DesgloseFactor, NivelEducacion, NivelOtraArea, redondeo2(), ResultadoAntecedentes, sumarHastaTope() (+4 more)
 
 ### Community 251 - "diario-4-tres-dias-sin-venir.yaml"
 Cohesion: 0.12
@@ -1444,15 +1451,15 @@ Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con,
 
 ### Community 252 - "Cuestionario.tsx"
 Cohesion: 0.07
-Nodes (52): Cuestionario(), empezar(), ejesEfectivos(), MODOS, Props, seleccionDeDireccion(), SeleccionEjes, textoDisponibles() (+44 more)
+Nodes (54): Cuestionario(), empezar(), otro(), siguiente(), ejesEfectivos(), MODOS, seleccionDeDireccion(), SeleccionEjes (+46 more)
 
 ### Community 253 - "calculo-rapido.ts"
-Cohesion: 0.06
-Nodes (35): Azar, Borrador, COCIENTES, COMPONENTES, CONTEXTOS_RESTO, CONTEXTOS_TRES, CURSOS, DIRECTAS (+27 more)
+Cohesion: 0.05
+Nodes (44): Azar, Borrador, COCIENTES, COMPONENTES, CONTEXTOS_RESTO, CONTEXTOS_TRES, CURSOS, DIRECTAS (+36 more)
 
 ### Community 254 - "n"
-Cohesion: 0.27
-Nodes (18): cantidades(), de(), entre(), escribir(), frac(), fraccion(), fraccionParte(), fraccionResto() (+10 more)
+Cohesion: 0.22
+Nodes (26): cercaDe(), distractorDeRedondeo(), distractoresDeMagnitud(), elegir(), entre(), escribir(), estimacion(), estimacionCociente() (+18 more)
 
 ### Community 255 - "cantera-1-el-informe-en-la-bandeja.yaml"
 Cohesion: 0.12
@@ -1479,12 +1486,12 @@ Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
 ### Community 261 - "docente-2026/paginas/index.astro"
-Cohesion: 0.40
-Nodes (3): CONCURSO, ponderacion, tarjetas
+Cohesion: 0.32
+Nodes (5): CONCURSO, fecha(), ponderacion, tarjetas, formatearFecha()
 
 ### Community 262 - "verificar-paquete.mjs"
-Cohesion: 0.21
-Nodes (19): decodificar(), direcciones(), enlacesRotos(), faltanEnPrecache(), formasEnPrecache(), noServiblesEnPrecache(), resolverEnlace(), textosAjenosEnJson() (+11 more)
+Cohesion: 0.20
+Nodes (21): decodificar(), direcciones(), enlacesPegados(), enlacesRotos(), faltanEnPrecache(), formasEnPrecache(), noServiblesEnPrecache(), PEGADOS (+13 more)
 
 ### Community 263 - "curtiembre-1-que-pasa-con-el-procedimiento.yaml"
 Cohesion: 0.12
@@ -1495,12 +1502,12 @@ Cohesion: 0.28
 Nodes (4): combobox(), elegirNbc(), opecs(), resultados()
 
 ### Community 265 - "porcentajeSucesivo"
-Cohesion: 0.47
-Nodes (6): cambio(), factor(), pct(), porcentaje(), porcentajeDoble(), porcentajeSucesivo()
+Cohesion: 0.31
+Nodes (9): cambio(), cantidades(), de(), factor(), pct(), porcentaje(), porcentajeDoble(), porcentajeParte() (+1 more)
 
-### Community 266 - "CalculoRapido.tsx"
-Cohesion: 0.14
-Nodes (23): abrirAlmacen(), CalculoRapido(), otraRonda(), siguiente(), sePuedeGuardar(), otro(), responder(), siguiente() (+15 more)
+### Community 266 - "Errores.tsx"
+Cohesion: 0.11
+Nodes (42): responder(), Ronda, Errores(), empezar(), volver(), RondaActual, AvisoAlmacen(), Props (+34 more)
 
 ### Community 267 - "marisol-3-treinta-y-un-cincos.yaml"
 Cohesion: 0.12
@@ -1515,8 +1522,8 @@ Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
 ### Community 271 - "ref_node_path"
-Cohesion: 0.30
-Nodes (6): enviar(), esArchivo(), main(), noEncontrado(), servirEstatico(), TIPOS
+Cohesion: 0.22
+Nodes (7): enviar(), esArchivo(), main(), noEncontrado(), servirEstatico(), TIPOS, config
 
 ### Community 272 - "marisol-4-el-informe-de-yuliza.yaml"
 Cohesion: 0.12
@@ -1530,9 +1537,9 @@ Nodes (10): atributos(), colapsar(), decodificarEntidades(), ENTIDADES, extraerC
 Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
-### Community 275 - "Leccion.astro"
-Cohesion: 0.18
-Nodes (7): href, Props, Props, Props, Props, Fuente, Leccion
+### Community 275 - "[slug].astro"
+Cohesion: 0.12
+Nodes (10): TEXTO_TIPO, href, Props, Props, Props, ESTADOS, Fuente, colecciones (+2 more)
 
 ### Community 276 - "mocoa-1-el-piar-de-samuel.yaml"
 Cohesion: 0.12
@@ -1627,8 +1634,8 @@ Cohesion: 0.12
 Nodes (15): clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado, estado (+7 more)
 
 ### Community 299 - "motor/paquete.ts"
-Cohesion: 0.15
-Nodes (13): `paquete.ts`, astro, esquemaPaqueteJson, esquemaSitio, ruta, RUTAS_DE_ENTRENAMIENTO, Afirmar, CapacidadesPaquete (+5 more)
+Cohesion: 0.13
+Nodes (13): Componente, SeccionTramites(), consultaOpec, PAQUETE, PAQUETE, `paquete.ts`, Afirmar, CapacidadesPaquete (+5 more)
 
 ### Community 300 - "humedal-3-el-abogado-del-lunes.yaml"
 Cohesion: 0.12
@@ -1650,13 +1657,13 @@ Nodes (10): atribucion, componente, contextos, ejes, elaborado_con, estado, fuen
 Cohesion: 0.18
 Nodes (10): atribucion, componente, contextos, ejes, elaborado_con, estado, fuentes, texto (+2 more)
 
-### Community 305 - "cuestionario.spec.ts"
-Cohesion: 0.29
-Nodes (3): grupoComponente(), NOMBRES, soloComponente()
+### Community 305 - "AlertaFormacion.tsx"
+Cohesion: 0.36
+Nodes (8): AlertaFormacion(), Props, CONDICIONES_FORMACION, NOTA_INTENSIDAD_FORMACION, TEXTO_FECHA_CORTE, TEXTO_REGLA_FORMACION, textoCierre(), EstadoCierre
 
 ### Community 306 - "@axe-core/playwright"
-Cohesion: 0.18
-Nodes (6): @axe-core/playwright@^4.14.0, @axe-core/playwright, paginas, COMPONENTES, DIR, Pregunta
+Cohesion: 0.29
+Nodes (3): COMPONENTES, DIR, Pregunta
 
 ### Community 307 - "muro-1-los-estudios-despues.yaml"
 Cohesion: 0.12
@@ -1874,9 +1881,9 @@ Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con,
 Cohesion: 0.12
 Nodes (16): caso, clave, componente, contextos, dificultad, ejes, elaborado_con, enunciado (+8 more)
 
-### Community 362 - "pistas.ts"
-Cohesion: 0.31
-Nodes (10): correctaEsLaIntermedia(), correctaEsLaMasCorta(), correctaEsLaMasLarga(), largo(), largoRelativo(), MedidaPistas, medirPistas(), partes() (+2 more)
+### Community 362 - "hechos.test.ts"
+Cohesion: 0.29
+Nodes (7): DIR_FUENTES, esHecho(), fuentes, hechos, hechosDe(), NUMEROS_ACUERDOS, esquemaFuente
 
 ### Community 363 - "el-agua-del-acueducto.yaml"
 Cohesion: 0.18
@@ -1966,9 +1973,9 @@ Nodes (10): atribucion, componente, contextos, ejes, elaborado_con, estado, fuen
 Cohesion: 0.18
 Nodes (10): atribucion, componente, contextos, ejes, elaborado_con, estado, fuentes, texto (+2 more)
 
-### Community 385 - "elegir"
+### Community 385 - "esquema-paquete.mjs"
 Cohesion: 0.40
-Nodes (11): cercaDe(), distractorDeRedondeo(), distractoresDeMagnitud(), elegir(), estimacion(), estimacionCociente(), estimacionDecimal(), estimacionProducto() (+3 more)
+Nodes (4): esquemaPaqueteJson, esquemaSitio, ruta, RUTAS_DE_ENTRENAMIENTO
 
 ### Community 386 - "autoridad-ambiental.yaml"
 Cohesion: 0.22
@@ -2123,28 +2130,32 @@ Cohesion: 0.33
 Nodes (5): Cómo prepararse, Cómo se pregunta, Para practicar, Qué evalúa, Servicio público responsable
 
 ### Community 424 - "armar"
-Cohesion: 0.40
-Nodes (5): armar(), conUnidad(), exacto2(), generarEjercicio(), muestra()
+Cohesion: 0.67
+Nodes (3): armar(), conUnidad(), exacto2()
+
+### Community 425 - "mi-ruta.spec.ts"
+Cohesion: 0.50
+Nodes (3): abrir(), EJE_A_REPASAR, sembrarRitmo()
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `astro/tsconfigs/strict`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 4735 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 4746 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `vitest` connect `Prueba.tsx` to `ComparadorEntidades.tsx`, `elegir-paquete.mjs`, `enlace`, `verificar-paquete.mjs`, `CalculadoraAntecedentesCar.tsx`, `ref_node_path`, `integridad.test.ts`, `package.json`, `esquemas.ts`, `Cuestionario.tsx`, `BuscadorEmpleos.tsx`, `antecedentes-car.ts`, `progreso.ts`, `opec.ts`, `CalculadoraAntecedentes.tsx`, `hechos.ts`, `calculo-rapido.test.ts`, `ref_node_fs`, `busqueda-almacen.ts`, `sesion-prueba.ts`, `car-2026/entrenamiento.ts`, `generar.mjs`, `BuscadorCargos.tsx`, `MiRuta.tsx`, `pistas.ts`, `banco.test.ts`, `Cuestionario.tsx`?**
-  _High betweenness centrality (0.010) - this node is a cross-community bridge._
+- **Why does `vitest` connect `banco.ts` to `ComparadorEntidades.tsx`, `elegir-paquete.mjs`, `enlace`, `verificar-paquete.mjs`, `CalculadoraAntecedentesCar.tsx`, `Errores.tsx`, `ref_node_path`, `fechas.ts`, `package.json`, `integridad.test.ts`, `ronda.test.ts`, `BuscadorEmpleos.tsx`, `antecedentes-car.ts`, `progreso.ts`, `AlertaFormacion.tsx`, `opec.ts`, `CalculadoraAntecedentes.tsx`, `hechos.ts`, `calculo-rapido.test.ts`, `ref_node_fs`, `busqueda-almacen.ts`, `sesion-prueba.ts`, `car-2026/entrenamiento.ts`, `generar.mjs`, `BuscadorCargos.tsx`, `MiRuta.tsx`, `hechos.test.ts`, `docente-2026/islas/SeccionTramites.tsx`, `antecedentes.ts`, `Cuestionario.tsx`?**
+  _High betweenness centrality (0.013) - this node is a cross-community bridge._
 - **What connects `astro/tsconfigs/strict` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `@playwright/test` be split into smaller, more focused modules?**
-  _Cohesion score 0.1 - nodes in this community are weakly interconnected._
-- **Why does `preact` connect `Prueba.tsx` to `ComparadorEntidades.tsx`, `sesion-prueba.ts`, `car-2026/entrenamiento.ts`, `prueba/entrenamiento.ts`, `BuscadorCargos.tsx`, `dependencies`, `MiRuta.tsx`, `CalculadoraAntecedentesCar.tsx`, `CalculoRapido.tsx`, `CalculadoraAntecedentes.tsx`, `Cuestionario.tsx`, `package.json`, `Cuestionario.tsx`, `BuscadorEmpleos.tsx`, `progreso.ts`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
+  _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
+- **Why does `enlace()` connect `enlace` to `ComparadorEntidades.tsx`, `sesion-prueba.ts`, `BuscadorCargos.tsx`, `docente-2026/paginas/index.astro`, `Paquetes de concurso`, `MiRuta.tsx`, `CalculadoraAntecedentesCar.tsx`, `motor/paquete.ts`, `docente-2026/islas/SeccionTramites.tsx`, `Errores.tsx`, `[slug].astro`, `Cuestionario.tsx`, `BuscadorEmpleos.tsx`, `banco.ts`, `progreso.ts`?**
+  _High betweenness centrality (0.005) - this node is a cross-community bridge._
 - **Should `enlace` be split into smaller, more focused modules?**
-  _Cohesion score 0.10105580693815988 - nodes in this community are weakly interconnected._
-- **Why does `enlace()` connect `enlace` to `ComparadorEntidades.tsx`, `car-2026/entrenamiento.ts`, `BuscadorCargos.tsx`, `docente-2026/paginas/index.astro`, `Paquetes de concurso`, `MiRuta.tsx`, `CalculadoraAntecedentesCar.tsx`, `CalculoRapido.tsx`, `CalculadoraAntecedentes.tsx`, `Cuestionario.tsx`, `progreso.ts`, `Cuestionario.tsx`, `BuscadorEmpleos.tsx`, `Prueba.tsx`?**
-  _High betweenness centrality (0.003) - this node is a cross-community bridge._
+  _Cohesion score 0.14795008912655971 - nodes in this community are weakly interconnected._
+- **Why does `preact` connect `banco.ts` to `ComparadorEntidades.tsx`, `sesion-prueba.ts`, `dependencies`, `prueba/entrenamiento.ts`, `BuscadorCargos.tsx`, `MiRuta.tsx`, `CalculadoraAntecedentesCar.tsx`, `motor/paquete.ts`, `docente-2026/islas/SeccionTramites.tsx`, `Errores.tsx`, `AlertaFormacion.tsx`, `CalculadoraAntecedentes.tsx`, `Cuestionario.tsx`, `package.json`, `BuscadorEmpleos.tsx`, `progreso.ts`?**
+  _High betweenness centrality (0.004) - this node is a cross-community bridge._
 - **Should `prueba/entrenamiento.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.09971509971509972 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.1 - nodes in this community are weakly interconnected._

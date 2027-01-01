@@ -14,7 +14,7 @@ function dominio(
     r[c] =
       p === undefined
         ? { estado: 'sin-datos', preguntas: 0 }
-        : { estado: 'con-datos', porcentaje: p, preguntas: 8 };
+        : { estado: 'con-datos', porcentaje: p, aciertos: Math.round(p * 0.08), preguntas: 8 };
   }
   return r;
 }

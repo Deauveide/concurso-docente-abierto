@@ -75,6 +75,27 @@ export function enlacesRotos(paginas, archivos, base, origen) {
   return motivos;
 }
 
+/** Una palabra justo antes de una etiqueta de texto, o justo después de su cierre. */
+const PEGADOS = [
+  /[\p{L}\p{N}.,;:)»](?=<(?:a|code|strong|em)\b)/gu,
+  /(?<=<\/(?:a|code|strong|em)>)[\p{L}\p{N}]/gu,
+];
+
+/**
+ * Los enlaces, códigos y negritas que quedaron sin espacio junto a la palabra de al lado. Pasa en los .astro:
+ * el compilador quita el salto de línea antes de la etiqueta, y hay que escribir `{' '}`.
+ * @param {{ ruta: string; html: string }[]} paginas
+ * @returns {string[]}
+ */
+export function enlacesPegados(paginas) {
+  return paginas.flatMap(({ ruta, html }) => {
+    const cuerpo = html.slice(Math.max(0, html.search(/<body\b/i))).replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, '');
+    return PEGADOS.flatMap((patron) => [...cuerpo.matchAll(patron)])
+      .sort((a, b) => a.index - b.index)
+      .map((m) => `${ruta}: falta un espacio en «…${cuerpo.slice(Math.max(0, m.index - 29), m.index + 1)}»`);
+  });
+}
+
 /**
  * Los caminos (`preguntas.0.enunciado`) de los valores string de `valor` que coinciden con algún patrón.
  * No mira las claves.

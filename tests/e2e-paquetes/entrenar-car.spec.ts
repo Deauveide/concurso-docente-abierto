@@ -45,8 +45,8 @@ test.describe('entrenamiento CAR', () => {
     test(`practica ${componente}: caso, respuesta correcta y justificación de las tres opciones`, async ({ page }) => {
       await page.goto(`${CAR}entrenar/practica/${componente}/`);
       await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
-      const total = readdirSync(join(DIR, componente)).length;
-      await expect(page.getByRole('heading', { level: 2 }).first()).toHaveText(`Pregunta 1 de ${total}`);
+      // Tres casos de tres: el tamaño que viene elegido en el paquete.
+      await expect(page.getByRole('heading', { level: 2 }).first()).toHaveText('Pregunta 1 de 9');
 
       const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
       const { clave } = pregunta(id);
@@ -61,6 +61,8 @@ test.describe('entrenamiento CAR', () => {
   test('el simulacro trae nueve preguntas por componente y no compara con el mínimo de 65,00', async ({ page }) => {
     await abrirPrueba(page, `${CAR}entrenar/simulacro/`);
     await expect(page.locator('p.formato').first()).toContainText('Formato provisional');
+    await expect(page.getByText('27 preguntas · 54 minutos')).toBeVisible();
+    await expect(page.getByText(/El banco todavía no alcanza/)).toHaveCount(0);
     await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
     await expect(page.getByRole('timer')).toBeVisible();
     for (let i = 1; i <= 27; i++) {
@@ -98,6 +100,44 @@ test.describe('entrenamiento CAR', () => {
     await sinViolaciones(page);
   });
 
+  test('con las 66 preguntas falladas, Mi ruta señala ejes', async ({ page }) => {
+    const abrirRuta = async () => {
+      await page.goto(`${CAR}entrenar/`);
+      await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+    };
+    const intentos = COMPONENTES.flatMap((componente) =>
+      readdirSync(join(DIR, componente)).map((archivo) => ({
+        preguntaId: `${componente}/${archivo.replace(/\.yaml$/, '')}`,
+        componente,
+        opcion: 'a',
+        correcta: false,
+        fecha: '2026-11-20',
+        instante: 1_795_000_000_000,
+        modo: 'practica',
+      }))
+    );
+    expect(intentos).toHaveLength(66);
+    await abrirRuta();
+    await page.evaluate(
+      (lista) =>
+        new Promise<void>((resolve, reject) => {
+          const pedido = indexedDB.open('car-2026-progreso');
+          pedido.onerror = () => reject(pedido.error);
+          pedido.onsuccess = () => {
+            const tx = pedido.result.transaction('datos', 'readwrite');
+            tx.objectStore('datos').put(lista, 'intentos:v1');
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => reject(tx.error);
+          };
+        }),
+      intentos
+    );
+    await abrirRuta();
+    await expect(page.getByRole('link', { name: 'Tienes 66 preguntas por corregir' })).toBeVisible();
+    const ejes = page.getByRole('list', { name: 'Ejes por repasar' }).getByRole('listitem');
+    await expect(ejes.first()).toContainText(/: 0 de \d+ \(/);
+  });
+
   test('el progreso se guarda en el almacén del CAR y no en el docente', async ({ page }) => {
     await page.goto(`${CAR}entrenar/practica/base-comun/`);
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
@@ -119,7 +159,7 @@ test.describe('entrenamiento CAR', () => {
 
   test('las lecciones y las páginas de práctica no se salen a 375 px ni tienen fallas de accesibilidad', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
-    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`)];
+    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/errores/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`)];
     for (const ruta of rutas) {
       await page.goto(`${CAR}${ruta}`);
       expect(await page.evaluate(() => document.documentElement.scrollWidth), ruta).toBeLessThanOrEqual(375);
