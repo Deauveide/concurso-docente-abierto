@@ -286,6 +286,8 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .boton-secundario { min-height: 44px; padding: 0.25rem 0.75rem; font: inherit; background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 0.25rem; cursor: pointer; }
 .ronda-retomada { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1rem; margin: 1rem 0; }
 .ronda-retomada p { margin: 0; font-weight: 600; }
+.lista-errores { list-style: none; margin: 1rem 0; padding: 0; }
+.lista-errores li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--borde); }
 .lista-correccion { list-style: none; margin: 0; padding: 0; }
 .revision-pregunta { border-bottom: 1px solid var(--borde); }
 .revision-pregunta summary { min-height: 44px; padding: 0.5rem 0; cursor: pointer; }

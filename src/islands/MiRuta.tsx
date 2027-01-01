@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { JSX } from 'preact';
-import { cargarTarjetas } from '../lib/banco';
+import { cargarTarjetas, type BancoComponente } from '../lib/banco';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../lib/esquemas';
 import { nombreComponente } from '../lib/nombres';
 import {
@@ -14,6 +14,9 @@ import { calcularDominio, calcularDominioPorEje, porcentajeDiagnostico } from '.
 import { sugerirPlan, textoCuentaRegresiva, type EjePorRepasar } from '../lib/plan';
 import { calcularRitmo, textoRitmo } from '../lib/ritmo';
 import { fechaColombia } from '../lib/fechas';
+import { calcularMemoria } from '../lib/memoria';
+import { contarErrores } from '../lib/ronda';
+import { textoPorCorregir } from '../lib/textos';
 import { DURACION_MAXIMA_MS } from '../lib/tiempo';
 import { formatearNumero } from '../lib/numeros';
 import { enlace } from '../lib/rutas';
@@ -43,6 +46,7 @@ const ERRORES_RESPALDO = {
 
 interface Carga {
   almacen: AlmacenProgreso;
+  bancos: readonly BancoComponente[];
   ejesDePregunta: ReadonlyMap<string, readonly string[]>;
   idsTarjetas: readonly string[];
   hoy: string;
@@ -78,6 +82,7 @@ export function MiRuta(): JSX.Element {
         const ahora = new Date();
         setCarga({
           almacen,
+          bancos: bancos ?? [],
           ejesDePregunta,
           idsTarjetas,
           hoy: fechaColombia(ahora),
@@ -107,6 +112,11 @@ export function MiRuta(): JSX.Element {
     [intentos, diagnosticos]
   );
   const ritmo = useMemo(() => calcularRitmo(intentos), [intentos]);
+  const errores = useMemo(() => {
+    if (!carga) return 0;
+    const cuenta = contarErrores(carga.bancos, calcularMemoria(intentos, carga.hoy));
+    return COMPONENTES_PRACTICA.reduce((n, c) => n + cuenta[c], 0);
+  }, [intentos, carga]);
   const ejesPorRepasar = useMemo<(EjePorRepasar & { porcentaje: number })[]>(() => {
     if (!carga) return [];
     const porEje = calcularDominioPorEje(intentos, carga.ejesDePregunta);
@@ -213,6 +223,11 @@ export function MiRuta(): JSX.Element {
       <section aria-labelledby="mr-hoy">
         <h2 id="mr-hoy">Hoy</h2>
         <ul class="acciones-hoy">
+          {errores > 0 && (
+            <li>
+              <a href={enlace('/entrenar/errores/')}>{textoPorCorregir(errores)}</a>
+            </li>
+          )}
           {acciones.map((a) => (
             <li key={a.tipo}>
               <a href={enlaceDeAccion(a.ruta)}>{a.texto}</a>

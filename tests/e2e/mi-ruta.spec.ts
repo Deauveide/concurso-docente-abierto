@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import type { BancoComponente } from '../../src/lib/banco';
-import { practicar, sinViolaciones, usarBancoDePrueba } from './ayudas';
+import { practicar, sembrarRespuestas, sinViolaciones, usarBancoDePrueba } from './ayudas';
 import { bancoPara } from './datos/banco-prueba';
 
 const EJE_A_REPASAR = { id: 'pedagogia-y-didactica', nombre: 'Pedagogía y didáctica' };
@@ -77,6 +77,27 @@ test.describe('Mi ruta', () => {
     await expect(page.getByRole('heading', { level: 2, name: 'Trámites' })).toBeVisible();
     await expect(page.getByRole('heading', { level: 2, name: 'Tu progreso en este dispositivo' })).toBeVisible();
     await sinViolaciones(page);
+  });
+
+  test('cuenta los errores aunque no haya diagnóstico', async ({ page }) => {
+    await abrir(page);
+    await expect(page.getByRole('link', { name: /por corregir/ })).toHaveCount(0);
+
+    await sembrarRespuestas(page, [
+      { preguntaId: 'pedagogico/suelta-1', correcta: false },
+      { preguntaId: 'lectura-critica/rio-2', correcta: false },
+      // Ya no está en el banco: no cuenta.
+      { preguntaId: 'pedagogico/retirada', correcta: false },
+    ]);
+    await abrir(page);
+    const primera = page.locator('.acciones-hoy').getByRole('listitem').first().getByRole('link');
+    await expect(primera).toHaveText('Tienes 2 preguntas por corregir');
+    await expect(primera).toHaveAttribute('href', /\/entrenar\/errores\/$/);
+    await expect(page.getByRole('link', { name: /Haz el diagnóstico/ })).toBeVisible();
+
+    await sembrarRespuestas(page, [{ preguntaId: 'pedagogico/suelta-1', correcta: true }]);
+    await abrir(page);
+    await expect(primera).toHaveText('Tienes 1 pregunta por corregir');
   });
 
   test('después de practicar se ve el avance', async ({ page }) => {

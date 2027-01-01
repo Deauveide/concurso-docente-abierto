@@ -16,6 +16,7 @@ const paginas = [
   './entrenar/practica/',
   './entrenar/practica/lectura-critica/',
   './entrenar/repaso/',
+  './entrenar/errores/',
   './entrenar/diagnostico/',
   './entrenar/simulacro/',
   './entrenar/cuestionario/',

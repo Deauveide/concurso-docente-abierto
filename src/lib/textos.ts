@@ -7,3 +7,8 @@ export function recortar(texto: string, max: number): string {
   const entero = enPalabra ? cabe.replace(/\s\S*$/, '') : cabe;
   return `${entero.replace(/[\s,;:]+$/, '')}…`;
 }
+
+/** «Tienes 7 preguntas por corregir», para Mi ruta y «Mis errores». */
+export function textoPorCorregir(n: number): string {
+  return `Tienes ${n} ${n === 1 ? 'pregunta' : 'preguntas'} por corregir`;
+}

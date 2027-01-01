@@ -90,3 +90,37 @@ export async function practicar(page: Page, componente: string, acertar: boolean
     await page.getByRole('button', { name: n === total ? 'Ver resultado' : 'Siguiente pregunta' }).click();
   }
 }
+
+/** Agrega respuestas a las guardadas, de la más antigua a la más reciente, todas del 20 de noviembre de 2026. */
+export async function sembrarRespuestas(
+  page: Page,
+  respuestas: readonly { preguntaId: string; correcta: boolean }[]
+): Promise<void> {
+  // Abrir una página con progreso crea la base y su almacén.
+  await page.goto('./entrenar/');
+  await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+  const previos = await intentosGuardados(page);
+  const nuevos: Intento[] = respuestas.map((r, i) => ({
+    preguntaId: r.preguntaId,
+    componente: r.preguntaId.split('/')[0] as ComponentePractica,
+    opcion: 'a',
+    correcta: r.correcta,
+    fecha: '2026-11-20',
+    instante: Date.parse('2026-11-20T15:00:00Z') + (previos.length + i) * 1000,
+    modo: 'practica',
+  }));
+  await page.evaluate(
+    (intentos) =>
+      new Promise<void>((resolve, reject) => {
+        const pedido = indexedDB.open('cd-progreso');
+        pedido.onerror = () => reject(pedido.error);
+        pedido.onsuccess = () => {
+          const tx = pedido.result.transaction('datos', 'readwrite');
+          tx.objectStore('datos').put(intentos, 'intentos:v1');
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+      }),
+    [...previos, ...nuevos]
+  );
+}

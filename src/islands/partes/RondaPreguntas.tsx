@@ -113,6 +113,7 @@ export function RondaPreguntas(props: Props): JSX.Element {
   }
 
   const { semilla, respuestas } = rondaRef.current;
+  const deErrores = cual === 'errores';
 
   if (estado.fase === 'terminada') {
     const falladas = preguntas.filter((p) => respuestas[p.id] !== p.clave);
@@ -157,7 +158,7 @@ export function RondaPreguntas(props: Props): JSX.Element {
             </button>
           )}
           <button type="button" onClick={props.onOtra}>
-            Otra ronda
+            {deErrores ? 'Volver a mis errores' : 'Otra ronda'}
           </button>
           <a href={enlace('/entrenar/')} class="boton-enlace">
             Volver a Mi ruta
@@ -175,7 +176,7 @@ export function RondaPreguntas(props: Props): JSX.Element {
         <div class="ronda-retomada">
           <p>Sigues donde ibas.</p>
           <button type="button" class="boton-secundario" onClick={props.onOtra}>
-            Empezar otra ronda
+            {deErrores ? 'Volver a mis errores' : 'Empezar otra ronda'}
           </button>
         </div>
       )}

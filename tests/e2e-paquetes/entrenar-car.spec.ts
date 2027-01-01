@@ -119,7 +119,7 @@ test.describe('entrenamiento CAR', () => {
 
   test('las lecciones y las páginas de práctica no se salen a 375 px ni tienen fallas de accesibilidad', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
-    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`)];
+    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/errores/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`)];
     for (const ruta of rutas) {
       await page.goto(`${CAR}${ruta}`);
       expect(await page.evaluate(() => document.documentElement.scrollWidth), ruta).toBeLessThanOrEqual(375);

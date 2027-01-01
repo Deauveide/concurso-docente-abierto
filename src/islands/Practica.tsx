@@ -9,7 +9,7 @@ import { calcularMemoria } from '../lib/memoria';
 import { NOMBRES_CONTEXTO } from '../lib/nombres';
 import { obtenerProgreso, type AlmacenProgreso } from '../lib/progreso';
 import { armarRonda, type TamanoRonda } from '../lib/ronda';
-import { borrarRonda, cargarRonda, type RondaGuardada } from '../lib/ronda-guardada';
+import { borrarRonda, cargarRonda, nuevaRonda, type RondaGuardada } from '../lib/ronda-guardada';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
 import { RondaPreguntas } from './partes/RondaPreguntas';
 import { almacenLocal } from './Prueba';
@@ -24,24 +24,6 @@ interface RondaActual {
   preguntas: PreguntaPublica[];
   retomada: boolean;
   enfocar: boolean;
-}
-
-/** Una ronda sin empezar con esas preguntas. */
-export function nuevaRonda(
-  preguntas: readonly PreguntaPublica[],
-  semilla: number,
-  tamano: TamanoRonda,
-  contexto: Contexto | null
-): RondaGuardada {
-  return {
-    id: `practica-${Date.now()}-${semilla}`,
-    semilla,
-    preguntas: preguntas.map((p) => p.id),
-    respuestas: {},
-    indice: 0,
-    tamano,
-    contexto,
-  };
 }
 
 /** Práctica de un componente, por rondas: la que quedó a medias se retoma; si no hay, se arma una. */

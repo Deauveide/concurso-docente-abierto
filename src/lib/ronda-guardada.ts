@@ -1,5 +1,6 @@
 import { z } from 'astro/zod';
 import { PAQUETE } from '@concurso/paquete';
+import type { PreguntaPublica } from './banco';
 import { COMPONENTES_PRACTICA, CONTEXTOS, type ComponentePractica, type Contexto } from './esquemas';
 import type { TamanoRonda } from './ronda';
 
@@ -28,6 +29,24 @@ const esquemaRonda = z.object({
   tamano: z.union([z.number().int().positive(), z.literal('todas')]),
   contexto: z.enum(CONTEXTOS).nullable(),
 });
+
+/** Una ronda sin empezar con esas preguntas. */
+export function nuevaRonda(
+  preguntas: readonly PreguntaPublica[],
+  semilla: number,
+  tamano: TamanoRonda,
+  contexto: Contexto | null
+): RondaGuardada {
+  return {
+    id: `practica-${Date.now()}-${semilla}`,
+    semilla,
+    preguntas: preguntas.map((p) => p.id),
+    respuestas: {},
+    indice: 0,
+    tamano,
+    contexto,
+  };
+}
 
 export function claveRonda(cual: CualRonda): string {
   return `${PAQUETE.almacen.prefijoClaves}:ronda-${cual}:v1`;

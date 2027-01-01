@@ -1,0 +1,26 @@
+---
+import Base from '@motor/layouts/Base.astro';
+import { Errores } from '@motor/islands/Errores';
+import { unirRuta } from '@motor/lib/rutas';
+import { PAQUETE } from '@concurso/paquete';
+
+const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/entrenar/', 'errores/')}`;
+---
+<Base
+  titulo="Mis errores"
+  descripcion="Las preguntas que fallaste en cualquier modo de entrenamiento, por componente, para corregirlas en una ronda."
+>
+  <p class="antetitulo">Entrenamiento</p>
+  <h1>Mis errores</h1>
+  <p>
+    Aquí están las preguntas que fallaste la última vez que las respondiste, en la práctica, el
+    cuestionario, el diagnóstico o el simulacro.
+  </p>
+
+  <noscript>
+    <p class="aviso-sin-js">
+      Esta página necesita JavaScript para leer tu progreso. Actívalo en tu navegador para usarla.
+    </p>
+  </noscript>
+  <Errores client:load urlPagina={urlPagina} />
+</Base>

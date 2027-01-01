@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import { sembrarRespuestas } from './ayudas';
 
 /** Abre la portada y espera a que el service worker controle la página y termine el precaché. */
 async function activarServiceWorker(page: Page, sufijo = '/ruta/etapas/') {
@@ -81,6 +82,21 @@ for (const [ruta, listo] of [
     await context.setOffline(false);
   });
 }
+
+test('«Mis errores» abre sin conexión y empieza su ronda', async ({ page, context }) => {
+  await activarServiceWorker(page, '/entrenar/banco/pedagogico.json');
+  const preguntaId = await page.evaluate(async () => {
+    const banco = await (await fetch('/concurso-docente-abierto/entrenar/banco/pedagogico.json')).json();
+    return banco.preguntas[0].id as string;
+  });
+  await sembrarRespuestas(page, [{ preguntaId, correcta: false }]);
+
+  await context.setOffline(true);
+  await page.goto('./entrenar/errores/');
+  await page.getByRole('button', { name: 'Corregir esta pregunta' }).click();
+  await expect(page.locator(`article[data-pregunta="${preguntaId}"]`)).toBeVisible();
+  await context.setOffline(false);
+});
 
 // "Ejes por repasar" y la acción del día enlazan al cuestionario con el componente y el eje en la dirección:
 // el service worker debe servir la página precacheada aunque la dirección traiga esos parámetros.
