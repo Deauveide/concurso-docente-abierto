@@ -16,6 +16,7 @@
 //     tiene entrenar/ o aprende/;
 //   - el manifiesto no tiene start_url y scope iguales a <base>/;
 //   - algún enlace interno (href o src) no empieza por la base o no lleva a nada de la salida;
+//   - algún enlace, código o negrita queda pegado a la palabra de al lado (falta un `{' '}` en el .astro);
 //   - para un id distinto de docente-2026, alguna página muestra "docente" o "Lengua Castellana",
 //     o algún .json de entrenar/ lo dice en un valor;
 //   - algún .html o .json no está en el precaché de sw.js (Workbox omite en silencio lo que pasa de 2 MiB);
@@ -30,6 +31,7 @@ import { runnerImport } from 'vite';
 import { idConcursoActivo, leerPaqueteJson } from '../src/motor/elegir-paquete.mjs';
 import { extraerPagina } from './lib/paginas-html.mjs';
 import {
+  enlacesPegados,
   enlacesRotos,
   faltanEnPrecache,
   noServiblesEnPrecache,
@@ -212,6 +214,7 @@ async function verificar(id) {
     .filter((ruta) => ruta.endsWith('.html'))
     .map((ruta) => ({ ruta, html: readFileSync(join(carpeta, ruta), 'utf8') }));
   motivos.push(...enlacesRotos(paginas, new Set(archivos), base, origen));
+  motivos.push(...enlacesPegados(paginas));
 
   if (id !== ID_DOCENTE) motivos.push(...revisarTextosAjenos(carpeta, archivos));
 
