@@ -11,6 +11,7 @@ import { crearAzar, semillaNueva } from '../lib/azar';
 import { seleccionarDiagnostico, seleccionarPrueba } from '../lib/seleccion';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../lib/esquemas';
 import { nombreComponente } from '../lib/nombres';
+import { nombreEje } from '../lib/ejes';
 import { obtenerProgreso, type AlmacenProgreso, type Intento } from '../lib/progreso';
 import {
   calificarPrueba,
@@ -132,13 +133,10 @@ function textoFaltan(k: number): string {
     : `Te faltan ${k} preguntas sin responder.`;
 }
 
-function casoDe(bancos: readonly BancoComponente[], p: PreguntaPublica): CasoPublico | null {
+/** El caso de una pregunta, o null si es suelta. */
+export function casoDe(bancos: readonly BancoComponente[], p: PreguntaPublica): CasoPublico | null {
   if (!p.caso) return null;
   return bancos.find((b) => b.componente === p.componente)?.casos[p.caso] ?? null;
-}
-
-function nombreEje(componente: ComponentePractica, eje: string): string {
-  return EJES_REFERENCIA.porComponente[componente]?.find((e) => e.id === eje)?.nombre ?? eje;
 }
 
 /** Tabla por componente y, debajo, el autodiagnóstico por eje (Decisión 17). */

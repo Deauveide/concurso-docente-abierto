@@ -1,182 +1,138 @@
-import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { JSX } from 'preact';
-import {
-  cargarBanco,
-  ordenOpciones,
-  type BancoComponente,
-  type PreguntaPublica,
-} from '../lib/banco';
+import { PRACTICA } from '@concurso/entrenamiento';
 import { crearAzar, semillaNueva } from '../lib/azar';
-import { ordenarParaPractica } from '../lib/seleccion';
+import { cargarBanco, type BancoComponente, type PreguntaPublica } from '../lib/banco';
 import type { ComponentePractica, Contexto } from '../lib/esquemas';
-import { NOMBRES_CONTEXTO } from '../lib/nombres';
-import {
-  ESTADO_INICIAL_PRACTICA,
-  pasoPractica,
-  type EstadoPractica,
-} from '../lib/practica';
-import { obtenerProgreso, type AlmacenProgreso } from '../lib/progreso';
-import { textoAciertos } from '../lib/prueba';
 import { fechaColombia } from '../lib/fechas';
-import { duracionValida } from '../lib/tiempo';
-import { enlace } from '../lib/rutas';
+import { calcularMemoria } from '../lib/memoria';
+import { NOMBRES_CONTEXTO } from '../lib/nombres';
+import { obtenerProgreso, type AlmacenProgreso } from '../lib/progreso';
+import { armarRonda, type TamanoRonda } from '../lib/ronda';
+import { borrarRonda, cargarRonda, type RondaGuardada } from '../lib/ronda-guardada';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
-import { Cronometro } from './partes/Cronometro';
-import { VistaPregunta } from './partes/VistaPregunta';
+import { RondaPreguntas } from './partes/RondaPreguntas';
+import { almacenLocal } from './Prueba';
 
 interface Props {
   componente: ComponentePractica;
   urlPagina: string;
 }
 
+interface RondaActual {
+  ronda: RondaGuardada;
+  preguntas: PreguntaPublica[];
+  retomada: boolean;
+  enfocar: boolean;
+}
+
+/** Una ronda sin empezar con esas preguntas. */
+export function nuevaRonda(
+  preguntas: readonly PreguntaPublica[],
+  semilla: number,
+  tamano: TamanoRonda,
+  contexto: Contexto | null
+): RondaGuardada {
+  return {
+    id: `practica-${Date.now()}-${semilla}`,
+    semilla,
+    preguntas: preguntas.map((p) => p.id),
+    respuestas: {},
+    indice: 0,
+    tamano,
+    contexto,
+  };
+}
+
+/** Práctica de un componente, por rondas: la que quedó a medias se retoma; si no hay, se arma una. */
 export function Practica({ componente, urlPagina }: Props): JSX.Element {
   const [banco, setBanco] = useState<BancoComponente | null>(null);
+  const [progreso, setProgreso] = useState<AlmacenProgreso | null>(null);
   const [errorCarga, setErrorCarga] = useState(false);
-  const [cargando, setCargando] = useState(true);
-  const [contextoFiltro, setContextoFiltro] = useState<Contexto | ''>('');
-  const [semilla, setSemilla] = useState(1);
-  const [preguntasRonda, setPreguntasRonda] = useState<PreguntaPublica[]>([]);
-  const [estado, setEstado] = useState<EstadoPractica>(ESTADO_INICIAL_PRACTICA);
-  const [almacen, setAlmacen] = useState<AlmacenProgreso | null>(null);
   const [persistente, setPersistente] = useState(true);
-
-  const retroRef = useRef<HTMLDivElement>(null);
-  const encabezadoRef = useRef<HTMLHeadingElement>(null);
-  const enfocarRetro = useRef(false);
-  // Desde que la pregunta se pinta hasta «Responder».
-  const [desde, setDesde] = useState(() => Date.now());
-  const desdeRef = useRef(desde);
-  const indiceVisto = estado.fase === 'preguntando' ? estado.indice : -1;
-  useEffect(() => {
-    if (indiceVisto < 0) return;
-    const ahora = Date.now();
-    desdeRef.current = ahora;
-    setDesde(ahora);
-  }, [indiceVisto, preguntasRonda]);
-
-  useEffect(() => {
-    if (enfocarRetro.current && retroRef.current) {
-      enfocarRetro.current = false;
-      retroRef.current.focus();
-    }
-  });
+  const [contexto, setContexto] = useState<Contexto | null>(null);
+  const [tamano, setTamano] = useState<TamanoRonda>(PRACTICA.tamanoInicial);
+  const [actual, setActual] = useState<RondaActual | null>(null);
 
   useEffect(() => {
     let cancelado = false;
     Promise.all([cargarBanco(componente), obtenerProgreso()])
-      .then(([bancoData, prog]) => {
+      .then(([b, prog]) => {
         if (cancelado) return;
-        setBanco(bancoData);
-        setAlmacen(prog);
+        setBanco(b);
+        setProgreso(prog);
         setPersistente(prog.persistente);
-        setCargando(false);
+        const porId = new Map(b.preguntas.map((p) => [p.id, p]));
+        const ls = almacenLocal();
+        const guardada = ls ? cargarRonda(ls, componente, (id) => porId.has(id)) : null;
+        if (!guardada) {
+          setActual(armar(b, prog, tamano, contexto, false));
+          return;
+        }
+        setContexto(guardada.contexto);
+        // La ronda de corregir guarda cuántas traía: ese número no es un tamaño de la lista.
+        if (guardada.tamano === 'todas' || (PRACTICA.tamanos as readonly number[]).includes(guardada.tamano)) {
+          setTamano(guardada.tamano);
+        }
+        setActual({
+          ronda: guardada,
+          preguntas: guardada.preguntas.map((id) => porId.get(id)!),
+          retomada: true,
+          enfocar: false,
+        });
       })
       .catch(() => {
-        if (cancelado) return;
-        setErrorCarga(true);
-        setCargando(false);
+        if (!cancelado) setErrorCarga(true);
       });
-
     return () => {
       cancelado = true;
     };
   }, [componente]);
 
-  // Preparar ronda cuando carga el banco o cambia el filtro de contexto
-  useEffect(() => {
-    if (!banco) return;
-    const nuevaSemilla = semillaNueva();
-    setSemilla(nuevaSemilla);
-    const azar = crearAzar(nuevaSemilla);
-    const seleccionadas = ordenarParaPractica(
-      banco,
-      azar,
-      contextoFiltro === '' ? undefined : contextoFiltro
-    );
-    setPreguntasRonda(seleccionadas);
-    setEstado(ESTADO_INICIAL_PRACTICA);
-  }, [banco, contextoFiltro]);
-
   const contextosDisponibles = useMemo(() => {
-    if (!banco) return [];
-    const setCtx = new Set<Contexto>();
-    for (const p of banco.preguntas) {
-      for (const c of p.contextos) setCtx.add(c);
-      if (p.caso && banco.casos[p.caso]) {
-        for (const c of banco.casos[p.caso].contextos) setCtx.add(c);
-      }
+    const vistos = new Set<Contexto>();
+    for (const p of banco?.preguntas ?? []) {
+      for (const c of p.contextos) vistos.add(c);
+      for (const c of (p.caso && banco?.casos[p.caso]?.contextos) || []) vistos.add(c);
     }
-    return [...setCtx].sort();
+    return [...vistos].sort();
   }, [banco]);
 
-  const preguntaActual =
-    estado.fase !== 'terminada' ? preguntasRonda[estado.indice] : null;
-
-  const casoActual =
-    preguntaActual?.caso && banco?.casos[preguntaActual.caso]
-      ? banco.casos[preguntaActual.caso]
-      : null;
-
-  const opcionesBarajadas = useMemo(() => {
-    if (!preguntaActual) return [];
-    return ordenOpciones(preguntaActual, semilla);
-  }, [preguntaActual, semilla]);
-
-  function elegir(opcionId: string) {
-    const res = pasoPractica(estado, { tipo: 'elegir', opcion: opcionId }, preguntasRonda);
-    setEstado(res.estado);
+  function armar(
+    b: BancoComponente,
+    prog: AlmacenProgreso,
+    cuantas: TamanoRonda,
+    ctx: Contexto | null,
+    enfocar: boolean
+  ): RondaActual {
+    const semilla = semillaNueva();
+    const preguntas = armarRonda({
+      banco: b,
+      memoria: calcularMemoria(prog.intentos(), fechaColombia(new Date())),
+      tamano: cuantas,
+      contexto: ctx ?? undefined,
+      azar: crearAzar(semilla),
+    });
+    return { ronda: nuevaRonda(preguntas, semilla, cuantas, ctx), preguntas, retomada: false, enfocar };
   }
 
-  async function responder() {
-    const res = pasoPractica(estado, { tipo: 'responder' }, preguntasRonda);
-    // "Responder" desaparece al responder: el foco va a la retroalimentación en cuanto se pinta,
-    // sin esperar a que termine de guardarse el intento.
-    if (res.estado.fase === 'respondida') enfocarRetro.current = true;
-    setEstado(res.estado);
-
-    if (res.respuesta && almacen) {
-      const ahora = new Date();
-      const duracion = ahora.getTime() - desdeRef.current;
-      await almacen.registrarIntentos([
-        {
-          ...res.respuesta,
-          componente,
-          fecha: fechaColombia(ahora),
-          instante: ahora.getTime(),
-          modo: 'practica',
-          ...(duracionValida(duracion) ? { duracionMs: duracion } : {}),
-        },
-      ]);
-      setPersistente(almacen.persistente);
-    }
+  /** Descarta la ronda en curso y empieza otra con lo que se haya elegido. */
+  function otra(cuantas: TamanoRonda, ctx: Contexto | null, enfocar: boolean) {
+    if (!banco || !progreso) return;
+    const ls = almacenLocal();
+    if (ls) borrarRonda(ls, componente);
+    setTamano(cuantas);
+    setContexto(ctx);
+    setActual(armar(banco, progreso, cuantas, ctx, enfocar));
   }
 
-  function siguiente() {
-    const res = pasoPractica(estado, { tipo: 'siguiente' }, preguntasRonda);
-    setEstado(res.estado);
-    if (res.estado.fase !== 'terminada') {
-      setTimeout(() => {
-        encabezadoRef.current?.focus();
-      }, 50);
-    }
-  }
-
-  function reiniciar() {
-    if (!banco) return;
-    const nuevaSemilla = semillaNueva();
-    setSemilla(nuevaSemilla);
-    const azar = crearAzar(nuevaSemilla);
-    const seleccionadas = ordenarParaPractica(
-      banco,
-      azar,
-      contextoFiltro === '' ? undefined : contextoFiltro
-    );
-    setPreguntasRonda(seleccionadas);
-    setEstado(ESTADO_INICIAL_PRACTICA);
-  }
-
-  if (cargando) {
-    return <p class="cargando">Cargando preguntas…</p>;
+  function corregir(falladas: PreguntaPublica[]) {
+    setActual({
+      ronda: nuevaRonda(falladas, semillaNueva(), falladas.length, contexto),
+      preguntas: falladas,
+      retomada: false,
+      enfocar: true,
+    });
   }
 
   if (errorCarga) {
@@ -186,8 +142,8 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
       </p>
     );
   }
-
-  if (!banco || banco.preguntas.length === 0) {
+  if (!banco || !progreso || !actual) return <p class="cargando">Cargando preguntas…</p>;
+  if (banco.preguntas.length === 0) {
     return (
       <p class="sin-preguntas">
         Todavía no hay preguntas de este componente. Se agregan en las próximas entregas.
@@ -195,98 +151,73 @@ export function Practica({ componente, urlPagina }: Props): JSX.Element {
     );
   }
 
-  if (estado.fase === 'terminada') {
-    return (
-      <div class="practica-contenedor" data-listo="true">
-        <AvisoAlmacen persistente={persistente} />
-        <h2>Resultado de la ronda</h2>
-        <p>
-          {textoAciertos(estado.aciertos, estado.total)}
-        </p>
-        <div class="acciones-ronda">
-          <button type="button" onClick={reiniciar}>
-            Practicar otra ronda
-          </button>
-          <a href={enlace('/entrenar/')} class="boton-enlace">
-            Volver a Mi ruta
-          </a>
-        </div>
-      </div>
-    );
-  }
-
-  if (!preguntaActual) {
-    return (
-      <p class="sin-preguntas">
-        No hay preguntas que coincidan con el contexto seleccionado.
-      </p>
-    );
-  }
-
+  const { ronda, preguntas } = actual;
+  const pedidas = ronda.tamano;
   return (
     <div class="practica-contenedor" data-listo="true">
       <AvisoAlmacen persistente={persistente} />
-      {estado.fase === 'preguntando' && <Cronometro desde={desde} />}
 
-      {contextosDisponibles.length > 0 && (
-        <div class="filtro-contexto-grupo">
-          <label for="filtro-contexto">Contexto de los casos</label>
+      <div class="ajustes-ronda">
+        <div class="ajuste-ronda">
+          <label for="tamano-ronda">Preguntas por ronda</label>
           <select
-            id="filtro-contexto"
-            value={contextoFiltro}
-            onChange={(e) => setContextoFiltro((e.target as HTMLSelectElement).value as Contexto | '')}
-            disabled={estado.fase === 'respondida'}
+            id="tamano-ronda"
+            value={String(tamano)}
+            onChange={(e) => {
+              const valor = e.currentTarget.value;
+              otra(valor === 'todas' ? 'todas' : Number(valor), contexto, false);
+            }}
           >
-            <option value="">Todos los contextos</option>
-            {contextosDisponibles.map((ctx) => (
-              <option key={ctx} value={ctx}>
-                {NOMBRES_CONTEXTO[ctx] ?? ctx}
+            {PRACTICA.tamanos.map((n) => (
+              <option key={n} value={String(n)}>
+                {n}
               </option>
             ))}
+            <option value="todas">Todas</option>
           </select>
         </div>
-      )}
+        {contextosDisponibles.length > 0 && (
+          <div class="ajuste-ronda">
+            <label for="filtro-contexto">Contexto de los casos</label>
+            <select
+              id="filtro-contexto"
+              value={contexto ?? ''}
+              onChange={(e) => otra(tamano, (e.currentTarget.value || null) as Contexto | null, false)}
+            >
+              <option value="">Todos los contextos</option>
+              {contextosDisponibles.map((ctx) => (
+                <option key={ctx} value={ctx}>
+                  {NOMBRES_CONTEXTO[ctx] ?? ctx}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
+      </div>
+      <p role="status" class="ayuda">
+        {pedidas !== 'todas' && preguntas.length > 0 && preguntas.length < pedidas
+          ? `Esta ronda trae ${preguntas.length} ${preguntas.length === 1 ? 'pregunta' : 'preguntas'} de las ${pedidas} que pediste.`
+          : ''}
+      </p>
 
-      <VistaPregunta
-        pregunta={preguntaActual}
-        caso={casoActual}
-        opciones={opcionesBarajadas}
-        numero={estado.indice + 1}
-        total={preguntasRonda.length}
-        elegida={estado.elegida}
-        bloqueada={estado.fase === 'respondida'}
-        onElegir={elegir}
-        encabezadoRef={encabezadoRef}
-        acciones={
-          estado.fase === 'preguntando' ? (
-            <div class="botones-accion">
-              <button
-                type="button"
-                onClick={responder}
-                disabled={estado.elegida === null}
-              >
-                Responder
-              </button>
-            </div>
-          ) : null
-        }
-        accionesTrasRetro={
-          estado.fase === 'respondida' ? (
-            <div class="botones-accion">
-              <button type="button" onClick={siguiente}>
-                {estado.indice === preguntasRonda.length - 1
-                  ? 'Ver resultado'
-                  : 'Siguiente pregunta'}
-              </button>
-            </div>
-          ) : null
-        }
-        retroalimentacion={
-          estado.fase === 'respondida'
-            ? { correcta: estado.correcta, urlPagina, ref: retroRef }
-            : null
-        }
-      />
+      {preguntas.length === 0 ? (
+        <p class="sin-preguntas">No hay preguntas que coincidan con el contexto seleccionado.</p>
+      ) : (
+        <RondaPreguntas
+          key={ronda.id}
+          cual={componente}
+          ronda={ronda}
+          preguntas={preguntas}
+          retomada={actual.retomada}
+          bancos={[banco]}
+          progreso={progreso}
+          urlPagina={urlPagina}
+          enfocarAlEmpezar={actual.enfocar}
+          onPersistencia={setPersistente}
+          onCorregir={corregir}
+          onOtra={() => otra(tamano, contexto, true)}
+        />
+      )}
     </div>
   );
 }

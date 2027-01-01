@@ -1,7 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
 import type { BancoComponente } from '../../src/lib/banco';
-import { usarBancoDePrueba } from './ayudas';
+import { practicar, sinViolaciones, usarBancoDePrueba } from './ayudas';
 import { bancoPara } from './datos/banco-prueba';
 
 const EJE_A_REPASAR = { id: 'pedagogia-y-didactica', nombre: 'Pedagogía y didáctica' };
@@ -17,22 +16,6 @@ function ampliar(b: BancoComponente): BancoComponente {
 async function abrir(page: Page) {
   await page.goto('./entrenar/');
   await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
-}
-
-/** Responde la práctica del componente: bien o mal todas las preguntas, según `acertar`. */
-async function practicar(page: Page, componente: string, acertar: boolean) {
-  await page.goto(`./entrenar/practica/${componente}/`);
-  await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
-  const banco = ampliar(bancoPara(componente as never));
-  for (let n = 0; n < banco.preguntas.length; n++) {
-    const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
-    const p = banco.preguntas.find((x) => x.id === id)!;
-    const opcion = p.opciones.find((o) => (o.id === p.clave) === acertar)!;
-    await page.getByRole('radio', { name: new RegExp(opcion.texto.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) }).click();
-    await page.getByRole('button', { name: 'Responder' }).click();
-    const ultima = n === banco.preguntas.length - 1;
-    await page.getByRole('button', { name: ultima ? 'Ver resultado' : 'Siguiente pregunta' }).click();
-  }
 }
 
 /** Siembra en IndexedDB 6 intentos de `componente` de `ms` milisegundos y el diagnóstico hecho, y recarga. */
@@ -69,13 +52,6 @@ async function sembrarRitmo(page: Page, componente: string, ms: number) {
   );
   await page.reload();
   await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
-}
-
-async function sinViolaciones(page: Page) {
-  const resultado = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-    .analyze();
-  expect(resultado.violations).toEqual([]);
 }
 
 test.describe('Mi ruta', () => {

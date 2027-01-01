@@ -1,7 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
 import { EJES_REFERENCIA } from '@concurso/entrenamiento';
-import { usarBancoDePrueba } from './ayudas';
+import { intentosGuardados, sinViolaciones, usarBancoDePrueba } from './ayudas';
 import { BANCO_PRUEBA } from './datos/banco-prueba';
 
 // El banco de prueba da 3 preguntas por componente (15 en total). En cada componente, las dos del
@@ -38,28 +37,6 @@ async function preguntaEnPantalla(page: Page) {
   const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
   const sufijo = id.split('/')[1];
   return { sufijo, datos: BANCO_PRUEBA.preguntas.find((p) => p.id.split('/')[1] === sufijo)! };
-}
-
-async function sinViolaciones(page: Page) {
-  const resultado = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-    .analyze();
-  expect(resultado.violations).toEqual([]);
-}
-
-async function intentosGuardados(page: Page): Promise<{ modo: string }[]> {
-  return page.evaluate(
-    () =>
-      new Promise((resolve, reject) => {
-        const pedido = indexedDB.open('cd-progreso');
-        pedido.onerror = () => reject(pedido.error);
-        pedido.onsuccess = () => {
-          const lectura = pedido.result.transaction('datos').objectStore('datos').get('intentos:v1');
-          lectura.onsuccess = () => resolve(lectura.result ?? []);
-          lectura.onerror = () => reject(lectura.error);
-        };
-      })
-  );
 }
 
 test.describe('cuestionario a medida', () => {

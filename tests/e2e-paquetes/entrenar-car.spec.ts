@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 
@@ -45,8 +45,8 @@ test.describe('entrenamiento CAR', () => {
     test(`practica ${componente}: caso, respuesta correcta y justificación de las tres opciones`, async ({ page }) => {
       await page.goto(`${CAR}entrenar/practica/${componente}/`);
       await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
-      const total = readdirSync(join(DIR, componente)).length;
-      await expect(page.getByRole('heading', { level: 2 }).first()).toHaveText(`Pregunta 1 de ${total}`);
+      // Tres casos de tres: el tamaño que viene elegido en el paquete.
+      await expect(page.getByRole('heading', { level: 2 }).first()).toHaveText('Pregunta 1 de 9');
 
       const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
       const { clave } = pregunta(id);

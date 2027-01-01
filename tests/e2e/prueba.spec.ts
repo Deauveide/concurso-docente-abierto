@@ -1,7 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
 import { EJES_REFERENCIA, FORMATO_PRUEBA, FORMATO_SIMULACRO } from '@concurso/entrenamiento';
-import { usarBancoDePrueba } from './ayudas';
+import { intentosGuardados, sinViolaciones, usarBancoDePrueba } from './ayudas';
 
 // El banco de prueba da 3 preguntas por componente: 15 en total.
 const TOTAL = 15;
@@ -17,30 +16,6 @@ async function responderTodas(page: Page, total: number) {
     await page.locator('article[data-pregunta] input[type="radio"]').first().check();
     if (i < total) await page.getByRole('button', { name: 'Siguiente' }).click();
   }
-}
-
-async function sinViolaciones(page: Page) {
-  const resultado = await new AxeBuilder({ page })
-    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-    .analyze();
-  expect(resultado.violations).toEqual([]);
-}
-
-/** Lee los intentos guardados en IndexedDB (la misma base que usa progreso.ts). */
-async function intentosGuardados(page: Page): Promise<{ modo: string; sesion?: string }[]> {
-  return page.evaluate(
-    () =>
-      new Promise((resolve, reject) => {
-        const pedido = indexedDB.open('cd-progreso');
-        pedido.onerror = () => reject(pedido.error);
-        pedido.onsuccess = () => {
-          const bd = pedido.result;
-          const lectura = bd.transaction('datos').objectStore('datos').get('intentos:v1');
-          lectura.onsuccess = () => resolve(lectura.result ?? []);
-          lectura.onerror = () => reject(lectura.error);
-        };
-      })
-  );
 }
 
 test.describe('diagnóstico y simulacro', () => {
