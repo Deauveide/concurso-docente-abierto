@@ -51,3 +51,12 @@ describe('textoInscripciones (F-5)', () => {
     expect(textoInscripciones(hecho)).toBe('Están aplazadas. Así consta en los avisos de la CNSC consultados el 7 de diciembre de 2026.');
   });
 });
+
+describe('aviso de inscripciones del CAR', () => {
+  it('no da por vigente un plazo que ya pasó', () => {
+    const { texto, consultadoEn } = HECHOS_CAR.inscripciones.valor;
+    expect(consultadoEn >= '2027-01-01').toBe(true);
+    expect(texto).toContain('Esa fecha ya pasó');
+    expect(texto).not.toContain('se extiende hasta');
+  });
+});
