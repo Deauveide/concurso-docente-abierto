@@ -43,7 +43,12 @@ describe('respaldo del progreso en un archivo', () => {
     });
     const intentos = [respuesta('p-1', true, 1001), respuesta('p-2', false, 1002), respuesta('p-3', true, 1003)];
     const tarjeta = (await crearPlanificador()).calificar(undefined, 'bien', AHORA);
-    const fechas = Object.entries(tarjeta).map(([k, v]) => [k, v instanceof Date ? { $fecha: v.toISOString() } : v]);
+    // En el archivo, las fechas de la tarjeta van como `{ "$fecha": "…" }`.
+    const enArchivo = (v: unknown): unknown => {
+      if (v instanceof Date) return { $fecha: v.toISOString() };
+      if (!v || typeof v !== 'object') return v;
+      return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, enArchivo(x)]));
+    };
     const leido = leerRespaldo(
       JSON.stringify({
         tipo: 'respaldo-progreso',
@@ -52,7 +57,7 @@ describe('respaldo del progreso en un archivo', () => {
         creado: '2026-12-25T15:00:00.000Z',
         intentos,
         diagnosticos: [diagnostico],
-        tarjetas: { 'pedagogico/t1': Object.fromEntries(fechas) },
+        tarjetas: { 'pedagogico/t1': enArchivo(tarjeta) },
         local: {},
       })
     );
