@@ -1,0 +1,22 @@
+titulo: "El que no firma"
+componente: base-comun
+fuentes: [ley-1333-2009]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [sancionatorio-ambiental]
+contextos: [periurbano]
+caso: base-comun/el-relleno-del-humedal
+dificultad: 1
+enunciado: "El encargado se niega a firmar el acta. ¿Qué pasa con ella?"
+opciones:
+  - id: a
+    texto: "Puede firmarla un testigo y, si no lo hay, basta la firma del funcionario, con la constancia."
+    justificacion: "La negativa no impide la medida: firma un testigo o, si no es posible, «bastará con la sola suscripción por parte del funcionario encargado», que deja la constancia (Ley 1333 de 2009, art. 15)."
+  - id: b
+    texto: "Queda sin efecto hasta que firme él o el dueño."
+    justificacion: "La validez del acta no depende de la voluntad del presunto infractor (Ley 1333 de 2009, art. 15)."
+  - id: c
+    texto: "Se debe llamar a la Policía para que lo obligue a firmar."
+    justificacion: "La autoridad puede hacerse acompañar de la Fuerza Pública para ejecutar medidas (Ley 1333 de 2009, art. 13, par. 1), pero no necesita obligar a nadie a firmar (Ley 1333 de 2009, art. 15)."
+clave: a

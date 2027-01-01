@@ -1,0 +1,22 @@
+titulo: "Quién responde por la ladera"
+componente: territorio-ambiente
+fuentes: [ley-1523-2012]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [gestion-del-riesgo]
+contextos: [urbano, alta-montana]
+caso: territorio-ambiente/la-ladera-habitada
+dificultad: 1
+enunciado: "¿Quién es responsable directo de la gestión del riesgo en el municipio?"
+opciones:
+  - id: a
+    texto: "La corporación, por ser la autoridad ambiental y tener los equipos técnicos."
+    justificacion: "Debe apoyar los estudios, pero la ley dice que ese apoyo no libera a alcaldías y gobernaciones de su responsabilidad primaria (Ley 1523 de 2012, art. 31, par. 1)."
+  - id: b
+    texto: "La Unidad Nacional para la Gestión del Riesgo de Desastres, porque la amenaza es alta."
+    justificacion: "El nivel de amenaza no traslada la responsabilidad: en el municipio, el responsable directo es quien ejerce la alcaldía (Ley 1523 de 2012, art. 14)."
+  - id: c
+    texto: "La alcaldesa; la corporación apoya."
+    justificacion: "El alcalde o la alcaldesa es responsable directo de implementar la gestión del riesgo (Ley 1523 de 2012, art. 14). El papel de la corporación es complementario y subsidiario, y no exime a las alcaldías (Ley 1523 de 2012, art. 31, par. 1)."
+clave: c

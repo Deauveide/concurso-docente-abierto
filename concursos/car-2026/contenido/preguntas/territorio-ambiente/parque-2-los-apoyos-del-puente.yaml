@@ -1,0 +1,22 @@
+titulo: "Los apoyos del puente"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [costero, urbano]
+caso: territorio-ambiente/el-parque-junto-al-cano
+dificultad: 1
+enunciado: "¿Qué necesita el puente por tener apoyos dentro del cauce?"
+opciones:
+  - id: a
+    texto: "Una concesión de aguas, porque la obra está en el caño."
+    justificacion: "La concesión se pide para aprovechar el agua, por ejemplo en riego o abastecimiento (Decreto 1076 de 2015, art. 2.2.3.2.7.1). El puente ocupa el cauce, no usa el agua."
+  - id: b
+    texto: "Nada adicional, porque es una obra pública en beneficio de la comunidad."
+    justificacion: "El beneficio público no exime del trámite: la ocupación del cauce requiere autorización (Decreto 1076 de 2015, art. 2.2.3.2.12.1)."
+  - id: c
+    texto: "Autorización de ocupación del cauce."
+    justificacion: "Construir obras que ocupen el cauce de una corriente requiere autorización de la autoridad ambiental (Decreto 1076 de 2015, art. 2.2.3.2.12.1)."
+clave: c

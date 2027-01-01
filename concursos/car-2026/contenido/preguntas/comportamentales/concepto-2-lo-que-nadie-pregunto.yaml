@@ -1,0 +1,22 @@
+titulo: "Lo que nadie preguntó"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [aporte-tecnico-profesional]
+contextos: [periurbano]
+caso: comportamentales/el-concepto-de-la-via
+dificultad: 2
+enunciado: "Los diseños cumplen lo que pide el formulario, pero Yamile ve que aguas arriba hay un deslizamiento que puede tapar el paso con sedimentos. ¿Qué hace?"
+opciones:
+  - id: a
+    texto: "No lo menciona, porque el formulario no lo pregunta y el diseño cumple."
+    justificacion: "Cumple el formulario y calla un problema previsible que su especialidad le permite ver. Anticiparlo es una conducta de esta competencia (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Lo incluye en el concepto, con evidencia y una alternativa."
+    justificacion: "Pone su experiencia al servicio de la decisión. Son conductas de la competencia anticipar «problemas previsibles» y aportar «soluciones alternativas» desde la especialidad (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Se lo comenta por teléfono al diseñador, para ayudarle sin demorar el trámite ni complicar el concepto."
+    justificacion: "La advertencia queda fuera del expediente y quien firma decide sin conocerla. La competencia pide informar la experiencia propia «en el proceso de toma de decisiones» (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: b

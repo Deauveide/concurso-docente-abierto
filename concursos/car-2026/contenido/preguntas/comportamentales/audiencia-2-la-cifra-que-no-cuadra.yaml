@@ -1,0 +1,22 @@
+titulo: "La cifra que no cuadra"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [comunicacion-efectiva]
+contextos: [costero, etnico-afro]
+caso: comportamentales/la-audiencia-en-el-puerto
+dificultad: 3
+enunciado: "Una lideresa interrumpe: en su estero no ven las hectáreas que muestra el mapa. ¿Cómo debe responder Nelson?"
+opciones:
+  - id: a
+    texto: "Aclararle que la cifra es oficial y seguir, porque hay más temas."
+    justificacion: "Usa el carácter oficial del dato para no escuchar a quien conoce el sitio. La competencia pide escuchar con atención para comprender mejor la información recibida (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Darle la razón y ofrecer disculpas en público por el error en la cifra."
+    justificacion: "Calma la sala, pero reconoce un error que nadie ha comprobado y deja sin saber qué pasó en el estero. Escuchar no equivale a aceptar sin verificar (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Preguntarle por los sitios, anotarlos y acordar con ella una fecha para verificarlos y contar lo encontrado."
+    justificacion: "Trata lo que ella dice como información por comprobar y se compromete a responder. La competencia pide mantener «escucha y lectura atenta» y dar respuesta a cada comunicación (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: c

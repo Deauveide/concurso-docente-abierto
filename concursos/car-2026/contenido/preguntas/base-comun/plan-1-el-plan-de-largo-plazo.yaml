@@ -1,0 +1,22 @@
+titulo: "El plan de largo plazo"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [planeacion-y-proyectos]
+contextos: [costero, etnico-afro]
+caso: base-comun/el-plan-y-la-plaza
+dificultad: 1
+enunciado: "¿En qué instrumento se define la orientación ambiental de la región por diez años o más?"
+opciones:
+  - id: a
+    texto: "En el presupuesto anual de rentas y gastos."
+    justificacion: "Es el instrumento de corto plazo de la planificación ambiental regional (Decreto 1076 de 2015, art. 2.2.8.6.2.1)."
+  - id: b
+    texto: "En el Plan de Acción Cuatrienal."
+    justificacion: "Se proyecta a cuatro años y concreta los compromisos para lograr los objetivos del PGAR (Decreto 1076 de 2015, art. 2.2.8.6.4.1)."
+  - id: c
+    texto: "En el Plan de Gestión Ambiental Regional (PGAR)."
+    justificacion: "Es el instrumento estratégico de largo plazo de las corporaciones y tiene una vigencia mínima de diez años (Decreto 1076 de 2015, art. 2.2.8.6.3.1)."
+clave: c

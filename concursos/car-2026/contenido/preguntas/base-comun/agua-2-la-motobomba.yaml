@@ -1,0 +1,22 @@
+titulo: "La motobomba"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [permisos-y-seguimiento]
+contextos: [rural, etnico-afro]
+caso: base-comun/el-agua-del-acueducto
+dificultad: 2
+enunciado: "¿Tiene razón la empresa cuando dice que puede tomar el agua porque el predio es suyo?"
+opciones:
+  - id: a
+    texto: "Sí, mientras la corporación no le responda la solicitud que ya radicó."
+    justificacion: "Radicar la solicitud no autoriza el uso: el derecho a aprovechar el agua nace con la concesión (Decreto 1076 de 2015, art. 2.2.3.2.7.1)."
+  - id: b
+    texto: "No: el agua solo se puede usar para consumo humano."
+    justificacion: "La norma permite muchos usos, entre ellos el industrial, pero con concesión y en un orden de prioridades (Decreto 1076 de 2015, art. 2.2.3.2.7.1 y 2.2.3.2.7.6)."
+  - id: c
+    texto: "No: el uso industrial del agua necesita concesión, aunque se tome desde un predio propio."
+    justificacion: "Toda persona, pública o privada, requiere concesión para aprovechar las aguas con fines como el uso industrial (Decreto 1076 de 2015, art. 2.2.3.2.7.1)."
+clave: c

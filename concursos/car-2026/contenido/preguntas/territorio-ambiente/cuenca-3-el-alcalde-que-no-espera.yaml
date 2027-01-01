@@ -1,0 +1,22 @@
+titulo: "El alcalde que no espera"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [cuencas]
+contextos: [alta-montana, etnico-indigena]
+caso: territorio-ambiente/el-plan-de-la-cuenca
+dificultad: 1
+enunciado: "Una vez aprobado el plan de la cuenca, ¿qué obligación tendrá el alcalde al revisar su POT?"
+opciones:
+  - id: a
+    texto: "Tenerlo en cuenta como norma de superior jerarquía."
+    justificacion: "El plan de la cuenca es determinante ambiental: el municipio debe tener en cuenta su zonificación ambiental, su componente programático y el de gestión del riesgo (Decreto 1076 de 2015, art. 2.2.3.1.5.6)."
+  - id: b
+    texto: "Aplicarlo solo si más de la mitad del municipio está en la cuenca."
+    justificacion: "La norma obliga a los municipios localizados en la cuenca y no fija un porcentaje de territorio (Decreto 1076 de 2015, art. 2.2.3.1.5.6)."
+  - id: c
+    texto: "Consultarlo como documento de apoyo, sin quedar obligado por él."
+    justificacion: "No es un documento de apoyo: es «norma de superior jerarquía y determinante ambiental» para los planes de ordenamiento (Decreto 1076 de 2015, art. 2.2.3.1.5.6)."
+clave: a

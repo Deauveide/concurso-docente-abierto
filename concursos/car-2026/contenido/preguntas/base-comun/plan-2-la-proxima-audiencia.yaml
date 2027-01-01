@@ -1,0 +1,22 @@
+titulo: "La próxima audiencia"
+componente: base-comun
+fuentes: [decreto-1076-2015, ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [planeacion-y-proyectos]
+contextos: [costero, etnico-afro]
+caso: base-comun/el-plan-y-la-plaza
+dificultad: 3
+enunciado: "¿Qué debe responderle la corporación a la señora sobre la próxima reunión?"
+opciones:
+  - id: a
+    texto: "Que habrá otra cuando la pidan cien personas o tres organizaciones sin ánimo de lucro."
+    justificacion: "Esa es la regla de las audiencias sobre permisos y licencias (Ley 99 de 1993, art. 72). La de seguimiento al Plan se convoca cada año sin que nadie la pida (Decreto 1076 de 2015, art. 2.2.8.6.4.11)."
+  - id: b
+    texto: "Que cada abril hay una audiencia pública de seguimiento al Plan, convocada por el Director General."
+    justificacion: "El Director convoca en abril de cada año a una audiencia para presentar el nivel de cumplimiento del Plan de Acción Cuatrienal (Decreto 1076 de 2015, art. 2.2.8.6.4.11)."
+  - id: c
+    texto: "Que la siguiente será al terminar los cuatro años, cuando se conozcan los resultados."
+    justificacion: "Al terminar el período del Director hay una audiencia en diciembre, pero se suma a la de cada abril, no la reemplaza (Decreto 1076 de 2015, art. 2.2.8.6.4.11, par. 1)."
+clave: b

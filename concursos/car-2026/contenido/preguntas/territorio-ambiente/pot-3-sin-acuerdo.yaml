@@ -1,0 +1,22 @@
+titulo: "Sin acuerdo"
+componente: territorio-ambiente
+fuentes: [ley-388-1997]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [determinantes-y-pot]
+contextos: [urbano]
+caso: territorio-ambiente/la-mesa-del-pot
+dificultad: 2
+enunciado: "Se acaba el plazo y no hay acuerdo sobre la franja del río. ¿Quién decide ese punto?"
+opciones:
+  - id: a
+    texto: "El Ministerio de Ambiente, en un plazo máximo de 30 días desde que recibe la información."
+    justificacion: "Sobre los puntos sin concertar interviene el Ministerio, con un máximo de treinta días desde que el municipio radica la información (Ley 388 de 1997, art. 24, num. 1)."
+  - id: b
+    texto: "El concejo municipal, cuando estudie y vote el proyecto completo del plan."
+    justificacion: "El concejo adopta el plan después de la concertación. Los desacuerdos ambientales los decide antes el Ministerio (Ley 388 de 1997, art. 24, num. 1)."
+  - id: c
+    texto: "El Consejo Territorial de Planeación, que representa a la ciudadanía."
+    justificacion: "Ese Consejo rinde concepto y hace recomendaciones después de la revisión ambiental; no resuelve el desacuerdo (Ley 388 de 1997, art. 24, nums. 1 y 3)."
+clave: a

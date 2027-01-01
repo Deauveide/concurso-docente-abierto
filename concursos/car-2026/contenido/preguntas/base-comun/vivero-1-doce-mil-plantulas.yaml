@@ -1,0 +1,22 @@
+titulo: "Doce mil plántulas"
+componente: base-comun
+fuentes: [ley-1474-2011]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [contratacion-y-supervision]
+contextos: [etnico-indigena, rural]
+caso: base-comun/el-vivero-comunitario
+dificultad: 1
+enunciado: "¿Qué debe hacer Zoraida con la certificación?"
+opciones:
+  - id: a
+    texto: "Certificar las veinte mil esta vez, porque de ese pago dependen los jornaleros."
+    justificacion: "La razón es humana, pero la certificación sería falsa y la conducta es falta gravísima (Ley 1474 de 2011, art. 84, par. 1). El pago de lo entregado se puede tramitar con lo recibido."
+  - id: b
+    texto: "Certificar las veinte mil con una nota que explique que ocho mil están en camino."
+    justificacion: "La nota no cambia el hecho: estaría certificando algo que no se ha recibido (Ley 1474 de 2011, art. 84, par. 1)."
+  - id: c
+    texto: "Certificar solo lo que recibió."
+    justificacion: "Certificar como recibido a satisfacción lo que no se ha ejecutado a cabalidad es falta gravísima de quien supervisa (Ley 1474 de 2011, art. 84, par. 1)."
+clave: c

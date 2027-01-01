@@ -1,0 +1,22 @@
+titulo: "El maíz y la clase II"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [suelo-rural-y-suburbano]
+contextos: [rural]
+caso: territorio-ambiente/las-casas-de-fin-de-semana
+dificultad: 1
+enunciado: "¿Qué tratamiento les da la norma a los suelos de clase II de la finca?"
+opciones:
+  - id: a
+    texto: "Son suelo de expansión urbana, porque ya tienen vías y una actividad económica estable."
+    justificacion: "La norma los ubica en las categorías de protección del suelo rural, no en la expansión urbana (Decreto 1077 de 2015, art. 2.2.2.2.1.3, num. 2)."
+  - id: b
+    texto: "Son suelo rural corriente, y el dueño decide si los sigue cultivando o construye allí."
+    justificacion: "Los suelos de clases I, II y III tienen protección especial por su destinación agrícola; el uso no queda a voluntad del dueño (Decreto 1077 de 2015, art. 2.2.2.2.1.3, num. 2)."
+  - id: c
+    texto: "Son suelo de protección para la producción, y no admiten parcelaciones que cambien su uso."
+    justificacion: "Las clases I, II y III hacen parte de las áreas para la producción agrícola y ganadera, una categoría de protección donde no se autoriza parcelar si eso transforma el uso actual (Decreto 1077 de 2015, art. 2.2.2.2.1.3, num. 2)."
+clave: c

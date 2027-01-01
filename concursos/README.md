@@ -17,7 +17,7 @@ Este archivo es el contrato completo de un paquete. `concursos/prueba/` es el ej
 | Paquete | Qué es | Entrenamiento |
 |---|---|---|
 | `docente-2026` | el concurso de méritos docente de la CNSC (Procesos de Selección 2917 a 3006 de 2026); el que se compila por defecto | sí |
-| `car-2026` | el proceso de selección de las 33 Corporaciones Autónomas Regionales (Procesos de Selección 2884 a 2916 de 2026) | no, todavía |
+| `car-2026` | el proceso de selección de las 33 Corporaciones Autónomas Regionales (Procesos de Selección 2884 a 2916 de 2026) | sí |
 | `prueba` | el ejemplo mínimo e inventado que comprueba que el motor compila cualquier concurso | sí |
 
 ## La carpeta

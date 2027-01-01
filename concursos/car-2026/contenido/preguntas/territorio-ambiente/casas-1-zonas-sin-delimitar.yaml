@@ -1,0 +1,22 @@
+titulo: "Zonas sin delimitar"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [suelo-rural-y-suburbano]
+contextos: [rural]
+caso: territorio-ambiente/las-casas-de-fin-de-semana
+dificultad: 2
+enunciado: "¿Se puede expedir hoy la licencia de parcelación para las casas campestres?"
+opciones:
+  - id: a
+    texto: "Sí, si la constructora se compromete a dejar la mitad de la finca en bosque."
+    justificacion: "El compromiso puede ser valioso para el ambiente, pero no reemplaza lo que le falta al POT (Decreto 1077 de 2015, art. 2.2.6.2.2)."
+  - id: b
+    texto: "Sí, porque el POT ya anuncia que habrá zonas para vivienda campestre en el municipio."
+    justificacion: "Anunciarlas no basta: se exige la identificación y delimitación precisa, con las normas urbanísticas (Decreto 1077 de 2015, art. 2.2.6.2.2)."
+  - id: c
+    texto: "No, mientras el POT no delimite con precisión esas áreas y defina sus normas."
+    justificacion: "La norma prohíbe esas licencias hasta que el plan incorpore la «identificación y delimitación precisa» de las áreas y sus normas de parcelación (Decreto 1077 de 2015, art. 2.2.6.2.2)."
+clave: c

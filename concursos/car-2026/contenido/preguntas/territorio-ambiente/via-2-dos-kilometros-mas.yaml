@@ -1,0 +1,22 @@
+titulo: "Dos kilómetros más"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [determinantes-y-pot]
+contextos: [periurbano, etnico-afro]
+caso: territorio-ambiente/la-via-de-la-vereda
+dificultad: 2
+enunciado: "¿Puede el municipio alargar el corredor de la carretera por decisión propia?"
+opciones:
+  - id: a
+    texto: "No: la extensión máxima la define la corporación y el municipio no puede ampliarla."
+    justificacion: "A la corporación le corresponde definir la extensión máxima, y «bajo ninguna circunstancia» los municipios pueden ampliarla (Decreto 1077 de 2015, art. 2.2.2.2.2.2)."
+  - id: b
+    texto: "Sí, siempre que mantenga el ancho de 300 metros en el tramo nuevo."
+    justificacion: "El ancho y la extensión son dos límites distintos. Cumplir uno no permite superar el otro (Decreto 1077 de 2015, art. 2.2.2.2.2.2)."
+  - id: c
+    texto: "Sí, si lo justifica con el empleo que traerán las bodegas y lo adopta el concejo en el POT."
+    justificacion: "Ni el beneficio económico ni la adopción en el POT habilitan al municipio para superar la extensión que definió la autoridad ambiental (Decreto 1077 de 2015, art. 2.2.2.2.2.2)."
+clave: a

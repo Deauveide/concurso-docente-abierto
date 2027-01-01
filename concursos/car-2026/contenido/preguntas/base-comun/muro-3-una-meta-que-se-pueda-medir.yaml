@@ -1,0 +1,22 @@
+titulo: "Una meta que se pueda medir"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [planeacion-y-proyectos]
+contextos: [urbano, costero]
+caso: base-comun/el-muro-de-la-ribera
+dificultad: 2
+enunciado: "¿Cuál de estas metas permite hacer seguimiento al proyecto?"
+opciones:
+  - id: a
+    texto: "Mejorar de manera significativa y sostenible la seguridad de las familias del barrio."
+    justificacion: "Expresa un buen propósito, pero no dice cuánto ni cuándo: nadie podría comprobar si se cumplió (Decreto 1076 de 2015, art. 2.2.8.6.4.12)."
+  - id: b
+    texto: "Reducir de 300 a 60 las viviendas expuestas a la inundación en dos años."
+    justificacion: "Dice qué cambia, de cuánto a cuánto y en qué tiempo, así que se puede comprobar. La planeación de las corporaciones pide metas cuantificables y con indicadores (Decreto 1076 de 2015, art. 2.2.8.6.4.12)."
+  - id: c
+    texto: "Construir 400 metros de muro en dos años."
+    justificacion: "Se puede medir, pero mide la obra y no su efecto: el muro puede quedar terminado y el barrio seguir inundándose. Los indicadores deben reflejar el efecto de la gestión, no solo la obra hecha (Decreto 1076 de 2015, art. 2.2.8.6.4.12)."
+clave: b

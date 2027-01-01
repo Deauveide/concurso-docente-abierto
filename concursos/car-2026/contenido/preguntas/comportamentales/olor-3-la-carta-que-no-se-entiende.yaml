@@ -1,0 +1,22 @@
+titulo: "La carta que no se entiende"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [comunicacion-efectiva]
+contextos: [urbano]
+caso: comportamentales/el-olor-del-taller
+dificultad: 3
+enunciado: "El borrador de respuesta tiene dos páginas de citas legales y la decisión aparece en el último párrafo. ¿Qué cambio es el más adecuado?"
+opciones:
+  - id: a
+    texto: "Quitar las normas y enviarle un mensaje corto y cordial que diga que su caso va por buen camino."
+    justificacion: "Es amable y breve, pero no le dice qué se decidió ni por qué. La comunicación efectiva pide claridad y también precisión (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Dejar la carta igual, para no perder precisión jurídica, y llamarla para explicársela."
+    justificacion: "La llamada ayuda, pero el documento que ella guarda sigue sin entenderse. La claridad se pide para los textos mismos, no solo para la conversación (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Empezar por la decisión y lo que sigue, en palabras corrientes, y dejar después las normas que la sustentan."
+    justificacion: "Conserva el sustento y hace que se entienda lo principal. La competencia pide redactar textos «con claridad en la expresión para hacer efectiva y sencilla la comprensión» (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: c

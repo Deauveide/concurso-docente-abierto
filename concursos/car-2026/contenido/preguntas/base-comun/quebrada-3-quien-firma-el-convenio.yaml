@@ -1,0 +1,22 @@
+titulo: "Quién firma el convenio"
+componente: base-comun
+fuentes: [ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [marco-institucional]
+contextos: [rural]
+caso: base-comun/la-quebrada-de-dos-municipios
+dificultad: 3
+enunciado: "La corporación quiere celebrar un convenio con los dos municipios para vigilar la quebrada. El presupuesto de inversiones del año ya fue aprobado e incluye esos recursos. ¿Quién celebra el convenio por la corporación?"
+opciones:
+  - id: a
+    texto: "El Director General, que tiene la representación legal."
+    justificacion: "Al Director le corresponde ejercer la representación legal y celebrar los contratos y convenios que requiera el funcionamiento de la entidad (Ley 99 de 1993, art. 29, nums. 1 y 5)."
+  - id: b
+    texto: "El Consejo Directivo, que aprueba el presupuesto de inversiones."
+    justificacion: "El Consejo aprueba el plan de actividades y el presupuesto anual de inversiones (Ley 99 de 1993, art. 27, lit. i), pero celebrar los convenios es función del Director (Ley 99 de 1993, art. 29, num. 5)."
+  - id: c
+    texto: "La Asamblea Corporativa, porque en ella están representados los municipios."
+    justificacion: "La Asamblea reúne a las entidades territoriales, pero la función de celebrar convenios está en el Director General (Ley 99 de 1993, art. 29, num. 5)."
+clave: a

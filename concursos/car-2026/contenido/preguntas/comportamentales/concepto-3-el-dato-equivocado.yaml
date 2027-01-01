@@ -1,0 +1,22 @@
+titulo: "El dato equivocado"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [instrumentacion-de-decisiones]
+contextos: [periurbano]
+caso: comportamentales/el-concepto-de-la-via
+dificultad: 3
+enunciado: "Una semana después de firmada la autorización, Yamile descubre que en su concepto usó un área de drenaje equivocada. Aún no sabe si cambia la conclusión. ¿Qué debe hacer?"
+opciones:
+  - id: a
+    texto: "Informar ya el error a la directora y corregir pronto el cálculo."
+    justificacion: "Permite que quien decidió actúe a tiempo, aunque la respuesta aún no esté completa. La competencia pide asumir «los efectos de sus decisiones» (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Rehacer el cálculo con calma y avisar solo si la conclusión cambia, para no alarmar a nadie sin necesidad."
+    justificacion: "Suena prudente, pero la obra puede avanzar mientras tanto y la directora no conoce el error en lo que firmó. Asumir los efectos de la decisión incluye decirlo (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Reemplazar la página del concepto en el expediente por la versión corregida."
+    justificacion: "Corrige el número y oculta el error: el expediente ya no muestra con qué información se decidió. La competencia exige transparencia en la decisión (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: a

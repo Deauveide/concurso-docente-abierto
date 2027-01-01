@@ -1,0 +1,22 @@
+titulo: "Una vía de tercer orden"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [suelo-rural-y-suburbano]
+contextos: [periurbano, etnico-afro]
+caso: territorio-ambiente/la-via-de-la-vereda
+dificultad: 1
+enunciado: "¿Puede la vía de la vereda clasificarse como corredor vial suburbano?"
+opciones:
+  - id: a
+    texto: "Sí, si el corredor no pasa de 300 metros de ancho."
+    justificacion: "Los 300 metros son el ancho máximo de los corredores permitidos; no habilitan las vías de tercer orden (Decreto 1077 de 2015, art. 2.2.2.2.2.2)."
+  - id: b
+    texto: "Sí, si el consejo comunitario está de acuerdo con el comercio."
+    justificacion: "La participación de la comunidad es necesaria en otras decisiones, pero la exclusión de las vías de tercer orden no admite acuerdo en contra (Decreto 1077 de 2015, art. 2.2.2.2.2.2)."
+  - id: c
+    texto: "No, porque es de tercer orden."
+    justificacion: "Solo pueden serlo las áreas paralelas a vías de primer y segundo orden. Las vías veredales o de tercer orden están excluidas de manera expresa (Decreto 1077 de 2015, art. 2.2.2.2.2.2)."
+clave: c

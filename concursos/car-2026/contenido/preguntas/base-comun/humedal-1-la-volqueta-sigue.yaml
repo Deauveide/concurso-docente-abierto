@@ -1,0 +1,22 @@
+titulo: "La volqueta sigue"
+componente: base-comun
+fuentes: [ley-1333-2009]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [sancionatorio-ambiental]
+contextos: [periurbano]
+caso: base-comun/el-relleno-del-humedal
+dificultad: 2
+enunciado: "¿Cómo deben actuar los funcionarios en ese momento?"
+opciones:
+  - id: a
+    texto: "Imponer una multa en el sitio, por el valor de los viajes descargados."
+    justificacion: "La multa es una sanción y exige agotar el procedimiento (Ley 1333 de 2009, art. 40). Lo que cabe de inmediato es una medida preventiva (Ley 1333 de 2009, art. 12 y 15)."
+  - id: b
+    texto: "Suspender la actividad, dejar un acta con los motivos y legalizarla en máximo tres días."
+    justificacion: "En flagrancia la medida preventiva se impone en el lugar mediante acta, que luego se legaliza con un acto administrativo «en un término no mayor a tres días» (Ley 1333 de 2009, art. 15)."
+  - id: c
+    texto: "Tomar fotografías y volver el lunes con el acto administrativo de suspensión ya firmado."
+    justificacion: "El trámite ordinario exige un acto motivado previo (Ley 1333 de 2009, art. 13), pero la ley permite actuar en el sitio cuando hay flagrancia (Ley 1333 de 2009, art. 15). Esperar deja seguir el relleno."
+clave: b

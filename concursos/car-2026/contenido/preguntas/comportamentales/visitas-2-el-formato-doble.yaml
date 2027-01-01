@@ -1,0 +1,22 @@
+titulo: "El formato doble"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [gestion-de-procedimientos]
+contextos: [rural]
+caso: comportamentales/las-visitas-del-mes
+dificultad: 2
+enunciado: "Andrés está convencido de que llenar el formato en papel y luego en el sistema es perder tiempo. ¿Qué es lo más adecuado?"
+opciones:
+  - id: a
+    texto: "Acordar con sus compañeros que desde ahora solo llenan el del sistema."
+    justificacion: "La idea puede ser buena, pero un acuerdo entre compañeros no modifica el procedimiento. Primero se propone la mejora y, si se aprueba, se aplica (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Seguir llenando los dos sin decir nada, porque los procedimientos los define otra área y a él le toca cumplirlos."
+    justificacion: "Cumple, pero se guarda una mejora que conoce de primera mano. La competencia también pide revisar procedimientos «para mejorar tiempos y resultados» (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Seguir llenando los dos y proponer por escrito un solo registro, con el tiempo que se ahorraría."
+    justificacion: "Respeta el procedimiento vigente mientras busca cambiarlo con datos. La competencia pide trabajar en el marco de los procedimientos y «proponer e introducir acciones para acelerar la mejora continua» (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: c

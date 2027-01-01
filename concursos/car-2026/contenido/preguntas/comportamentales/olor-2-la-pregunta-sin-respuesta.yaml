@@ -1,0 +1,22 @@
+titulo: "La pregunta sin respuesta"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [orientacion-al-usuario]
+contextos: [urbano]
+caso: comportamentales/el-olor-del-taller
+dificultad: 2
+enunciado: "La señora Rosalba pregunta si el taller tiene permiso. Hernando no lo sabe. ¿Cuál es la mejor respuesta?"
+opciones:
+  - id: a
+    texto: "«Lo más seguro es que no, porque si lo tuviera no olería así. Igual esté tranquila»."
+    justificacion: "Es una suposición presentada como información. Un olor no prueba si hay permiso, y la competencia pide informar con veracidad (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "«No lo sé. Lo voy a revisar en el expediente y el miércoles le confirmo por el medio que usted prefiera»."
+    justificacion: "Reconoce lo que no sabe, se compromete con una fecha y con el medio que le sirve a ella. Es escuchar e informar con veracidad (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "«Esa información es del expediente y no se la puedo dar»."
+    justificacion: "Cierra la conversación con una reserva que Hernando no ha comprobado. Atender las necesidades del ciudadano exige al menos averiguar qué se le puede entregar (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: b

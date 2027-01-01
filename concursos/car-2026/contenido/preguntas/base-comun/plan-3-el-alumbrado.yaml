@@ -1,0 +1,22 @@
+titulo: "El alumbrado"
+componente: base-comun
+fuentes: [ley-1437-2011, ley-1755-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [peticiones-y-acto-administrativo]
+contextos: [costero, etnico-afro]
+caso: base-comun/el-plan-y-la-plaza
+dificultad: 1
+enunciado: "¿Qué debe hacer la corporación con la petición sobre el alumbrado?"
+opciones:
+  - id: a
+    texto: "Gestionar el arreglo, ya que la petición se recibió en su audiencia y la comunidad espera una solución."
+    justificacion: "Recibir la petición no le da competencia. Lo que corresponde es remitirla a la autoridad competente (Ley 1437 de 2011, art. 21)."
+  - id: b
+    texto: "Responderle que no es competente y que la presente en la alcaldía."
+    justificacion: "Se queda a mitad de camino: además de informar, la autoridad debe remitir la petición al competente (Ley 1437 de 2011, art. 21)."
+  - id: c
+    texto: "Remitirla a la alcaldía en cinco días e informarle a la señora."
+    justificacion: "Quien recibe por escrito una petición que no le compete informa al interesado y la remite al competente dentro de los cinco días siguientes, con copia del oficio (Ley 1437 de 2011, art. 21)."
+clave: c

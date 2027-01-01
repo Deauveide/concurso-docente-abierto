@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { HECHOS_CAR } from '../../concursos/car-2026/hechos';
@@ -112,6 +112,9 @@ test.describe('Ruta del concurso CAR', () => {
     await expect(page).toHaveURL(`${CAR}revision/`);
     const fila = page.getByRole('row', { name: /^Lecciones/ });
     await expect(fila).toBeVisible();
-    await expect(fila.getByRole('cell').nth(1)).toHaveText(String(SLUGS.length));
+    // Las de la Ruta y las de Aprende: todos los .mdx del paquete.
+    const lecciones = readdirSync(join(DIR_RUTA, '..'), { recursive: true }).filter((f) => String(f).endsWith('.mdx'));
+    expect(lecciones.length).toBeGreaterThan(SLUGS.length);
+    await expect(fila.getByRole('cell').nth(1)).toHaveText(String(lecciones.length));
   });
 });

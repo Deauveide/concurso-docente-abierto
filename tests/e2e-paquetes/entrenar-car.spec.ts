@@ -1,0 +1,159 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test, type Page } from '@playwright/test';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { parse } from 'yaml';
+
+// El entrenamiento del CAR en la publicación combinada (dist-publicacion/car/), con su contenido real.
+const DOCENTE = '/concurso-docente-abierto/';
+const CAR = '/concurso-docente-abierto/car/';
+const COMPONENTES = ['comportamentales', 'base-comun', 'territorio-ambiente'];
+const DIR = join('concursos', 'car-2026', 'contenido', 'preguntas');
+
+interface Pregunta {
+  clave: string;
+  opciones: { id: string; texto: string; justificacion: string }[];
+}
+/** La pregunta tal como está en su YAML; `id` es `<componente>/<slug>`. */
+const pregunta = (id: string) => parse(readFileSync(join(DIR, `${id}.yaml`), 'utf8')) as Pregunta;
+
+async function sinViolaciones(page: Page) {
+  const resultado = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
+  const resumen = resultado.violations.map((v) => ({
+    regla: v.id,
+    nodos: v.nodes.map((n) => `${n.target.join(' ')} :: ${(n.failureSummary ?? '').split('\n').slice(0, 3).join(' | ')}`),
+  }));
+  expect(resumen).toEqual([]);
+}
+
+async function abrirPrueba(page: Page, ruta: string) {
+  await page.goto(ruta);
+  await expect(page.locator('.prueba-contenedor')).toHaveAttribute('data-listo', 'true');
+}
+
+test.describe('entrenamiento CAR', () => {
+  test.use({ serviceWorkers: 'block' });
+
+  test('la navegación y la portada llevan a Entrenar', async ({ page }) => {
+    await page.goto(CAR);
+    await expect(page.getByRole('navigation').getByRole('link', { name: 'Entrenar' })).toHaveAttribute('href', `${CAR}entrenar/`);
+    await expect(page.getByRole('main').locator(`a[href="${CAR}entrenar/"]`).first()).toBeVisible();
+    await sinViolaciones(page);
+  });
+
+  for (const componente of COMPONENTES) {
+    test(`practica ${componente}: caso, respuesta correcta y justificación de las tres opciones`, async ({ page }) => {
+      await page.goto(`${CAR}entrenar/practica/${componente}/`);
+      await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+      const total = readdirSync(join(DIR, componente)).length;
+      await expect(page.getByRole('heading', { level: 2 }).first()).toHaveText(`Pregunta 1 de ${total}`);
+
+      const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+      const { clave } = pregunta(id);
+      await page.locator(`article[data-pregunta] input[type="radio"][value="${clave}"]`).check();
+      await page.getByRole('button', { name: 'Responder' }).click();
+      await expect(page.getByText('¡Correcto!')).toBeVisible();
+      await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+      await sinViolaciones(page);
+    });
+  }
+
+  test('el simulacro trae nueve preguntas por componente y no compara con el mínimo de 65,00', async ({ page }) => {
+    await abrirPrueba(page, `${CAR}entrenar/simulacro/`);
+    await expect(page.locator('p.formato').first()).toContainText('Formato provisional');
+    await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
+    await expect(page.getByRole('timer')).toBeVisible();
+    for (let i = 1; i <= 27; i++) {
+      await expect(page.getByRole('heading', { level: 2, name: `Pregunta ${i} de 27` })).toBeVisible();
+      await page.locator('article[data-pregunta] input[type="radio"]').first().check();
+      if (i < 27) await page.getByRole('button', { name: 'Siguiente' }).click();
+    }
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+
+    const tabla = page.getByRole('table', { name: 'Resultado por componente' });
+    await expect(tabla.locator('tbody tr')).toHaveCount(3);
+    await expect(page.getByText(/se aprueba con/)).toHaveCount(0);
+    await sinViolaciones(page);
+  });
+
+  test('el diagnóstico habla de tres componentes y Mi ruta recoge el avance', async ({ page }) => {
+    await abrirPrueba(page, `${CAR}entrenar/diagnostico/`);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /los tres componentes/);
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'Pregunta 1 de 18' })).toBeVisible();
+    for (let i = 1; i <= 18; i++) {
+      await page.locator('article[data-pregunta] input[type="radio"]').first().check();
+      if (i < 18) await page.getByRole('button', { name: 'Siguiente' }).click();
+    }
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'Resultado' })).toBeVisible();
+
+    await page.goto(`${CAR}entrenar/`);
+    await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+    // Las comportamentales no eliminan: el título no dice "eliminatoria".
+    await expect(page.getByRole('heading', { level: 2, name: 'Pruebas escritas' })).toBeVisible();
+    await expect(page.getByText(/eliminatoria/)).toHaveCount(0);
+    await expect(page.locator('.lista-dominio').first().getByRole('listitem')).toHaveCount(3);
+    await expect(page.getByRole('main')).not.toContainText(/docente/i);
+    await sinViolaciones(page);
+  });
+
+  test('el progreso se guarda en el almacén del CAR y no en el docente', async ({ page }) => {
+    await page.goto(`${CAR}entrenar/practica/base-comun/`);
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    await page.locator('input[type="radio"]').first().check();
+    await page.getByRole('button', { name: 'Responder' }).click();
+    await expect(page.locator('.retroalimentacion')).toBeVisible();
+
+    const bases = () => page.evaluate(async () => (await indexedDB.databases()).map((bd) => bd.name ?? ''));
+    await expect.poll(bases).toContain('car-2026-progreso');
+    expect(await bases()).not.toContain('cd-progreso');
+    const claves = await page.evaluate(() => Object.keys(localStorage));
+    for (const clave of claves) expect(clave, `clave de localStorage "${clave}"`).toMatch(/^car-2026:/);
+
+    // Al abrir el docente en el mismo navegador, su Mi ruta sigue sin datos.
+    await page.goto(`${DOCENTE}entrenar/`);
+    await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+    await expect(page.locator('.lista-dominio').first()).toContainText('Sin datos todavía (0 de');
+  });
+
+  test('las lecciones y las páginas de práctica no se salen a 375 px ni tienen fallas de accesibilidad', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`)];
+    for (const ruta of rutas) {
+      await page.goto(`${CAR}${ruta}`);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), ruta).toBeLessThanOrEqual(375);
+      await sinViolaciones(page);
+    }
+  });
+});
+
+test.describe('entrenamiento CAR sin conexión', () => {
+  test('la práctica abre y califica sin conexión', async ({ page, context }) => {
+    await page.goto(CAR);
+    const banco = `${CAR}entrenar/banco/base-comun.json`;
+    // expect.poll y no waitForFunction: con una función async, waitForFunction no espera a que dé true.
+    await expect
+      .poll(
+        () =>
+          page.evaluate(async (ruta) => {
+            const registro = await navigator.serviceWorker.getRegistration();
+            if (registro?.active?.state !== 'activated' || navigator.serviceWorker.controller === null) return false;
+            for (const nombre of await caches.keys()) {
+              const claves = await (await caches.open(nombre)).keys();
+              if (claves.some((c) => new URL(c.url).pathname === ruta)) return true;
+            }
+            return false;
+          }, banco),
+        { timeout: 30_000 },
+      )
+      .toBe(true);
+    await context.setOffline(true);
+    await page.goto(`${CAR}entrenar/practica/base-comun/`);
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    await page.locator('input[type="radio"]').first().check();
+    await page.getByRole('button', { name: 'Responder' }).click();
+    await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+    await context.setOffline(false);
+  });
+});

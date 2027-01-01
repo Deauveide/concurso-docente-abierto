@@ -1,0 +1,22 @@
+titulo: "Cómo se clasifica el barrio"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [gestion-del-riesgo]
+contextos: [urbano, alta-montana]
+caso: territorio-ambiente/la-ladera-habitada
+dificultad: 3
+enunciado: "Según las definiciones de la norma para el POT, ¿cómo se clasifica esa ladera habitada?"
+opciones:
+  - id: a
+    texto: "Como área con condición de riesgo, porque la amenaza es alta y ya hay casas, escuela y tanque."
+    justificacion: "Las áreas con condición de riesgo son las de amenaza alta que están urbanizadas, ocupadas o edificadas, o donde hay equipamientos o servicios públicos (Decreto 1077 de 2015, art. 2.2.2.1.3.1.3, par. 1)."
+  - id: b
+    texto: "Como suelo de riesgo no mitigable, porque la amenaza es alta y no se debe construir más."
+    justificacion: "El estudio básico no permite concluir eso. Si el riesgo se puede mitigar se determina con los estudios detallados, que evalúan vulnerabilidad, riesgo y medidas (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.1)."
+  - id: c
+    texto: "Como área con condición de amenaza, porque todavía no se ha presentado un deslizamiento."
+    justificacion: "La condición de amenaza se refiere a zonas de amenaza alta o media que el POT necesita clasificar para permitir su desarrollo. Aquí ya hay ocupación (Decreto 1077 de 2015, art. 2.2.2.1.3.1.3, par. 1)."
+clave: a

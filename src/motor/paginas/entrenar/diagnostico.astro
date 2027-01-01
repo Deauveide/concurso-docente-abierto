@@ -6,6 +6,8 @@ import { unirRuta } from '@motor/lib/rutas';
 import { PAQUETE } from '@concurso/paquete';
 import { COMPONENTES_PRACTICA } from '@motor/lib/esquemas';
 
+const NUMEROS = ['cero', 'un', 'dos', 'tres', 'cuatro', 'cinco', 'seis'];
+const enLetras = NUMEROS[COMPONENTES_PRACTICA.length] ?? String(COMPONENTES_PRACTICA.length);
 const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/entrenar/', 'diagnostico/')}`;
 const lecciones = await getCollection('lecciones');
 const componentesConLeccion = COMPONENTES_PRACTICA.filter((c) =>
@@ -14,7 +16,7 @@ const componentesConLeccion = COMPONENTES_PRACTICA.filter((c) =>
 ---
 <Base
   titulo="Diagnóstico"
-  descripcion={`Diagnóstico sin tiempo límite con preguntas de los cinco componentes de la prueba escrita del ${PAQUETE.json.sitio.concursoCorto}.`}
+  descripcion={`Diagnóstico sin tiempo límite con preguntas de los ${enLetras} componentes de la prueba escrita del ${PAQUETE.json.sitio.concursoCorto}.`}
 >
   <p class="antetitulo">Entrenamiento</p>
   <h1>Diagnóstico</h1>

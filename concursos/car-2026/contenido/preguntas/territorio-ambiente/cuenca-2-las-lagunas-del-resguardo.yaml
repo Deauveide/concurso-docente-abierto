@@ -1,0 +1,22 @@
+titulo: "Las lagunas del resguardo"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [cuencas]
+contextos: [alta-montana, etnico-indigena]
+caso: territorio-ambiente/el-plan-de-la-cuenca
+dificultad: 3
+enunciado: "¿Qué exige la medida sobre las lagunas, que incide de manera directa en el resguardo?"
+opciones:
+  - id: a
+    texto: "La consulta previa con el resguardo."
+    justificacion: "Si las determinaciones del plan inciden de manera directa y específica sobre comunidades étnicas, debe realizarse la consulta previa de manera integral y completa (Decreto 1076 de 2015, art. 2.2.3.1.5.1, par. 5)."
+  - id: b
+    texto: "La aprobación del Consejo de Cuenca, donde el resguardo tiene representación."
+    justificacion: "El Consejo es una instancia consultiva y representativa de los actores de la cuenca (Decreto 1076 de 2015, art. 2.2.3.1.9.1). Participar en él no reemplaza la consulta previa (Decreto 1076 de 2015, art. 2.2.3.1.5.1, par. 5)."
+  - id: c
+    texto: "Una reunión informativa en el resguardo antes de publicar el plan ya aprobado."
+    justificacion: "Informar al final no es consultar: la consulta debe hacerse durante la formulación, de manera integral y completa (Decreto 1076 de 2015, art. 2.2.3.1.5.1, par. 5)."
+clave: a

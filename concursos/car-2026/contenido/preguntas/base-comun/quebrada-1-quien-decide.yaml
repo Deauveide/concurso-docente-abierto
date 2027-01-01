@@ -1,0 +1,22 @@
+titulo: "Quién decide"
+componente: base-comun
+fuentes: [ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [marco-institucional]
+contextos: [rural]
+caso: base-comun/la-quebrada-de-dos-municipios
+dificultad: 1
+enunciado: "¿A quién le corresponde otorgar o negar el permiso de vertimiento de la planta?"
+opciones:
+  - id: a
+    texto: "Al alcalde del municipio donde está la planta."
+    justificacion: "El municipio aporta su concepto sobre el uso del suelo, pero el permiso ambiental lo otorga la corporación (Ley 99 de 1993, art. 31, num. 9)."
+  - id: b
+    texto: "A la corporación autónoma regional."
+    justificacion: "Es la máxima autoridad ambiental en su jurisdicción y otorga los permisos para usar o afectar los recursos naturales, incluidos los vertimientos (Ley 99 de 1993, art. 31, nums. 2, 9 y 12)."
+  - id: c
+    texto: "Al alcalde del municipio donde se siente el daño, con aval del otro."
+    justificacion: "El lugar donde aparece el efecto no cambia la competencia. La corporación existe, entre otras razones, para administrar el ambiente por encima de los límites municipales (Ley 99 de 1993, art. 23 y 31)."
+clave: b

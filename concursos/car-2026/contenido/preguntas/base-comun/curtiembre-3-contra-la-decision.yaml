@@ -1,0 +1,22 @@
+titulo: "Contra la decisión"
+componente: base-comun
+fuentes: [ley-99-1993, ley-1437-2011]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [peticiones-y-acto-administrativo]
+contextos: [urbano]
+caso: base-comun/la-propuesta-de-la-curtiembre
+dificultad: 3
+enunciado: "El acto que niega el permiso, ya bien notificado, lo firmó el Director General, representante legal de la corporación. ¿Qué recurso administrativo procede?"
+opciones:
+  - id: a
+    texto: "El de reposición, ante el mismo Director."
+    justificacion: "La reposición se presenta ante quien expidió la decisión. No hay apelación contra las decisiones de los representantes legales de las entidades descentralizadas ni de los directores de los órganos constitucionales autónomos (Ley 1437 de 2011, art. 74)."
+  - id: b
+    texto: "El de apelación, ante el Ministerio de Ambiente, como superior de las corporaciones."
+    justificacion: "La ley excluye la apelación contra las decisiones de los representantes legales de entidades descentralizadas (Ley 1437 de 2011, art. 74). La corporación, además, tiene autonomía (Ley 99 de 1993, art. 23)."
+  - id: c
+    texto: "El de apelación, ante el Consejo Directivo, que nombra al Director."
+    justificacion: "Nombrar al Director (Ley 99 de 1993, art. 27, lit. j) no convierte al Consejo en su superior para revisar permisos. La ley no prevé esa apelación (Ley 1437 de 2011, art. 74)."
+clave: a

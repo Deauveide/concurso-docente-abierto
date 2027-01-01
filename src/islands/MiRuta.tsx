@@ -17,6 +17,7 @@ import { fechaColombia } from '../lib/fechas';
 import { DURACION_MAXIMA_MS } from '../lib/tiempo';
 import { formatearNumero } from '../lib/numeros';
 import { enlace } from '../lib/rutas';
+import type { Paquete } from '../motor/paquete';
 import { PAQUETE } from '@concurso/paquete';
 import { SeccionTramites } from '@concurso/islas/SeccionTramites';
 import {
@@ -200,8 +201,9 @@ export function MiRuta(): JSX.Element {
     meta: MINUTOS_POR_PREGUNTA,
     calculoRapido: PAQUETE.json.capacidades.calculoRapido,
   });
-  const { pesoEscrita, examenEstimadoInicio } = PAQUETE.prueba;
+  const { titulo, pesoEscrita, examenEstimadoInicio }: Paquete['prueba'] = PAQUETE.prueba;
   const peso = pesoEscrita === null ? null : Math.round(pesoEscrita * 100);
+  const tituloDominio = `${titulo ?? 'Prueba eliminatoria'}${peso === null ? '' : ` (${peso} %)`}`;
   const umbralPct = Math.round(UMBRAL_REPASO_EJE * 100);
 
   return (
@@ -230,7 +232,7 @@ export function MiRuta(): JSX.Element {
       </section>
 
       <section aria-labelledby="mr-dominio">
-        <h2 id="mr-dominio">{peso === null ? 'Prueba eliminatoria' : `Prueba eliminatoria (${peso} %)`}</h2>
+        <h2 id="mr-dominio">{tituloDominio}</h2>
         <ul class="lista-dominio">
           {COMPONENTES_PRACTICA.map((c: ComponentePractica) => {
             const d = dominio[c];

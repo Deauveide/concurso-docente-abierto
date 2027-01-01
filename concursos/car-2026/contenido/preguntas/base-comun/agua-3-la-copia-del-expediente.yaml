@@ -1,0 +1,22 @@
+titulo: "La copia del expediente"
+componente: base-comun
+fuentes: [ley-1437-2011, ley-1755-2015]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [peticiones-y-acto-administrativo]
+contextos: [rural, etnico-afro]
+caso: base-comun/el-agua-del-acueducto
+dificultad: 2
+enunciado: "Una vecina pide por escrito copia de los estudios de caudal del expediente, que no son reservados. ¿En qué plazo debe resolverse su petición?"
+opciones:
+  - id: a
+    texto: "En los diez días siguientes a su recepción."
+    justificacion: "Las peticiones de documentos y de información tienen un término especial de diez días (Ley 1437 de 2011, art. 14, num. 1)."
+  - id: b
+    texto: "En los treinta días siguientes, porque exige revisar un expediente técnico."
+    justificacion: "Treinta días es el plazo de las consultas sobre materias a cargo de la autoridad. Pedir copias no es consultar (Ley 1437 de 2011, art. 14, nums. 1 y 2)."
+  - id: c
+    texto: "En los quince días siguientes, que es el plazo de toda petición."
+    justificacion: "Quince días es la regla general; las peticiones de documentos e información tienen un término especial, más corto (Ley 1437 de 2011, art. 14)."
+clave: a

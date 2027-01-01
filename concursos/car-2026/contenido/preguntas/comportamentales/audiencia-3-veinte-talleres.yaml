@@ -1,0 +1,22 @@
+titulo: "Veinte talleres"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [orientacion-a-resultados]
+contextos: [costero, etnico-afro]
+caso: comportamentales/la-audiencia-en-el-puerto
+dificultad: 2
+enunciado: "Para el año siguiente, a Nelson le piden proponer cómo medir el trabajo del área. ¿Cuál es la mejor propuesta?"
+opciones:
+  - id: a
+    texto: "Medir cuántas plantas siguen vivas al año."
+    justificacion: "Los talleres muestran actividad; la supervivencia muestra si el manglar se recupera. La competencia pide diseñar y usar «indicadores para medir y comprobar los resultados obtenidos» (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Subir la meta a treinta talleres, ya que este año se cumplieron los veinte sin dificultad."
+    justificacion: "Aumenta la actividad sin saber si sirve. Un indicador de resultados debe permitir comprobar lo que se logró, no solo cuánto se hizo (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Mantener los veinte talleres: la meta es clara y se cumple."
+    justificacion: "Conserva un número cómodo que no dice nada del manglar. La competencia incluye plantear estrategias para alcanzar o superar los resultados esperados (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: a

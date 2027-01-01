@@ -1,0 +1,22 @@
+titulo: "Lo que vence hoy"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [orientacion-a-resultados]
+contextos: [alta-montana, etnico-indigena]
+caso: comportamentales/el-viernes-de-lucia
+dificultad: 1
+enunciado: "¿Cómo debería organizar Lucía la mañana?"
+opciones:
+  - id: a
+    texto: "Repartir la mañana en partes iguales entre las dos tareas, para que ninguno se quede esperando."
+    justificacion: "Parece equilibrado, pero pone en riesgo la única tarea que no se puede mover. La competencia pide cumplir los tiempos establecidos y minimizar riesgos (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Empezar por el resumen, porque se lo pidió su jefe y es más corto."
+    justificacion: "El resumen se usa el martes; la petición vence hoy. Ordenar por quién pide, y no por el plazo y el efecto, lleva a incumplir con el ciudadano (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Avanzar en la petición, que vence hoy, y acordar ya con su jefe que el resumen le llega el lunes."
+    justificacion: "Atiende lo que tiene plazo legal y negocia lo que admite otra fecha. La competencia pide cumplir con oportunidad según los tiempos establecidos (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+clave: c

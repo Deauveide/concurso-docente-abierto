@@ -1,0 +1,22 @@
+titulo: "Dos respuestas contrarias"
+componente: comportamentales
+fuentes: [decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [instrumentacion-de-decisiones]
+contextos: [alta-montana, etnico-indigena]
+caso: comportamentales/el-viernes-de-lucia
+dificultad: 3
+enunciado: "¿Qué debe hacer con las dos respuestas anteriores que se contradicen?"
+opciones:
+  - id: a
+    texto: "Seguir la que más favorece al acueducto, porque es una comunidad que lo necesita."
+    justificacion: "La causa es valiosa, pero el criterio sería la simpatía y no la norma. La competencia pide manejar criterios objetivos para analizar la materia que se decide (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Llevárselas a su jefe esta mañana, con una propuesta de criterio, antes de responder."
+    justificacion: "Fijar el criterio del área no le corresponde a ella sola, pero sí puede proponerlo a tiempo. La competencia pide usar «criterios objetivos» y distinguir qué decisión se eleva (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Seguir la más reciente, que debe reflejar el criterio actual, y no abrir una discusión el día en que vence el plazo."
+    justificacion: "Que sea la última no la hace correcta, y la contradicción queda oculta para quien debe resolverla. La competencia pide información válida y rigurosa (Decreto 1083 de 2015, art. 2.2.4.8, sustituido por el Decreto 815 de 2018)."
+clave: b

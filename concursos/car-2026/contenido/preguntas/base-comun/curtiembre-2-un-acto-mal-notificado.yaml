@@ -1,0 +1,22 @@
+titulo: "Un acto mal notificado"
+componente: base-comun
+fuentes: [ley-1437-2011]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [peticiones-y-acto-administrativo]
+contextos: [urbano]
+caso: base-comun/la-propuesta-de-la-curtiembre
+dificultad: 2
+enunciado: "La corporación niega el permiso. En la notificación personal le entregan a la gerente copia íntegra del acto, pero nadie le informa qué recursos proceden. ¿Qué consecuencia tiene?"
+opciones:
+  - id: a
+    texto: "El permiso se entiende otorgado por silencio administrativo."
+    justificacion: "La falla afecta la notificación, no cambia el sentido de la decisión. La ley habla de invalidar la notificación (Ley 1437 de 2011, art. 67)."
+  - id: b
+    texto: "La notificación queda invalidada."
+    justificacion: "En la diligencia se deben indicar los recursos, las autoridades ante quienes se interponen y los plazos. Incumplir cualquiera de esos requisitos «invalidará la notificación» (Ley 1437 de 2011, art. 67)."
+  - id: c
+    texto: "Ninguna: recibió la copia y puede averiguar los recursos por su cuenta."
+    justificacion: "Entregar la copia es uno de los requisitos, no el único. La ley exige informar los recursos, las autoridades y los plazos (Ley 1437 de 2011, art. 67)."
+clave: b

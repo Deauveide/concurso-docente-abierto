@@ -1,0 +1,22 @@
+titulo: "Una queja de palabra"
+componente: comportamentales
+fuentes: [decreto-815-2018, ley-1437-2011]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [orientacion-al-usuario]
+contextos: [urbano]
+caso: comportamentales/el-olor-del-taller
+dificultad: 1
+enunciado: "¿Qué debe hacer Hernando con lo que cuenta la señora Rosalba?"
+opciones:
+  - id: a
+    texto: "Recibirla de palabra, dejar constancia y explicarle el plazo."
+    justificacion: "Las peticiones pueden presentarse verbalmente y debe quedar constancia (Ley 1437 de 2011, art. 15). Escuchar activamente y atender las peticiones de forma oportuna son conductas de esta competencia (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: b
+    texto: "Tranquilizarla y prometerle que el taller quedará cerrado esta semana."
+    justificacion: "Suena comprensivo, pero promete una decisión que nadie ha tomado ni tiene sustento todavía. La competencia pide informar «con veracidad al usuario o ciudadano» (Decreto 1083 de 2015, art. 2.2.4.7, sustituido por el Decreto 815 de 2018)."
+  - id: c
+    texto: "Pedirle que vuelva con la queja escrita y firmada también por otros vecinos."
+    justificacion: "Le pone una condición que la norma no exige: la petición puede ser verbal, con constancia (Ley 1437 de 2011, art. 15), y nadie tiene que reunir firmas para quejarse. Es la tercera vez que ella viene."
+clave: a

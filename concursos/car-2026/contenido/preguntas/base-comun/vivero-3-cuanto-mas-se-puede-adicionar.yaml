@@ -1,0 +1,22 @@
+titulo: "Cuánto más se puede adicionar"
+componente: base-comun
+fuentes: [ley-80-1993]
+estado: verificado-contra-fuente
+verificado_en: 2026-12-27
+elaborado_con: ia
+ejes: [contratacion-y-supervision]
+contextos: [etnico-indigena, rural]
+caso: base-comun/el-vivero-comunitario
+dificultad: 3
+enunciado: "La entidad quiere ampliar el vivero con otra adición. ¿Cuál es el máximo que todavía permite la ley?"
+opciones:
+  - id: a
+    texto: "40 salarios mínimos."
+    justificacion: "El tope es el 50 % del valor inicial en salarios mínimos: 100 de 200. Ya se adicionaron 60, así que quedan 40 (Ley 80 de 1993, art. 40, parágrafo)."
+  - id: b
+    texto: "100 salarios mínimos."
+    justificacion: "Es el tope de todas las adiciones juntas. Hay que descontar los 60 que ya se adicionaron (Ley 80 de 1993, art. 40, parágrafo)."
+  - id: c
+    texto: "70 salarios mínimos."
+    justificacion: "Resulta de tomar la mitad de 260, que es 130, y restarle 60. El 50 % se calcula sobre el valor inicial, no sobre el ya adicionado (Ley 80 de 1993, art. 40, parágrafo)."
+clave: a
