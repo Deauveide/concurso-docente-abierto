@@ -77,6 +77,9 @@ export const UMBRAL_REPASO_EJE = 2 / 3;
 /** Regla de este sitio, no un dato oficial. */
 export const MINUTOS_POR_PREGUNTA = 2;
 
+/** Tamaños de la ronda de práctica, sin contar «Todas»: múltiplos de 3, porque cada caso trae tres preguntas. */
+export const PRACTICA = { tamanos: [6, 9, 18] as const, tamanoInicial: 9 };
+
 export const CUESTIONARIO = { tamanos: [9, 18, 36] as const, tamanoInicial: 18 };
 
 /** Dominio por componente: últimas `ventana` preguntas distintas; se muestra desde `minimo`. */

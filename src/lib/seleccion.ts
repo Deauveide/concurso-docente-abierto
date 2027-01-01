@@ -39,23 +39,24 @@ export function agruparEnUnidades(banco: BancoComponente): Unidad[] {
   return unidades.sort((a, b) => a.preguntas[0].id.localeCompare(b.preguntas[0].id));
 }
 
+/** El banco con las preguntas que tienen el contexto, o cuyo caso lo tiene. Sin contexto, el mismo banco. */
+export function filtrarPorContexto(banco: BancoComponente, contexto?: Contexto): BancoComponente {
+  if (!contexto) return banco;
+  const preguntas = banco.preguntas.filter((p) => {
+    const enPregunta = p.contextos.includes(contexto);
+    const enCaso = p.caso ? Boolean(banco.casos[p.caso]?.contextos.includes(contexto)) : false;
+    return enPregunta || enCaso;
+  });
+  return { ...banco, preguntas };
+}
+
 export function ordenarParaPractica(
   banco: BancoComponente,
   azar: () => number,
   contexto?: Contexto
 ): PreguntaPublica[] {
-  const unidades = agruparEnUnidades(banco);
-  const unidadesBarajadas = barajar(unidades, azar);
-
-  let preguntas = unidadesBarajadas.flatMap((u) => u.preguntas);
-  if (contexto) {
-    preguntas = preguntas.filter((p) => {
-      const enPregunta = p.contextos.includes(contexto);
-      const enCaso = p.caso ? Boolean(banco.casos[p.caso]?.contextos.includes(contexto)) : false;
-      return enPregunta || enCaso;
-    });
-  }
-  return preguntas;
+  const unidades = agruparEnUnidades(filtrarPorContexto(banco, contexto));
+  return barajar(unidades, azar).flatMap((u) => u.preguntas);
 }
 
 export function seleccionarPrueba(

@@ -50,6 +50,8 @@ export interface EntrenamientoPaquete<C extends string> {
   /** Un eje con menos de esta proporción de aciertos se marca "Repasa este eje". */
   UMBRAL_REPASO_EJE: number;
   MINUTOS_POR_PREGUNTA: number;
+  /** Tamaños de la ronda de práctica, sin contar «Todas», y el que viene elegido. */
+  PRACTICA: { tamanos: readonly number[]; tamanoInicial: number };
   /** Tamaños del cuestionario a medida y el que viene elegido. */
   CUESTIONARIO: { tamanos: readonly number[]; tamanoInicial: number };
   /** Dominio por componente: últimas `ventana` preguntas distintas; se muestra desde `minimo`. */

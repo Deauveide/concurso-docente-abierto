@@ -8,6 +8,7 @@ import {
   FORMATO_SIMULACRO,
   FORMATO_DIAGNOSTICO,
   MINUTOS_POR_PREGUNTA,
+  PRACTICA,
   UMBRAL_REPASO_EJE,
 } from '@concurso/entrenamiento';
 import { CONTENIDO } from '../contenido/leer-contenido';
@@ -90,5 +91,11 @@ describe('formato de la prueba y entrenamiento', () => {
     expect(MINUTOS_POR_PREGUNTA).toBeGreaterThan(0);
     expect([...CUESTIONARIO.tamanos]).toEqual([10, 20, 40]);
     expect(CUESTIONARIO.tamanos).toContain(CUESTIONARIO.tamanoInicial);
+  });
+
+  it('la ronda empieza en un tamaño de la lista y en la menor cabe el caso más largo', () => {
+    expect([...PRACTICA.tamanos]).toEqual([5, 10, 20]);
+    expect(PRACTICA.tamanoInicial).toBe(10);
+    expect(PRACTICA.tamanos[0]).toBeGreaterThanOrEqual(FORMATO_PRUEBA.preguntasPorCaso!.max);
   });
 });

@@ -92,6 +92,9 @@ export const UMBRAL_REPASO_EJE = 2 / 3;
 /** Minutos por pregunta del cuestionario cronometrado: cifra que reporta una fuente secundaria no oficial (ConMérito, simulacro 1, p. 1), adoptada de forma provisional; no es un dato oficial. */
 export const MINUTOS_POR_PREGUNTA = 2;
 
+/** Tamaños de la ronda de práctica, sin contar «Todas». */
+export const PRACTICA = { tamanos: [5, 10, 20] as const, tamanoInicial: 10 };
+
 /** Tamaños del cuestionario a medida (Decisión 16). */
 export const CUESTIONARIO = { tamanos: [10, 20, 40] as const, tamanoInicial: 20 };
 

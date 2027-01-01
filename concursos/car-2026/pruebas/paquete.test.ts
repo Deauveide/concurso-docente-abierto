@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { leerPaqueteJson } from '@motor/motor/elegir-paquete.mjs';
-import { EJES_REFERENCIA, FORMATO_PRUEBA } from '../entrenamiento';
+import { EJES_REFERENCIA, FORMATO_PRUEBA, PRACTICA } from '../entrenamiento';
 import { PAQUETE } from '../paquete';
 
 describe('paquete car-2026', () => {
@@ -36,5 +36,11 @@ describe('paquete car-2026', () => {
     expect(EJES_REFERENCIA.etiqueta).toMatch(/^Ejes provisionales/);
     // El 65,00 oficial es relativo al grupo de admitidos: la práctica no lo compara con un porcentaje de aciertos.
     expect(PAQUETE.prueba.minimoAprobatorio).toBeNull();
+  });
+
+  it('la ronda empieza en un tamaño de la lista y en la menor cabe el caso más largo', () => {
+    expect([...PRACTICA.tamanos]).toEqual([6, 9, 18]);
+    expect(PRACTICA.tamanoInicial).toBe(9);
+    expect(PRACTICA.tamanos[0]).toBeGreaterThanOrEqual(FORMATO_PRUEBA.preguntasPorCaso!.max);
   });
 });
