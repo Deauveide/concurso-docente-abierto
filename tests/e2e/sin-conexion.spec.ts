@@ -83,6 +83,17 @@ for (const [ruta, listo] of [
   });
 }
 
+// La sugerencia de velocidad de Mi ruta (src/lib/plan.ts) agrega `modo`.
+test('el cuestionario abre sin conexión con el modo en la dirección', async ({ page, context }) => {
+  await activarServiceWorker(page, '/entrenar/banco/razonamiento-cuantitativo.json');
+
+  await context.setOffline(true);
+  await page.goto('./entrenar/cuestionario/?componente=razonamiento-cuantitativo&modo=prueba');
+  await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+  await expect(page.getByRole('radio', { name: 'Prueba escrita' })).toBeChecked();
+  await context.setOffline(false);
+});
+
 test('«Mis errores» abre sin conexión y empieza su ronda', async ({ page, context }) => {
   await activarServiceWorker(page, '/entrenar/banco/pedagogico.json');
   const preguntaId = await page.evaluate(async () => {

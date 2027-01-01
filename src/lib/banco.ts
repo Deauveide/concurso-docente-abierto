@@ -238,3 +238,9 @@ export async function cargarTarjetas(): Promise<TarjetaPublica[]> {
   }
   return resp.json();
 }
+
+/** El caso de una pregunta, o null si es suelta. */
+export function casoDe(bancos: readonly BancoComponente[], p: PreguntaPublica): CasoPublico | null {
+  if (!p.caso) return null;
+  return bancos.find((b) => b.componente === p.componente)?.casos[p.caso] ?? null;
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { recortar } from '../../src/lib/textos';
+import { conPuntoFinal, recortar } from '../../src/lib/textos';
 
 describe('recortar', () => {
   it('corta en una palabra completa y agrega «…» solo si cortó', () => {
@@ -14,5 +14,13 @@ describe('recortar', () => {
 
   it('una sola palabra más larga que el tope se corta donde cae', () => {
     expect(recortar('electroencefalografista', 8)).toBe('electro…');
+  });
+});
+
+describe('conPuntoFinal', () => {
+  it('agrega el punto solo si el texto no termina ya en un signo de cierre', () => {
+    expect(conPuntoFinal('Sí')).toBe('Sí.');
+    expect(conPuntoFinal('Dijo «sí»')).toBe('Dijo «sí».');
+    for (const texto of ['Sí.', '¿Sí?', '¡Sí!', 'Sigue…', 'Dijo «sí.»']) expect(conPuntoFinal(texto)).toBe(texto);
   });
 });

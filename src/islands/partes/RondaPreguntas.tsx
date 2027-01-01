@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { JSX } from 'preact';
-import { ordenOpciones, type BancoComponente, type PreguntaPublica } from '../../lib/banco';
+import { casoDe, ordenOpciones, type BancoComponente, type PreguntaPublica } from '../../lib/banco';
 import { nombreEje } from '../../lib/ejes';
 import { fechaColombia } from '../../lib/fechas';
 import { pasoPractica, retomarPractica, type EstadoPractica } from '../../lib/practica';
@@ -9,7 +9,7 @@ import { calificarPrueba, textoAciertos } from '../../lib/prueba';
 import { borrarRonda, guardarRonda, type CualRonda, type RondaGuardada } from '../../lib/ronda-guardada';
 import { enlace } from '../../lib/rutas';
 import { duracionValida } from '../../lib/tiempo';
-import { almacenLocal, casoDe } from '../Prueba';
+import { almacenLocal } from '../Prueba';
 import { Cronometro } from './Cronometro';
 import { RevisionPregunta } from './RevisionPregunta';
 import { VistaPregunta } from './VistaPregunta';

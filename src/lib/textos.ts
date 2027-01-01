@@ -12,3 +12,8 @@ export function recortar(texto: string, max: number): string {
 export function textoPorCorregir(n: number): string {
   return `Tienes ${n} ${n === 1 ? 'pregunta' : 'preguntas'} por corregir`;
 }
+
+/** El texto con punto final, salvo que ya termine en un signo de cierre, aunque después venga una comilla. */
+export function conPuntoFinal(texto: string): string {
+  return /[.!?…][»”")]*$/.test(texto) ? texto : `${texto}.`;
+}

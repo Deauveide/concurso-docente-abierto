@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { EJES_REFERENCIA } from '@concurso/entrenamiento';
-import { intentosGuardados, sinViolaciones, usarBancoDePrueba } from './ayudas';
+import { intentosGuardados, responder, sinViolaciones, usarBancoDePrueba } from './ayudas';
 import { BANCO_PRUEBA } from './datos/banco-prueba';
 
 // El banco de prueba da 3 preguntas por componente (15 en total). En cada componente, las dos del
@@ -177,6 +177,20 @@ test.describe('cuestionario a medida', () => {
     const intentos = await intentosGuardados(page);
     expect(intentos).toHaveLength(1);
     expect(intentos[0].modo).toBe('cuestionario');
+  });
+
+  test('la ronda con retroalimentación termina también con el análisis de errores', async ({ page }) => {
+    await abrir(page);
+    await soloComponente(page, 'Pedagogía y normativa');
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    for (let n = 1; n <= 3; n++) {
+      await responder(page, n === 1);
+      await page.getByRole('button', { name: n === 3 ? 'Ver resultado' : 'Siguiente pregunta' }).click();
+    }
+    await expect(page.getByRole('heading', { level: 2, name: 'Análisis de errores' })).toBeVisible();
+    await expect(page.locator('li[data-error]')).toHaveCount(2);
+    await expect(page.locator('li[data-acierto]')).toHaveCount(1);
+    await sinViolaciones(page);
   });
 
   test('un eje con menos de 2/3 de aciertos dice Repasa este eje', async ({ page }) => {

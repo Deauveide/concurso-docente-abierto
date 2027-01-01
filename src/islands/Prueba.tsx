@@ -2,9 +2,9 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { JSX } from 'preact';
 import {
   cargarBanco,
+  casoDe,
   ordenOpciones,
   type BancoComponente,
-  type CasoPublico,
   type PreguntaPublica,
 } from '../lib/banco';
 import { crearAzar, semillaNueva } from '../lib/azar';
@@ -43,14 +43,8 @@ import { acumularTiempo, duracionValida } from '../lib/tiempo';
 import { formatearNumero } from '../lib/numeros';
 import { enlace, enlaceRepaso } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
-import { EnlaceAporte, ProcedenciaPieza } from './partes/Procedencia';
-import {
-  ListaFuentes,
-  ListaJustificaciones,
-  TextoCaso,
-  VistaPregunta,
-  letraDe,
-} from './partes/VistaPregunta';
+import { AnalisisErrores } from './partes/AnalisisErrores';
+import { VistaPregunta } from './partes/VistaPregunta';
 
 /** localStorage puede lanzar en modo privado o con el almacenamiento bloqueado. */
 export function almacenLocal(): Storage | null {
@@ -139,12 +133,6 @@ function textoFaltan(k: number): string {
     : `Te faltan ${k} preguntas sin responder.`;
 }
 
-/** El caso de una pregunta, o null si es suelta. */
-export function casoDe(bancos: readonly BancoComponente[], p: PreguntaPublica): CasoPublico | null {
-  if (!p.caso) return null;
-  return bancos.find((b) => b.componente === p.componente)?.casos[p.caso] ?? null;
-}
-
 /** Tabla por componente y, debajo, el autodiagnóstico por eje (Decisión 17). */
 export function TablasResultado(props: {
   resultado: ResultadoPrueba;
@@ -224,64 +212,6 @@ export function TablasResultado(props: {
         </div>
       )}
     </>
-  );
-}
-
-function AnalisisErrores(props: {
-  bancos: readonly BancoComponente[];
-  preguntas: readonly PreguntaPublica[];
-  respuestas: Readonly<Record<string, string>>;
-  semilla: number;
-  urlPagina: string;
-}): JSX.Element {
-  const errores = props.preguntas
-    .map((p, i) => ({ p, numero: i + 1 }))
-    .filter(({ p }) => props.respuestas[p.id] !== p.clave);
-
-  return (
-    <section class="analisis-errores" aria-labelledby="analisis-titulo">
-      <h2 id="analisis-titulo">Análisis de errores</h2>
-      {errores.length === 0 ? (
-        <p>No tuviste errores.</p>
-      ) : (
-        <ol class="lista-errores">
-          {errores.map(({ p, numero }) => {
-            const opciones = ordenOpciones(p, props.semilla);
-            const elegida = props.respuestas[p.id];
-            const opcionElegida = opciones.find((o) => o.id === elegida);
-            const correcta = opciones.find((o) => o.id === p.clave);
-            const caso = casoDe(props.bancos, p);
-            return (
-              <li key={p.id} data-error={p.id}>
-                <h3>Pregunta {numero}</h3>
-                {caso && (
-                  <details>
-                    <summary>Ver el caso: {caso.titulo}</summary>
-                    <TextoCaso caso={caso} />
-                  </details>
-                )}
-                <p class="enunciado">{p.enunciado}</p>
-                <p>
-                  {opcionElegida
-                    ? `Tu respuesta: ${letraDe(opciones, opcionElegida.id)}. ${opcionElegida.texto}`
-                    : 'Sin responder'}
-                </p>
-                <p>
-                  Respuesta correcta: {letraDe(opciones, p.clave)}. {correcta?.texto}
-                </p>
-                <ListaJustificaciones opciones={opciones} clave={p.clave} />
-                <ListaFuentes fuentes={p.fuentes} />
-                <ProcedenciaPieza procedencia={p.procedencia} />
-                {caso && <ProcedenciaPieza procedencia={caso.procedencia} />}
-                <p>
-                  <EnlaceAporte id={p.id} titulo={p.titulo} url={props.urlPagina} />
-                </p>
-              </li>
-            );
-          })}
-        </ol>
-      )}
-    </section>
   );
 }
 

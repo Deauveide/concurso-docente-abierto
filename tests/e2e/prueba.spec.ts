@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { EJES_REFERENCIA, FORMATO_PRUEBA } from '@concurso/entrenamiento';
-import { intentosGuardados, sinViolaciones, usarBancoDePrueba } from './ayudas';
+import { elegirOpcion, intentosGuardados, sinViolaciones, usarBancoDePrueba } from './ayudas';
 
 // El banco de prueba da 3 preguntas por componente: 15 en total.
 const TOTAL = 15;
@@ -135,6 +135,57 @@ test.describe('diagnóstico y simulacro', () => {
     await expect(page.getByText(FORMATO_PRUEBA.notaCalificacion)).toBeVisible();
     await expect(page.locator('.analisis-errores').getByText('Sin responder')).toHaveCount(TOTAL - 1);
     await expect(page.getByRole('button', { name: 'Hacer otro simulacro' })).toBeVisible();
+  });
+
+  test('el resultado pone primero lo que falta corregir y pliega lo acertado', async ({ page }) => {
+    await abrir(page, './entrenar/diagnostico/');
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    const acertada = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+    await elegirOpcion(page, true);
+    await page.getByRole('button', { name: 'Siguiente' }).click();
+    const fallada = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+    await elegirOpcion(page, false);
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+
+    const analisis = page.locator('.analisis-errores');
+    await expect(analisis.locator('li[data-error]')).toHaveCount(TOTAL - 1);
+    const error = analisis.locator(`li[data-error="${fallada}"]`);
+    await expect(error.locator('ul.justificaciones')).toBeHidden();
+    await error.locator('summary').first().click();
+    await expect(error.locator('ul.justificaciones')).toBeVisible();
+
+    const acierto = analisis.locator('li[data-acierto]');
+    await expect(acierto).toHaveCount(1);
+    await expect(acierto).toHaveAttribute('data-acierto', acertada);
+    await expect(acierto).toBeHidden();
+    await analisis.getByText('Ver también las que acertaste (1)').click();
+    await expect(acierto).toBeVisible();
+    await sinViolaciones(page);
+  });
+
+  test('la procedencia sale una vez si el caso y la pregunta tienen la misma', async ({ page }) => {
+    await abrir(page, './entrenar/diagnostico/');
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+    const lineas = (id: string) => page.locator(`li[data-error="${id}"]`).getByText(/^Elaborado con/);
+    await expect(lineas('pedagogico/rio-1')).toHaveCount(1);
+    // La segunda del caso es un borrador y el caso está verificado: son dos procedencias.
+    await expect(lineas('pedagogico/rio-2')).toHaveCount(2);
+  });
+
+  test('a 375 px las tablas del resultado caben sin deslizar', async ({ page }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await abrir(page, './entrenar/diagnostico/');
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+    const tablas = page.locator('.resultado-prueba .tabla-desplazable');
+    await expect(tablas).toHaveCount(2);
+    const sobra = await tablas.evaluateAll((ts) => ts.map((t) => t.scrollWidth - t.clientWidth));
+    for (const s of sobra) expect(s).toBeLessThanOrEqual(1);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
   });
 
   test('el tiempo agotado califica lo respondido', async ({ page }) => {

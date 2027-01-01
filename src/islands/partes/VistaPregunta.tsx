@@ -6,7 +6,8 @@ import {
   type OpcionPublica,
   type PreguntaPublica,
 } from '../../lib/banco';
-import { EnlaceAporte, ProcedenciaPieza } from './Procedencia';
+import { conPuntoFinal } from '../../lib/textos';
+import { EnlaceAporte, ProcedenciaDePregunta } from './Procedencia';
 
 /** La letra depende de la posición en pantalla, no del id de la opción (Decisión 15). */
 export const LETRAS_VISIBLES = ['A', 'B', 'C', 'D'];
@@ -98,7 +99,7 @@ interface Props {
 export function VistaPregunta(props: Props): JSX.Element {
   const { pregunta, caso, opciones, elegida, bloqueada, retroalimentacion } = props;
   const letraCorrecta = letraDe(opciones, pregunta.clave);
-  const textoCorrecto = opciones.find((o) => o.id === pregunta.clave)?.texto;
+  const textoCorrecto = opciones.find((o) => o.id === pregunta.clave)?.texto ?? '';
 
   return (
     <article data-pregunta={pregunta.id}>
@@ -144,7 +145,7 @@ export function VistaPregunta(props: Props): JSX.Element {
           <p class={retroalimentacion.correcta ? 'retro-acierto' : 'retro-error'}>
             {retroalimentacion.correcta
               ? '¡Correcto!'
-              : `Incorrecto. La respuesta correcta es la ${letraCorrecta}: ${textoCorrecto}.`}
+              : `Incorrecto. La respuesta correcta es la ${letraCorrecta}: ${conPuntoFinal(textoCorrecto)}`}
           </p>
 
           <h3>Por qué</h3>
@@ -152,8 +153,7 @@ export function VistaPregunta(props: Props): JSX.Element {
 
           <ListaFuentes fuentes={pregunta.fuentes} />
 
-          <ProcedenciaPieza procedencia={pregunta.procedencia} />
-          {caso && <ProcedenciaPieza procedencia={caso.procedencia} />}
+          <ProcedenciaDePregunta pregunta={pregunta} caso={caso} />
 
           <p>
             <EnlaceAporte
@@ -164,10 +164,7 @@ export function VistaPregunta(props: Props): JSX.Element {
           </p>
         </div>
       ) : props.procedenciaSinRetro ? (
-        <>
-          <ProcedenciaPieza procedencia={pregunta.procedencia} />
-          {caso && <ProcedenciaPieza procedencia={caso.procedencia} />}
-        </>
+        <ProcedenciaDePregunta pregunta={pregunta} caso={caso} />
       ) : null}
 
       {props.accionesTrasRetro}

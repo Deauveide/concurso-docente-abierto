@@ -1,7 +1,7 @@
 import type { JSX } from 'preact';
 import { ordenOpciones, type CasoPublico, type PreguntaPublica } from '../../lib/banco';
 import { recortar } from '../../lib/textos';
-import { EnlaceAporte, ProcedenciaPieza } from './Procedencia';
+import { EnlaceAporte, ProcedenciaDePregunta } from './Procedencia';
 import { ListaFuentes, ListaJustificaciones, TextoCaso, letraDe } from './VistaPregunta';
 
 /** Una pregunta ya respondida, plegada: el resumen es el comienzo del enunciado. */
@@ -38,8 +38,7 @@ export function RevisionPregunta(props: {
       </p>
       <ListaJustificaciones opciones={opciones} clave={p.clave} />
       <ListaFuentes fuentes={p.fuentes} />
-      <ProcedenciaPieza procedencia={p.procedencia} />
-      {caso && <ProcedenciaPieza procedencia={caso.procedencia} />}
+      <ProcedenciaDePregunta pregunta={p} caso={caso} />
       <p>
         <EnlaceAporte id={p.id} titulo={p.titulo} url={props.urlPagina} />
       </p>
