@@ -4,6 +4,7 @@ import { claveCalculo } from '../../src/lib/calculo-rapido';
 import { claveCalculo as claveCalculoLigera } from '../../src/lib/clave-calculo';
 import { claveCronometroOculto } from '../../src/lib/tiempo';
 import { PAQUETE } from '@concurso/paquete';
+import { COMPONENTES_PRACTICA } from '../../src/lib/esquemas';
 import {
   borrarSesion,
   borrarSesiones,
@@ -148,6 +149,14 @@ describe('borrarSesiones', () => {
       [claveSesion('cuestionario')]: '{}',
       otra: 'x',
     });
+    borrarSesiones(a);
+    expect([...a.mapa.keys()]).toEqual(['otra']);
+  });
+
+  it('borra también las rondas a medias de cada componente y la de errores', () => {
+    const claves = [...COMPONENTES_PRACTICA, 'errores'].map((c) => `cd:ronda-${c}:v1`);
+    expect(claves).toHaveLength(6);
+    const a = almacenFalso({ ...Object.fromEntries(claves.map((c) => [c, '{}'])), otra: 'x' });
     borrarSesiones(a);
     expect([...a.mapa.keys()]).toEqual(['otra']);
   });

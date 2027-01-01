@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   ESTADO_INICIAL_PRACTICA,
   pasoPractica,
+  retomarPractica,
   type EstadoPractica,
 } from '../../src/lib/practica';
 import { bancoPara } from '../e2e/datos/banco-prueba';
@@ -101,5 +102,28 @@ describe('lógica de práctica', () => {
       total: preguntas.length,
     });
     expect(res.respuesta).toBeNull();
+  });
+});
+
+describe('retomar una ronda', () => {
+  const [a, b] = preguntas;
+
+  it('con la actual respondida vuelve a su retroalimentación', () => {
+    expect(retomarPractica(preguntas, { [a.id]: a.clave, [b.id]: 'otra' }, 1)).toEqual({
+      fase: 'respondida',
+      indice: 1,
+      elegida: 'otra',
+      correcta: false,
+      aciertos: 1,
+    });
+  });
+
+  it('con la actual sin responder la pregunta otra vez', () => {
+    expect(retomarPractica(preguntas, { [a.id]: a.clave }, 1)).toEqual({
+      fase: 'preguntando',
+      indice: 1,
+      elegida: null,
+      aciertos: 1,
+    });
   });
 });

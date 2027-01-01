@@ -3,6 +3,7 @@ import { PAQUETE } from '@concurso/paquete';
 import type { ModoPrueba } from './prueba';
 import { claveCronometroOculto } from './tiempo';
 import { claveCalculo } from './clave-calculo';
+import { borrarRondas } from './ronda-guardada';
 
 /** Prueba en curso guardada en localStorage para sobrevivir a una recarga. */
 export interface SesionPrueba {
@@ -95,11 +96,13 @@ export function borrarSesion(almacen: Pick<Storage, 'removeItem'>, modo: ModoPru
 const MODOS_PRUEBA: readonly ModoPrueba[] = ['diagnostico', 'simulacro', 'cuestionario'];
 
 /**
- * Borra las pruebas en curso de todos los modos y la preferencia del cronómetro y el progreso del cálculo rápido.
+ * Borra las pruebas en curso de todos los modos, las rondas a medias, la preferencia del cronómetro y el
+ * progreso del cálculo rápido.
  * No lanza si el almacén está bloqueado.
  */
 export function borrarSesiones(almacen: Pick<Storage, 'removeItem'>): void {
   for (const modo of MODOS_PRUEBA) borrarSesion(almacen, modo);
+  borrarRondas(almacen);
   try {
     almacen.removeItem(claveCronometroOculto());
     almacen.removeItem(claveCalculo(PAQUETE.almacen.prefijoClaves));
