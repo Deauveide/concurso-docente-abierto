@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 
@@ -96,6 +96,44 @@ test.describe('entrenamiento CAR', () => {
     await expect(page.locator('.lista-dominio').first().getByRole('listitem')).toHaveCount(3);
     await expect(page.getByRole('main')).not.toContainText(/docente/i);
     await sinViolaciones(page);
+  });
+
+  test('con las 66 preguntas falladas, Mi ruta señala ejes', async ({ page }) => {
+    const abrirRuta = async () => {
+      await page.goto(`${CAR}entrenar/`);
+      await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+    };
+    const intentos = COMPONENTES.flatMap((componente) =>
+      readdirSync(join(DIR, componente)).map((archivo) => ({
+        preguntaId: `${componente}/${archivo.replace(/\.yaml$/, '')}`,
+        componente,
+        opcion: 'a',
+        correcta: false,
+        fecha: '2026-11-20',
+        instante: 1_795_000_000_000,
+        modo: 'practica',
+      }))
+    );
+    expect(intentos).toHaveLength(66);
+    await abrirRuta();
+    await page.evaluate(
+      (lista) =>
+        new Promise<void>((resolve, reject) => {
+          const pedido = indexedDB.open('car-2026-progreso');
+          pedido.onerror = () => reject(pedido.error);
+          pedido.onsuccess = () => {
+            const tx = pedido.result.transaction('datos', 'readwrite');
+            tx.objectStore('datos').put(lista, 'intentos:v1');
+            tx.oncomplete = () => resolve();
+            tx.onerror = () => reject(tx.error);
+          };
+        }),
+      intentos
+    );
+    await abrirRuta();
+    await expect(page.getByRole('link', { name: 'Tienes 66 preguntas por corregir' })).toBeVisible();
+    const ejes = page.getByRole('list', { name: 'Ejes por repasar' }).getByRole('listitem');
+    await expect(ejes.first()).toContainText(/: 0 de \d+ \(/);
   });
 
   test('el progreso se guarda en el almacén del CAR y no en el docente', async ({ page }) => {

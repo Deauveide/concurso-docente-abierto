@@ -72,7 +72,7 @@ test.describe('Mi ruta', () => {
     ).toBeVisible();
     await expect(page.getByRole('heading', { level: 3, name: 'Ejes por repasar' })).toBeVisible();
     await expect(
-      page.getByText('Ningún eje por debajo de 2/3 de aciertos, o aún no hay datos suficientes.')
+      page.getByText('Responde más preguntas para ver aquí qué ejes conviene repasar.')
     ).toBeVisible();
     await expect(page.getByRole('heading', { level: 2, name: 'Trámites' })).toBeVisible();
     await expect(page.getByRole('heading', { level: 2, name: 'Tu progreso en este dispositivo' })).toBeVisible();
@@ -194,6 +194,13 @@ test.describe('Mi ruta', () => {
     ).toBeVisible();
   });
 
+  test('con los ejes bien respondidos lo dice', async ({ page }) => {
+    await practicar(page, 'pedagogico', true);
+    await abrir(page);
+    await expect(page.getByText('Ningún eje con datos está por debajo de 2/3 de aciertos.')).toBeVisible();
+    await expect(page.getByRole('list', { name: 'Ejes por repasar' })).toHaveCount(0);
+  });
+
   test('un eje fallado en 5 preguntas aparece en "Ejes por repasar" y abre el cuestionario con él marcado', async ({
     page,
   }) => {
@@ -203,6 +210,9 @@ test.describe('Mi ruta', () => {
     await expect(pedagogia).toContainText('0 %');
 
     const ejes = page.getByRole('list', { name: 'Ejes por repasar' });
+    await expect(ejes.getByRole('listitem').filter({ hasText: 'Evaluación del aprendizaje' })).toHaveText(
+      'Evaluación del aprendizaje: 0 de 2 (Pedagogía y normativa)'
+    );
     const enlaceEje = ejes.getByRole('link', { name: new RegExp(EJE_A_REPASAR.nombre) });
     await expect(enlaceEje).toBeVisible();
     await expect(enlaceEje).toHaveAttribute(

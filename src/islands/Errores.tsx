@@ -134,7 +134,7 @@ export function Errores({ urlPagina }: { urlPagina: string }): JSX.Element {
               </button>
             </div>
           )}
-          <ul class="lista-errores" aria-label="Errores por componente">
+          <ul class="lista-por-corregir" aria-label="Errores por componente">
             {conErrores.map((c) => (
               <li key={c}>
                 <span id={`errores-${c}`}>

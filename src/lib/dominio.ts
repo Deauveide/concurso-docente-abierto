@@ -4,11 +4,15 @@ import { DOMINIO, EJES_REFERENCIA } from '@concurso/entrenamiento';
 
 export type Dominio =
   | { estado: 'sin-datos'; preguntas: number }
-  | { estado: 'con-datos'; porcentaje: number; preguntas: number };
+  | { estado: 'con-datos'; porcentaje: number; aciertos: number; preguntas: number };
 
 export interface ReglasDominio {
   ventana: number;
   minimo: number;
+}
+
+export interface ReglasEje extends ReglasDominio {
+  minimoPorEje: number;
 }
 
 /** De cada pregunta, su intento más reciente (por `instante`; en empate, el último del arreglo), del más reciente al más viejo. */
@@ -32,6 +36,7 @@ function resumir(recientes: readonly Intento[], reglas: ReglasDominio): Dominio 
   return {
     estado: 'con-datos',
     porcentaje: Math.round((aciertos / tomados.length) * 100),
+    aciertos,
     preguntas: tomados.length,
   };
 }
@@ -57,22 +62,32 @@ export function calcularDominio(
 }
 
 /**
- * Dominio por eje (Decisión 17), con la clave `"<componente>/<eje>"` y las mismas reglas.
+ * Dominio por eje (Decisión 17), con la clave `"<componente>/<eje>"`. Se muestra desde `minimoPorEje` preguntas,
+ * o desde las que tenga el eje en el banco si son menos; con una sola no se juzga un eje.
  * Los ejes de cada pregunta salen del banco cargado; los intentos de preguntas que ya no existen se ignoran.
  */
 export function calcularDominioPorEje(
   intentos: readonly Intento[],
   ejesDePregunta: ReadonlyMap<string, readonly string[]>,
-  reglas: ReglasDominio = DOMINIO
+  reglas: ReglasEje = DOMINIO
 ): Record<string, Dominio> {
   const ultimos = ultimosPorPregunta(intentos);
+  const enElBanco = new Map<string, number>();
+  for (const [id, ejes] of ejesDePregunta) {
+    for (const eje of new Set(ejes)) {
+      const clave = `${id.split('/')[0]}/${eje}`;
+      enElBanco.set(clave, (enElBanco.get(clave) ?? 0) + 1);
+    }
+  }
   const resultado: Record<string, Dominio> = {};
   for (const c of COMPONENTES_PRACTICA) {
     for (const eje of EJES_REFERENCIA.porComponente[c]) {
       const delEje = ultimos.filter(
         (i) => i.componente === c && (ejesDePregunta.get(i.preguntaId) ?? []).includes(eje.id)
       );
-      resultado[`${c}/${eje.id}`] = resumir(delEje, reglas);
+      const clave = `${c}/${eje.id}`;
+      const minimo = Math.max(2, Math.min(reglas.minimoPorEje, enElBanco.get(clave) ?? 0));
+      resultado[clave] = resumir(delEje, { ...reglas, minimo });
     }
   }
   return resultado;

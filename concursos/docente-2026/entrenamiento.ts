@@ -99,4 +99,4 @@ export const PRACTICA = { tamanos: [5, 10, 20] as const, tamanoInicial: 10 };
 export const CUESTIONARIO = { tamanos: [10, 20, 40] as const, tamanoInicial: 20 };
 
 /** Dominio por componente: últimas `ventana` preguntas distintas; se muestra desde `minimo`. */
-export const DOMINIO = { ventana: 20, minimo: 5 } as const;
+export const DOMINIO = { ventana: 20, minimo: 5, minimoPorEje: 3 } as const;

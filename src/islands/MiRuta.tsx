@@ -117,20 +117,25 @@ export function MiRuta(): JSX.Element {
     const cuenta = contarErrores(carga.bancos, calcularMemoria(intentos, carga.hoy));
     return COMPONENTES_PRACTICA.reduce((n, c) => n + cuenta[c], 0);
   }, [intentos, carga]);
-  const ejesPorRepasar = useMemo<(EjePorRepasar & { porcentaje: number })[]>(() => {
-    if (!carga) return [];
+  const { ejesPorRepasar, ejesConDatos } = useMemo(() => {
+    const lista: (EjePorRepasar & { porcentaje: number; aciertos: number; preguntas: number })[] = [];
+    let conDatos = 0;
+    if (!carga) return { ejesPorRepasar: lista, ejesConDatos: conDatos };
     const porEje = calcularDominioPorEje(intentos, carga.ejesDePregunta);
     const umbral = Math.round(UMBRAL_REPASO_EJE * 100);
-    const lista: (EjePorRepasar & { porcentaje: number })[] = [];
     for (const c of COMPONENTES_PRACTICA) {
       for (const eje of EJES_REFERENCIA.porComponente[c]) {
         const d = porEje[`${c}/${eje.id}`];
-        if (d.estado === 'con-datos' && d.porcentaje < umbral) {
-          lista.push({ componente: c, id: eje.id, nombre: eje.nombre, porcentaje: d.porcentaje });
+        if (d.estado !== 'con-datos') continue;
+        conDatos++;
+        if (d.porcentaje < umbral) {
+          const { porcentaje, aciertos, preguntas } = d;
+          lista.push({ componente: c, id: eje.id, nombre: eje.nombre, porcentaje, aciertos, preguntas });
         }
       }
     }
-    return lista.sort((a, b) => a.porcentaje - b.porcentaje);
+    lista.sort((a, b) => a.porcentaje - b.porcentaje);
+    return { ejesPorRepasar: lista, ejesConDatos: conDatos };
   }, [intentos, carga]);
 
   function guardarCopia() {
@@ -214,7 +219,6 @@ export function MiRuta(): JSX.Element {
   const { titulo, pesoEscrita, examenEstimadoInicio }: Paquete['prueba'] = PAQUETE.prueba;
   const peso = pesoEscrita === null ? null : Math.round(pesoEscrita * 100);
   const tituloDominio = `${titulo ?? 'Prueba eliminatoria'}${peso === null ? '' : ` (${peso} %)`}`;
-  const umbralPct = Math.round(UMBRAL_REPASO_EJE * 100);
 
   return (
     <div class="mi-ruta" data-listo="true">
@@ -289,20 +293,26 @@ export function MiRuta(): JSX.Element {
 
         <h3 id="mr-ejes">Ejes por repasar</h3>
         {ejesPorRepasar.length === 0 ? (
-          <p>Ningún eje por debajo de 2/3 de aciertos, o aún no hay datos suficientes.</p>
+          <p>
+            {ejesConDatos === 0
+              ? 'Responde más preguntas para ver aquí qué ejes conviene repasar.'
+              : 'Ningún eje con datos está por debajo de 2/3 de aciertos.'}
+          </p>
         ) : (
-          <ul aria-labelledby="mr-ejes" class="lista-ejes-repasar">
-            {ejesPorRepasar.map((e) => (
-              <li key={`${e.componente}/${e.id}`}>
-                <a href={`${enlace('/entrenar/cuestionario/')}?componente=${e.componente}&eje=${e.id}`}>
-                  {e.nombre}
-                </a>{' '}
-                <span class="valor-dominio">
-                  ({nombreComponente(e.componente, AREA_ACTIVA)}: {e.porcentaje} %, menos de {umbralPct} %)
-                </span>
-              </li>
-            ))}
-          </ul>
+          <>
+            <p class="ayuda">Los que tienen menos de 2/3 de aciertos en tus respuestas más recientes.</p>
+            <ul aria-labelledby="mr-ejes" class="lista-ejes-repasar">
+              {ejesPorRepasar.map((e) => (
+                <li key={`${e.componente}/${e.id}`}>
+                  <a href={`${enlace('/entrenar/cuestionario/')}?componente=${e.componente}&eje=${e.id}`}>
+                    {e.nombre}
+                  </a>
+                  : {e.aciertos} de {e.preguntas}{' '}
+                  <span class="valor-dominio">({nombreComponente(e.componente, AREA_ACTIVA)})</span>
+                </li>
+              ))}
+            </ul>
+          </>
         )}
       </section>
 

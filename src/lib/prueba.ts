@@ -47,7 +47,7 @@ export interface ResultadoEje {
   correctas: number;
   total: number;
   porcentaje: number;
-  /** Menos de `UMBRAL_REPASO_EJE` de aciertos: "Repasa este eje". */
+  /** Menos de `UMBRAL_REPASO_EJE` de aciertos en 2 preguntas o más: "Repasa este eje". */
   repasar: boolean;
 }
 
@@ -156,7 +156,8 @@ function calificarPorEje(
     .map(([, f]) => f);
   for (const f of filas) {
     f.porcentaje = Math.round((f.correctas / f.total) * 100);
-    f.repasar = f.correctas / f.total < UMBRAL_REPASO_EJE;
+    // Con una sola pregunta no se puede juzgar un eje.
+    f.repasar = f.total >= 2 && f.correctas / f.total < UMBRAL_REPASO_EJE;
   }
   return filas;
 }

@@ -147,7 +147,13 @@ describe('calificarPrueba por eje', () => {
       ['lectura-critica', 'lectura-critica'],
       ['pedagogico', 'evaluacion-del-aprendizaje'],
     ]);
-    expect(porEje.every((f) => f.repasar)).toBe(true);
+  });
+
+  it('una prueba solo manda a repasar un eje con 2 preguntas o más', () => {
+    const una = [conEjes(pe[0], 'e1', evaluacion)];
+    const dos = [...una, conEjes(pe[0], 'e2', evaluacion)];
+    expect(calificarPrueba(una, {}, null).porEje[0]).toMatchObject({ correctas: 0, total: 1, repasar: false });
+    expect(calificarPrueba(dos, {}, null).porEje[0]).toMatchObject({ correctas: 0, total: 2, repasar: true });
   });
 });
 

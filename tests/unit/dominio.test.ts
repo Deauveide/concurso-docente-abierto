@@ -30,6 +30,7 @@ describe('calcularDominio', () => {
     expect(calcularDominio(cinco)['lectura-critica']).toEqual({
       estado: 'con-datos',
       porcentaje: 80,
+      aciertos: 4,
       preguntas: 5,
     });
   });
@@ -56,6 +57,7 @@ describe('calcularDominio', () => {
     expect(calcularDominio([...viejas, ...nuevas])['lectura-critica']).toEqual({
       estado: 'con-datos',
       porcentaje: 100,
+      aciertos: 20,
       preguntas: 20,
     });
   });
@@ -108,11 +110,13 @@ describe('calcularDominioPorEje', () => {
     expect(d['razonamiento-cuantitativo/pensamiento-numerico']).toEqual({
       estado: 'con-datos',
       porcentaje: 0,
+      aciertos: 0,
       preguntas: 5,
     });
     expect(d['razonamiento-cuantitativo/razonamiento-matematico']).toEqual({
       estado: 'con-datos',
       porcentaje: 100,
+      aciertos: 5,
       preguntas: 5,
     });
   });
@@ -124,6 +128,27 @@ describe('calcularDominioPorEje', () => {
       preguntas: 0,
     });
     expect(d['pedagogico/ofimatica']).toEqual({ estado: 'sin-datos', preguntas: 0 });
+  });
+
+  it('el mínimo de un eje es 3, o lo que tenga el banco si son 2', () => {
+    const EJES = { a: 'evaluacion-del-aprendizaje', b: 'ofimatica', c: 'planeacion-y-organizacion' };
+    const enElBanco = { a: 5, b: 2, c: 1 };
+    const banco = new Map<string, readonly string[]>(
+      (['a', 'b', 'c'] as const).flatMap((e) =>
+        Array.from({ length: enElBanco[e] }, (_, n) => [`pedagogico/${e}${n}`, [EJES[e]]] as const)
+      )
+    );
+    /** El dominio del eje tras responder una pregunta distinta por cada número: 1 bien, 0 mal. */
+    const d = (e: 'a' | 'b' | 'c', respuestas: number[]) =>
+      calcularDominioPorEje(
+        respuestas.map((r, n) => i(`pedagogico/${e}${n}`, r === 1, n, 'pedagogico')),
+        banco
+      )[`pedagogico/${EJES[e]}`];
+
+    expect(d('a', [1, 0])).toEqual({ estado: 'sin-datos', preguntas: 2 });
+    expect(d('a', [1, 0, 1, 0])).toEqual({ estado: 'con-datos', porcentaje: 50, aciertos: 2, preguntas: 4 });
+    expect(d('b', [1, 0])).toEqual({ estado: 'con-datos', porcentaje: 50, aciertos: 1, preguntas: 2 });
+    expect(d('c', [0])).toEqual({ estado: 'sin-datos', preguntas: 1 });
   });
 
   it('una pregunta con varios ejes cuenta en cada uno', () => {
