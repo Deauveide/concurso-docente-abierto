@@ -17,6 +17,7 @@ import {
   calificarPrueba,
   duracionMinutos,
   formatearReloj,
+  minutosProporcionales,
   textoAciertos,
   tiempoRestante,
   type AjusteTiempo,
@@ -66,6 +67,11 @@ export function cargarBancos(): Promise<BancoComponente[]> {
 
 export function idsDeBancos(bancos: readonly BancoComponente[]): Set<string> {
   return new Set(bancos.flatMap((b) => b.preguntas.map((p) => p.id)));
+}
+
+/** Las preguntas que ya se respondieron en cualquier modo. */
+function idsRespondidas(almacen: AlmacenProgreso): Set<string> {
+  return new Set(almacen.intentos().map((i) => i.preguntaId));
 }
 
 export function nuevaSesion(
@@ -639,6 +645,8 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
   const [ajuste, setAjuste] = useState<AjusteTiempo>('normal');
   const [sesion, setSesion] = useState<SesionPrueba | null>(null);
   const [recienEmpezada, setRecienEmpezada] = useState(false);
+  // Se leen al elegir la semilla y no en cada render: si cambiaran al calificar, cambiaría la prueba en pantalla.
+  const [vistas, setVistas] = useState<ReadonlySet<string>>(new Set());
 
   useEffect(() => {
     let cancelado = false;
@@ -647,6 +655,7 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
         if (cancelado) return;
         setBancos(lista);
         setAlmacen(prog);
+        setVistas(idsRespondidas(prog));
         setPersistente(prog.persistente);
         const ls = almacenLocal();
         const guardada = ls ? cargarSesion(ls, modo, idsDeBancos(lista)) : null;
@@ -676,15 +685,16 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
     () =>
       modo === 'diagnostico'
         ? seleccionarDiagnostico(bancos, FORMATO_DIAGNOSTICO, crearAzar(semilla))
-        : seleccionarPrueba(bancos, cuota, crearAzar(semilla)),
-    [bancos, semilla, modo]
+        : seleccionarPrueba(bancos, cuota, crearAzar(semilla), vistas),
+    [bancos, semilla, modo, vistas]
   );
+  const cupo = COMPONENTES_PRACTICA.reduce((n, c) => n + cuota(c), 0);
+  const minutosBase = minutosProporcionales(FORMATO_SIMULACRO.minutos, seleccion.length, cupo);
+  const minutos = duracionMinutos(minutosBase, ajuste);
 
   function empezar() {
     if (seleccion.length === 0) return;
-    const minutos =
-      modo === 'simulacro' ? duracionMinutos(FORMATO_SIMULACRO.minutos, ajuste) : null;
-    const nueva = nuevaSesion(modo, semilla, seleccion, minutos);
+    const nueva = nuevaSesion(modo, semilla, seleccion, modo === 'simulacro' ? minutos : null);
     const ls = almacenLocal();
     if (ls) guardarSesion(ls, nueva);
     setRecienEmpezada(true);
@@ -692,6 +702,7 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
   }
 
   function otra() {
+    if (almacen) setVistas(idsRespondidas(almacen));
     setSemilla(semillaNueva());
     setSesion(null);
   }
@@ -732,12 +743,25 @@ export function Prueba({ modo, urlPagina, componentesConLeccion }: Props): JSX.E
           ) : (
             <>
               <p class="formato">{FORMATO_PRUEBA.etiqueta}</p>
-              <SelectorTiempo
-                id="tiempo-simulacro"
-                base={FORMATO_SIMULACRO.minutos}
-                ajuste={ajuste}
-                onCambio={setAjuste}
-              />
+              {seleccion.length > 0 && (
+                <>
+                  <p>
+                    <strong>
+                      {seleccion.length} {seleccion.length === 1 ? 'pregunta' : 'preguntas'} ·{' '}
+                      {minutos === null ? 'sin límite de tiempo' : `${minutos} minutos`}
+                    </strong>
+                  </p>
+                  {seleccion.length < cupo && (
+                    <p>El banco todavía no alcanza para las {cupo} de un simulacro completo.</p>
+                  )}
+                  <SelectorTiempo
+                    id="tiempo-simulacro"
+                    base={minutosBase}
+                    ajuste={ajuste}
+                    onCambio={setAjuste}
+                  />
+                </>
+              )}
             </>
           )}
 

@@ -59,28 +59,35 @@ export function ordenarParaPractica(
   return barajar(unidades, azar).flatMap((u) => u.preguntas);
 }
 
+/**
+ * Elige las preguntas de una prueba, con casos completos. Por componente se busca, de forma exacta, el conjunto
+ * de unidades que suma el mayor total sin pasar del cupo y, entre los de igual total, el que trae más preguntas
+ * que no están en `vistas`; entre los empatados queda el primero sobre las unidades barajadas (el azar decide).
+ */
 export function seleccionarPrueba(
   bancos: readonly BancoComponente[],
   cuantas: (c: ComponentePractica) => number,
-  azar: () => number
+  azar: () => number,
+  vistas: ReadonlySet<string> = new Set()
 ): PreguntaPublica[] {
-  const seleccionadas: PreguntaPublica[] = [];
-
-  for (const banco of bancos) {
-    const meta = cuantas(banco.componente);
-    let faltan = meta;
-    const unidades = barajar(agruparEnUnidades(banco), azar);
-
-    for (const unidad of unidades) {
-      if (unidad.preguntas.length <= faltan) {
-        seleccionadas.push(...unidad.preguntas);
-        faltan -= unidad.preguntas.length;
+  return bancos.flatMap((banco) => {
+    const cupo = cuantas(banco.componente);
+    // total -> el conjunto con más preguntas no vistas que lo suma.
+    let estados = new Map<number, { nuevas: number; unidades: Unidad[] }>([[0, { nuevas: 0, unidades: [] }]]);
+    for (const u of barajar(agruparEnUnidades(banco), azar)) {
+      const nuevasDeLaUnidad = u.preguntas.filter((p) => !vistas.has(p.id)).length;
+      const siguientes = new Map(estados);
+      for (const [total, e] of estados) {
+        const suma = total + u.preguntas.length;
+        if (suma > cupo) continue;
+        const nuevas = e.nuevas + nuevasDeLaUnidad;
+        const previo = siguientes.get(suma);
+        if (!previo || nuevas > previo.nuevas) siguientes.set(suma, { nuevas, unidades: [...e.unidades, u] });
       }
-      if (faltan <= 0) break;
+      estados = siguientes;
     }
-  }
-
-  return seleccionadas;
+    return estados.get(Math.max(...estados.keys()))!.unidades.flatMap((u) => u.preguntas);
+  });
 }
 
 type Niveles = Record<1 | 2 | 3, number>;

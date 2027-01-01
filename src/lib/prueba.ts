@@ -13,6 +13,11 @@ export function duracionMinutos(base: number, ajuste: AjusteTiempo): number | nu
   return base;
 }
 
+/** Los minutos que le tocan a una prueba más corta que su cupo, hacia arriba. */
+export function minutosProporcionales(minutos: number, preguntas: number, cupo: number): number {
+  return Math.ceil((minutos * preguntas) / cupo);
+}
+
 /** Milisegundos que quedan, nunca negativos. `null` si la prueba no tiene límite. */
 export function tiempoRestante(inicio: number, minutos: number | null, ahora: number): number | null {
   if (minutos === null) return null;

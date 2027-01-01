@@ -61,6 +61,8 @@ test.describe('entrenamiento CAR', () => {
   test('el simulacro trae nueve preguntas por componente y no compara con el mínimo de 65,00', async ({ page }) => {
     await abrirPrueba(page, `${CAR}entrenar/simulacro/`);
     await expect(page.locator('p.formato').first()).toContainText('Formato provisional');
+    await expect(page.getByText('27 preguntas · 54 minutos')).toBeVisible();
+    await expect(page.getByText(/El banco todavía no alcanza/)).toHaveCount(0);
     await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
     await expect(page.getByRole('timer')).toBeVisible();
     for (let i = 1; i <= 27; i++) {

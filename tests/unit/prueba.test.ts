@@ -4,6 +4,7 @@ import {
   calificarPrueba,
   duracionMinutos,
   formatearReloj,
+  minutosProporcionales,
   textoAciertos,
   tiempoRestante,
 } from '../../src/lib/prueba';
@@ -79,6 +80,12 @@ describe('tiempo de la prueba', () => {
     expect(duracionMinutos(80, 'adicional')).toBe(120);
     expect(duracionMinutos(75, 'adicional')).toBe(113);
     expect(duracionMinutos(80, 'sin-limite')).toBeNull();
+  });
+
+  it('da a una prueba más corta los minutos que le tocan', () => {
+    expect(minutosProporcionales(80, 37, 40)).toBe(74);
+    expect(minutosProporcionales(80, 15, 40)).toBe(30);
+    expect(minutosProporcionales(54, 27, 27)).toBe(54);
   });
 
   it('calcula el tiempo restante sin bajar de 0', () => {

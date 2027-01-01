@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { CONTENIDO, leerYaml } from '../contenido/leer-contenido';
-import { AREA_ACTIVA, FORMATO_DIAGNOSTICO as FORMATO_DOCENTE } from '../../concursos/docente-2026/entrenamiento';
+import {
+  AREA_ACTIVA,
+  FORMATO_DIAGNOSTICO as FORMATO_DOCENTE,
+  FORMATO_SIMULACRO as SIMULACRO_DOCENTE,
+} from '../../concursos/docente-2026/entrenamiento';
 import { crearAzar } from '../../src/lib/azar';
 import type { BancoComponente, PreguntaPublica } from '../../src/lib/banco';
 import {
@@ -89,6 +93,45 @@ describe('selección de preguntas', () => {
           (p.caso ? fixture.casos[p.caso]?.contextos.includes('rural') : false)
       )
     ).toBe(true);
+  });
+
+  /** Un banco con un caso de tantas preguntas como diga cada número (1 es una suelta): `u0-0`, `u0-1`… */
+  function bancoDe(...tamanos: number[]): BancoComponente {
+    const preguntas = tamanos.flatMap((n, u) =>
+      Array.from({ length: n }, (_, k) => crearPregunta(`u${u}-${k}`, 'lectura-critica', n > 1 ? `c${u}` : null))
+    );
+    return { componente: 'lectura-critica', area: 'comun', preguntas, casos: {} };
+  }
+  const unidadesDe = (ps: PreguntaPublica[]) => [...new Set(ps.map((p) => p.id.split('-')[0]))].sort();
+
+  it('llena el cupo si alguna combinación de casos lo logra', () => {
+    for (let s = 1; s <= 100; s++) {
+      const sel = seleccionarPrueba([bancoDe(5, 5, 4, 4)], () => 8, crearAzar(s));
+      expect(sel, `semilla ${s}`).toHaveLength(8);
+      expect(unidadesDe(sel)).toEqual(['u2', 'u3']);
+    }
+  });
+
+  it('entre conjuntos iguales prefiere lo no visto', () => {
+    const banco = bancoDe(...Array.from({ length: 10 }, () => 1));
+    const vistas = new Set(['u0-0', 'u1-0', 'u2-0', 'u3-0', 'u4-0']);
+    for (let s = 1; s <= 50; s++) {
+      expect(unidadesDe(seleccionarPrueba([banco], () => 5, crearAzar(s), vistas))).toEqual(['u5', 'u6', 'u7', 'u8', 'u9']);
+    }
+  });
+
+  it('el total manda sobre lo no visto', () => {
+    const vistas = new Set(['u0', 'u1'].flatMap((u) => [0, 1, 2, 3].map((k) => `${u}-${k}`)));
+    for (let s = 1; s <= 50; s++) {
+      expect(unidadesDe(seleccionarPrueba([bancoDe(4, 4, 3)], () => 8, crearAzar(s), vistas))).toEqual(['u0', 'u1']);
+    }
+  });
+
+  it('con todo sin ver, el azar reparte las preguntas', () => {
+    const banco = bancoDe(1, 1, 1, 1, 1, 1);
+    const salieron = new Set<string>();
+    for (let s = 1; s <= 50; s++) for (const u of unidadesDe(seleccionarPrueba([banco], () => 2, crearAzar(s)))) salieron.add(u);
+    expect(salieron.size).toBe(6);
   });
 
   it('selecciona la cuota de cada componente en orden', () => {
@@ -261,6 +304,17 @@ describe('seleccionarDiagnostico', () => {
         for (let s = 1; s <= 200; s++) {
           const sel = seleccionarDiagnostico([b], FORMATO_DOCENTE, crearAzar(s));
           expect(sel, `${c}, semilla ${s}`).toHaveLength(tope);
+        }
+      }
+    });
+
+    it('el simulacro también llega siempre al máximo alcanzable', () => {
+      for (const c of componentes) {
+        const b = bancoReal(c);
+        const cupo = SIMULACRO_DOCENTE.preguntasPorComponente[c as PreguntaPublica['componente']];
+        const tope = maximo(b, cupo);
+        for (let s = 1; s <= 200; s++) {
+          expect(seleccionarPrueba([b], () => cupo, crearAzar(s)), `${c}, semilla ${s}`).toHaveLength(tope);
         }
       }
     });

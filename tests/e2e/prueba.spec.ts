@@ -1,9 +1,11 @@
 import { test, expect, type Page } from '@playwright/test';
-import { EJES_REFERENCIA, FORMATO_PRUEBA, FORMATO_SIMULACRO } from '@concurso/entrenamiento';
+import { EJES_REFERENCIA, FORMATO_PRUEBA } from '@concurso/entrenamiento';
 import { intentosGuardados, sinViolaciones, usarBancoDePrueba } from './ayudas';
 
 // El banco de prueba da 3 preguntas por componente: 15 en total.
 const TOTAL = 15;
+// A una prueba de 15 preguntas, de las 40 del simulacro docente, le tocan 30 de sus 80 minutos.
+const MINUTOS = 30;
 
 async function abrir(page: Page, ruta: string) {
   await page.goto(ruta);
@@ -82,10 +84,12 @@ test.describe('diagnóstico y simulacro', () => {
   test('el simulacro muestra el formato y el ajuste de tiempo', async ({ page }) => {
     await abrir(page, './entrenar/simulacro/');
     await expect(page.locator('p.formato')).toHaveText(FORMATO_PRUEBA.etiqueta);
+    await expect(page.getByText('15 preguntas · 30 minutos')).toBeVisible();
+    await expect(page.getByText('El banco todavía no alcanza para las 40 de un simulacro completo.')).toBeVisible();
     const tiempo = page.getByRole('radiogroup', { name: 'Tiempo' });
-    await expect(tiempo.getByRole('radio', { name: `${FORMATO_SIMULACRO.minutos} minutos`, exact: true })).toBeChecked();
+    await expect(tiempo.getByRole('radio', { name: `${MINUTOS} minutos`, exact: true })).toBeChecked();
     await expect(
-      tiempo.getByRole('radio', { name: `${Math.ceil(FORMATO_SIMULACRO.minutos * 1.5)} minutos (tiempo adicional)` })
+      tiempo.getByRole('radio', { name: '45 minutos (tiempo adicional)' })
     ).toBeVisible();
     await expect(tiempo.getByRole('radio', { name: 'Sin límite de tiempo' })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Empezar el simulacro' })).toBeEnabled();
@@ -140,7 +144,7 @@ test.describe('diagnóstico y simulacro', () => {
     await page.locator('article[data-pregunta] input[type="radio"]').first().check();
     await expect(page.getByRole('button', { name: 'Pregunta 1, respondida' })).toBeVisible();
 
-    await page.clock.fastForward((FORMATO_SIMULACRO.minutos + 1) * 60_000);
+    await page.clock.fastForward((MINUTOS + 1) * 60_000);
     await expect(page.getByText(/^Puntaje del simulacro:/)).toBeVisible();
     const filas = page.getByRole('table', { name: 'Resultado por componente' }).locator('tbody tr');
     // Una sola pregunta respondida: las demás aparecen sin responder.
@@ -158,7 +162,7 @@ test.describe('diagnóstico y simulacro', () => {
     await abrir(page, './entrenar/simulacro/');
     await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
     await expect(page.getByRole('timer')).toBeVisible();
-    await page.clock.fastForward((FORMATO_SIMULACRO.minutos - 10) * 60_000);
+    await page.clock.fastForward((MINUTOS - 10) * 60_000);
     await expect(page.getByRole('status').filter({ hasText: 'Quedan 10 minutos.' })).toBeVisible();
     await page.clock.fastForward(9 * 60_000);
     await expect(page.getByRole('status').filter({ hasText: 'Queda 1 minuto.' })).toBeVisible();
@@ -170,6 +174,32 @@ test.describe('diagnóstico y simulacro', () => {
     await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
     await expect(page.getByRole('heading', { level: 2, name: /^Pregunta 1 de/ })).toBeVisible();
     await expect(page.getByRole('timer')).toHaveCount(0);
+  });
+
+  test('otro simulacro prefiere las preguntas que no salieron', async ({ page }) => {
+    // Ocho sueltas más por componente: cada simulacro toma 8 de 11.
+    await usarBancoDePrueba(page, (b) => {
+      const suelta = b.preguntas.find((p) => !p.caso)!;
+      const extra = [2, 3, 4, 5, 6, 7, 8, 9].map((n) => ({ ...suelta, id: `${b.componente}/suelta-${n}` }));
+      return { ...b, preguntas: [...b.preguntas, ...extra] };
+    });
+    await abrir(page, './entrenar/simulacro/');
+    await expect(page.getByText('40 preguntas · 80 minutos')).toBeVisible();
+    await expect(page.getByText(/El banco todavía no alcanza/)).toHaveCount(0);
+
+    const simulacro = async () => {
+      await page.getByRole('button', { name: 'Empezar el simulacro' }).click();
+      await responderTodas(page, 40);
+      await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+      await expect(page.getByRole('heading', { level: 2, name: 'Resultado' })).toBeVisible();
+    };
+    await simulacro();
+    await expect.poll(async () => (await intentosGuardados(page)).length).toBe(40);
+    await page.getByRole('button', { name: 'Hacer otro simulacro' }).click();
+    await simulacro();
+    await expect.poll(async () => (await intentosGuardados(page)).length).toBe(80);
+    // Entre los dos salen las 11 de cada componente.
+    expect(new Set((await intentosGuardados(page)).map((i) => i.preguntaId)).size).toBe(55);
   });
 
   test('banco vacío no deja empezar', async ({ page }) => {
