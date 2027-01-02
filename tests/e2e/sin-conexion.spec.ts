@@ -83,6 +83,19 @@ for (const [ruta, listo] of [
   });
 }
 
+test('sin conexión, la lección abre y deja practicar sus preguntas', async ({ page, context }) => {
+  await activarServiceWorker(page, '/entrenar/banco/competencias-blandas.json');
+
+  await context.setOffline(true);
+  await page.goto('./aprende/competencias-blandas/convivencia-escolar/');
+  const practica = page.locator('.practica-leccion');
+  await expect(practica).toHaveAttribute('data-listo', 'true');
+  await practica.getByRole('radio').first().click();
+  await practica.getByRole('button', { name: 'Responder' }).click();
+  await expect(practica.locator('.retroalimentacion')).toBeVisible();
+  await context.setOffline(false);
+});
+
 // La sugerencia de velocidad de Mi ruta (src/lib/plan.ts) agrega `modo`.
 test('el cuestionario abre sin conexión con el modo en la dirección', async ({ page, context }) => {
   await activarServiceWorker(page, '/entrenar/banco/razonamiento-cuantitativo.json');

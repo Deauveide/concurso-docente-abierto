@@ -8,6 +8,7 @@ ejes: [etica, ciudadania]
 contextos: [urbano]
 caso: competencias-blandas/el-diario-de-yuliana
 dificultad: 2
+atajos: { amable: a, precisa: b }
 enunciado: "Antes de que Wilson llegue a rectoría, un colega le aconseja: «No lo vuelvas un problema legal. Cita a la mamá y al padrastro, habla con ellos con calma y dales la oportunidad de corregirse». ¿Qué debe hacer Wilson?"
 opciones:
   - id: a

@@ -8,6 +8,7 @@ ejes: [ciudadania]
 contextos: [urbano]
 caso: competencias-blandas/el-diario-de-yuliana
 dificultad: 3
+atajos: { amable: a, precisa: c }
 enunciado: "Semanas después, en la escuela de padres que organiza la orientadora y en la que colabora Wilson, un acudiente afirma que «una correa a tiempo» es parte de la crianza y que la ley la permite si no deja marcas. ¿Qué dice la Ley 1098 de 2006?"
 opciones:
   - id: a

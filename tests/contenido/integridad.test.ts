@@ -11,7 +11,7 @@ import {
 import type { EntrenamientoPaquete } from '../../src/motor/entrenamiento';
 import type { Paquete } from '../../src/motor/paquete';
 import { contenidoDe, leerFrontmatter, leerYaml, paquetesConContenido, type Registro } from './leer-contenido';
-import { correctaEsLaIntermedia, correctaEsLaMasCorta, correctaEsLaMasLarga, medirPistas, UMBRALES_PISTAS } from './pistas';
+import { correctaEsLaIntermedia, correctaEsLaMasCorta, correctaEsLaMasLarga, medirAtajos, medirPistas, TRUCOS, UMBRALES_ATAJOS, UMBRALES_PISTAS } from './pistas';
 
 /** Con menos preguntas que estas, un componente no da para medir las pistas de forma. */
 const MINIMO_PARA_MEDIR_PISTAS = 6;
@@ -190,6 +190,70 @@ describe.each(PAQUETES)('integridad del contenido de $id', ({ id: idPaquete, PAQ
     }
   });
 
+  it('la lección que explica una pieza existe, es de su componente y completa su tema', () => {
+    type PiezaConLeccion = { componente: string; leccion?: string; dificultad?: number };
+    const componenteDe = new Map(lecciones.map((l) => [l.id, (l.datos as PiezaConLeccion).componente]));
+    for (const { id, datos } of [...preguntas, ...tarjetas]) {
+      const p = datos as PiezaConLeccion;
+      if (p.leccion === undefined) continue;
+      expect(componenteDe.get(p.leccion), `${id} cita la lección "${p.leccion}", que no existe o es de otro componente`).toBe(p.componente);
+    }
+    const enlazadas = (registros: Registro[], leccion: string) =>
+      registros.map((r) => r.datos as PiezaConLeccion).filter((d) => d.leccion === leccion);
+    for (const leccion of componenteDe.keys()) {
+      const propias = enlazadas(preguntas, leccion);
+      if (propias.length === 0) continue;
+      expect(propias.length, `${leccion}: preguntas`).toBeGreaterThanOrEqual(12);
+      const dificiles = propias.filter((p) => p.dificultad === 3).length;
+      expect(dificiles / propias.length, `${leccion}: proporción de nivel 3`).toBeGreaterThanOrEqual(0.5);
+      const suyas = enlazadas(tarjetas, leccion).length;
+      expect(suyas, `${leccion}: tarjetas`).toBeGreaterThanOrEqual(5);
+      expect(suyas, `${leccion}: tarjetas`).toBeLessThanOrEqual(8);
+    }
+  });
+
+  it('la lección con preguntas enlazadas enseña, da un ejemplo resuelto y trae su práctica', () => {
+    const enlazadas = new Set(preguntas.map((p) => (p.datos as { leccion?: string }).leccion).filter(Boolean));
+    for (const id of enlazadas) {
+      const mdx = readFileSync(`${contenidoDe(idPaquete)}/lecciones/${id}.mdx`, 'utf8').replaceAll('\r\n', '\n');
+      const cuerpo = mdx.replace(/^---\n[\s\S]*?\n---\n/, '').replace(/^import .*$/gm, '');
+      expect([...cuerpo.matchAll(/^## (.+)$/gm)].map((m) => m[1]), id).toEqual([
+        'Para qué te sirve',
+        'La idea en corto',
+        'Ejemplo resuelto',
+        'Errores frecuentes',
+        'Ahora tú',
+        'Para recordar',
+      ]);
+      const palabras = cuerpo.replace(/<[^>]+>/g, ' ').match(/[\p{L}\p{N}]+(?:[.,][\p{N}]+)*/gu)?.length ?? 0;
+      expect(palabras, `${id}: palabras`).toBeGreaterThanOrEqual(900);
+      expect(palabras, `${id}: palabras`).toBeLessThanOrEqual(1400);
+      const recordar = cuerpo.split('## Para recordar')[1].match(/^- /gm)?.length ?? 0;
+      expect(recordar, `${id}: viñetas de «Para recordar»`).toBeGreaterThan(0);
+      expect(recordar, `${id}: viñetas de «Para recordar»`).toBeLessThanOrEqual(5);
+      expect(cuerpo, `${id}: le falta su práctica`).toMatch(new RegExp(`<AhoraTu[^>]* leccion="${id}"`));
+    }
+  });
+
+  it('ningún componente se deja adivinar por la opción más amable ni por la más precisa', () => {
+    type PreguntaConAtajos = Parameters<typeof medirAtajos>[0][number] & { componente: string };
+    const fallas: string[] = [];
+    for (const componente of new Set(preguntas.map((p) => (p.datos as PreguntaConAtajos).componente))) {
+      const propias = preguntas
+        .map(({ id, datos }) => ({ id, ...(datos as PreguntaConAtajos) }))
+        .filter((p) => p.componente === componente);
+      const medida = medirAtajos(propias);
+      for (const truco of TRUCOS) {
+        const { declaradas, aciertos, proporcion } = medida[truco];
+        if (declaradas < UMBRALES_ATAJOS.minimo) continue;
+        if (proporcion >= UMBRALES_ATAJOS.desde && proporcion <= UMBRALES_ATAJOS.hasta) continue;
+        const ids = propias.filter((p) => p.atajos?.[truco] === p.clave).map((p) => p.id.split('/').pop());
+        fallas.push(`${componente}: «la más ${truco}» acierta ${aciertos} de ${declaradas} (${ids.join(', ')})`);
+      }
+    }
+    expect(fallas).toEqual([]);
+  });
+
   it('ningún componente se deja adivinar por la forma', () => {
     type PreguntaConForma = Parameters<typeof medirPistas>[0][number] & { componente: string };
     const porComponente = new Map<string, { id: string; datos: PreguntaConForma }[]>();
@@ -292,7 +356,7 @@ describe('docente-2026: OPEC y contenido semilla', () => {
 
   metaSemilla('docente-2026', 'lectura-critica', { preguntas: 12, tarjetas: 5, contextos: 3 });
   metaSemilla('docente-2026', 'razonamiento-cuantitativo', { preguntas: 26, tarjetas: 5, contextos: 4 });
-  metaSemilla('docente-2026', 'competencias-blandas', { preguntas: 12, tarjetas: 5, contextos: 5 });
+  metaSemilla('docente-2026', 'competencias-blandas', { preguntas: 30, tarjetas: 12, contextos: 5 });
   metaSemilla('docente-2026', 'pedagogico', { preguntas: 33, tarjetas: 10, contextos: 5 });
   metaSemilla('docente-2026', 'disciplinar', { preguntas: 12, tarjetas: 10, contextos: 4 });
 });

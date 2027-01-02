@@ -7,6 +7,7 @@ import {
   type PreguntaPublica,
 } from '../../lib/banco';
 import { conPuntoFinal } from '../../lib/textos';
+import { EnlaceLeccion } from './EnlaceLeccion';
 import { EnlaceAporte, ProcedenciaDePregunta } from './Procedencia';
 
 /** La letra depende de la posición en pantalla, no del id de la opción (Decisión 15). */
@@ -150,6 +151,8 @@ export function VistaPregunta(props: Props): JSX.Element {
 
           <h3>Por qué</h3>
           <ListaJustificaciones opciones={opciones} clave={pregunta.clave} />
+
+          {!retroalimentacion.correcta && <EnlaceLeccion leccion={pregunta.leccion} />}
 
           <ListaFuentes fuentes={pregunta.fuentes} />
 

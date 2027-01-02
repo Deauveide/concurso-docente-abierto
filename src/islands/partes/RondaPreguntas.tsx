@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useRef, useState } from 'preact/hooks';
 import type { JSX } from 'preact';
 import { casoDe, ordenOpciones, type BancoComponente, type PreguntaPublica } from '../../lib/banco';
 import { nombreEje } from '../../lib/ejes';
@@ -15,7 +15,8 @@ import { RevisionPregunta } from './RevisionPregunta';
 import { VistaPregunta } from './VistaPregunta';
 
 interface Props {
-  cual: CualRonda;
+  /** Con qué nombre se guarda la ronda a medias; `null` si no se guarda. */
+  cual: CualRonda | null;
   ronda: RondaGuardada;
   /** Las de `ronda.preguntas`, en el mismo orden. */
   preguntas: readonly PreguntaPublica[];
@@ -57,7 +58,9 @@ export function RondaPreguntas(props: Props): JSX.Element {
     setDesde(ahora);
   }, [indiceVisto]);
 
-  useEffect(() => {
+  // De diseño: así corre apenas se pinta este cambio. Con `useEffect`, el de un cambio anterior aún sin correr
+  // podía gastar el destino antes de que existiera.
+  useLayoutEffect(() => {
     const destino = enfocar.current;
     enfocar.current = null;
     if (destino === 'encabezado') encabezadoRef.current?.focus();
@@ -67,7 +70,7 @@ export function RondaPreguntas(props: Props): JSX.Element {
   function guardar(cambio: Partial<RondaGuardada>) {
     rondaRef.current = { ...rondaRef.current, ...cambio };
     const ls = almacenLocal();
-    if (ls) guardarRonda(ls, cual, rondaRef.current);
+    if (ls && cual) guardarRonda(ls, cual, rondaRef.current);
   }
 
   async function responder() {
@@ -106,7 +109,7 @@ export function RondaPreguntas(props: Props): JSX.Element {
     setEstado(res.estado);
     if (res.estado.fase === 'terminada') {
       const ls = almacenLocal();
-      if (ls) borrarRonda(ls, cual);
+      if (ls && cual) borrarRonda(ls, cual);
     } else {
       guardar({ indice: res.estado.indice });
     }

@@ -1,0 +1,24 @@
+titulo: "Después de avisar a la Policía"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-01
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [urbano]
+caso: competencias-blandas/cinco-mil-pesos-cada-viernes
+leccion: aprende/competencias-blandas/convivencia-escolar
+dificultad: 3
+atajos: { amable: a, precisa: c }
+enunciado: "El rector ya informó a las familias y a la Policía, y citó al comité escolar de convivencia. ¿Qué le corresponde hacer al comité?"
+opciones:
+  - id: a
+    texto: "Tomar enseguida medidas del colegio para proteger a Mateo, a los dos estudiantes de 9.° y a quienes informaron."
+    justificacion: "Aunque la situación ya esté en conocimiento de las autoridades, el comité adopta «de manera inmediata» las medidas propias del establecimiento para proteger a la víctima, a quien se le atribuye la agresión y a las personas que hayan informado (Decreto 1075 de 2015, art. 2.3.5.4.2.10, num. 6). Proteger también a los señalados no es premiarlos: son estudiantes y el hecho aún se investiga."
+  - id: b
+    texto: "Esperar a que la autoridad resuelva el caso, para no interferir en la investigación ni tomar partido antes de tiempo."
+    justificacion: "El aviso a la Policía no cierra la tarea del colegio. «Pese a que una situación se haya puesto en conocimiento de las autoridades competentes», el comité adopta de inmediato medidas de protección (Decreto 1075 de 2015, art. 2.3.5.4.2.10, num. 6) y hace seguimiento al caso (num. 8). Proteger no es investigar ni decidir quién es culpable."
+  - id: c
+    texto: "Estudiar el expediente completo, con el relato literal de Mateo, los nombres y los datos de las tres familias, para decidir con toda la información."
+    justificacion: "El comité sí conoce los hechos, pero no todos los detalles. Su presidente informa lo ocurrido «guardando reserva» de lo que pueda atentar contra la intimidad y la confidencialidad de las partes (Decreto 1075 de 2015, art. 2.3.5.4.2.10, num. 5). Y lo que no da espera son las medidas de protección (num. 6)."
+clave: a

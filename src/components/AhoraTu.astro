@@ -1,0 +1,25 @@
+---
+import { AREA_ACTIVA } from '@concurso/entrenamiento';
+import { PAQUETE } from '@concurso/paquete';
+import { PracticaLeccion } from '../islands/PracticaLeccion';
+import type { ComponentePractica } from '../lib/esquemas';
+import { nombreComponente } from '../lib/nombres';
+import { enlace, unirRuta } from '../lib/rutas';
+
+/** La práctica de una lección, para ponerla dentro de su MDX. */
+interface Props {
+  /** El id de la lección que la contiene, como `aprende/<componente>/<slug>`. */
+  leccion: string;
+  componente: ComponentePractica;
+}
+
+const { leccion, componente } = Astro.props;
+const urlPagina = `${PAQUETE.json.sitio.urlBase}${unirRuta('/', leccion)}`;
+---
+<noscript>
+  <p class="aviso-sin-js">
+    Estas preguntas necesitan JavaScript. Actívalo para responderlas aquí o en la{' '}
+    <a href={enlace(`/entrenar/practica/${componente}/`)}>práctica de {nombreComponente(componente, AREA_ACTIVA)}</a>.
+  </p>
+</noscript>
+<PracticaLeccion client:load leccion={leccion} componente={componente} urlPagina={urlPagina} />

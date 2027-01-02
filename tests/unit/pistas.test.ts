@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { correctaEsLaIntermedia, medirPistas, UMBRALES_PISTAS } from '../contenido/pistas';
+import { medirAtajos, correctaEsLaIntermedia, medirPistas, UMBRALES_PISTAS } from '../contenido/pistas';
 
 /** Una pregunta de ejemplo: cada opción es un texto de `largos[i]` letras; la clave es `clave`. */
 function pregunta(largos: number[], clave: string) {
@@ -91,5 +91,15 @@ describe('medirPistas', () => {
       mediaLargoRelativo: 1.15,
       repartoClaveMax: 0.5,
     });
+  });
+});
+
+describe('medirAtajos', () => {
+  it('cuenta los aciertos del truco solo entre las preguntas que lo declaran', () => {
+    const declaradas = Array.from({ length: 15 }, (_, i) => ({ clave: 'a', atajos: { amable: i < 5 ? 'a' : 'b' } }));
+    const medida = medirAtajos([...declaradas, { clave: 'a' }]);
+    expect(medida.amable).toMatchObject({ declaradas: 15, aciertos: 5 });
+    expect(medida.amable.proporcion).toBeCloseTo(1 / 3);
+    expect(medida.precisa).toEqual({ declaradas: 0, aciertos: 0, proporcion: 0 });
   });
 });

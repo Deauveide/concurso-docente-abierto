@@ -1,0 +1,24 @@
+titulo: "Reunir a los tres para oírlos"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-01
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [urbano]
+caso: competencias-blandas/cinco-mil-pesos-cada-viernes
+leccion: aprende/competencias-blandas/convivencia-escolar
+dificultad: 3
+atajos: { amable: b, precisa: a }
+enunciado: "El coordinador quiere sentar hoy mismo a Mateo y a los dos estudiantes de 9.° para oír las versiones de los tres. ¿Qué es lo más adecuado que puede proponerle la profesora Liliana?"
+opciones:
+  - id: a
+    texto: "Hacer la reunión con un mediador y levantar un acta con las tres versiones, el total del dinero entregado y la fecha en que lo van a devolver."
+    justificacion: "Un acta detallada no corrige el camino. Reunir a las partes y mediar es el protocolo del tipo I (Decreto 1075 de 2015, art. 2.3.5.4.2.8, num. 1). En el tipo III, lo inmediato es informar a los acudientes de todos los involucrados y poner la situación en conocimiento de la Policía Nacional (art. 2.3.5.4.2.10, nums. 2 y 3). Sentar a Mateo frente a quienes lo amenazan también lo expone a represalias."
+  - id: b
+    texto: "Cuidar a Mateo de ese encuentro: avisar hoy a las familias de los tres y que el rector informe a la Policía."
+    justificacion: "El protocolo tipo III pide informar de manera inmediata a los acudientes de todos los estudiantes involucrados (Decreto 1075 de 2015, art. 2.3.5.4.2.10, num. 2), y que el presidente del comité ponga la situación en conocimiento de la Policía Nacional de manera inmediata y por el medio más expedito (num. 3). No incluye reunir a las partes: ese paso está en los protocolos de los tipos I y II (arts. 2.3.5.4.2.8, num. 1, y 2.3.5.4.2.9, num. 5)."
+  - id: c
+    texto: "Aplazar la reunión hasta que el comité sesione y decida si el caso amerita avisar a las familias y a la Policía."
+    justificacion: "Acierta en no reunirlos hoy, pero deja el aviso en espera. El presidente del comité informa a la Policía «de manera inmediata y por el medio más expedito» (Decreto 1075 de 2015, art. 2.3.5.4.2.10, num. 3). La citación del comité se hace además de ese aviso (num. 4): no es una condición para darlo."
+clave: b

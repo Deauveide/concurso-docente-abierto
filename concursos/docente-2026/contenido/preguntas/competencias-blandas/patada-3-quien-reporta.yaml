@@ -1,0 +1,24 @@
+titulo: "Quién informa al comité y reporta el caso"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015, ley-1620-2013]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-01
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [rural]
+caso: competencias-blandas/la-patada-en-el-partido
+leccion: aprende/competencias-blandas/convivencia-escolar
+dificultad: 3
+atajos: { amable: b, precisa: a }
+enunciado: "El colegio atiende la patada como situación tipo II. Según ese protocolo, ¿a quién le corresponde informar a los demás integrantes del comité y reportar el caso al Sistema de Información Unificado de Convivencia Escolar?"
+opciones:
+  - id: a
+    texto: "A la profesora Marcela, como testigo directa: es quien puede precisar la hora, el lugar, los nombres y lo que hizo cada uno."
+    justificacion: "A la docente le corresponde identificar y reportar el caso dentro del colegio y hacerle seguimiento (Ley 1620 de 2013, art. 19, num. 1). Lo que vio es valioso, pero el protocolo tipo II le asigna al presidente del comité las dos tareas por las que se pregunta: informar a los demás integrantes y reportar al sistema (Decreto 1075 de 2015, art. 2.3.5.4.2.9, nums. 7 y 9)."
+  - id: b
+    texto: "Al docente orientador, porque acompaña a los dos estudiantes y a sus familias y puede contar lo ocurrido con más tacto."
+    justificacion: "Orientación integra el comité (Ley 1620 de 2013, art. 12) y también documenta y registra en el sistema los casos de acoso o violencia escolar (art. 32, num. 2). Pero la pregunta es por las dos tareas que fija el protocolo tipo II, y el decreto se las asigna al presidente del comité (Decreto 1075 de 2015, art. 2.3.5.4.2.9, nums. 7 y 9)."
+  - id: c
+    texto: "Al rector, porque preside el comité escolar de convivencia y el protocolo le asigna las dos tareas a quien lo preside."
+    justificacion: "El presidente del comité informa a los demás integrantes sobre la situación y las medidas adoptadas (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 7) y reporta la información del caso al aplicativo del sistema (num. 9). Ese presidente es el rector (Ley 1620 de 2013, art. 12)."
+clave: c

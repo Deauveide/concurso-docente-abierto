@@ -1,0 +1,24 @@
+titulo: "Un acuerdo hoy mismo"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-01
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [rural]
+caso: competencias-blandas/la-patada-en-el-partido
+leccion: aprende/competencias-blandas/convivencia-escolar
+dificultad: 3
+atajos: { amable: a, precisa: c }
+enunciado: "Un colega le propone a la profesora Marcela: «Que dos mediadores los sienten hoy, firmen un acuerdo y cerramos el caso». ¿Qué es lo más adecuado que puede hacer ella?"
+opciones:
+  - id: a
+    texto: "Valorar la intención de reconciliarlos, pero hacer que hoy se avise a las dos familias y que el comité acompañe a Julián y a Andrés en la reparación."
+    justificacion: "Reparar y reconciliar también son parte del tipo II, pero dentro de su protocolo: se informa de manera inmediata a los acudientes de todos los estudiantes involucrados (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 4), se determinan las acciones restaurativas (num. 6), y el comité analiza el caso y hace seguimiento (num. 7). La norma prevé a los mediadores en el manejo de las situaciones tipo I (art. 2.3.5.4.2.8, parágrafo)."
+  - id: b
+    texto: "Aceptar la propuesta y avisarle hoy solo a la familia de Andrés, porque él fue el lesionado."
+    justificacion: "Avisar a una sola familia deja el paso incompleto: se informa a los padres, madres o acudientes «de todos los estudiantes involucrados» (Decreto 1075 de 2015, art. 2.3.5.4.2.9, num. 4), y eso incluye a la familia de Julián. Además, el acuerdo entre los dos no reemplaza el análisis y el seguimiento del comité (num. 7)."
+  - id: c
+    texto: "Aceptar la propuesta si el acuerdo queda por escrito, con la firma de los dos, los compromisos de cada uno y una fecha para revisarlos en quince días."
+    justificacion: "Describe un buen cierre para una situación tipo I: solución con constancia y seguimiento de los compromisos (Decreto 1075 de 2015, art. 2.3.5.4.2.8, nums. 2 y 3). Pero hubo daño al cuerpo, así que es tipo II (art. 2.3.5.4.2.6, num. 2, lit. b), y un acuerdo firmado, por completo que sea, no reemplaza el aviso inmediato a las familias ni el análisis del comité (art. 2.3.5.4.2.9, nums. 4 y 7)."
+clave: a

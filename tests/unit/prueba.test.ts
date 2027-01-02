@@ -122,6 +122,15 @@ describe('calificarPrueba por eje', () => {
     );
   });
 
+  it('el eje lleva la lección que explica sus falladas y sin responder; con todo bien, ninguna', () => {
+    const leccion = { id: 'aprende/pedagogico/evaluar', titulo: 'Evaluar' };
+    const dos = ['e1', 'e2'].map((id) => ({ ...conEjes(pe[0], id, evaluacion), leccion }));
+    const bien = { e1: pe[0].clave, e2: pe[0].clave };
+    expect(calificarPrueba(dos, bien, null).porEje[0].leccion).toBeNull();
+    expect(calificarPrueba(dos, { e1: pe[0].clave, e2: 'z' }, null).porEje[0].leccion).toEqual(leccion);
+    expect(calificarPrueba(dos, {}, null).porEje[0].leccion).toEqual(leccion);
+  });
+
   it('2/3 no es menor que el umbral', () => {
     const tresDeEvaluacionDosBien = [
       conEjes(pe[0], 'e1', evaluacion),

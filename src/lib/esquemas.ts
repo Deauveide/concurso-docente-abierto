@@ -61,6 +61,15 @@ export const esquemaOpcion = z.object({
   justificacion: z.string().min(20),
 });
 
+/**
+ * Qué opción elegiría quien no sabe y usa un truco: la que suena más amable o la que suena más precisa.
+ * Lo declara quien escribe la pregunta, para medir que el truco no acierte; no llega al navegador.
+ */
+const esquemaAtajos = z.strictObject({
+  amable: z.enum(LETRAS).optional(),
+  precisa: z.enum(LETRAS).optional(),
+});
+
 type DeclaracionPaquete = Pick<Paquete, 'componentes' | 'otrosComponentes' | 'contextos' | 'areas'>;
 
 /**
@@ -110,6 +119,8 @@ export function crearEsquemas<const P extends DeclaracionPaquete>(p: P) {
     verificado_en: z.coerce.date().optional(),
     licencia: z.literal('CC-BY-SA-4.0').default('CC-BY-SA-4.0'),
   };
+  /** Id de la lección que explica la pieza, como `aprende/<componente>/<slug>`. */
+  const leccion = z.string().optional();
 
   const esquemaLeccion = z.object({
     ...camposPieza,
@@ -136,6 +147,8 @@ export function crearEsquemas<const P extends DeclaracionPaquete>(p: P) {
     opciones: z.array(esquemaOpcion).min(3).max(4),
     clave: z.enum(LETRAS),
     dificultad: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+    leccion,
+    atajos: esquemaAtajos.optional(),
   }).superRefine(exigirArea);
 
   const esquemaCaso = z.object({
@@ -151,6 +164,7 @@ export function crearEsquemas<const P extends DeclaracionPaquete>(p: P) {
       componente: practica,
       anverso: z.string().min(3),
       reverso: z.string().min(3),
+      leccion,
     })
     .omit({ titulo: true })
     .superRefine(exigirArea);

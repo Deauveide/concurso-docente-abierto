@@ -7,7 +7,9 @@ elaborado_con: ia
 ejes: [ciudadania]
 contextos: [rural, etnico-afro]
 caso: competencias-blandas/el-apodo-en-el-descanso
+leccion: aprende/competencias-blandas/convivencia-escolar
 dificultad: 3
+atajos: { amable: a, precisa: c }
 enunciado: "Cuando el caso llega al comité como situación tipo II, la profesora Nelly repasa los protocolos del Decreto 1075 de 2015. ¿Cuál de estas actuaciones está entre los pasos mínimos del protocolo tipo II, pero no entre los del protocolo tipo I?"
 opciones:
   - id: a

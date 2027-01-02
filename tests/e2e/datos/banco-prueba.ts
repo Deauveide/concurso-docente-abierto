@@ -52,6 +52,7 @@ export const BANCO_PRUEBA: BancoComponente = {
       dificultad: 1,
       ejes: ['lectura-critica'],
       contextos: ['rural'],
+      leccion: null,
       fuentes: [{ titulo: 'Anexo Técnico 2026', url: 'https://cnsc.gov.co' }],
       procedencia: {
         estado: 'verificado-contra-fuente',
@@ -89,6 +90,7 @@ export const BANCO_PRUEBA: BancoComponente = {
       dificultad: 2,
       ejes: ['lectura-critica'],
       contextos: ['rural'],
+      leccion: null,
       fuentes: [{ titulo: 'Anexo Técnico 2026', url: 'https://cnsc.gov.co' }],
       procedencia: {
         estado: 'borrador',
@@ -126,6 +128,7 @@ export const BANCO_PRUEBA: BancoComponente = {
       dificultad: 3,
       ejes: ['lectura-critica'],
       contextos: ['urbano'],
+      leccion: null,
       fuentes: [{ titulo: 'Anexo Técnico 2026', url: 'https://cnsc.gov.co' }],
       procedencia: {
         estado: 'verificado-contra-fuente',
@@ -142,6 +145,7 @@ export const TARJETAS_PRUEBA: TarjetaPublica[] = [
     componente: 'lectura-critica',
     anverso: '¿Qué evalúa la dimensión crítica en lectura?',
     reverso: 'La capacidad de tomar postura argumentada frente al texto y valorar su validez.',
+    leccion: null,
     fuentes: [{ titulo: 'Guía ICFES', url: 'https://icfes.gov.co' }],
     procedencia: {
       estado: 'verificado-contra-fuente',
@@ -154,6 +158,7 @@ export const TARJETAS_PRUEBA: TarjetaPublica[] = [
     componente: 'pedagogico',
     anverso: '¿Cuál es el objeto del Decreto 1290 de 2009?',
     reverso: 'Reglamentar la evaluación del aprendizaje y la promoción de los estudiantes de educación básica y media.',
+    leccion: null,
     fuentes: [{ titulo: 'Decreto 1290', url: 'https://mineducacion.gov.co' }],
     procedencia: {
       estado: 'verificado-contra-fuente',
@@ -166,6 +171,7 @@ export const TARJETAS_PRUEBA: TarjetaPublica[] = [
     componente: 'pedagogico',
     anverso: '¿Qué es el PIAR según el Decreto 1421 de 2017?',
     reverso: 'El Plan Individual de Ajustes Razonables para garantizar la inclusión y el aprendizaje de estudiantes con discapacidad.',
+    leccion: null,
     fuentes: [{ titulo: 'Decreto 1421', url: 'https://mineducacion.gov.co' }],
     procedencia: {
       estado: 'verificado-contra-fuente',

@@ -164,6 +164,30 @@ test.describe('diagnóstico y simulacro', () => {
     await sinViolaciones(page);
   });
 
+  test('lo fallado lleva a la lección de su tema, y sin lección a «qué evalúa»', async ({ page }) => {
+    const leccion = { id: 'aprende/competencias-blandas/liderar', titulo: 'Liderar' };
+    await usarBancoDePrueba(page, (b) =>
+      b.componente === 'competencias-blandas' ? { ...b, preguntas: b.preguntas.map((p) => ({ ...p, leccion })) } : b
+    );
+    await abrir(page, './entrenar/diagnostico/');
+    await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();
+    await page.getByRole('button', { name: 'Terminar y calificar' }).click();
+    await page.getByRole('button', { name: 'Sí, terminar ahora' }).click();
+
+    const porEje = page.getByRole('table', { name: 'Resultado por eje' });
+    await expect(porEje.getByRole('link', { name: /Repasa este eje.*Liderazgo/ })).toHaveAttribute(
+      'href',
+      /\/aprende\/competencias-blandas\/liderar\/$/
+    );
+    await expect(porEje.getByRole('link', { name: /Repasa este eje.*Lectura crítica/ })).toHaveAttribute(
+      'href',
+      /\/aprende\/lectura-critica\/que-evalua\/$/
+    );
+    const error = page.locator('li[data-error^="competencias-blandas/"]').first();
+    await error.locator('summary').first().click();
+    await expect(error.getByRole('link', { name: 'Aprende este tema: Liderar' })).toBeVisible();
+  });
+
   test('la procedencia sale una vez si el caso y la pregunta tienen la misma', async ({ page }) => {
     await abrir(page, './entrenar/diagnostico/');
     await page.getByRole('button', { name: 'Empezar el diagnóstico' }).click();

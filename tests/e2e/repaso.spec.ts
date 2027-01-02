@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { usarBancoDePrueba } from './ayudas';
+import { TARJETAS_PRUEBA } from './datos/banco-prueba';
 
 test.describe('repaso de tarjetas', () => {
   test.use({ serviceWorkers: 'block' });
@@ -21,6 +22,18 @@ test.describe('repaso de tarjetas', () => {
     await expect(page.getByText('¿Qué tan bien lo recordaste?')).toBeVisible();
     await page.getByRole('button', { name: 'Bien' }).click();
     await expect(page.getByRole('status').filter({ hasText: 'Te quedan 2 tarjetas' })).toBeVisible();
+  });
+
+  test('la respuesta de una tarjeta enlaza la lección de su tema', async ({ page }) => {
+    const leccion = { id: 'aprende/lectura-critica/inferir', titulo: 'Inferir' };
+    await page.route('**/entrenar/tarjetas.json', (route) =>
+      route.fulfill({ json: TARJETAS_PRUEBA.map((t) => ({ ...t, leccion })) })
+    );
+    await abrir(page);
+    const enlaceTema = page.getByRole('link', { name: 'Aprende este tema: Inferir' });
+    await expect(enlaceTema).toHaveCount(0);
+    await page.getByRole('button', { name: 'Mostrar respuesta' }).click();
+    await expect(enlaceTema).toHaveAttribute('href', /\/aprende\/lectura-critica\/inferir\/$/);
   });
 
   test('doble toque en Bien cuenta un solo repaso', async ({ page }) => {

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { JSX } from 'preact';
-import { cargarTarjetas, type BancoComponente } from '../lib/banco';
+import { cargarTarjetas, type BancoComponente, type LeccionPublica } from '../lib/banco';
 import { COMPONENTES_PRACTICA, type ComponentePractica } from '../lib/esquemas';
 import { nombreComponente } from '../lib/nombres';
 import {
@@ -14,7 +14,8 @@ import { calcularDominio, calcularDominioPorEje, porcentajeDiagnostico } from '.
 import { sugerirPlan, textoCuentaRegresiva, type EjePorRepasar } from '../lib/plan';
 import { calcularRitmo, textoRitmo } from '../lib/ritmo';
 import { fechaColombia } from '../lib/fechas';
-import { calcularMemoria } from '../lib/memoria';
+import { leccionDeFalladas } from '../lib/lecciones';
+import { calcularMemoria, memoriaDe } from '../lib/memoria';
 import { contarErrores } from '../lib/ronda';
 import { textoPorCorregir } from '../lib/textos';
 import { DURACION_MAXIMA_MS } from '../lib/tiempo';
@@ -32,6 +33,7 @@ import {
   UMBRAL_REPASO_EJE,
 } from '@concurso/entrenamiento';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
+import { EnlaceLeccion } from './partes/EnlaceLeccion';
 import { almacenLocal, cargarBancos } from './Prueba';
 import { borrarSesiones } from '../lib/sesion-prueba';
 import { crearRespaldo, leerRespaldo, restaurarLocal } from '../lib/respaldo-progreso';
@@ -112,31 +114,41 @@ export function MiRuta(): JSX.Element {
     [intentos, diagnosticos]
   );
   const ritmo = useMemo(() => calcularRitmo(intentos), [intentos]);
+  const memoria = useMemo(() => (carga ? calcularMemoria(intentos, carga.hoy) : null), [intentos, carga]);
   const errores = useMemo(() => {
-    if (!carga) return 0;
-    const cuenta = contarErrores(carga.bancos, calcularMemoria(intentos, carga.hoy));
+    if (!carga || !memoria) return 0;
+    const cuenta = contarErrores(carga.bancos, memoria);
     return COMPONENTES_PRACTICA.reduce((n, c) => n + cuenta[c], 0);
-  }, [intentos, carga]);
+  }, [memoria, carga]);
   const { ejesPorRepasar, ejesConDatos } = useMemo(() => {
-    const lista: (EjePorRepasar & { porcentaje: number; aciertos: number; preguntas: number })[] = [];
+    const lista: (EjePorRepasar & {
+      porcentaje: number;
+      aciertos: number;
+      preguntas: number;
+      leccion: LeccionPublica | null;
+    })[] = [];
     let conDatos = 0;
-    if (!carga) return { ejesPorRepasar: lista, ejesConDatos: conDatos };
+    if (!carga || !memoria) return { ejesPorRepasar: lista, ejesConDatos: conDatos };
     const porEje = calcularDominioPorEje(intentos, carga.ejesDePregunta);
     const umbral = Math.round(UMBRAL_REPASO_EJE * 100);
     for (const c of COMPONENTES_PRACTICA) {
+      const falladas = (carga.bancos.find((b) => b.componente === c)?.preguntas ?? []).filter(
+        (p) => memoriaDe(memoria, p.id).estado === 'fallada'
+      );
       for (const eje of EJES_REFERENCIA.porComponente[c]) {
         const d = porEje[`${c}/${eje.id}`];
         if (d.estado !== 'con-datos') continue;
         conDatos++;
         if (d.porcentaje < umbral) {
           const { porcentaje, aciertos, preguntas } = d;
-          lista.push({ componente: c, id: eje.id, nombre: eje.nombre, porcentaje, aciertos, preguntas });
+          const leccion = leccionDeFalladas(falladas.filter((p) => p.ejes.includes(eje.id)));
+          lista.push({ componente: c, id: eje.id, nombre: eje.nombre, porcentaje, aciertos, preguntas, leccion });
         }
       }
     }
     lista.sort((a, b) => a.porcentaje - b.porcentaje);
     return { ejesPorRepasar: lista, ejesConDatos: conDatos };
-  }, [intentos, carga]);
+  }, [intentos, carga, memoria]);
 
   function guardarCopia() {
     if (!carga) return;
@@ -309,6 +321,7 @@ export function MiRuta(): JSX.Element {
                   </a>
                   : {e.aciertos} de {e.preguntas}{' '}
                   <span class="valor-dominio">({nombreComponente(e.componente, AREA_ACTIVA)})</span>
+                  <EnlaceLeccion leccion={e.leccion} />
                 </li>
               ))}
             </ul>

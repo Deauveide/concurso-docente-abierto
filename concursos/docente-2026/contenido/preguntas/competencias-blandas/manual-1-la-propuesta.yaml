@@ -8,6 +8,7 @@ ejes: [ciudadania]
 contextos: [urbano, frontera, migracion]
 caso: competencias-blandas/una-propuesta-para-el-manual
 dificultad: 1
+atajos: { amable: c, precisa: a }
 enunciado: "¿Cuál es la mejor respuesta de la profesora Marisol a la petición de sus estudiantes?"
 opciones:
   - id: a

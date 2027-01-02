@@ -8,6 +8,7 @@ ejes: [etica, ciudadania]
 contextos: [urbano, frontera, migracion]
 caso: competencias-blandas/una-propuesta-para-el-manual
 dificultad: 3
+atajos: { amable: b, precisa: a }
 enunciado: "Al revisar la propuesta con la profesora, el grupo le agrega una medida: publicar en la cartelera del colegio los nombres de quienes se burlen de un compañero por su nacionalidad. ¿Qué debe hacer la profesora Marisol?"
 opciones:
   - id: a

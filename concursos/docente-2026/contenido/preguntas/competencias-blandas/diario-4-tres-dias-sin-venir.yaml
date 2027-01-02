@@ -8,6 +8,7 @@ ejes: [ciudadania]
 contextos: [urbano]
 caso: competencias-blandas/el-diario-de-yuliana
 dificultad: 2
+atajos: { amable: a, precisa: b }
 enunciado: "Una semana después del reporte, Yuliana falta tres días seguidos al colegio y no responde los mensajes del grupo del curso. ¿Qué es lo más adecuado que puede hacer Wilson?"
 opciones:
   - id: a

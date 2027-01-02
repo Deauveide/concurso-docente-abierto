@@ -8,6 +8,7 @@ ejes: [etica]
 contextos: [urbano, discapacidad-inclusion]
 caso: competencias-blandas/los-equipos-de-la-clase
 dificultad: 2
+atajos: { amable: c, precisa: b }
 enunciado: "Como prevé el protocolo, el colegio informó a las familias de todos los estudiantes involucrados. Días después, la mamá de Samuel busca a la profesora y le pide los nombres de los compañeros y los teléfonos de sus familias para hablar directamente con ellas. ¿Qué debe responder la profesora?"
 opciones:
   - id: a

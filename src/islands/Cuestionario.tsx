@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { JSX } from 'preact';
 import { ordenOpciones, type BancoComponente, type PreguntaPublica } from '../lib/banco';
 import { crearAzar, semillaNueva } from '../lib/azar';
@@ -168,7 +168,9 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
     };
   }, []);
 
-  useEffect(() => {
+  // De diseño: así corre apenas se pinta este cambio. Con `useEffect`, el de un cambio anterior aún sin correr
+  // podía gastar el destino antes de que existiera.
+  useLayoutEffect(() => {
     const destino = enfocar.current;
     enfocar.current = null;
     if (destino === 'encabezado') encabezadoRef.current?.focus();

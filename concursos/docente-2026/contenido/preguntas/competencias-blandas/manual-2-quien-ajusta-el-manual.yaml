@@ -8,6 +8,7 @@ ejes: [ciudadania]
 contextos: [urbano, frontera, migracion]
 caso: competencias-blandas/una-propuesta-para-el-manual
 dificultad: 2
+atajos: { amable: a, precisa: c }
 enunciado: "Génesis pregunta quién decide al final si la propuesta queda en el manual. Según el Decreto 1075 de 2015, ¿qué instancia adopta el manual de convivencia del colegio?"
 opciones:
   - id: a
