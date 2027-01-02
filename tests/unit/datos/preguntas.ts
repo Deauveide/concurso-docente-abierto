@@ -22,6 +22,7 @@ export function crearPregunta(
     dificultad: 1,
     ejes: [],
     contextos,
+    leccion: null,
     fuentes: [],
     procedencia: { estado: 'borrador', elaborado_con: 'ia', verificado_en: null },
   };

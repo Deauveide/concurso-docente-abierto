@@ -158,6 +158,7 @@ const entradas: EntradasBanco = {
       } as Caso,
     },
   ],
+  lecciones: [{ id: 'aprende/lectura-critica/inferir', data: { titulo: 'Inferir' } }],
   fuentes: [
     {
       id: 'f1',
@@ -222,6 +223,58 @@ describe('construcción del banco de preguntas', () => {
     ).toThrow('cita la fuente inexistente');
   });
 
+  describe('la lección que explica la pieza', () => {
+    const LECCION = 'aprende/lectura-critica/inferir';
+    const conDatos = (datos: Partial<Pregunta>): EntradasBanco => ({
+      ...entradas,
+      preguntas: entradas.preguntas.map((p) =>
+        p.id === 'lectura-critica/rio-1' ? { ...p, data: { ...p.data, ...datos } as Pregunta } : p
+      ),
+    });
+    const tarjeta = (leccion?: string): { id: string; data: Tarjeta }[] => [
+      {
+        id: 'lectura-critica/t1',
+        data: {
+          componente: 'lectura-critica',
+          area: 'comun',
+          anverso: 'Pregunta',
+          reverso: 'Respuesta',
+          leccion,
+          ejes: [],
+          contextos: [],
+          fuentes: ['f1'],
+          estado: 'borrador',
+          elaborado_con: 'ia',
+          licencia: 'CC-BY-SA-4.0',
+        },
+      },
+    ];
+
+    it('viaja con su id y su título, y es null si no se declara', () => {
+      const [rio1, rio2] = construirBanco('lectura-critica', null, conDatos({ leccion: LECCION })).preguntas;
+      expect(rio1.leccion).toEqual({ id: LECCION, titulo: 'Inferir' });
+      expect(rio2.leccion).toBeNull();
+      expect(construirTarjetas(tarjeta(LECCION), entradas.fuentes, entradas.lecciones, null)[0].leccion).toEqual({
+        id: LECCION,
+        titulo: 'Inferir',
+      });
+    });
+
+    it('si no existe, falla y dice cuál', () => {
+      expect(() => construirBanco('lectura-critica', null, conDatos({ leccion: 'aprende/x/y' }))).toThrow(
+        'La pieza lectura-critica/rio-1 cita la lección inexistente "aprende/x/y"'
+      );
+      expect(() => construirTarjetas(tarjeta('aprende/x/y'), entradas.fuentes, entradas.lecciones, null)).toThrow(
+        'La pieza lectura-critica/t1 cita la lección inexistente "aprende/x/y"'
+      );
+    });
+
+    it('los atajos que declara quien escribe no salen en el banco público', () => {
+      const banco = construirBanco('lectura-critica', null, conDatos({ atajos: { amable: 'b', precisa: 'a' } }));
+      expect(JSON.stringify(banco)).not.toContain('atajos');
+    });
+  });
+
   it('divide textos en párrafos limpiando espacios', () => {
     expect(parrafos('Uno.\n\n  Dos.\nsigue.\n\n\n')).toEqual(['Uno.', 'Dos.\nsigue.']);
   });
@@ -249,8 +302,9 @@ describe('construcción del banco de preguntas', () => {
         },
       },
     ];
-    const resultado = construirTarjetas(tarjetas, entradas.fuentes, 'lengua-castellana');
+    const resultado = construirTarjetas(tarjetas, entradas.fuentes, entradas.lecciones, 'lengua-castellana');
     expect(resultado).toHaveLength(1);
+    expect(resultado[0].leccion).toBeNull();
     expect(resultado[0].id).toBe('pedagogico/t1');
     expect(resultado[0].fuentes[0].titulo).toBe('Fuente Oficial');
   });

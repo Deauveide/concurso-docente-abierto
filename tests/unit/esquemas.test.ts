@@ -84,6 +84,17 @@ describe('esquemas de contenido', () => {
     }
   });
 
+  it('una pregunta puede declarar su lección y sus atajos; los atajos solo llevan trucos y letras conocidos', () => {
+    const leccion = 'aprende/lectura-critica/inferir';
+    const con = (extra: object) => esquemaPregunta.safeParse({ ...preguntaBase, ...extra });
+    expect(con({ leccion, atajos: { amable: 'b', precisa: 'a' } }).data).toMatchObject({
+      leccion,
+      atajos: { amable: 'b', precisa: 'a' },
+    });
+    expect(con({ atajos: { amable: 'z' } }).success).toBe(false);
+    expect(con({ atajos: { otra: 'a' } }).success).toBe(false);
+  });
+
   it('valida esquemas de pregunta, caso y tarjeta', () => {
     expect(esquemaPregunta.safeParse(preguntaBase).success).toBe(true);
     expect(

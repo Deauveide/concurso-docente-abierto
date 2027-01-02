@@ -17,6 +17,13 @@ export interface FuentePublica {
   url: string;
 }
 
+/** La lección que explica una pregunta o una tarjeta. */
+export interface LeccionPublica {
+  /** Como `aprende/<componente>/<slug>`: también es su ruta. */
+  id: string;
+  titulo: string;
+}
+
 export interface ProcedenciaPublica {
   estado: Estado;
   elaborado_con: ElaboradoCon;
@@ -41,6 +48,7 @@ export interface PreguntaPublica {
   /** Ids de `EJES_REFERENCIA.porComponente[componente]`. */
   ejes: string[];
   contextos: Contexto[];
+  leccion: LeccionPublica | null;
   fuentes: FuentePublica[];
   procedencia: ProcedenciaPublica;
 }
@@ -68,6 +76,7 @@ export interface TarjetaPublica {
   componente: ComponentePractica;
   anverso: string;
   reverso: string;
+  leccion: LeccionPublica | null;
   fuentes: FuentePublica[];
   procedencia: ProcedenciaPublica;
 }
@@ -76,6 +85,18 @@ export interface EntradasBanco {
   preguntas: { id: string; data: Pregunta }[];
   casos: { id: string; data: Caso }[];
   fuentes: { id: string; data: Fuente }[];
+  lecciones: { id: string; data: { titulo: string } }[];
+}
+
+function resolverLeccion(
+  leccion: string | undefined,
+  lecciones: EntradasBanco['lecciones'],
+  piezaId: string
+): LeccionPublica | null {
+  if (leccion === undefined) return null;
+  const l = lecciones.find((x) => x.id === leccion);
+  if (!l) throw new Error(`La pieza ${piezaId} cita la lección inexistente "${leccion}"`);
+  return { id: l.id, titulo: l.data.titulo };
 }
 
 export function parrafos(texto: string): string[] {
@@ -165,6 +186,7 @@ export function construirBanco(
       dificultad: p.data.dificultad,
       ejes: p.data.ejes ?? [],
       contextos: p.data.contextos ?? [],
+      leccion: resolverLeccion(p.data.leccion, e.lecciones, p.id),
       fuentes: resolverFuentes(p.data.fuentes, p.id),
       procedencia: resolverProcedencia(p.data),
     };
@@ -181,6 +203,7 @@ export function construirBanco(
 export function construirTarjetas(
   tarjetas: { id: string; data: Tarjeta }[],
   fuentes: EntradasBanco['fuentes'],
+  lecciones: EntradasBanco['lecciones'],
   area: string | null
 ): TarjetaPublica[] {
   const fuentesMap = new Map(fuentes.map((f) => [f.id, f.data]));
@@ -209,6 +232,7 @@ export function construirTarjetas(
         componente: t.data.componente,
         anverso: t.data.anverso,
         reverso: t.data.reverso,
+        leccion: resolverLeccion(t.data.leccion, lecciones, t.id),
         fuentes: fuentesPublicas,
         procedencia: {
           estado: t.data.estado,

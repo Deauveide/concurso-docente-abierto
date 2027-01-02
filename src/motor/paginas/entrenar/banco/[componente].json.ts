@@ -15,11 +15,13 @@ export const GET: APIRoute = async ({ params }) => {
   const preguntas = await getCollection('preguntas');
   const casos = await getCollection('casos');
   const fuentes = await getCollection('fuentes');
+  const lecciones = await getCollection('lecciones');
 
   const banco = construirBanco(componente, AREA_ACTIVA, {
     preguntas,
     casos,
     fuentes,
+    lecciones,
   });
 
   return new Response(JSON.stringify(banco), {
