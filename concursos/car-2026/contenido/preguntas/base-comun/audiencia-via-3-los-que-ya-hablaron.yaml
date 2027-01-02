@@ -1,0 +1,23 @@
+titulo: "Los que ya hablaron"
+componente: base-comun
+fuentes: [decreto-1076-2015, ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [periurbano]
+caso: base-comun/la-audiencia-de-la-via
+dificultad: 2
+atajos: { amable: b, precisa: c }
+enunciado: "La empresa sostiene que los vecinos que hablaron en la audiencia ya no pueden intervenir en el trámite. ¿Es cierto?"
+opciones:
+  - id: a
+    texto: "Sí: la audiencia reemplaza las demás formas de participar en ese trámite."
+    justificacion: "Es al contrario: la audiencia «no agota el derecho de los ciudadanos a participar mediante otros instrumentos» en la misma actuación (Decreto 1076 de 2015, art. 2.2.2.4.1.2)."
+  - id: b
+    texto: "No: pueden seguir interviniendo, sin demostrar un interés jurídico."
+    justificacion: "La audiencia no agota su derecho a participar por otros medios (Decreto 1076 de 2015, art. 2.2.2.4.1.2), y cualquier persona puede intervenir en el trámite de una licencia «sin necesidad de demostrar interés jurídico alguno» (Ley 99 de 1993, art. 69)."
+  - id: c
+    texto: "No, siempre que lo hagan por medio de un abogado y aporten un documento técnico nuevo."
+    justificacion: "La conclusión es correcta, pero las condiciones son inventadas: la ley permite que intervenga cualquier persona y no pide abogado ni documentos técnicos (Ley 99 de 1993, art. 69)."
+clave: b

@@ -84,7 +84,7 @@ const REGLAS: readonly Regla[] = [
     salvo: /\bproyectos de (planes parciales|acto|resolucion|respuesta|ley|acuerdo|norma)\w*|\bregistr\w+ en el plan de accion[^.;]*|\bprocesos contractuales de los proyectos|\btramites y proyectos\b|\bproyectos, obras\b/g,
   },
   {
-    tema: { id: 'educacion-ambiental', nombre: 'Educación ambiental y participación', eje: null },
+    tema: { id: 'educacion-ambiental', nombre: 'Educación ambiental y participación', eje: base('educacion-ambiental') },
     si: /\beducacion ambiental|\bparticipacion (ciudadana|comunitaria|social)/,
   },
   {

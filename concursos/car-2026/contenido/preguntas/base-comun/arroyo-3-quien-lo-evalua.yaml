@@ -1,0 +1,23 @@
+titulo: "Quién lo evalúa"
+componente: base-comun
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [rural]
+caso: base-comun/el-arroyo-del-colegio
+dificultad: 3
+atajos: { amable: a, precisa: a }
+enunciado: "El proyecto ya lleva varios meses. ¿Quién debe evaluarlo y cada cuánto, por lo menos?"
+opciones:
+  - id: a
+    texto: "El consejo directivo y la secretaría de educación, una vez al año, con participación de la comunidad educativa."
+    justificacion: "La evaluación se hace «por lo menos una vez al año», por los consejos directivos y las secretarías de educación, con la participación de la comunidad educativa y de las organizaciones vinculadas al proyecto (Decreto 1075 de 2015, art. 2.3.3.4.1.2.3)."
+  - id: b
+    texto: "La corporación, al terminar cada Plan de Acción Cuatrienal."
+    justificacion: "La corporación asesora, pero no evalúa estos proyectos. La norma les asigna esa tarea a los consejos directivos y a las secretarías de educación (Decreto 1075 de 2015, art. 2.3.3.4.1.2.3)."
+  - id: c
+    texto: "El Ministerio de Educación, cuando actualice los lineamientos curriculares."
+    justificacion: "Los Ministerios de Educación y de Ambiente elaboran los criterios, pero quienes evalúan son los consejos directivos y las secretarías de educación, por lo menos una vez al año (Decreto 1075 de 2015, art. 2.3.3.4.1.2.3)."
+clave: a

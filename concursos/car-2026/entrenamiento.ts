@@ -60,6 +60,7 @@ export const EJES_REFERENCIA: Entrenamiento['EJES_REFERENCIA'] = {
       { id: 'contratacion-y-supervision', nombre: 'Contratación y supervisión' },
       { id: 'peticiones-y-acto-administrativo', nombre: 'Peticiones y acto administrativo' },
       { id: 'planeacion-y-proyectos', nombre: 'Planeación y proyectos' },
+      { id: 'educacion-ambiental', nombre: 'Educación ambiental y participación' },
     ],
     'territorio-ambiente': [
       { id: 'determinantes-y-pot', nombre: 'Determinantes ambientales y POT' },

@@ -12,6 +12,7 @@ const DIR = join('concursos', 'car-2026', 'contenido', 'preguntas');
 
 interface Pregunta {
   clave: string;
+  ejes: string[];
   opciones: { id: string; texto: string; justificacion: string }[];
 }
 /** La pregunta tal como está en su YAML; `id` es `<componente>/<slug>`. */
@@ -24,6 +25,42 @@ async function sinViolaciones(page: Page) {
     nodos: v.nodes.map((n) => `${n.target.join(' ')} :: ${(n.failureSummary ?? '').split('\n').slice(0, 3).join(' | ')}`),
   }));
   expect(resumen).toEqual([]);
+}
+
+const TODAS = COMPONENTES.flatMap((componente) =>
+  readdirSync(join(DIR, componente)).map((archivo) => ({ componente, id: `${componente}/${archivo.replace(/\.yaml$/, '')}` }))
+);
+
+async function abrirMiRuta(page: Page) {
+  await page.goto(`${CAR}entrenar/`);
+  await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+}
+
+/** Guarda una respuesta de práctica por pregunta, como si se hubieran respondido ese día. */
+async function guardarRespuestas(page: Page, preguntas: typeof TODAS, correcta: boolean, instante: number) {
+  const intentos = preguntas.map(({ componente, id }) => ({
+    preguntaId: id,
+    componente,
+    opcion: correcta ? pregunta(id).clave : 'a',
+    correcta,
+    fecha: new Date(instante).toISOString().slice(0, 10),
+    instante,
+    modo: 'practica',
+  }));
+  await page.evaluate(
+    (lista) =>
+      new Promise<void>((resolve, reject) => {
+        const pedido = indexedDB.open('car-2026-progreso');
+        pedido.onerror = () => reject(pedido.error);
+        pedido.onsuccess = () => {
+          const tx = pedido.result.transaction('datos', 'readwrite');
+          tx.objectStore('datos').put(lista, 'intentos:v1');
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+      }),
+    intentos
+  );
 }
 
 async function abrirPrueba(page: Page, ruta: string) {
@@ -100,42 +137,26 @@ test.describe('entrenamiento CAR', () => {
     await sinViolaciones(page);
   });
 
-  test('con las 66 preguntas falladas, Mi ruta señala ejes', async ({ page }) => {
-    const abrirRuta = async () => {
-      await page.goto(`${CAR}entrenar/`);
-      await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
-    };
-    const intentos = COMPONENTES.flatMap((componente) =>
-      readdirSync(join(DIR, componente)).map((archivo) => ({
-        preguntaId: `${componente}/${archivo.replace(/\.yaml$/, '')}`,
-        componente,
-        opcion: 'a',
-        correcta: false,
-        fecha: '2026-11-20',
-        instante: 1_795_000_000_000,
-        modo: 'practica',
-      }))
-    );
-    expect(intentos).toHaveLength(66);
-    await abrirRuta();
-    await page.evaluate(
-      (lista) =>
-        new Promise<void>((resolve, reject) => {
-          const pedido = indexedDB.open('car-2026-progreso');
-          pedido.onerror = () => reject(pedido.error);
-          pedido.onsuccess = () => {
-            const tx = pedido.result.transaction('datos', 'readwrite');
-            tx.objectStore('datos').put(lista, 'intentos:v1');
-            tx.oncomplete = () => resolve();
-            tx.onerror = () => reject(tx.error);
-          };
-        }),
-      intentos
-    );
-    await abrirRuta();
-    await expect(page.getByRole('link', { name: 'Tienes 66 preguntas por corregir' })).toBeVisible();
+  test('con todas las preguntas falladas, Mi ruta señala ejes', async ({ page }) => {
+    await abrirMiRuta(page);
+    await guardarRespuestas(page, TODAS, false, 1_795_000_000_000);
+    await abrirMiRuta(page);
+    await expect(page.getByRole('link', { name: `Tienes ${TODAS.length} preguntas por corregir` })).toBeVisible();
     const ejes = page.getByRole('list', { name: 'Ejes por repasar' }).getByRole('listitem');
     await expect(ejes.first()).toContainText(/: 0 de \d+ \(/);
+  });
+
+  test('quien ya respondió todo lo demás recibe primero las preguntas de un tema nuevo y conserva su avance', async ({ page }) => {
+    const esDelTema = (id: string) => pregunta(id).ejes.includes('educacion-ambiental');
+    const anteriores = TODAS.filter((p) => !esDelTema(p.id));
+    await abrirMiRuta(page);
+    await guardarRespuestas(page, anteriores, true, Date.now());
+    await abrirMiRuta(page);
+    await expect(page.locator('.lista-dominio').first()).not.toContainText('Sin datos todavía');
+    await page.goto(`${CAR}entrenar/practica/base-comun/`);
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+    expect(esDelTema(id), id).toBe(true);
   });
 
   test('el progreso se guarda en el almacén del CAR y no en el docente', async ({ page }) => {

@@ -1,0 +1,23 @@
+titulo: "Que decidan ya"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [periurbano]
+caso: base-comun/la-audiencia-de-la-via
+dificultad: 3
+atajos: { amable: b, precisa: c }
+enunciado: "En la audiencia, el público le exige a la corporación que decida ahí mismo. ¿Qué corresponde?"
+opciones:
+  - id: a
+    texto: "No decidir ese día, y tener en cuenta lo que se aportó cuando se resuelva la solicitud."
+    justificacion: "En la audiencia «no se adoptarán decisiones», pero las opiniones, informaciones y documentos que se reciban «deberán tenerse en cuenta» al decidir (Decreto 1076 de 2015, art. 2.2.2.4.1.2)."
+  - id: b
+    texto: "Poner a votar a los asistentes y acoger lo que decida la mayoría."
+    justificacion: "Suena democrático, pero la audiencia sirve para informar y recibir aportes. Durante ella no se adoptan decisiones (Decreto 1076 de 2015, art. 2.2.2.4.1.2)."
+  - id: c
+    texto: "Explicar que lo dicho queda en el acta, pero que la decisión se toma solo con los estudios de la empresa."
+    justificacion: "Acierta en que no se decide ese día, pero no en lo demás: lo que aporte la comunidad debe tenerse en cuenta al decidir (Decreto 1076 de 2015, art. 2.2.2.4.1.2)."
+clave: a

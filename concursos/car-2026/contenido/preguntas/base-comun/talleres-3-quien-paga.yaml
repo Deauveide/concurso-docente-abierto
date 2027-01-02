@@ -1,0 +1,23 @@
+titulo: "Quién paga"
+componente: base-comun
+fuentes: [ley-1549-2012]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [urbano]
+caso: base-comun/los-talleres-del-humedal
+dificultad: 3
+atajos: { amable: a, precisa: c }
+enunciado: "El jefe de presupuesto opina: «Es un tema educativo: que lo pague la secretaría de educación». ¿Qué dice la ley?"
+opciones:
+  - id: a
+    texto: "Tiene razón: la corporación ayuda con sus técnicos, y los recursos los pone el sector educativo."
+    justificacion: "El apoyo técnico no basta. La ley pide que las entidades del Sistema Nacional Ambiental participen «técnica y financieramente» (Ley 1549 de 2012, art. 9), y la corporación hace parte de las que deben incorporar partidas en su presupuesto (art. 4)."
+  - id: b
+    texto: "No tiene razón: estos programas se pagan con las multas ambientales."
+    justificacion: "La ley no ata la educación ambiental a las multas: manda incorporar en los presupuestos anuales las partidas necesarias (Ley 1549 de 2012, art. 4)."
+  - id: c
+    texto: "No tiene razón: la corporación debe incluir partidas en su presupuesto anual, sin que eso libere a las demás entidades."
+    justificacion: "Las corporaciones, los municipios, los departamentos y los ministerios deben «incorporar en sus presupuestos anuales, las partidas necesarias» (Ley 1549 de 2012, art. 4). Además, las instituciones del Sistema Nacional Ambiental participan técnica y financieramente (art. 9)."
+clave: c

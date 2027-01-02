@@ -74,16 +74,16 @@ test.describe('tu empleo', () => {
     await seccion(page).getByRole('link', { name: 'Practicar los temas de este empleo' }).click();
     await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
     const marcadas = page.getByRole('group', { name: 'Componentes y ejes' }).getByRole('checkbox', { checked: true });
-    // Los dos componentes y los seis ejes con práctica: ordenamiento, riesgo, conceptos, permisos, sancionatorio y contratación.
-    await expect(marcadas).toHaveCount(8);
+    // Los dos componentes y los siete ejes: ordenamiento, riesgo, conceptos, permisos, sancionatorio, contratación y educación ambiental.
+    await expect(marcadas).toHaveCount(9);
     await expect(page.getByRole('button', { name: 'Empezar' })).toBeEnabled();
   });
 
-  test('cada tema dice de qué función sale; el que no tiene práctica lo dice', async ({ page }) => {
+  test('cada tema dice de qué función sale y lleva a su práctica', async ({ page }) => {
     await abrirConEmpleo(page, 251091);
-    const educacion = tema(page, 'Educación ambiental y participación');
-    await expect(educacion).toContainText('aún sin práctica');
-    await expect(educacion.getByRole('link')).toHaveCount(0);
+    await expect(
+      tema(page, 'Educación ambiental y participación').getByRole('link', { name: 'Practicar Educación ambiental y participación' })
+    ).toHaveAttribute('href', `${CAR}entrenar/cuestionario/?ejes=base-comun/educacion-ambiental`);
 
     const riesgo = tema(page, 'Gestión del riesgo');
     await expect(riesgo).toContainText('sin empezar');

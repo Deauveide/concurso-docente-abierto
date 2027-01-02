@@ -1,0 +1,23 @@
+titulo: "Eusebio no se inscribió"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [costero, etnico-afro]
+caso: base-comun/la-audiencia-de-abril
+dificultad: 3
+atajos: { amable: c, precisa: b }
+enunciado: "Eusebio llega el día de la audiencia sin haberse inscrito. ¿Qué puede hacer?"
+opciones:
+  - id: a
+    texto: "Nada: solo entran las autoridades y las personas inscritas."
+    justificacion: "Confunde asistir con intervenir. A la audiencia «podrá asistir cualquier persona que así lo desee» (Decreto 1076 de 2015, art. 2.2.8.6.4.7)."
+  - id: b
+    texto: "Asistir, pero no intervenir: para hablar debía inscribirse hasta cinco días hábiles antes."
+    justificacion: "Cualquiera puede asistir, pero solo intervienen las autoridades que señala la norma y las personas inscritas previamente (Decreto 1076 de 2015, art. 2.2.8.6.4.7). La inscripción se cierra cinco días hábiles antes (art. 2.2.8.6.4.5)."
+  - id: c
+    texto: "Asistir y hablar al final, si queda tiempo y el moderador se lo permite."
+    justificacion: "La norma no deja ese margen: entre los particulares, solo intervienen las personas inscritas previamente (Decreto 1076 de 2015, art. 2.2.8.6.4.7)."
+clave: b

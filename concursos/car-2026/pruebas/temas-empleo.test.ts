@@ -135,6 +135,10 @@ describe('temasDelEmpleo', () => {
     expect(r.sinTema).toBe(1);
   });
 
+  it('la educación ambiental se practica en la base común', () => {
+    expect(TEMAS_CAR.find((t) => t.id === 'educacion-ambiental')?.eje).toEqual({ componente: 'base-comun', id: 'educacion-ambiental' });
+  });
+
   it('cada tema tiene id y nombre propios, y su eje existe y tiene al menos 3 preguntas', () => {
     expect(new Set(TEMAS_CAR.map((t) => t.id)).size).toBe(TEMAS_CAR.length);
     expect(new Set(TEMAS_CAR.map((t) => t.nombre)).size).toBe(TEMAS_CAR.length);

@@ -1,0 +1,23 @@
+titulo: "El aviso"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [costero, etnico-afro]
+caso: base-comun/la-audiencia-de-abril
+dificultad: 2
+atajos: { amable: c }
+enunciado: "¿Con cuánta anticipación, por lo menos, debe expedirse el aviso que convoca a la audiencia?"
+opciones:
+  - id: a
+    texto: "Cinco días hábiles antes."
+    justificacion: "Cinco días hábiles antes de la audiencia se cierran las inscripciones para intervenir (Decreto 1076 de 2015, art. 2.2.8.6.4.5). El aviso debe salir mucho antes."
+  - id: b
+    texto: "Diez días hábiles antes."
+    justificacion: "Diez días hábiles es el tiempo que el aviso permanece fijado, no la anticipación con la que se expide (Decreto 1076 de 2015, art. 2.2.8.6.4.3)."
+  - id: c
+    texto: "Treinta días calendario antes."
+    justificacion: "El aviso se expide «por lo menos treinta (30) días calendario antes» de la audiencia (Decreto 1076 de 2015, art. 2.2.8.6.4.3). La audiencia de seguimiento sigue esas mismas reglas de convocatoria (art. 2.2.8.6.4.11, par. 2)."
+clave: c
