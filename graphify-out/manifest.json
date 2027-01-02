@@ -4152,9 +4152,9 @@
     "semantic_hash": ""
   },
   "tests/e2e-paquetes/entrenar-car.spec.ts": {
-    "mtime": 1798870852.82923,
-    "seen": 1798871701.3681574,
-    "ast_hash": "77ce40adf4bfb22fca7ffd85032c708f",
+    "mtime": 1798872288.1358683,
+    "seen": 1798874937.905319,
+    "ast_hash": "cbc87d14868379ae23257d38f0377923",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/aprende/base-comun/que-evalua.mdx": {
@@ -4848,9 +4848,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/aprende/base-comun/educacion-ambiental.mdx": {
-    "mtime": 1798871074.5116465,
-    "seen": 1798871701.384825,
-    "ast_hash": "b6d425e8d1f246ba3ade4547c4e1f108",
+    "mtime": 1798872288.1358683,
+    "seen": 1798874937.928937,
+    "ast_hash": "b0600a81375d20c3160522dff6e56aa1",
     "semantic_hash": ""
   },
   "package-lock.json": {
