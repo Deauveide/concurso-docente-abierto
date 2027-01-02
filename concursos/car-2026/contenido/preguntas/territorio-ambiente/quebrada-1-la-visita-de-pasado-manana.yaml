@@ -1,0 +1,23 @@
+titulo: "La visita de pasado mañana"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [rural]
+caso: territorio-ambiente/el-agua-de-la-vereda-de-abajo
+dificultad: 2
+atajos: { amable: a, precisa: b }
+enunciado: "El dueño pide que la visita sea pasado mañana. ¿Se puede?"
+opciones:
+  - id: a
+    texto: "Sí, si Ofelia les avisa por teléfono al dueño de la finca y al vecino."
+    justificacion: "No basta avisar a dos personas. El aviso se fija en un lugar público de la corporación y de la alcaldía o la inspección, para que pueda intervenir quien crea tener derecho (Decreto 1076 de 2015, art. 2.2.3.2.9.4)."
+  - id: b
+    texto: "No: el aviso de la visita debe fijarse por lo menos diez días antes."
+    justificacion: "Es la anticipación mínima para la visita de una concesión de aguas. El aviso dice el lugar, la fecha y el objeto de la visita (Decreto 1076 de 2015, art. 2.2.3.2.9.4)."
+  - id: c
+    texto: "Sí, y el aviso se fija después, junto con los resultados, para que la gente los conozca."
+    justificacion: "El aviso sirve para que la gente intervenga en la visita, así que va antes, con diez días de anticipación por lo menos (Decreto 1076 de 2015, art. 2.2.3.2.9.4)."
+clave: b

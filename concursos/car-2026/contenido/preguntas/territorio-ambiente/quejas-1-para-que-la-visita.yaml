@@ -1,0 +1,23 @@
+titulo: "Para qué la visita"
+componente: territorio-ambiente
+fuentes: [ley-1333-2009]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [periurbano]
+caso: territorio-ambiente/una-visita-dos-quejas
+dificultad: 1
+atajos: { amable: c, precisa: a }
+enunciado: "¿Para qué sirve la visita técnica a la orilla de la quebrada?"
+opciones:
+  - id: a
+    texto: "Para fijar la multa según los metros cuadrados rellenados."
+    justificacion: "La visita reúne pruebas; no impone sanciones. Sirve para determinar con certeza los hechos (Ley 1333 de 2009, art. 22)."
+  - id: b
+    texto: "Para establecer con certeza los hechos y completar las pruebas."
+    justificacion: "La autoridad ambiental puede hacer visitas técnicas, tomar muestras y medir para determinar con certeza los hechos y completar los elementos probatorios (Ley 1333 de 2009, art. 22)."
+  - id: c
+    texto: "Para que el dueño del lote y los vecinos lleguen a un acuerdo ahí mismo."
+    justificacion: "Un acuerdo entre vecinos puede ser bueno, pero no es el objeto de la visita, que es determinar los hechos (Ley 1333 de 2009, art. 22)."
+clave: b

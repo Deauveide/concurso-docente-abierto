@@ -1,0 +1,23 @@
+titulo: "Una medición dudosa"
+componente: territorio-ambiente
+fuentes: [ley-1437-2011]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [urbano]
+caso: territorio-ambiente/el-concepto-que-servia-de-permiso
+dificultad: 3
+atajos: { amable: b, precisa: a }
+enunciado: "Hernán no está de acuerdo con una medición del informe. ¿Qué puede hacer?"
+opciones:
+  - id: a
+    texto: "Esperar la resolución y discutir la medición en el recurso de reposición, dentro de los diez días siguientes."
+    justificacion: "No tiene que esperar. El recurso existe, pero la ley le da la oportunidad de controvertir las pruebas antes de la decisión de fondo (Ley 1437 de 2011, art. 40)."
+  - id: b
+    texto: "Controvertir la medición desde ahora, antes de que la corporación decida."
+    justificacion: "El interesado cuenta con la oportunidad de controvertir las pruebas aportadas o practicadas en la actuación, antes de que se dicte una decisión de fondo (Ley 1437 de 2011, art. 40)."
+  - id: c
+    texto: "Pedir otra medición, siempre que la acompañe del dictamen de un perito."
+    justificacion: "Hasta antes de la decisión de fondo se pueden aportar y pedir pruebas «sin requisitos especiales» (Ley 1437 de 2011, art. 40). Exigir un dictamen es inventar una condición."
+clave: b

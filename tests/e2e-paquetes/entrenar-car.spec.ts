@@ -149,18 +149,20 @@ test.describe('entrenamiento CAR', () => {
     await expect(ejes.first()).toContainText(/: 0 de \d+ \(/);
   });
 
-  test('quien ya respondió todo lo demás recibe primero las preguntas de un tema nuevo y conserva su avance', async ({ page }) => {
-    const esDelTema = (id: string) => pregunta(id).ejes.includes('educacion-ambiental');
+  for (const [componente, eje] of [['base-comun', 'educacion-ambiental'], ['territorio-ambiente', 'conceptos-tecnicos']] as const) {
+  test(`quien ya respondió todo lo demás recibe primero las preguntas de ${eje} y conserva su avance`, async ({ page }) => {
+    const esDelTema = (id: string) => pregunta(id).ejes.includes(eje);
     const anteriores = TODAS.filter((p) => !esDelTema(p.id));
     await abrirMiRuta(page);
     await guardarRespuestas(page, anteriores, true, Date.now());
     await abrirMiRuta(page);
     await expect(page.locator('.lista-dominio').first()).not.toContainText('Sin datos todavía');
-    await page.goto(`${CAR}entrenar/practica/base-comun/`);
+    await page.goto(`${CAR}entrenar/practica/${componente}/`);
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
     const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
     expect(esDelTema(id), id).toBe(true);
   });
+  }
 
   test('la lección está en Aprende, después de «qué evalúa», y deja responder tres preguntas suyas', async ({ page }) => {
     await page.goto(`${CAR}aprende/`);

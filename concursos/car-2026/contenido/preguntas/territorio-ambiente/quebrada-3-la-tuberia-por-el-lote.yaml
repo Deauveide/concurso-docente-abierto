@@ -1,0 +1,23 @@
+titulo: "La tubería por el lote del vecino"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [rural]
+caso: territorio-ambiente/el-agua-de-la-vereda-de-abajo
+dificultad: 3
+atajos: { amable: b, precisa: b }
+enunciado: "¿Qué hace Ofelia con el dato de que la tubería pasaría por el lote del vecino?"
+opciones:
+  - id: a
+    texto: "Lo deja por fuera del informe, porque es un asunto entre dos particulares."
+    justificacion: "Aunque los permisos entre vecinos se resuelvan aparte, la norma manda verificar en la visita si las obras ocuparán terrenos de otro dueño (Decreto 1076 de 2015, art. 2.2.3.2.9.5, lit. d)."
+  - id: b
+    texto: "Suspende la visita hasta que el vecino autorice el paso en un documento firmado ante notario."
+    justificacion: "La norma no pone ese requisito para hacer la visita. Pide verificar si se ocupará un terreno ajeno y las razones técnicas para hacerlo (Decreto 1076 de 2015, art. 2.2.3.2.9.5, lit. d)."
+  - id: c
+    texto: "Lo verifica en el terreno y registra las razones técnicas para ocupar ese lote."
+    justificacion: "Es uno de los puntos mínimos de la visita: si las obras van a ocupar terrenos de otro dueño y las razones técnicas para esa ocupación (Decreto 1076 de 2015, art. 2.2.3.2.9.5, lit. d)."
+clave: c

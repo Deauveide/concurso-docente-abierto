@@ -1,0 +1,23 @@
+titulo: "El acueducto que nadie mencionó"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015, ley-1437-2011]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [rural]
+caso: territorio-ambiente/el-agua-de-la-vereda-de-abajo
+dificultad: 3
+atajos: { amable: a, precisa: b }
+enunciado: "En la visita aparece un acueducto veredal que toma agua más abajo. ¿Qué debe hacer Ofelia?"
+opciones:
+  - id: a
+    texto: "Verificar si la captación puede afectarlo y dejarlo en el informe."
+    justificacion: "La visita verifica, por lo menos, si hay poblaciones que se sirven de las mismas aguas y que puedan afectarse, y también la información que dio el interesado (Decreto 1076 de 2015, art. 2.2.3.2.9.5, lits. b y g)."
+  - id: b
+    texto: "Evaluar lo que trae la solicitud y sugerirle a la vereda que presente una oposición por escrito."
+    justificacion: "No depende de que la vereda reclame. Ofelia debe verificar de oficio si hay poblaciones que usan esas aguas y pueden afectarse (Decreto 1076 de 2015, art. 2.2.3.2.9.5, lit. b)."
+  - id: c
+    texto: "Negar la concesión ahí mismo, porque la solicitud traía un dato falso."
+    justificacion: "La visita es para verificar (Decreto 1076 de 2015, art. 2.2.3.2.9.5). La decisión se toma después, con las pruebas y los informes disponibles, y debe ser motivada (Ley 1437 de 2011, art. 42)."
+clave: a

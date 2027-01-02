@@ -1,0 +1,23 @@
+titulo: "El documento del gerente"
+componente: territorio-ambiente
+fuentes: [ley-1437-2011, decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [urbano]
+caso: territorio-ambiente/el-concepto-que-servia-de-permiso
+dificultad: 3
+atajos: { amable: b, precisa: a }
+enunciado: "¿Qué valor tiene la respuesta que recibió la constructora?"
+opciones:
+  - id: a
+    texto: "Vale como autorización, porque la firmó la autoridad ambiental competente y describe la misma obra."
+    justificacion: "Responder una consulta no es autorizar. Las obras que ocupan un cauce requieren una autorización propia, en las condiciones que fije la autoridad ambiental (Decreto 1076 de 2015, art. 2.2.3.2.12.1)."
+  - id: b
+    texto: "Vale como permiso provisional, mientras completa los papeles del trámite."
+    justificacion: "Esa figura no existe en la norma citada: la ocupación del cauce requiere autorización (Decreto 1076 de 2015, art. 2.2.3.2.12.1), y un concepto que responde una consulta no la reemplaza."
+  - id: c
+    texto: "Le sirve de orientación, pero no reemplaza la autorización para ocupar el cauce."
+    justificacion: "Salvo que una ley diga otra cosa, los conceptos que responden consultas no son de obligatorio cumplimiento o ejecución (Ley 1437 de 2011, art. 28). La obra dentro del cauce sigue necesitando autorización (Decreto 1076 de 2015, art. 2.2.3.2.12.1)."
+clave: c

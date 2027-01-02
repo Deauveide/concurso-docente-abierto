@@ -1,0 +1,23 @@
+titulo: "Lo que vio y lo que le dijeron"
+componente: territorio-ambiente
+fuentes: [ley-1333-2009, decreto-815-2018]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [periurbano]
+caso: territorio-ambiente/una-visita-dos-quejas
+dificultad: 3
+atajos: { amable: b, precisa: a }
+enunciado: "Wilmer mide el relleno, pero no vio quién lo hizo. ¿Cómo debe escribirlo en el informe?"
+opciones:
+  - id: a
+    texto: "«El dueño del lote rellenó 40 metros cuadrados de la orilla, según medición y testigo»."
+    justificacion: "Presenta como probado algo que Wilmer no comprobó: quién lo hizo. La visita busca determinar los hechos «con certeza» (Ley 1333 de 2009, art. 22), y una versión todavía no lo es."
+  - id: b
+    texto: "«Hay un relleno de 40 metros cuadrados», sin contar lo que oyó, para no perjudicar a nadie."
+    justificacion: "Es cuidadoso, pero esconde un dato que otra persona necesita para seguir averiguando. La actuación debe completar los elementos probatorios (Ley 1333 de 2009, art. 22)."
+  - id: c
+    texto: "«Hay un relleno de 40 metros cuadrados. Un transeúnte lo atribuye al dueño del lote; falta verificarlo»."
+    justificacion: "Separa lo que midió de lo que le contaron y dice qué falta. Así ayuda a determinar los hechos con certeza (Ley 1333 de 2009, art. 22) y cumple con emitir conceptos claros, precisos y pertinentes, como se espera del nivel técnico (Decreto 815 de 2018, art. 2.2.4.8)."
+clave: c

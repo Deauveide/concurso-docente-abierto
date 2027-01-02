@@ -1,0 +1,23 @@
+titulo: "El samán del vecino"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [periurbano]
+caso: territorio-ambiente/una-visita-dos-quejas
+dificultad: 2
+atajos: { amable: b, precisa: c }
+enunciado: "¿Puede la corporación autorizar la tala del samán con la solicitud de Clemencia?"
+opciones:
+  - id: a
+    texto: "Todavía no: antes debe decidir la autoridad competente para ese litigio."
+    justificacion: "Cuando pide la tala alguien distinto al propietario y alega peligro por un árbol de un predio vecino, la autorización solo procede «previa decisión de autoridad competente para conocer esta clase de litigios» (Decreto 1076 de 2015, art. 2.2.1.1.9.2)."
+  - id: b
+    texto: "Sí, de inmediato, porque la seguridad de una familia está primero."
+    justificacion: "El temor es serio, pero la norma no permite autorizar la tala en el predio de otro solo con esa solicitud: exige antes la decisión de la autoridad que conoce esos litigios (Decreto 1076 de 2015, art. 2.2.1.1.9.2)."
+  - id: c
+    texto: "No, en ningún caso: solo puede pedirla el propietario, con prueba de su calidad."
+    justificacion: "Esa es la regla general, pero la misma norma prevé la solicitud de otra persona que alega daño o peligro, con una decisión previa de la autoridad competente (Decreto 1076 de 2015, art. 2.2.1.1.9.2)."
+clave: a

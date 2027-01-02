@@ -1,0 +1,23 @@
+titulo: "El lugar del informe"
+componente: territorio-ambiente
+fuentes: [ley-1437-2011, decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [conceptos-tecnicos]
+contextos: [urbano]
+caso: territorio-ambiente/el-concepto-que-servia-de-permiso
+dificultad: 2
+atajos: { precisa: b }
+enunciado: "En el trámite de Hernán, ¿qué lugar ocupa el informe técnico cuando la corporación decide?"
+opciones:
+  - id: a
+    texto: "Es una de las bases de la decisión, que debe explicar sus razones."
+    justificacion: "La decisión se toma con base en las pruebas e informes disponibles, y será motivada (Ley 1437 de 2011, art. 42)."
+  - id: b
+    texto: "Es la decisión misma: si el informe es favorable, el permiso queda otorgado desde su fecha."
+    justificacion: "El informe viene antes de la decisión. En los vertimientos, después del informe la corporación decide mediante resolución si otorga o niega el permiso (Decreto 1076 de 2015, art. 2.2.3.3.5.5, num. 6)."
+  - id: c
+    texto: "Es un documento interno, y la decisión no tiene por qué mencionarlo."
+    justificacion: "La decisión se apoya en las pruebas y los informes disponibles y debe ser motivada (Ley 1437 de 2011, art. 42). Callar el informe deja a Hernán sin saber por qué se decidió así."
+clave: a
