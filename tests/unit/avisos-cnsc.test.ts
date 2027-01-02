@@ -1,5 +1,4 @@
 import { describe, expect, it } from 'vitest';
-// @ts-expect-error El script es JavaScript sin tipos.
 import { avisosNuevos, extraerAvisos } from '../../scripts/avisos-cnsc.mjs';
 
 const aviso = (titulo: string, fecha: string) => `

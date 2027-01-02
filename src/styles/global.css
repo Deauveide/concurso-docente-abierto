@@ -267,12 +267,18 @@ th {
 .boton-orden { min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-weight: 700; color: var(--enlace); text-align: left; text-decoration: underline; cursor: pointer; }
 .boton-orden:disabled { color: var(--texto); text-decoration: none; cursor: default; }
 td.numero { text-align: right; font-variant-numeric: tabular-nums; }
-/* En el celular las cuatro columnas del resultado caben sin deslizar. */
+.detalle-entidad { display: block; font-weight: 400; font-size: 0.9em; }
+.enlaces-entidad { display: flex; flex-wrap: wrap; gap: 0 1rem; font-weight: 400; font-size: 0.9em; }
+.enlaces-entidad a { display: inline-flex; align-items: center; min-height: 44px; }
+.puntaje-zona + .puntaje-zona { margin-top: 0.5rem; }
+.puntaje-zona .zona { display: block; font-size: 0.9em; font-weight: 600; }
+/* En el celular las cuatro columnas caben sin deslizar. */
 @media (max-width: 30rem) {
-  .resultado-prueba .tabla-desplazable table { font-size: 0.875rem; }
-  .resultado-prueba .tabla-desplazable :is(th, td) { padding: 0.5rem 0.25rem; }
-  .resultado-prueba .tabla-desplazable th { overflow-wrap: anywhere; hyphens: auto; }
-  .resultado-prueba .tabla-desplazable td.numero { white-space: nowrap; }
+  :is(.resultado-prueba, .comparador, .concurso-2022) .tabla-desplazable table { font-size: 0.875rem; }
+  :is(.resultado-prueba, .comparador, .concurso-2022) .tabla-desplazable :is(th, td) { padding: 0.5rem 0.25rem; }
+  :is(.resultado-prueba, .comparador, .concurso-2022) .tabla-desplazable th { overflow-wrap: anywhere; hyphens: auto; }
+  :is(.resultado-prueba, .comparador, .concurso-2022) .tabla-desplazable td.numero { white-space: nowrap; }
+  .concurso-2022 .tabla-desplazable th.anio { overflow-wrap: normal; white-space: nowrap; }
 }
 @media (min-width: 40rem) {
   .filtros { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 0 1rem; align-items: end; }
@@ -349,3 +355,10 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .barra-dominio span { display: block; height: 100%; background: var(--acento); }
 .mi-ruta .botones-accion { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0; }
 .mi-ruta .archivo-copia { min-height: 44px; max-width: 100%; padding: 0.5rem 0; font: inherit; }
+
+/* Qué sube más tu puntaje */
+.que-sube ul { margin: 0; padding: 0; list-style: none; }
+.que-sube li { margin: 0 0 1rem; padding: 0.75rem 1rem; border: 1px solid var(--borde); border-radius: 0.25rem; }
+.que-sube h3 { margin: 0; font-size: 1.1rem; }
+.que-sube li p { margin: 0.5rem 0 0; }
+.que-sube li a { display: inline-flex; align-items: center; min-height: 44px; }

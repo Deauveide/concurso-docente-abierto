@@ -1,0 +1,106 @@
+---
+import { formatearFecha } from '@motor/lib/fechas';
+import { enlace } from '@motor/lib/rutas';
+import { CONCURSO } from '../concurso';
+import { textoZona } from '../lib/cortes';
+import type { CorteEntidad, Zona2022 } from '../lib/cortes-esquema';
+
+interface Props {
+  corte: CorteEntidad;
+  consultadoEn: string;
+}
+const { corte, consultadoEn } = Astro.props;
+
+interface Fila {
+  zona: string;
+  vacantes: number;
+  enLista: number;
+  puntaje: string;
+}
+
+/** Una fila por lista; si la zona no tuvo lista, una sola fila que lo dice. */
+function filasDe(zona: string, z: Zona2022): Fila[] {
+  if (z.estado !== 'con-lista') {
+    return [{ zona, vacantes: z.estado === 'sin-lista' ? z.vacantes : 0, enLista: 0, puntaje: textoZona(z) }];
+  }
+  return z.listas.map((l) => ({
+    zona: l.grupo === null ? zona : `${zona}, grupo ${l.grupo}`,
+    vacantes: l.vacantes,
+    enLista: l.en_lista,
+    puntaje: textoZona({ estado: 'con-lista', listas: [l] }),
+  }));
+}
+const filas = [...filasDe('No rural', corte.no_rural), ...filasDe('Rural', corte.rural)];
+
+const p = CONCURSO.ponderacionDocente;
+const porcentaje = (x: number) => `${Math.round(x * 100)} %`;
+// 2022: Acuerdo 250 de 2022 (Duitama). 2026: Acuerdo, art. 13, Tabla No. 4.
+const pesos = [
+  { prueba: 'Prueba escrita eliminatoria', noRural: '65 %', rural: '70 %', hoy: porcentaje(p.aptitudes) },
+  { prueba: 'Psicotécnica', noRural: '10 %', rural: '10 %', hoy: porcentaje(p.psicotecnica) },
+  { prueba: 'Valoración de antecedentes', noRural: '20 %', rural: '20 %', hoy: porcentaje(p.antecedentes) },
+  { prueba: 'Entrevista', noRural: '5 %', rural: 'No hubo', hoy: porcentaje(p.entrevista) },
+];
+---
+<section class="concurso-2022" aria-labelledby="concurso-2022">
+  <h2 id="concurso-2022">El concurso de 2022 en esta entidad</h2>
+  <p>
+    Último puntaje que alcanzó una vacante de Docente de Aula de Humanidades y Lengua Castellana. Es una foto del
+    concurso de 2022, no un pronóstico: las personas, las pruebas y los pesos cambian.
+  </p>
+  <div class="tabla-desplazable" role="region" aria-labelledby="tabla-puntajes-2022" tabindex="0">
+    <table>
+      <caption id="tabla-puntajes-2022" class="solo-lectores">Vacantes, personas en lista y último puntaje de 2022, por zona</caption>
+      <thead>
+        <tr>
+          <th scope="col">Zona</th>
+          <th scope="col">Vacantes</th>
+          <th scope="col">Personas en lista</th>
+          <th scope="col">Último puntaje</th>
+        </tr>
+      </thead>
+      <tbody>
+        {filas.map((f) => (
+          <tr>
+            <th scope="row">{f.zona}</th>
+            <td class="numero">{f.vacantes}</td>
+            <td class="numero">{f.enLista}</td>
+            <td>{f.puntaje}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    En 2022 la zona rural tuvo otra prueba y otros pesos: no compares un puntaje rural con uno no rural. Y en 2026 los
+    pesos cambiaron:
+  </p>
+  <div class="tabla-desplazable" role="region" aria-labelledby="tabla-pesos-2022" tabindex="0">
+    <table>
+      <caption id="tabla-pesos-2022" class="solo-lectores">Peso de cada prueba para docentes en 2022, por zona, y en 2026</caption>
+      <thead>
+        <tr>
+          <th scope="col">Prueba</th>
+          <th scope="col">2022, no rural</th>
+          <th scope="col">2022, rural</th>
+          <th scope="col" class="anio">2026</th>
+        </tr>
+      </thead>
+      <tbody>
+        {pesos.map((f) => (
+          <tr>
+            <th scope="row">{f.prueba}</th>
+            <td class="numero">{f.noRural}</td>
+            <td class="numero">{f.rural}</td>
+            <td class="numero">{f.hoy}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p>
+    En 2022 la prueba escrita fue de aptitudes y competencias básicas en la zona no rural, y de conocimientos específicos
+    y pedagógicos en la rural. Consulta del {formatearFecha(new Date(consultadoEn))}.{' '}
+    <a href={enlace('/entidades/')}>Compara con otras entidades</a>
+  </p>
+</section>

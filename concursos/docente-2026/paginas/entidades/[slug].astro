@@ -6,6 +6,9 @@ import ListaFuentes from '@motor/components/ListaFuentes.astro';
 import BotonAporte from '@motor/components/BotonAporte.astro';
 import { PAQUETE } from '../../paquete';
 import opec from '../../datos/opec-lengua-castellana.json';
+import cortes from '../../datos/cortes-2022.json';
+import Concurso2022 from '../../componentes/Concurso2022.astro';
+import { esquemaCortes } from '../../lib/cortes-esquema';
 import { formatearEntero, type DatosOpec } from '../../lib/entidades';
 import { formatearFecha } from '@motor/lib/fechas';
 import { enlace, unirRuta } from '@motor/lib/rutas';
@@ -14,19 +17,32 @@ const TEXTO_TIPO = { departamento: 'Departamento', municipio: 'Municipio', distr
 
 export async function getStaticPaths() {
   const datos = opec as DatosOpec;
+  const datos2022 = esquemaCortes.parse(cortes);
   const fichas = await getCollection('fichas');
   const todasLasFuentes = await getCollection('fuentes');
   return fichas.map((ficha) => {
     const entidad = datos.entidades.find((e) => e.slug === ficha.data.slug);
     if (!entidad) throw new Error(`La ficha ${ficha.id} usa el slug "${ficha.data.slug}", que no está en la OPEC`);
+    const corte = datos2022.entidades.find((e) => e.slug === ficha.data.slug);
+    if (!corte) throw new Error(`La ficha ${ficha.id} no está en los datos de 2022`);
     // El acuerdo va primero en la lista de fuentes; no se repite si la ficha también lo cita.
-    const ids = [ficha.data.acuerdo, ...ficha.data.fuentes.filter((id) => id !== ficha.data.acuerdo)];
+    const ids = [
+      ...new Set([
+        ficha.data.acuerdo,
+        ...ficha.data.fuentes,
+        ...datos2022.fuentes,
+        'anexo-docente-2022',
+        'acuerdo-250-2022-duitama',
+      ]),
+    ];
     return {
       params: { slug: ficha.data.slug },
       props: {
         ficha,
         entidad,
         consultadoEn: datos.consultado_en,
+        corte,
+        consultado2022: datos2022.consultado_en,
         fuentes: ids.map((id) => {
           const f = todasLasFuentes.find((x) => x.id === id);
           if (!f) throw new Error(`La ficha ${ficha.id} cita la fuente inexistente "${id}"`);
@@ -37,7 +53,7 @@ export async function getStaticPaths() {
   });
 }
 
-const { ficha, entidad, consultadoEn, fuentes } = Astro.props;
+const { ficha, entidad, consultadoEn, corte, consultado2022, fuentes } = Astro.props;
 const { Content } = await render(ficha);
 const datos = ficha.data;
 const urlPublica = `${PAQUETE.json.sitio.urlBase}${unirRuta('/', `entidades/${datos.slug}`)}`;
@@ -61,6 +77,7 @@ const urlPublica = `${PAQUETE.json.sitio.urlBase}${unirRuta('/', `entidades/${da
         <a href={enlace('/entidades/')}>Compara con otras entidades</a>
       </dd>
     </dl>
+    <Concurso2022 corte={corte} consultadoEn={consultado2022} />
     <Content />
     <ListaFuentes fuentes={fuentes} />
     <p><BotonAporte id={`fichas/${ficha.id}`} titulo={datos.titulo} url={urlPublica} /></p>
