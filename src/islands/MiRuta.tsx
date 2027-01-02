@@ -23,6 +23,7 @@ import { formatearNumero } from '../lib/numeros';
 import { enlace } from '../lib/rutas';
 import type { Paquete } from '../motor/paquete';
 import { PAQUETE } from '@concurso/paquete';
+import { SeccionEmpleo } from '@concurso/islas/SeccionEmpleo';
 import { SeccionTramites } from '@concurso/islas/SeccionTramites';
 import {
   AREA_ACTIVA,
@@ -71,6 +72,8 @@ export function MiRuta(): JSX.Element {
   const [confirmando, setConfirmando] = useState(false);
   const [borrando, setBorrando] = useState(false);
   const [mensaje, setMensaje] = useState('');
+  // Una copia puede traer el empleo elegido: al cargarla, su sección se monta de nuevo y lo lee.
+  const [copias, setCopias] = useState(0);
   const confirmarRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
@@ -120,6 +123,10 @@ export function MiRuta(): JSX.Element {
     const cuenta = contarErrores(carga.bancos, memoria);
     return COMPONENTES_PRACTICA.reduce((n, c) => n + cuenta[c], 0);
   }, [memoria, carga]);
+  const dominioPorEje = useMemo(
+    () => (carga ? calcularDominioPorEje(intentos, carga.ejesDePregunta) : {}),
+    [intentos, carga]
+  );
   const { ejesPorRepasar, ejesConDatos } = useMemo(() => {
     const lista: (EjePorRepasar & {
       porcentaje: number;
@@ -129,14 +136,13 @@ export function MiRuta(): JSX.Element {
     })[] = [];
     let conDatos = 0;
     if (!carga || !memoria) return { ejesPorRepasar: lista, ejesConDatos: conDatos };
-    const porEje = calcularDominioPorEje(intentos, carga.ejesDePregunta);
     const umbral = Math.round(UMBRAL_REPASO_EJE * 100);
     for (const c of COMPONENTES_PRACTICA) {
       const falladas = (carga.bancos.find((b) => b.componente === c)?.preguntas ?? []).filter(
         (p) => memoriaDe(memoria, p.id).estado === 'fallada'
       );
       for (const eje of EJES_REFERENCIA.porComponente[c]) {
-        const d = porEje[`${c}/${eje.id}`];
+        const d = dominioPorEje[`${c}/${eje.id}`];
         if (d.estado !== 'con-datos') continue;
         conDatos++;
         if (d.porcentaje < umbral) {
@@ -148,7 +154,7 @@ export function MiRuta(): JSX.Element {
     }
     lista.sort((a, b) => a.porcentaje - b.porcentaje);
     return { ejesPorRepasar: lista, ejesConDatos: conDatos };
-  }, [intentos, carga, memoria]);
+  }, [dominioPorEje, carga, memoria]);
 
   function guardarCopia() {
     if (!carga) return;
@@ -181,6 +187,7 @@ export function MiRuta(): JSX.Element {
       tarjetasPendientes(carga.idsTarjetas, carga.almacen.tarjetas(), new Date(), NUEVAS_POR_DIA).length
     );
     setPersistente(carga.almacen.persistente);
+    setCopias((n) => n + 1);
     const nuevas = carga.almacen.intentos().length - antes;
     setMensaje(`Copia cargada: ${nuevas} ${nuevas === 1 ? 'respuesta nueva' : 'respuestas nuevas'}. Lo que ya tenías aquí se conserva.`);
   }
@@ -261,6 +268,8 @@ export function MiRuta(): JSX.Element {
           <p class="cuenta-regresiva">{textoCuentaRegresiva(carga.hoy, examenEstimadoInicio)}</p>
         )}
       </section>
+
+      <SeccionEmpleo key={copias} dominioPorEje={dominioPorEje} />
 
       <section aria-labelledby="mr-dominio">
         <h2 id="mr-dominio">{tituloDominio}</h2>
