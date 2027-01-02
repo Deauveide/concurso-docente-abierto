@@ -1,0 +1,23 @@
+titulo: "Una hectárea"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [suelo-rural-y-suburbano]
+contextos: [rural]
+caso: territorio-ambiente/las-licencias-del-mes
+dificultad: 3
+atajos: { amable: b, precisa: c }
+enunciado: "¿Es válida la unidad mínima de actuación de una hectárea que fijó el POT para vivienda?"
+opciones:
+  - id: a
+    texto: "Sí, porque definirla le corresponde al municipio."
+    justificacion: "El municipio la define, pero con un piso: no puede ser inferior a dos hectáreas para ningún uso en suelo rural suburbano (Decreto 1077 de 2015, art. 2.2.2.2.2.1, num. 2)."
+  - id: b
+    texto: "Sí, si permite que familias con menos recursos tengan dónde vivir."
+    justificacion: "Es un fin valioso, pero no cambia el mínimo: dos hectáreas para todos los usos en suelo rural suburbano (Decreto 1077 de 2015, art. 2.2.2.2.2.1, num. 2)."
+  - id: c
+    texto: "No: en suelo suburbano no puede ser inferior a dos hectáreas."
+    justificacion: "«En ningún caso» puede ser inferior a dos hectáreas, para todos los usos en suelo rural suburbano. El POT puede dar normas para los predios que no alcanzan esa extensión y están rodeados por otros desarrollos o por predios ya parcelados, pero no es la situación de este caso (Decreto 1077 de 2015, art. 2.2.2.2.2.1, num. 2)."
+clave: c

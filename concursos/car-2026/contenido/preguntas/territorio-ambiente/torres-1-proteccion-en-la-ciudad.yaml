@@ -1,0 +1,23 @@
+titulo: "Protección en la ciudad"
+componente: territorio-ambiente
+fuentes: [ley-388-1997]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [determinantes-y-pot]
+contextos: [urbano]
+caso: territorio-ambiente/torres-junto-al-humedal
+dificultad: 1
+atajos: { amable: b, precisa: c }
+enunciado: "Primero dice que en la ciudad no puede haber suelo de protección. ¿Es cierto?"
+opciones:
+  - id: a
+    texto: "Sí: esa categoría es propia del suelo rural."
+    justificacion: "El suelo de protección no es exclusivo de lo rural: son zonas localizadas «dentro de cualquiera de las anteriores clases» de suelo (Ley 388 de 1997, art. 35)."
+  - id: b
+    texto: "No: puede estar dentro de cualquier clase de suelo, también del urbano."
+    justificacion: "Son zonas y terrenos localizados dentro de cualquiera de las clases de suelo que, por sus características o por el riesgo, tienen restringida la posibilidad de urbanizarse (Ley 388 de 1997, art. 35)."
+  - id: c
+    texto: "Sí, salvo que se trate de un parque nacional natural o de una reserva forestal declarada."
+    justificacion: "La ley no limita el suelo de protección a esas áreas. También incluye las que tienen valor geográfico, paisajístico o ambiental y las de amenaza y riesgo no mitigable (Ley 388 de 1997, art. 35)."
+clave: b

@@ -1,0 +1,23 @@
+titulo: "Subir el umbral"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [suelo-rural-y-suburbano]
+contextos: [rural]
+caso: territorio-ambiente/las-licencias-del-mes
+dificultad: 3
+atajos: { amable: a, precisa: a }
+enunciado: "¿Puede el alcalde subir el umbral máximo de suburbanización en una revisión de mediano plazo del POT?"
+opciones:
+  - id: a
+    texto: "Sí, si lo concierta con la corporación y lo discute con la comunidad."
+    justificacion: "Concertar y consultar hace falta en la revisión de un POT, pero no habilita este cambio: el umbral solo puede modificarse en la revisión de largo plazo (Decreto 1077 de 2015, art. 2.2.2.2.2.1, num. 1)."
+  - id: b
+    texto: "No: el umbral solo puede modificarse en la revisión de largo plazo."
+    justificacion: "El umbral máximo es norma urbanística de carácter estructural y «en ningún caso, salvo en el de la revisión de largo plazo», puede modificarse (Decreto 1077 de 2015, art. 2.2.2.2.2.1, num. 1)."
+  - id: c
+    texto: "Sí, por decreto, porque es una norma complementaria."
+    justificacion: "Es al contrario: la norma lo define como norma urbanística de carácter estructural, que solo cambia en la revisión de largo plazo (Decreto 1077 de 2015, art. 2.2.2.2.2.1, num. 1)."
+clave: b

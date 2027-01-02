@@ -1,0 +1,23 @@
+titulo: "El plan más nuevo"
+componente: territorio-ambiente
+fuentes: [ley-388-1997]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [determinantes-y-pot]
+contextos: [urbano]
+caso: territorio-ambiente/torres-junto-al-humedal
+dificultad: 3
+atajos: { amable: a, precisa: a }
+enunciado: "Después dice que su plan parcial puede cambiar el uso de la franja, porque es posterior y más detallado. ¿Puede?"
+opciones:
+  - id: a
+    texto: "Sí, si entrega otra zona verde de la misma área dentro del plan."
+    justificacion: "Compensar suena justo, pero no habilita el cambio. Los planes parciales no pueden contradecir ni modificar las determinaciones del POT (Ley 388 de 1997, art. 19)."
+  - id: b
+    texto: "Sí, porque la norma específica y posterior prevalece sobre la general."
+    justificacion: "Ese criterio no sirve aquí, porque la ley fijó la relación entre los dos: el plan parcial desarrolla el POT y en ningún caso puede contradecirlo o modificarlo (Ley 388 de 1997, art. 19)."
+  - id: c
+    texto: "No: un plan parcial no puede contradecir ni modificar el POT."
+    justificacion: "Los planes parciales desarrollan y complementan el plan de ordenamiento. «En ningún caso podrán contradecir o modificar» sus determinaciones ni sus normas estructurales (Ley 388 de 1997, art. 19)."
+clave: c

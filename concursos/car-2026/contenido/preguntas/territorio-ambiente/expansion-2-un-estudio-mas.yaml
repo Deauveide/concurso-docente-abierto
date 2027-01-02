@@ -1,0 +1,23 @@
+titulo: "Un estudio más"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [determinantes-y-pot]
+contextos: [periurbano]
+caso: territorio-ambiente/el-barrio-que-viene
+dificultad: 3
+atajos: { amable: b, precisa: c }
+enunciado: "Beatriz quiere exigirle al promotor un estudio de ruido que no venía con el plan. ¿Puede?"
+opciones:
+  - id: a
+    texto: "No: trabaja con lo que se radicó y con lo que pueda aportar planeación."
+    justificacion: "La autoridad ambiental no puede exigir información adicional a la radicada, salvo la que planeación pueda suministrar sobre las condiciones ambientales propias de la escala del plan (Decreto 1077 de 2015, art. 2.2.4.1.2.2). En un plan de iniciativa privada o mixta, el interesado podrá aportar más información durante la concertación (par. 2), pero eso no es exigirle un estudio."
+  - id: b
+    texto: "Sí: puede exigir todo lo que ayude a proteger a los futuros habitantes."
+    justificacion: "El propósito es bueno, pero la norma pone un límite: no puede exigir información adicional a la radicada con el proyecto, salvo la que pueda suministrar planeación (Decreto 1077 de 2015, art. 2.2.4.1.2.2)."
+  - id: c
+    texto: "Sí, si lo pide una sola vez, por escrito y antes de que venza la mitad del término."
+    justificacion: "Son condiciones inventadas. La norma no permite exigir información adicional a la radicada, salvo la que pueda suministrar planeación (Decreto 1077 de 2015, art. 2.2.4.1.2.2)."
+clave: a

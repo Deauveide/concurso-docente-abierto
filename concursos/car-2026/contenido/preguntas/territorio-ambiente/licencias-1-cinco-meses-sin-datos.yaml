@@ -1,0 +1,23 @@
+titulo: "Cinco meses sin datos"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [suelo-rural-y-suburbano]
+contextos: [rural]
+caso: territorio-ambiente/las-licencias-del-mes
+dificultad: 1
+atajos: { precisa: a }
+enunciado: "¿Cuándo debe enviar el municipio la información de esas licencias?"
+opciones:
+  - id: a
+    texto: "En los dos primeros días hábiles de cada mes, con las del mes anterior."
+    justificacion: "Curadores o entidades municipales remiten a la corporación, dentro de los dos primeros días hábiles de cada mes, la información de todas las licencias de parcelación y construcción en suelo rural y rural suburbano del mes anterior (Decreto 1077 de 2015, art. 2.2.6.2.9)."
+  - id: b
+    texto: "Cuando la corporación la pida por escrito."
+    justificacion: "No depende de que la pidan. El envío es mensual y obligatorio (Decreto 1077 de 2015, art. 2.2.6.2.9)."
+  - id: c
+    texto: "Al cierre de cada año, en el informe de seguimiento al POT que prepara planeación."
+    justificacion: "Un informe anual llega tarde para controlar el deterioro ambiental, que es el fin de esta norma. El envío es mensual (Decreto 1077 de 2015, art. 2.2.6.2.9)."
+clave: a

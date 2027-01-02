@@ -1,0 +1,23 @@
+titulo: "¿Otra vez concertar?"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [determinantes-y-pot]
+contextos: [periurbano]
+caso: territorio-ambiente/el-barrio-que-viene
+dificultad: 2
+atajos: { amable: c, precisa: b }
+enunciado: "¿Hay que concertar este plan parcial con la corporación?"
+opciones:
+  - id: a
+    texto: "No, porque los asuntos ambientales ya se concertaron con el POT."
+    justificacion: "La concertación del POT no reemplaza la del plan parcial. Los planes parciales tienen su propia regla y se concertan en los casos que enumera la norma (Decreto 1077 de 2015, art. 2.2.4.1.2.1)."
+  - id: b
+    texto: "No, porque ninguna de las obras que trae el plan necesita licencia ambiental."
+    justificacion: "La licencia ambiental es uno de los cuatro casos en que se concierta, no el único. Este plan cumple otro: se desarrolla en suelo de expansión urbana (Decreto 1077 de 2015, art. 2.2.4.1.2.1, nums. 1 y 4)."
+  - id: c
+    texto: "Sí, porque se desarrolla en suelo de expansión urbana."
+    justificacion: "Es uno de los casos en que el plan parcial debe concertarse con la autoridad ambiental (Decreto 1077 de 2015, art. 2.2.4.1.2.1, num. 4)."
+clave: c

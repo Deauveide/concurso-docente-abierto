@@ -1,0 +1,23 @@
+titulo: "Nada que concertar"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [determinantes-y-pot]
+contextos: [urbano]
+caso: territorio-ambiente/torres-junto-al-humedal
+dificultad: 3
+atajos: { amable: a, precisa: b }
+enunciado: "Por último, dice que en suelo urbano no hay nada que concertar con la corporación. ¿Es cierto?"
+opciones:
+  - id: a
+    texto: "No: el plan colinda con un área de amenaza, y por eso debe concertarse."
+    justificacion: "Se concertan los planes parciales que incluyan o colinden con áreas de amenaza y riesgo identificadas por el POT, sin importar si el suelo es urbano o de expansión (Decreto 1077 de 2015, art. 2.2.4.1.2.1, num. 3)."
+  - id: b
+    texto: "Sí: los planes parciales solo se concertan cuando desarrollan suelo de expansión urbana."
+    justificacion: "La expansión urbana es uno de los cuatro casos. Otro es colindar con áreas de amenaza y riesgo, como ocurre aquí (Decreto 1077 de 2015, art. 2.2.4.1.2.1, nums. 3 y 4)."
+  - id: c
+    texto: "No: todos los planes parciales se concertan, sea cual sea el suelo."
+    justificacion: "La conclusión coincide, pero la regla no. Solo se concertan los que presenten alguna de las situaciones de la norma (Decreto 1077 de 2015, art. 2.2.4.1.2.1)."
+clave: a
