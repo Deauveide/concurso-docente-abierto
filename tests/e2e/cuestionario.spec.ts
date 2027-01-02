@@ -272,6 +272,26 @@ test.describe('cuestionario a medida', () => {
     await expect(page.getByRole('heading', { name: 'Resultado' })).toBeVisible();
   });
 
+  test('con una prueba a medias, los temas de la dirección no la tapan ni la borran', async ({ page }) => {
+    await abrir(page);
+    await page.getByRole('radio', { name: 'Prueba escrita' }).check();
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    await page.locator('article[data-pregunta] input[type="radio"]').first().check();
+    await expect(page.getByRole('button', { name: 'Pregunta 1, respondida' })).toBeVisible();
+
+    await page.goto('./entrenar/cuestionario/?componente=pedagogico&eje=pedagogia-y-didactica');
+    await expect(page.getByRole('heading', { level: 2, name: 'Tienes una prueba a medias' })).toBeVisible();
+    await expect(page.locator('.prueba-a-medias')).toContainText(/Respondiste 1 de \d+ preguntas\. Su tiempo sigue corriendo\./);
+    await page.getByRole('button', { name: 'Practicar estos temas' }).click();
+    await expect(page.locator('.configuracion-cuestionario')).toBeFocused();
+    await expect(page.getByRole('status').filter({ hasText: 'disponible' })).toHaveText(
+      'Hay 1 pregunta disponible con esta selección.'
+    );
+
+    await abrir(page);
+    await expect(page.getByRole('button', { name: 'Pregunta 1, respondida' })).toBeVisible();
+  });
+
   test('un eje inválido se ignora y queda el componente', async ({ page }) => {
     await page.goto('./entrenar/cuestionario/?componente=pedagogico&eje=inventado');
     await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');

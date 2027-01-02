@@ -12,4 +12,4 @@ type Componente = (typeof PAQUETE.componentes)[number]['id'];
 
 const _e: EntrenamientoPaquete<Componente> = Entrenamiento;
 const _t: () => JSX.Element | null = SeccionTramites;
-const _m: (props: { dominioPorEje: Readonly<Record<string, Dominio>> }) => JSX.Element | null = SeccionEmpleo;
+const _m: (props: { dominioPorEje: Readonly<Record<string, Dominio>> | null }) => JSX.Element | null = SeccionEmpleo;
