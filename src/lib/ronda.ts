@@ -76,6 +76,47 @@ export function armarRonda(e: {
   return barajar([...elegidas], azar).flatMap((c) => c.preguntas);
 }
 
+/**
+ * Las preguntas que se practican dentro de una lección. Se eligen una por una y no por caso, porque un caso
+ * largo nunca cabría: falladas (la más antigua primero), vencidas (la más atrasada primero), nuevas y al día
+ * (la que lleva más sin verse). Las nuevas salen del mismo caso si alguno alcanza, para no leer varios.
+ * Las del mismo caso quedan juntas y en orden de id.
+ */
+export function armarRondaDeLeccion(e: {
+  preguntas: readonly PreguntaPublica[];
+  memoria: Memoria;
+  cuantas: number;
+  azar: () => number;
+}): PreguntaPublica[] {
+  const falladas: { p: PreguntaPublica; orden: number }[] = [];
+  const vencidas: typeof falladas = [];
+  const alDia: typeof falladas = [];
+  const nuevas = new Map<string, PreguntaPublica[]>();
+  const grupoDe = (p: PreguntaPublica) => p.caso ?? p.id;
+  for (const p of e.preguntas) {
+    const m = memoriaDe(e.memoria, p.id);
+    if (m.estado === 'nueva') nuevas.set(grupoDe(p), [...(nuevas.get(grupoDe(p)) ?? []), p]);
+    else if (m.estado === 'fallada') falladas.push({ p, orden: m.instante });
+    else if (estaVencida(m)) vencidas.push({ p, orden: -m.atraso });
+    else alDia.push({ p, orden: m.instante });
+  }
+  const enOrden = (lista: typeof falladas) => lista.sort((a, b) => a.orden - b.orden).map((x) => x.p);
+  const casosNuevos = barajar([...nuevas.values()], e.azar);
+  const alcanzan = casosNuevos.filter((c) => c.length >= e.cuantas);
+  const noAlcanzan = casosNuevos.filter((c) => c.length < e.cuantas);
+
+  const elegidas = [
+    ...enOrden(falladas),
+    ...enOrden(vencidas),
+    ...[...alcanzan, ...noAlcanzan].flat(),
+    ...enOrden(alDia),
+  ].slice(0, e.cuantas);
+
+  const grupos = new Map<string, PreguntaPublica[]>();
+  for (const p of elegidas) grupos.set(grupoDe(p), [...(grupos.get(grupoDe(p)) ?? []), p]);
+  return [...grupos.values()].flatMap((g) => g.sort((a, b) => a.id.localeCompare(b.id)));
+}
+
 function falladasDe(banco: BancoComponente, memoria: Memoria): { pregunta: PreguntaPublica; instante: number }[] {
   return agruparEnUnidades(banco)
     .flatMap((u) => u.preguntas)

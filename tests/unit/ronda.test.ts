@@ -3,7 +3,7 @@ import { crearAzar } from '../../src/lib/azar';
 import type { BancoComponente, PreguntaPublica } from '../../src/lib/banco';
 import type { ComponentePractica, Contexto } from '../../src/lib/esquemas';
 import type { MemoriaPregunta } from '../../src/lib/memoria';
-import { armarRonda, armarRondaDeErrores, contarErrores, type TamanoRonda } from '../../src/lib/ronda';
+import { armarRonda, armarRondaDeErrores, armarRondaDeLeccion, contarErrores, type TamanoRonda } from '../../src/lib/ronda';
 import { ordenarParaPractica } from '../../src/lib/seleccion';
 import { crearPregunta } from './datos/preguntas';
 
@@ -57,6 +57,47 @@ function ronda(piezas: Pieza[], tamano: TamanoRonda, semilla = 1, contexto?: Con
 const conjunto = (lista: readonly string[]) => [...lista].sort();
 const deNuevas = (lista: readonly string[]) => lista.filter((id) => /^n\d/.test(id));
 const SEMILLAS = Array.from({ length: 50 }, (_, i) => i + 1);
+
+describe('armarRondaDeLeccion', () => {
+  const leccion = (piezas: Pieza[], semilla = 1, cuantas = 3): string[] => {
+    const { banco, memoria } = armar(piezas);
+    return cortos(armarRondaDeLeccion({ preguntas: banco.preguntas, memoria, cuantas, azar: crearAzar(semilla) }));
+  };
+
+  it('una fallada entra aunque su caso tenga más preguntas de las que caben', () => {
+    for (const s of SEMILLAS) expect(leccion(caso('k', 'd1 d2 f3 d4 d5'), s)).toContain('k3-f3');
+  });
+
+  it('primero las falladas más antiguas, luego las vencidas más atrasadas', () => {
+    expect(conjunto(leccion(sueltas('f4', 'f2', 'f1', 'f3', 'v9')))).toEqual(['f1', 'f2', 'f3']);
+    expect(conjunto(leccion([...sueltas('d1', 'v2', 'f1', 'v9'), ...nuevas(3)]))).toEqual(['f1', 'v2', 'v9']);
+  });
+
+  it('con todas al día siguen saliendo tres, las que llevan más sin verse', () => {
+    expect(conjunto(leccion(sueltas('d4', 'd1', 'd3', 'd2')))).toEqual(['d1', 'd2', 'd3']);
+  });
+
+  it('con menos preguntas de las pedidas salen las que hay', () => {
+    expect(leccion(sueltas('f1', 'd1'))).toHaveLength(2);
+    expect(leccion([])).toEqual([]);
+  });
+
+  it('las nuevas salen de un mismo caso si alguno alcanza, y no siempre del mismo', () => {
+    const piezas = [suelta('n', 'n1'), ...caso('k', 'n n n'), ...caso('m', 'n n n n'), ...caso('p', 'n n')];
+    const vistos = new Set(
+      SEMILLAS.map((s) => {
+        const letras = new Set(leccion(piezas, s).map((id) => id[0]));
+        expect([...letras]).toHaveLength(1);
+        return [...letras][0];
+      })
+    );
+    expect(conjunto([...vistos])).toEqual(['k', 'm']);
+  });
+
+  it('las preguntas de un caso salen juntas y en su orden', () => {
+    expect(leccion([...caso('k', 'f3 d9 f1'), suelta('f2')])).toEqual(['k1-f3', 'k3-f1', 'f2']);
+  });
+});
 
 describe('armarRonda', () => {
   it('la mitad son falladas, las más antiguas', () => {
