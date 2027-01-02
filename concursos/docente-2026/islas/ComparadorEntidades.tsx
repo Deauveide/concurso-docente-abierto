@@ -7,12 +7,16 @@ import {
   type DatosOpec,
   type Entidad,
 } from '../lib/entidades';
+import type { Resumen2022 } from '../lib/cortes';
 import { formatearFecha } from '@motor/lib/fechas';
 import { enlace } from '@motor/lib/rutas';
 
 interface Props {
   datos: DatosOpec;
   slugsConFicha: string[];
+  /** Por `slug` de la entidad. */
+  en2022: Record<string, Resumen2022>;
+  consultado2022: string;
 }
 
 type Criterio = 'vacantes' | 'nombre';
@@ -25,7 +29,7 @@ const TIPOS: { valor: Tipo; texto: string }[] = [
 ];
 const TEXTO_TIPO = Object.fromEntries(TIPOS.map((t) => [t.valor, t.texto])) as Record<Tipo, string>;
 
-export default function ComparadorEntidades({ datos, slugsConFicha }: Props) {
+export default function ComparadorEntidades({ datos, slugsConFicha, en2022, consultado2022 }: Props) {
   const [texto, setTexto] = useState('');
   const [departamento, setDepartamento] = useState('');
   const [tipo, setTipo] = useState<Tipo | ''>('');
@@ -117,48 +121,68 @@ export default function ComparadorEntidades({ datos, slugsConFicha }: Props) {
         {`${textoConteo(filas.length, vacantes)} · ${formatearEntero(conVacantes)} con vacantes`}
       </p>
       <p>
-        Datos de <a href="https://simo.cnsc.gov.co/">SIMO</a> consultados el {formatearFecha(new Date(datos.consultado_en))}.
+        Vacantes de 2026: <a href="https://simo.cnsc.gov.co/">SIMO</a>, consulta del{' '}
+        {formatearFecha(new Date(datos.consultado_en))}. Datos de 2022: SIMO y{' '}
+        <a href="https://bnle.cnsc.gov.co/">Banco Nacional de Listas de Elegibles</a>, consulta del{' '}
+        {formatearFecha(new Date(consultado2022))}.
       </p>
 
       <div class="tabla-desplazable" role="region" aria-labelledby="titulo-tabla-entidades" tabIndex={0}>
         <table>
           <caption id="titulo-tabla-entidades" class="solo-lectores">
-            Entidades y vacantes de Lengua Castellana en la modalidad abierta
+            Vacantes de Lengua Castellana en 2026 y en 2022, y último puntaje que alcanzó en 2022, por entidad
           </caption>
           <thead>
             <tr>
               {cabeceraOrdenable('nombre', 'Entidad')}
-              <th scope="col">Departamento</th>
-              <th scope="col">Tipo</th>
-              {cabeceraOrdenable('vacantes', 'Vacantes de Lengua Castellana')}
-              <th scope="col">Acuerdo</th>
-              <th scope="col">Ficha</th>
+              {cabeceraOrdenable('vacantes', 'Vacantes 2026')}
+              <th scope="col">Vacantes 2022</th>
+              <th scope="col">Último puntaje en 2022</th>
             </tr>
           </thead>
           <tbody>
-            {filas.map((e) => (
-              <tr key={e.slug}>
-                <th scope="row">{e.entidad}</th>
-                <td>{e.departamento}</td>
-                <td>{TEXTO_TIPO[e.tipo_etc]}</td>
-                <td class="numero">{e.vacantes}</td>
-                <td>
-                  <a href={e.acuerdo_url}>
-                    Ver acuerdo (PDF)<span class="solo-lectores"> de {e.entidad}</span>
-                  </a>
-                </td>
-                <td>
-                  {fichas.has(e.slug) && (
-                    <a href={enlace(`/entidades/${e.slug}/`)}>
-                      Ver ficha<span class="solo-lectores"> de {e.entidad}</span>
-                    </a>
-                  )}
-                </td>
-              </tr>
-            ))}
+            {filas.map((e) => {
+              const { vacantes: vacantesAntes, zonas } = en2022[e.slug];
+              return (
+                <tr key={e.slug}>
+                  <th scope="row">
+                    <span class="nombre-entidad">{e.entidad}</span>
+                    <span class="detalle-entidad">
+                      {e.departamento} · {TEXTO_TIPO[e.tipo_etc]}
+                    </span>
+                    <span class="enlaces-entidad">
+                      {fichas.has(e.slug) && (
+                        <a href={enlace(`/entidades/${e.slug}/`)}>
+                          Ver ficha<span class="solo-lectores"> de {e.entidad}</span>
+                        </a>
+                      )}
+                      <a href={e.acuerdo_url}>
+                        Ver acuerdo (PDF)<span class="solo-lectores"> de {e.entidad}</span>
+                      </a>
+                    </span>
+                  </th>
+                  <td class="numero vacantes-2026">{e.vacantes}</td>
+                  <td class="numero">{vacantesAntes}</td>
+                  <td>
+                    {zonas === null ? (
+                      'No ofreció este empleo en 2022'
+                    ) : (
+                      <>
+                        <div class="puntaje-zona">
+                          <span class="zona">No rural</span> {zonas.no_rural}
+                        </div>
+                        <div class="puntaje-zona">
+                          <span class="zona">Rural</span> {zonas.rural}
+                        </div>
+                      </>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
             {filas.length === 0 && (
               <tr>
-                <td colSpan={6}>Ninguna entidad coincide con la búsqueda.</td>
+                <td colSpan={4}>Ninguna entidad coincide con la búsqueda.</td>
               </tr>
             )}
           </tbody>

@@ -1,16 +1,29 @@
 ---
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
 import Base from '@motor/layouts/Base.astro';
+import ListaFuentes from '@motor/components/ListaFuentes.astro';
 import ComparadorEntidades from '../../islas/ComparadorEntidades';
 import opec from '../../datos/opec-lengua-castellana.json';
+import cortes from '../../datos/cortes-2022.json';
+import { resumen2022 } from '../../lib/cortes';
+import { esquemaCortes } from '../../lib/cortes-esquema';
 import type { DatosOpec } from '../../lib/entidades';
 
 const datos = opec as DatosOpec;
+const datos2022 = esquemaCortes.parse(cortes);
+const en2022 = Object.fromEntries(datos2022.entidades.map((e) => [e.slug, resumen2022(e)]));
+const fuentes = await Promise.all(
+  ['simo-opec-2026', ...datos2022.fuentes, 'anexo-docente-2022', 'acuerdo-250-2022-duitama', 'decreto-antioquia-5269-2022'].map(async (id) => {
+    const entrada = await getEntry('fuentes', id);
+    if (!entrada) throw new Error(`Fuente inexistente: ${id}`);
+    return { id: entrada.id, ...entrada.data };
+  }),
+);
 const slugsConFicha = (await getCollection('fichas')).map((f) => f.data.slug);
 ---
 <Base
   titulo="Comparador de entidades"
-  descripcion="Compara las vacantes de Lengua Castellana que ofrece cada entidad territorial en el concurso docente 2026."
+  descripcion="Compara, por entidad territorial, las vacantes de Lengua Castellana del concurso docente 2026 y el último puntaje que alcanzó en 2022."
 >
   <h1>Comparador de entidades</h1>
   <p>
@@ -24,5 +37,29 @@ const slugsConFicha = (await getCollection('fichas')).map((f) => f.data.slug);
     personas con discapacidad están en OPEC aparte y no se suman aquí. Tampoco aparece el Colegio de Boyacá, que
     convoca en el Proceso 2917 pero no es una entidad territorial.
   </p>
-  <ComparadorEntidades client:load datos={datos} slugsConFicha={slugsConFicha} />
+  <p>
+    También muestra el último puntaje que alcanzó una vacante en el concurso de 2022, en cada zona. Es una foto del
+    concurso de 2022, no un pronóstico. Las personas, las pruebas y los pesos cambian, y muchos se moverán hacia donde
+    haya más vacantes. Sirve para comparar entidades entre sí, no para saber cuánto necesitas.
+  </p>
+  <p>
+    En 2022 la zona rural tuvo otra prueba y otros pesos: no compares un puntaje rural con uno no rural. Mira también las
+    vacantes: con menos que en 2022, el último puntaje tiende a subir. Donde dice «Alcanzó toda la lista», hubo tantas
+    vacantes como personas en la lista, o más. El puntaje es el del último puesto que cubrían las vacantes ofrecidas: si
+    después hubo renuncias o más vacantes, alguien pudo entrar con menos.
+  </p>
+  <ComparadorEntidades
+    client:load
+    datos={datos}
+    slugsConFicha={slugsConFicha}
+    en2022={en2022}
+    consultado2022={datos2022.consultado_en}
+  />
+  <p class="fuente-bloque">
+    Las pruebas y los pesos de 2022: Acuerdo 250 de 2022 (Duitama), y Anexo de ese concurso, numerales 2 y 6. Bogotá,
+    Bolívar, Norte de Santander y Cauca tuvieron varias listas por zona, una por grupo (numeral 7.2). La
+    Estrella no aparece en 2022 porque asumió la educación el 1 de enero de 2023: antes dependía de Antioquia (Decreto
+    departamental 2022070005269 de 2022).
+  </p>
+  <ListaFuentes fuentes={fuentes} />
 </Base>

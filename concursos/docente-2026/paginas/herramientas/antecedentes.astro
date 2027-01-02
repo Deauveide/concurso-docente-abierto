@@ -4,6 +4,7 @@ import Base from '@motor/layouts/Base.astro';
 import CalculadoraAntecedentes from '../../islas/CalculadoraAntecedentes';
 import ListaFuentes from '@motor/components/ListaFuentes.astro';
 import { enlace } from '@motor/lib/rutas';
+import { CONCURSO } from '../../concurso';
 
 const fuentes = await Promise.all(
   ['anexo-tecnico-2026', 'acuerdo-270-2026-bogota'].map(async (id) => {
@@ -29,10 +30,10 @@ const fuentes = await Promise.all(
       Mientras tanto, la lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a> explica la tabla de puntajes.
     </p>
   </noscript>
-  <CalculadoraAntecedentes client:load />
+  <CalculadoraAntecedentes client:load inscripcion={CONCURSO.inscripcion.abierta} />
   <p class="fuente-bloque">
     Reglas que aplica la calculadora: Anexo Técnico, numerales 4.1.1 (literal a, ii), 4.1.2.1 (literal c), 4.3, 5.1, 5.1.4,
-    5.1.9 y 5.1.10; Acuerdo 270 de 2026, art. 7, parágrafo sexto, y art. 13, Tabla No. 4 (peso de 30 % en el puntaje
+    5.1.9, 5.1.10 y 5.1.12; Acuerdo 270 de 2026, art. 7, parágrafo sexto, y art. 13, Tabla No. 4 (peso de 30 % en el puntaje
     final). Verificado el 20 de noviembre de 2026.
     Las explica la lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a>.
   </p>
