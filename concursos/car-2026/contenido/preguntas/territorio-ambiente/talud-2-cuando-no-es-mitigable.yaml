@@ -1,0 +1,23 @@
+titulo: "Cuando no es mitigable"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [gestion-del-riesgo]
+contextos: [alta-montana]
+caso: territorio-ambiente/las-casas-del-talud
+dificultad: 3
+atajos: { amable: a, precisa: c }
+enunciado: "Las evaluaciones concluyen que el riesgo no es mitigable. ¿Qué debe incluir el estudio sobre ese sitio?"
+opciones:
+  - id: a
+    texto: "Un muro que permita que las familias sigan viviendo allí."
+    justificacion: "Si el riesgo no es mitigable, lo que se identifica en detalle son las construcciones que serán objeto de reasentamiento (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.7, num. 1)."
+  - id: b
+    texto: "La lista de las casas que se van, y nada más, porque el sitio queda vacío."
+    justificacion: "Falta la otra parte: las obras de estabilización necesarias para evitar que aumente la influencia del fenómeno (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.7, num. 1)."
+  - id: c
+    texto: "El detalle de las casas por reasentar y las obras para que el movimiento no alcance más terreno."
+    justificacion: "En riesgo no mitigable se identifican en detalle las viviendas que serán reasentadas, además de las obras de estabilización para evitar que aumente la influencia del fenómeno (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.7, num. 1)."
+clave: c

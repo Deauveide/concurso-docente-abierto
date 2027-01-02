@@ -1,0 +1,23 @@
+titulo: "¿Mitigable o no?"
+componente: territorio-ambiente
+fuentes: [decreto-1077-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [gestion-del-riesgo]
+contextos: [alta-montana]
+caso: territorio-ambiente/las-casas-del-talud
+dificultad: 2
+atajos: { amable: c, precisa: b }
+enunciado: "¿Qué falta para saber si ese riesgo alto es mitigable?"
+opciones:
+  - id: a
+    texto: "Nada: por ser alto, el riesgo ya es no mitigable."
+    justificacion: "Alto y no mitigable no son lo mismo. Para las zonas en alto riesgo hay que definir si es mitigable o no, a partir de las alternativas de intervención (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.5)."
+  - id: b
+    texto: "Evaluar las alternativas de intervención y si son viables en lo técnico, lo financiero y lo urbanístico."
+    justificacion: "De esas evaluaciones sale la definición de riesgo alto mitigable o no mitigable (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.5)."
+  - id: c
+    texto: "Preguntarles a las familias si prefieren quedarse o irse, y respetar lo que decidan."
+    justificacion: "Escucharlas es indispensable para lo que sigue, pero no define la mitigabilidad. Eso sale de evaluar las alternativas de intervención y su viabilidad (Decreto 1077 de 2015, art. 2.2.2.1.3.2.2.5)."
+clave: b

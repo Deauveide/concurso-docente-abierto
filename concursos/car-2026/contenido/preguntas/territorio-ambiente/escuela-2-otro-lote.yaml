@@ -1,0 +1,23 @@
+titulo: "Otro lote"
+componente: territorio-ambiente
+fuentes: [ley-1523-2012]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [gestion-del-riesgo]
+contextos: [costero, etnico-afro]
+caso: territorio-ambiente/la-escuela-junto-al-rio
+dificultad: 2
+atajos: { amable: b }
+enunciado: "La alcaldía decide dejar libre la zona inundable y buscar otro lote para la escuela. ¿Qué tipo de intervención es?"
+opciones:
+  - id: a
+    texto: "Correctiva, porque corrige la ubicación que se había pensado."
+    justificacion: "La intervención correctiva reduce un riesgo que ya existe (Ley 1523 de 2012, art. 4, num. 13). Aquí la escuela no se ha construido."
+  - id: b
+    texto: "Manejo de desastres, porque evita que los niños vivan una emergencia."
+    justificacion: "El propósito es proteger, pero no hay un desastre que atender. Evitar que surja un riesgo nuevo es una intervención prospectiva (Ley 1523 de 2012, art. 4, num. 14)."
+  - id: c
+    texto: "Prospectiva, porque evita que aparezca un riesgo que hoy no existe."
+    justificacion: "La intervención prospectiva busca garantizar que no surjan nuevas situaciones de riesgo, e impide que los elementos lleguen a estar expuestos (Ley 1523 de 2012, art. 4, num. 14)."
+clave: c

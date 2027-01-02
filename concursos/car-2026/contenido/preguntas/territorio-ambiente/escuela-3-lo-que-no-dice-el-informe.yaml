@@ -1,0 +1,23 @@
+titulo: "Lo que no dice el informe"
+componente: territorio-ambiente
+fuentes: [ley-1523-2012]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [gestion-del-riesgo]
+contextos: [costero, etnico-afro]
+caso: territorio-ambiente/la-escuela-junto-al-rio
+dificultad: 3
+atajos: { amable: a, precisa: c }
+enunciado: "¿Qué le falta al informe para poder hablar de riesgo?"
+opciones:
+  - id: a
+    texto: "Quiénes y qué estarían expuestos a las crecientes, y qué tan vulnerables serían."
+    justificacion: "El informe solo describe la amenaza. El riesgo se deriva de combinarla con la vulnerabilidad de los elementos expuestos (Ley 1523 de 2012, art. 4, nums. 10, 25 y 27)."
+  - id: b
+    texto: "Nada: si la amenaza es alta, el riesgo también lo es."
+    justificacion: "Amenaza y riesgo no son lo mismo: el riesgo se deriva de la combinación de la amenaza y la vulnerabilidad (Ley 1523 de 2012, art. 4, num. 25)."
+  - id: c
+    texto: "El costo de la obra y el porcentaje que se perdería en cada creciente."
+    justificacion: "Calcular pérdidas viene después y necesita un dato que el informe no trae: qué está expuesto y qué tan vulnerable es (Ley 1523 de 2012, art. 4, nums. 4 y 25)."
+clave: a

@@ -1,0 +1,23 @@
+titulo: "Cuando haya contratista"
+componente: territorio-ambiente
+fuentes: [ley-1523-2012]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [gestion-del-riesgo]
+contextos: [costero, etnico-afro]
+caso: territorio-ambiente/la-escuela-junto-al-rio
+dificultad: 3
+atajos: { amable: b, precisa: c }
+enunciado: "La secretaria de planeación dice: «El análisis de riesgo se hace cuando haya contratista». ¿Tiene razón?"
+opciones:
+  - id: a
+    texto: "Sí: hace parte de los diseños definitivos, que le tocan al contratista."
+    justificacion: "Para entonces el lote ya estaría escogido. La ley pide considerar el análisis de riesgo desde las primeras etapas de la formulación (Ley 1523 de 2012, art. 38)."
+  - id: b
+    texto: "No: debe considerarse desde las primeras etapas de la formulación, para no crear un riesgo nuevo."
+    justificacion: "Los proyectos de inversión pública con incidencia en el territorio deben incorporar un análisis de riesgo de desastres desde las etapas primeras de formulación, para prevenir futuras condiciones de riesgo (Ley 1523 de 2012, art. 38)."
+  - id: c
+    texto: "Sí, a menos que el río haya inundado ese lote en los últimos diez años."
+    justificacion: "La ley no pone esa condición. La obligación cubre todos los proyectos de inversión pública con incidencia en el territorio; lo que cambia es el nivel de detalle (Ley 1523 de 2012, art. 38)."
+clave: b

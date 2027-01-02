@@ -13,10 +13,10 @@ enunciado: "La concertación termina, y el municipio no comparte una condición 
 opciones:
   - id: a
     texto: "Pedirle al Ministerio de Ambiente que decida, en un plazo máximo de 30 días."
-    justificacion: "Esa es la regla para los desacuerdos del POT (Ley 388 de 1997, art. 24, num. 1). En el plan parcial, la concertación culmina con un acto administrativo que admite recurso de reposición (Decreto 1077 de 2015, art. 2.2.4.1.2.2, par. 1)."
+    justificacion: "Esa es la regla para los desacuerdos del POT (Ley 388 de 1997, art. 24, num. 1). En el plan parcial no decide el Ministerio: procede el recurso de reposición (Decreto 1077 de 2015, art. 2.2.4.1.2.2, par. 1) y, si no se logra la concertación, planeación archiva el proyecto, que puede ajustarse para reiniciar el trámite (art. 2.2.4.1.2.3)."
   - id: b
     texto: "Interponer recurso de reposición contra el acto que puso fin a la concertación."
-    justificacion: "La concertación del plan parcial culmina con un acto administrativo, y contra él procede el recurso de reposición (Decreto 1077 de 2015, art. 2.2.4.1.2.2, par. 1)."
+    justificacion: "La concertación del plan parcial culmina con un acto administrativo, y el municipio puede objetar lo que dijo la autoridad ambiental con el recurso de reposición (Decreto 1077 de 2015, art. 2.2.4.1.2.2 y su par. 1)."
   - id: c
     texto: "Llevar la diferencia al concejo municipal, para que la resuelvan los representantes de la gente."
     justificacion: "El concejo no resuelve esa diferencia. La concertación culmina con un acto administrativo, y lo que procede contra él es el recurso de reposición (Decreto 1077 de 2015, art. 2.2.4.1.2.2, par. 1)."
