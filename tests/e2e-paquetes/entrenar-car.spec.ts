@@ -170,6 +170,11 @@ test.describe('entrenamiento CAR', () => {
     await page.goto(`${CAR}${LECCION}/`);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(TITULO_LECCION);
     await expect(page.locator('.practica-leccion')).toHaveAttribute('data-listo', 'true');
+    // A 375 px la tabla no parte palabras ni necesita desplazarse.
+    await page.setViewportSize({ width: 375, height: 800 });
+    const tabla = page.locator('.tabla-desplazable');
+    await expect(tabla.locator('table')).toHaveCSS('overflow-wrap', 'normal');
+    expect(await tabla.evaluate((t) => t.scrollWidth - t.clientWidth)).toBe(0);
     for (const boton of ['Siguiente pregunta', 'Siguiente pregunta', 'Ver resultado']) {
       const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
       expect((pregunta(id) as Pregunta & { leccion?: string }).leccion, id).toBe(LECCION);
