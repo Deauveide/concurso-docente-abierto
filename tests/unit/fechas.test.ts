@@ -3,7 +3,6 @@ import {
   formatearFecha,
   fechaColombia,
   diasEntre,
-  estadoCierre,
   estadoInscripcion,
   validarVentana,
   type VentanaInscripcion,
@@ -29,15 +28,6 @@ describe('diasEntre', () => {
     expect(diasEntre('2026-11-20', '2027-01-15')).toBe(56);
     expect(diasEntre('2027-01-15', '2027-01-15')).toBe(0);
     expect(diasEntre('2027-01-16', '2027-01-15')).toBe(-1);
-  });
-});
-
-describe('estadoCierre', () => {
-  it('cubre los cuatro estados', () => {
-    expect(estadoCierre('2026-11-20', null)).toEqual({ tipo: 'sin-fecha' });
-    expect(estadoCierre('2026-11-20', '2027-01-15')).toEqual({ tipo: 'abierto', dias: 56 });
-    expect(estadoCierre('2027-01-15', '2027-01-15')).toEqual({ tipo: 'hoy' });
-    expect(estadoCierre('2027-01-16', '2027-01-15')).toEqual({ tipo: 'cerrado' });
   });
 });
 

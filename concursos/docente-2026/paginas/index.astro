@@ -1,6 +1,6 @@
 ---
 import Base from '@motor/layouts/Base.astro';
-import AlertaFormacion from '../islas/AlertaFormacion';
+import EstadoInscripciones from '../islas/EstadoInscripciones';
 import { PAQUETE } from '../paquete';
 import { CONCURSO } from '../concurso';
 import { enlace } from '@motor/lib/rutas';
@@ -30,11 +30,10 @@ const tarjetas = [
   <h1>{PAQUETE.json.sitio.nombre}</h1>
   <p>Preparación gratuita y abierta: cada dato, con su fuente oficial.</p>
 
-  <AlertaFormacion client:load cierreISO={CONCURSO.inscripcion.abierta.cierre} />
+  <EstadoInscripciones client:load abierta={CONCURSO.inscripcion.abierta} reserva={reserva} />
   <p class="fuente-bloque">
-    Fuentes: Anexo Técnico, numerales 4.1.1 (literal a, ii), 4.3 y 5.1.4; Acuerdo 270 de 2026, art. 7, parágrafo sexto, y
-    art. 13, Tabla No. 4; Res. CNSC 11673 de 2026, art. 2, parágrafo segundo. Verificado el 20 de noviembre de 2026 (la
-    cita de la Res. 11673, el 21 de noviembre de 2026).
+    Fuentes: comunicado de la CNSC del 1 de diciembre de 2026 (modalidad abierta); Res. CNSC 11673 de 2026, art. 1
+    (reserva); Acuerdo 270 de 2026, art. 7, parágrafo sexto, y Anexo Técnico, numeral 5.1.12 (qué suma y hasta cuándo).
     Lo explica la lección <a href={enlace('/ruta/antecedentes/')}>Valoración de antecedentes</a>.
   </p>
 
@@ -53,7 +52,7 @@ const tarjetas = [
   <h2>Fechas y pruebas</h2>
   <p>
     Inscripciones para las vacantes reservadas a personas con discapacidad:
-    del {fecha(reserva.inicio)} al {fecha(reserva.cierre)}, en SIMO, hasta las 23:59 del último día, hora legal colombiana (Res. CNSC 11673 de 2026,
+    del {fecha(reserva.inicio!)} al {fecha(reserva.cierre!)}, en SIMO, hasta las 23:59 del último día, hora legal colombiana (Res. CNSC 11673 de 2026,
     art. 1). La lección <a href={enlace('/ruta/inscripcion-simo/')}>Inscripción en SIMO</a> explica el trámite.
   </p>
   <p>Examen estimado: {CONCURSO.examenEstimado}</p>

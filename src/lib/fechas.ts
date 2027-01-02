@@ -27,20 +27,6 @@ export function diasEntre(desdeISO: string, hastaISO: string): number {
   return Math.round((aUTC(hastaISO) - aUTC(desdeISO)) / 86_400_000);
 }
 
-export type EstadoCierre =
-  | { tipo: 'sin-fecha' }
-  | { tipo: 'abierto'; dias: number }
-  | { tipo: 'hoy' }
-  | { tipo: 'cerrado' };
-
-export function estadoCierre(hoyISO: string, cierreISO: string | null): EstadoCierre {
-  if (cierreISO === null) return { tipo: 'sin-fecha' };
-  const dias = diasEntre(hoyISO, cierreISO);
-  if (dias > 0) return { tipo: 'abierto', dias };
-  if (dias === 0) return { tipo: 'hoy' };
-  return { tipo: 'cerrado' };
-}
-
 /** Una etapa de inscripciones. Las fechas `YYYY-MM-DD` van las dos o ninguna; sin ellas, el mes que anunció la CNSC. */
 export interface VentanaInscripcion {
   inicio: string | null;

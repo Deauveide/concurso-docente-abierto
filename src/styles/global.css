@@ -188,7 +188,7 @@ th {
   }
 }
 
-.alerta-formacion {
+.estado-inscripciones {
   border: 2px solid var(--aviso-borde);
   background: var(--aviso-fondo);
   color: var(--aviso-texto);
@@ -196,8 +196,24 @@ th {
   margin: 1.5rem 0;
 }
 
-.alerta-formacion a {
+.estado-inscripciones a {
   color: inherit;
+}
+
+.enlaces-inscripcion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-weight: 700;
+}
+
+.enlaces-inscripcion a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .tarjetas {
