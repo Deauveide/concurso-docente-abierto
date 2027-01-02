@@ -8,6 +8,7 @@ ejes: [etica]
 contextos: [urbano]
 caso: competencias-blandas/el-diario-de-yuliana
 dificultad: 2
+atajos: { amable: b, precisa: c }
 enunciado: "El caso ya está reportado. En la sala de profesores, dos colegas le preguntan a Wilson qué le pasa a Yuliana, porque la ven triste y quieren apoyarla. ¿Qué debe hacer Wilson?"
 opciones:
   - id: a

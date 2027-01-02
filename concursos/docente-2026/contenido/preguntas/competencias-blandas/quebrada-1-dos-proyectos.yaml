@@ -8,6 +8,7 @@ ejes: [trabajo-en-equipo]
 contextos: [rural, etnico-indigena, ambiental]
 caso: competencias-blandas/el-agua-de-la-quebrada
 dificultad: 1
+atajos: { amable: a, precisa: c }
 enunciado: "¿Qué es lo más adecuado que puede hacer Óscar con su idea de proyecto?"
 opciones:
   - id: a

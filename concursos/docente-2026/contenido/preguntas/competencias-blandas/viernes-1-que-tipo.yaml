@@ -1,0 +1,24 @@
+titulo: "¿Qué tipo de situación es exigir dinero?"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015, ley-599-2000]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-01
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [urbano]
+caso: competencias-blandas/cinco-mil-pesos-cada-viernes
+leccion: aprende/competencias-blandas/convivencia-escolar
+dificultad: 3
+atajos: { amable: b, precisa: a }
+enunciado: "Según el Decreto 1075 de 2015, ¿qué tipo de situación es la que vive Mateo?"
+opciones:
+  - id: a
+    texto: "Tipo II, porque ocurre cada viernes desde hace un mes: es una agresión repetida y sistemática, que es como el decreto define esa categoría."
+    justificacion: "La repetición es cierta, pero no decide sola. El tipo II reúne agresiones repetidas «que no revistan las características de la comisión de un delito» (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 2). Cuando el hecho puede ser un delito, la situación es tipo III (num. 3), se repita o no."
+  - id: b
+    texto: "Tipo II, porque nadie ha golpeado a Mateo y todavía se está a tiempo de que los tres lo resuelvan hablando."
+    justificacion: "La falta de golpes no baja el tipo. Las amenazas ya son agresión verbal (Decreto 1075 de 2015, art. 2.3.5.4.2.5, num. 3, lit. b), y exigirle dinero con ellas es un presunto delito: la extorsión consiste en constreñir a otro a hacer algo para obtener un provecho ilícito (Ley 599 de 2000, art. 244). Por eso es tipo III (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 3)."
+  - id: c
+    texto: "Tipo III, porque obligarlo con amenazas a entregar dinero es un presunto delito, aunque no lo hayan golpeado."
+    justificacion: "Es tipo III la agresión escolar que constituye un presunto delito contra la libertad, integridad y formación sexual o «cualquier otro delito» de la ley penal (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 3). El Código Penal llama extorsión a constreñir a otro a hacer, tolerar u omitir algo con el propósito de obtener un provecho ilícito (Ley 599 de 2000, art. 244). Se dice «presunto» porque el colegio no decide si hubo delito: eso le corresponde a la autoridad."
+clave: c

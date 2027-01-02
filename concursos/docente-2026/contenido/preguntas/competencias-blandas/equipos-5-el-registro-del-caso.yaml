@@ -8,6 +8,7 @@ ejes: [etica]
 contextos: [urbano, discapacidad-inclusion]
 caso: competencias-blandas/los-equipos-de-la-clase
 dificultad: 3
+atajos: { amable: a, precisa: b }
 enunciado: "El comité escolar de convivencia atendió el caso de Samuel como situación tipo II y dejó constancia en acta. La profesora Luz Dary se pregunta qué pasa con el registro del caso en el Sistema de Información Unificado de Convivencia Escolar. ¿Qué dice la norma?"
 opciones:
   - id: a

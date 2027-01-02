@@ -9,6 +9,7 @@ contextos: [rural, etnico-afro]
 caso: competencias-blandas/el-apodo-en-el-descanso
 leccion: aprende/competencias-blandas/convivencia-escolar
 dificultad: 2
+atajos: { amable: a, precisa: c }
 enunciado: "La profesora quiere apoyarse en los mediadores escolares de 9.° para atender la situación. ¿Cuál es la forma de hacerlo que corresponde al protocolo de las situaciones tipo I?"
 opciones:
   - id: a

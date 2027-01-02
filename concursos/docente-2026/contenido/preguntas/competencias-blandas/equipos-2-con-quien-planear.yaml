@@ -8,6 +8,7 @@ ejes: [trabajo-en-equipo]
 contextos: [urbano, discapacidad-inclusion]
 caso: competencias-blandas/los-equipos-de-la-clase
 dificultad: 2
+atajos: { amable: a, precisa: c }
 enunciado: "El comité escolar de convivencia ya conoce el caso y el colegio aplica el protocolo. La profesora quiere cambiar la forma de trabajar en su clase para que la exclusión no se repita. ¿Cuál es la manera más adecuada de prepararlo?"
 opciones:
   - id: a

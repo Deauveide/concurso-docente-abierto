@@ -9,6 +9,7 @@ contextos: [rural, etnico-afro]
 caso: competencias-blandas/el-apodo-en-el-descanso
 leccion: aprende/competencias-blandas/convivencia-escolar
 dificultad: 1
+atajos: { amable: c, precisa: b }
 enunciado: "¿Qué es lo más adecuado que puede hacer la profesora Nelly en ese momento?"
 opciones:
   - id: a

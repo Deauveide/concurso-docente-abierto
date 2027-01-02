@@ -1,0 +1,24 @@
+titulo: "¿Qué tipo de situación es la patada?"
+componente: competencias-blandas
+fuentes: [decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-01
+elaborado_con: ia
+ejes: [ciudadania]
+contextos: [rural]
+caso: competencias-blandas/la-patada-en-el-partido
+leccion: aprende/competencias-blandas/convivencia-escolar
+dificultad: 3
+atajos: { amable: a, precisa: c }
+enunciado: "Según el Decreto 1075 de 2015, ¿qué tipo de situación es la que ocurrió en el partido?"
+opciones:
+  - id: a
+    texto: "Tipo I, porque fue un hecho aislado entre dos compañeros que se llevan bien y que nació del calor del juego."
+    justificacion: "Que sea la primera vez no alcanza. Las situaciones tipo I «en ningún caso generan daños al cuerpo o a la salud» (Decreto 1075 de 2015, art. 2.3.5.4.2.6, num. 1), y a Andrés le quedó un morado. Lo esporádico solo lleva al tipo I cuando no hay daño."
+  - id: b
+    texto: "Tipo II, porque la patada le causó un daño en el cuerpo, aunque no haya incapacidad ni se haya repetido."
+    justificacion: "La patada es una agresión física (Decreto 1075 de 2015, art. 2.3.5.4.2.5, num. 3, lit. a). Es tipo II la agresión que no reviste las características de un delito y cumple con una de dos condiciones: se repite, o causa daño al cuerpo o a la salud «sin generar incapacidad alguna» (art. 2.3.5.4.2.6, num. 2). Aquí se cumple la segunda: basta una."
+  - id: c
+    texto: "Tipo III, porque toda agresión física con daño comprobado en un centro de salud es un presunto delito de lesiones y debe conocerla la Policía."
+    justificacion: "Confunde cualquier daño con el tipo III. El decreto ubica en el tipo II las agresiones que causan daño al cuerpo sin incapacidad y que no revisten las características de un delito (art. 2.3.5.4.2.6, num. 2, lit. b); si todo golpe con daño fuera tipo III, ese literal no tendría casos. La revisión en el puesto de salud tampoco cambia el tipo: la atención en salud es el primer paso del protocolo tipo II (art. 2.3.5.4.2.9, num. 1)."
+clave: b

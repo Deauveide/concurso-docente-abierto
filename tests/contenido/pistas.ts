@@ -85,3 +85,36 @@ export function medirPistas(preguntas: readonly PreguntaMedible[]): MedidaPistas
     repartoClave: Object.fromEntries(Object.entries(cuentaClave).map(([letra, c]) => [letra, c / n])),
   };
 }
+
+/** Los trucos de quien no sabe: elegir la opción que suena más amable o la que suena más precisa. */
+export const TRUCOS = ['amable', 'precisa'] as const;
+type Truco = (typeof TRUCOS)[number];
+
+export interface MedidaAtajo {
+  /** Las preguntas que dicen qué opción elegiría el truco. */
+  declaradas: number;
+  aciertos: number;
+  proporcion: number;
+}
+
+/**
+ * Con tres opciones, el azar acierta 0,33. Por encima de `hasta`, el truco sirve; por debajo de `desde`, sirve el
+ * contrario: descartar esa opción. Con menos de `minimo` declaradas no se mide.
+ */
+export const UMBRALES_ATAJOS = { minimo: 15, desde: 0.2, hasta: 0.45 } as const;
+
+/** Cuántas veces acierta cada truco, según la opción que declaró quien escribió cada pregunta. */
+export function medirAtajos(
+  preguntas: readonly { clave: string; atajos?: Partial<Record<Truco, string>> }[]
+): Record<Truco, MedidaAtajo> {
+  const medir = (truco: Truco): MedidaAtajo => {
+    const declaradas = preguntas.filter((p) => p.atajos?.[truco] !== undefined);
+    const aciertos = declaradas.filter((p) => p.atajos![truco] === p.clave).length;
+    return {
+      declaradas: declaradas.length,
+      aciertos,
+      proporcion: declaradas.length === 0 ? 0 : aciertos / declaradas.length,
+    };
+  };
+  return { amable: medir('amable'), precisa: medir('precisa') };
+}
