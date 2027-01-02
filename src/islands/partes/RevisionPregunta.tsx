@@ -1,6 +1,7 @@
 import type { JSX } from 'preact';
 import { ordenOpciones, type CasoPublico, type PreguntaPublica } from '../../lib/banco';
 import { recortar } from '../../lib/textos';
+import { EnlaceLeccion } from './EnlaceLeccion';
 import { EnlaceAporte, ProcedenciaDePregunta } from './Procedencia';
 import { ListaFuentes, ListaJustificaciones, TextoCaso, letraDe } from './VistaPregunta';
 
@@ -37,6 +38,7 @@ export function RevisionPregunta(props: {
         Respuesta correcta: {letraDe(opciones, p.clave)}. {correcta?.texto}
       </p>
       <ListaJustificaciones opciones={opciones} clave={p.clave} />
+      {props.elegida !== p.clave && <EnlaceLeccion leccion={p.leccion} />}
       <ListaFuentes fuentes={p.fuentes} />
       <ProcedenciaDePregunta pregunta={p} caso={caso} />
       <p>

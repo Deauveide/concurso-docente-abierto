@@ -230,6 +230,26 @@ test.describe('Mi ruta', () => {
     ).toBeChecked();
   });
 
+  test('un eje por repasar suma la lección que explica lo fallado', async ({ page }) => {
+    const leccion = { id: 'aprende/pedagogico/didactica', titulo: 'Didáctica' };
+    await usarBancoDePrueba(page, (b) => {
+      const ampliado = ampliar(b);
+      return { ...ampliado, preguntas: ampliado.preguntas.map((p) => (p.caso ? p : { ...p, leccion })) };
+    });
+    await practicar(page, 'pedagogico', false);
+    await abrir(page);
+    const eje = page
+      .getByRole('list', { name: 'Ejes por repasar' })
+      .getByRole('listitem')
+      .filter({ hasText: EJE_A_REPASAR.nombre });
+    await expect(eje.getByRole('link', { name: EJE_A_REPASAR.nombre })).toHaveAttribute('href', /\/cuestionario\//);
+    await expect(eje.getByRole('link', { name: 'Aprende este tema: Didáctica' })).toHaveAttribute(
+      'href',
+      /\/aprende\/pedagogico\/didactica\/$/
+    );
+    await sinViolaciones(page);
+  });
+
   test('borrar mi progreso pide confirmación y vacía el avance', async ({ page }) => {
     await practicar(page, 'lectura-critica', true);
     await abrir(page);

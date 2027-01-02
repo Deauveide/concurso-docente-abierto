@@ -12,6 +12,7 @@ import {
 import { NUEVAS_POR_DIA } from '@concurso/entrenamiento';
 import { enlace } from '../lib/rutas';
 import { AvisoAlmacen } from './partes/AvisoAlmacen';
+import { EnlaceLeccion } from './partes/EnlaceLeccion';
 import { EnlaceAporte, ProcedenciaPieza } from './partes/Procedencia';
 
 interface Props {
@@ -193,6 +194,8 @@ export function Repaso({ urlPagina }: Props): JSX.Element {
                   </button>
                 ))}
               </div>
+
+              <EnlaceLeccion leccion={actual.leccion} />
 
               {actual.fuentes.length > 0 && (
                 <div class="fuentes-seccion">

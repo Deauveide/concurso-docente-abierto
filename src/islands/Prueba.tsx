@@ -195,7 +195,13 @@ export function TablasResultado(props: {
                       {nombre}
                       {f.repasar && (
                         <span class="repasar-eje">
-                          <a href={enlaceRepaso(f.componente, props.componentesConLeccion)}>
+                          <a
+                            href={
+                              f.leccion
+                                ? enlace(`/${f.leccion.id}/`)
+                                : enlaceRepaso(f.componente, props.componentesConLeccion)
+                            }
+                          >
                             Repasa este eje<span class="solo-lectores">: {nombre}</span>
                           </a>
                         </span>

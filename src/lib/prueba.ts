@@ -1,5 +1,6 @@
-import type { PreguntaPublica } from './banco';
+import type { LeccionPublica, PreguntaPublica } from './banco';
 import type { ComponentePractica } from './esquemas';
+import { leccionDeFalladas } from './lecciones';
 import { truncar2 } from './numeros';
 import { EJES_REFERENCIA, UMBRAL_REPASO_EJE } from '@concurso/entrenamiento';
 
@@ -54,6 +55,8 @@ export interface ResultadoEje {
   porcentaje: number;
   /** Menos de `UMBRAL_REPASO_EJE` de aciertos en 2 preguntas o más: "Repasa este eje". */
   repasar: boolean;
+  /** La que explica más de las falladas y sin responder del eje. */
+  leccion: LeccionPublica | null;
 }
 
 export interface ResultadoPrueba {
@@ -135,15 +138,17 @@ function calificarPorEje(
   respuestas: Readonly<Record<string, string>>
 ): ResultadoEje[] {
   const cuentas = new Map<string, ResultadoEje>();
+  const falladas = new Map<ResultadoEje, PreguntaPublica[]>();
   for (const p of preguntas) {
     for (const eje of new Set(p.ejes)) {
       const clave = `${p.componente}|${eje}`;
       const fila =
         cuentas.get(clave) ??
-        { componente: p.componente, eje, correctas: 0, total: 0, porcentaje: 0, repasar: false };
+        { componente: p.componente, eje, correctas: 0, total: 0, porcentaje: 0, repasar: false, leccion: null };
       cuentas.set(clave, fila);
       fila.total++;
       if (respuestas[p.id] === p.clave) fila.correctas++;
+      else falladas.set(fila, [...(falladas.get(fila) ?? []), p]);
     }
   }
 
@@ -162,6 +167,7 @@ function calificarPorEje(
   for (const f of filas) {
     f.porcentaje = Math.round((f.correctas / f.total) * 100);
     // Con una sola pregunta no se puede juzgar un eje.
+    f.leccion = leccionDeFalladas(falladas.get(f) ?? []);
     f.repasar = f.total >= 2 && f.correctas / f.total < UMBRAL_REPASO_EJE;
   }
   return filas;

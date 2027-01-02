@@ -44,6 +44,31 @@ test.describe('práctica por componente', () => {
     await expect(page.getByText('Incorrecto. La respuesta correcta es la')).toBeVisible();
   });
 
+  test('al fallar ofrece la lección del tema y al acertar no', async ({ page }) => {
+    const leccion = { id: 'aprende/lectura-critica/inferir', titulo: 'Inferir' };
+    await usarBancoDePrueba(page, (b) => ({ ...b, preguntas: b.preguntas.map((p) => ({ ...p, leccion })) }));
+    await abrirPractica(page, 'lectura-critica');
+    await responder(page, true);
+    const enlaceTema = page.getByRole('link', { name: 'Aprende este tema: Inferir' });
+    await expect(enlaceTema).toHaveCount(0);
+
+    await page.getByRole('button', { name: 'Siguiente pregunta' }).click();
+    await responder(page, false);
+    await expect(enlaceTema).toHaveAttribute('href', /\/aprende\/lectura-critica\/inferir\/$/);
+    await sinViolaciones(page);
+  });
+
+  test('con un banco anterior, sin el campo de la lección, la retroalimentación sale igual', async ({ page }) => {
+    await usarBancoDePrueba(page, (b) => ({
+      ...b,
+      preguntas: b.preguntas.map(({ leccion: _, ...p }) => p as typeof p & { leccion: null }),
+    }));
+    await abrirPractica(page, 'lectura-critica');
+    await responder(page, false);
+    await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+    await expect(page.getByRole('link', { name: /Aprende este tema/ })).toHaveCount(0);
+  });
+
   test('doble toque en Responder muestra la justificación y no salta a la siguiente', async ({ page }) => {
     await page.goto('./entrenar/practica/lectura-critica/');
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
