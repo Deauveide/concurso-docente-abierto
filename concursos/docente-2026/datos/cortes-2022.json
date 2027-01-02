@@ -1,0 +1,2357 @@
+{
+  "consultado_en": "2027-01-01",
+  "fuentes": [
+    "simo-opec-2022",
+    "banco-listas-elegibles"
+  ],
+  "cargo": "DOCENTE DE AULA HUMANIDADES Y LENGUA CASTELLANA",
+  "entidades": [
+    {
+      "slug": "amazonas",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184755,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 7,
+            "corte": 65.44,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "antioquia",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184743,
+            "grupo": null,
+            "vacantes": 165,
+            "en_lista": 289,
+            "corte": 62.93,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183052,
+            "grupo": null,
+            "vacantes": 305,
+            "en_lista": 450,
+            "corte": 61.06,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "apartado",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183043,
+            "grupo": null,
+            "vacantes": 16,
+            "en_lista": 38,
+            "corte": 64.3,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183042,
+            "grupo": null,
+            "vacantes": 9,
+            "en_lista": 12,
+            "corte": 58.42,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "arauca",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182608,
+            "grupo": null,
+            "vacantes": 22,
+            "en_lista": 43,
+            "corte": 64.87,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182607,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 5,
+            "corte": 64.18,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "armenia",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181810,
+            "grupo": null,
+            "vacantes": 14,
+            "en_lista": 28,
+            "corte": 62.42,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "atlantico",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184217,
+            "grupo": null,
+            "vacantes": 43,
+            "en_lista": 92,
+            "corte": 63.34,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184210,
+            "grupo": null,
+            "vacantes": 16,
+            "en_lista": 31,
+            "corte": 62.61,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "barrancabermeja",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184185,
+            "grupo": null,
+            "vacantes": 17,
+            "en_lista": 33,
+            "corte": 65.69,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184173,
+            "grupo": null,
+            "vacantes": 7,
+            "en_lista": 14,
+            "corte": 64.48,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "barranquilla",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 185288,
+            "grupo": null,
+            "vacantes": 66,
+            "en_lista": 143,
+            "corte": 63.12,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "bello",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184343,
+            "grupo": null,
+            "vacantes": 53,
+            "en_lista": 96,
+            "corte": 63.21,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "bogota",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184922,
+            "grupo": "A",
+            "vacantes": 118,
+            "en_lista": 230,
+            "corte": 64.22,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184897,
+            "grupo": "A",
+            "vacantes": 6,
+            "en_lista": 13,
+            "corte": 60.51,
+            "alcanzo_toda": false
+          },
+          {
+            "empleo": 184863,
+            "grupo": "B",
+            "vacantes": 1,
+            "en_lista": 2,
+            "corte": 62.9,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "bolivar",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184967,
+            "grupo": "A",
+            "vacantes": 8,
+            "en_lista": 17,
+            "corte": 63.23,
+            "alcanzo_toda": false
+          },
+          {
+            "empleo": 184984,
+            "grupo": "B",
+            "vacantes": 24,
+            "en_lista": 51,
+            "corte": 60.84,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184953,
+            "grupo": "A",
+            "vacantes": 1,
+            "en_lista": 2,
+            "corte": 60.94,
+            "alcanzo_toda": false
+          },
+          {
+            "empleo": 185002,
+            "grupo": "B",
+            "vacantes": 39,
+            "en_lista": 73,
+            "corte": 63.6,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "boyaca",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182953,
+            "grupo": null,
+            "vacantes": 111,
+            "en_lista": 201,
+            "corte": 64.5,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182951,
+            "grupo": null,
+            "vacantes": 62,
+            "en_lista": 110,
+            "corte": 62.31,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "bucaramanga",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184387,
+            "grupo": null,
+            "vacantes": 33,
+            "en_lista": 66,
+            "corte": 65.08,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184045,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 59.7,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "caldas",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183160,
+            "grupo": null,
+            "vacantes": 30,
+            "en_lista": 61,
+            "corte": 64.66,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183164,
+            "grupo": null,
+            "vacantes": 30,
+            "en_lista": 60,
+            "corte": 61.85,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "caqueta",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181983,
+            "grupo": null,
+            "vacantes": 13,
+            "en_lista": 27,
+            "corte": 62.55,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182013,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 5,
+            "corte": 59.5,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cartagena",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183360,
+            "grupo": null,
+            "vacantes": 52,
+            "en_lista": 109,
+            "corte": 65,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "cartago",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181923,
+            "grupo": null,
+            "vacantes": 6,
+            "en_lista": 10,
+            "corte": 62.13,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181924,
+            "grupo": null,
+            "vacantes": 1,
+            "en_lista": 2,
+            "corte": 61.46,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "casanare",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183536,
+            "grupo": null,
+            "vacantes": 50,
+            "en_lista": 89,
+            "corte": 64.08,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183527,
+            "grupo": null,
+            "vacantes": 31,
+            "en_lista": 26,
+            "corte": 55,
+            "alcanzo_toda": true
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cauca",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 185037,
+            "grupo": "A",
+            "vacantes": 5,
+            "en_lista": 10,
+            "corte": 62.28,
+            "alcanzo_toda": false
+          },
+          {
+            "empleo": 185052,
+            "grupo": "B",
+            "vacantes": 3,
+            "en_lista": 6,
+            "corte": 63.1,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 185019,
+            "grupo": "A",
+            "vacantes": 3,
+            "en_lista": 3,
+            "corte": 55.04,
+            "alcanzo_toda": true
+          },
+          {
+            "empleo": 185073,
+            "grupo": "B",
+            "vacantes": 17,
+            "en_lista": 31,
+            "corte": 63.26,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cesar",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182381,
+            "grupo": null,
+            "vacantes": 73,
+            "en_lista": 144,
+            "corte": 61.81,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182382,
+            "grupo": null,
+            "vacantes": 29,
+            "en_lista": 50,
+            "corte": 62.06,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "chia",
+      "no_rural": {
+        "estado": "no-ofrecio"
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184729,
+            "grupo": null,
+            "vacantes": 10,
+            "en_lista": 22,
+            "corte": 64.12,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cienaga",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183356,
+            "grupo": null,
+            "vacantes": 7,
+            "en_lista": 15,
+            "corte": 64.82,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "cordoba",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182285,
+            "grupo": null,
+            "vacantes": 21,
+            "en_lista": 49,
+            "corte": 62.74,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182298,
+            "grupo": null,
+            "vacantes": 24,
+            "en_lista": 55,
+            "corte": 60.83,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cucuta",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182823,
+            "grupo": null,
+            "vacantes": 56,
+            "en_lista": 114,
+            "corte": 62.83,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182820,
+            "grupo": null,
+            "vacantes": 10,
+            "en_lista": 19,
+            "corte": 61.91,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cundinamarca",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184650,
+            "grupo": null,
+            "vacantes": 69,
+            "en_lista": 132,
+            "corte": 65.36,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184647,
+            "grupo": null,
+            "vacantes": 76,
+            "en_lista": 135,
+            "corte": 63.06,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "dosquebradas",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183125,
+            "grupo": null,
+            "vacantes": 7,
+            "en_lista": 15,
+            "corte": 64.15,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "duitama",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182506,
+            "grupo": null,
+            "vacantes": 10,
+            "en_lista": 19,
+            "corte": 64.58,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182502,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 64.36,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "envigado",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183880,
+            "grupo": null,
+            "vacantes": 21,
+            "en_lista": 44,
+            "corte": 67.15,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183873,
+            "grupo": null,
+            "vacantes": 3,
+            "en_lista": 5,
+            "corte": 60.73,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "facatativa",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183660,
+            "grupo": null,
+            "vacantes": 13,
+            "en_lista": 27,
+            "corte": 65.94,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183655,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 5,
+            "corte": 65.55,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "florencia",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182770,
+            "grupo": null,
+            "vacantes": 13,
+            "en_lista": 28,
+            "corte": 66.91,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "floridablanca",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184622,
+            "grupo": null,
+            "vacantes": 9,
+            "en_lista": 19,
+            "corte": 65.22,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "funza",
+      "no_rural": {
+        "estado": "no-ofrecio"
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "fusagasuga",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184447,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 67.41,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "girardot",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182524,
+            "grupo": null,
+            "vacantes": 5,
+            "en_lista": 9,
+            "corte": 64.52,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182525,
+            "grupo": null,
+            "vacantes": 1,
+            "en_lista": 1,
+            "corte": 62.61,
+            "alcanzo_toda": true
+          }
+        ]
+      }
+    },
+    {
+      "slug": "giron",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183895,
+            "grupo": null,
+            "vacantes": 14,
+            "en_lista": 28,
+            "corte": 66.6,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183889,
+            "grupo": null,
+            "vacantes": 3,
+            "en_lista": 6,
+            "corte": 64.19,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "guadalajara-de-buga",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184521,
+            "grupo": null,
+            "vacantes": 12,
+            "en_lista": 20,
+            "corte": 61.21,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184512,
+            "grupo": null,
+            "vacantes": 3,
+            "en_lista": 6,
+            "corte": 62.77,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "guainia",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184938,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 8,
+            "corte": 63.95,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "guaviare",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182199,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 10,
+            "corte": 67.81,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184764,
+            "grupo": null,
+            "vacantes": 3,
+            "en_lista": 5,
+            "corte": 61.55,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "huila",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181879,
+            "grupo": null,
+            "vacantes": 47,
+            "en_lista": 98,
+            "corte": 65.94,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181878,
+            "grupo": null,
+            "vacantes": 96,
+            "en_lista": 181,
+            "corte": 61.78,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ibague",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182579,
+            "grupo": null,
+            "vacantes": 7,
+            "en_lista": 16,
+            "corte": 65.19,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183489,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 5,
+            "corte": 58.17,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ipiales",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183836,
+            "grupo": null,
+            "vacantes": 5,
+            "en_lista": 9,
+            "corte": 67.33,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183729,
+            "grupo": null,
+            "vacantes": 3,
+            "en_lista": 7,
+            "corte": 62.7,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "itagui",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184253,
+            "grupo": null,
+            "vacantes": 22,
+            "en_lista": 44,
+            "corte": 64.22,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184251,
+            "grupo": null,
+            "vacantes": 7,
+            "en_lista": 15,
+            "corte": 63.05,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "la-estrella",
+      "no_rural": {
+        "estado": "no-ofrecio"
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "la-guajira",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184545,
+            "grupo": null,
+            "vacantes": 29,
+            "en_lista": 59,
+            "corte": 64.01,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184543,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 8,
+            "corte": 66.42,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lorica",
+      "no_rural": {
+        "estado": "no-ofrecio"
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183642,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 7,
+            "corte": 65.19,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "magangue",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183877,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 9,
+            "corte": 65.6,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183872,
+            "grupo": null,
+            "vacantes": 5,
+            "en_lista": 10,
+            "corte": 62.23,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "magdalena",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183343,
+            "grupo": null,
+            "vacantes": 10,
+            "en_lista": 19,
+            "corte": 64.9,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183338,
+            "grupo": null,
+            "vacantes": 30,
+            "en_lista": 66,
+            "corte": 62.48,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "maicao",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184144,
+            "grupo": null,
+            "vacantes": 18,
+            "en_lista": 37,
+            "corte": 61.96,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "malambo",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182549,
+            "grupo": null,
+            "vacantes": 3,
+            "en_lista": 7,
+            "corte": 63.42,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "manizales",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183545,
+            "grupo": null,
+            "vacantes": 25,
+            "en_lista": 50,
+            "corte": 66.74,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183549,
+            "grupo": null,
+            "vacantes": 5,
+            "en_lista": 9,
+            "corte": 63.77,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "medellin",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184496,
+            "grupo": null,
+            "vacantes": 259,
+            "en_lista": 374,
+            "corte": 61.6,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184505,
+            "grupo": null,
+            "vacantes": 9,
+            "en_lista": 20,
+            "corte": 62.13,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "meta",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182405,
+            "grupo": null,
+            "vacantes": 72,
+            "en_lista": 127,
+            "corte": 63.85,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182404,
+            "grupo": null,
+            "vacantes": 23,
+            "en_lista": 30,
+            "corte": 58.9,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "monteria",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184533,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 8,
+            "corte": 66.41,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184529,
+            "grupo": null,
+            "vacantes": 26,
+            "en_lista": 59,
+            "corte": 61.95,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "mosquera",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183417,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 7,
+            "corte": 67.26,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "narino",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183983,
+            "grupo": null,
+            "vacantes": 13,
+            "en_lista": 30,
+            "corte": 67.22,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183981,
+            "grupo": null,
+            "vacantes": 9,
+            "en_lista": 21,
+            "corte": 64.26,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "neiva",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183260,
+            "grupo": null,
+            "vacantes": 5,
+            "en_lista": 10,
+            "corte": 63.76,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183268,
+            "grupo": null,
+            "vacantes": 8,
+            "en_lista": 16,
+            "corte": 63.32,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "norte-de-santander",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 185088,
+            "grupo": "A",
+            "vacantes": 11,
+            "en_lista": 24,
+            "corte": 64.13,
+            "alcanzo_toda": false
+          },
+          {
+            "empleo": 185138,
+            "grupo": "B",
+            "vacantes": 26,
+            "en_lista": 52,
+            "corte": 64.79,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 185103,
+            "grupo": "A",
+            "vacantes": 7,
+            "en_lista": 14,
+            "corte": 63.47,
+            "alcanzo_toda": false
+          },
+          {
+            "empleo": 185120,
+            "grupo": "B",
+            "vacantes": 28,
+            "en_lista": 43,
+            "corte": 61.09,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "palmira",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184410,
+            "grupo": null,
+            "vacantes": 11,
+            "en_lista": 24,
+            "corte": 64.48,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 186085,
+            "grupo": null,
+            "vacantes": 12,
+            "en_lista": 24,
+            "corte": 62.03,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pereira",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182867,
+            "grupo": null,
+            "vacantes": 25,
+            "en_lista": 52,
+            "corte": 64.59,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182771,
+            "grupo": null,
+            "vacantes": 3,
+            "en_lista": 5,
+            "corte": 68.24,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "piedecuesta",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183392,
+            "grupo": null,
+            "vacantes": 7,
+            "en_lista": 14,
+            "corte": 64.08,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183211,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 60.38,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "pitalito",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183437,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 3,
+            "corte": 69.91,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183431,
+            "grupo": null,
+            "vacantes": 12,
+            "en_lista": 25,
+            "corte": 65.61,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "popayan",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184487,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 8,
+            "corte": 69.4,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184480,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 67.64,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "putumayo",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184067,
+            "grupo": null,
+            "vacantes": 15,
+            "en_lista": 32,
+            "corte": 65.07,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "quindio",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182510,
+            "grupo": null,
+            "vacantes": 31,
+            "en_lista": 63,
+            "corte": 63.05,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182507,
+            "grupo": null,
+            "vacantes": 8,
+            "en_lista": 16,
+            "corte": 61.04,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "riohacha",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182837,
+            "grupo": null,
+            "vacantes": 16,
+            "en_lista": 31,
+            "corte": 63.15,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182834,
+            "grupo": null,
+            "vacantes": 10,
+            "en_lista": 18,
+            "corte": 63.65,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "rionegro",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183955,
+            "grupo": null,
+            "vacantes": 7,
+            "en_lista": 18,
+            "corte": 66.11,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183649,
+            "grupo": null,
+            "vacantes": 6,
+            "en_lista": 12,
+            "corte": 65.38,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "risaralda",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181839,
+            "grupo": null,
+            "vacantes": 6,
+            "en_lista": 11,
+            "corte": 61.93,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181838,
+            "grupo": null,
+            "vacantes": 15,
+            "en_lista": 28,
+            "corte": 59.65,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sabaneta",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183700,
+            "grupo": null,
+            "vacantes": 5,
+            "en_lista": 8,
+            "corte": 62.48,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183690,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 66.08,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sahagun",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183253,
+            "grupo": null,
+            "vacantes": 1,
+            "en_lista": 2,
+            "corte": 67.05,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183246,
+            "grupo": null,
+            "vacantes": 6,
+            "en_lista": 13,
+            "corte": 65.81,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "san-juan-de-pasto",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184207,
+            "grupo": null,
+            "vacantes": 7,
+            "en_lista": 15,
+            "corte": 67.5,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184219,
+            "grupo": null,
+            "vacantes": 1,
+            "en_lista": 3,
+            "corte": 58.63,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "santa-marta",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184002,
+            "grupo": null,
+            "vacantes": 10,
+            "en_lista": 21,
+            "corte": 64.76,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183876,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 63.48,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "santander",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184422,
+            "grupo": null,
+            "vacantes": 20,
+            "en_lista": 40,
+            "corte": 63.54,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184413,
+            "grupo": null,
+            "vacantes": 50,
+            "en_lista": 88,
+            "corte": 63.05,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "cali",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182667,
+            "grupo": null,
+            "vacantes": 68,
+            "en_lista": 125,
+            "corte": 63.92,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182708,
+            "grupo": null,
+            "vacantes": 5,
+            "en_lista": 10,
+            "corte": 61.9,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sincelejo",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183214,
+            "grupo": null,
+            "vacantes": 5,
+            "en_lista": 11,
+            "corte": 67.23,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "soacha",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183957,
+            "grupo": null,
+            "vacantes": 32,
+            "en_lista": 62,
+            "corte": 65.36,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "sogamoso",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182899,
+            "grupo": null,
+            "vacantes": 5,
+            "en_lista": 12,
+            "corte": 64.9,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182818,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 68.97,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "soledad",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184220,
+            "grupo": null,
+            "vacantes": 10,
+            "en_lista": 22,
+            "corte": 65.02,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "sucre",
+      "no_rural": {
+        "estado": "no-ofrecio"
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183408,
+            "grupo": null,
+            "vacantes": 11,
+            "en_lista": 22,
+            "corte": 61.52,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tolima",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184450,
+            "grupo": null,
+            "vacantes": 34,
+            "en_lista": 69,
+            "corte": 64.97,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184457,
+            "grupo": null,
+            "vacantes": 76,
+            "en_lista": 147,
+            "corte": 62.16,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tulua",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181949,
+            "grupo": null,
+            "vacantes": 9,
+            "en_lista": 20,
+            "corte": 64.94,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 181945,
+            "grupo": null,
+            "vacantes": 14,
+            "en_lista": 26,
+            "corte": 59.68,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tunja",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182807,
+            "grupo": null,
+            "vacantes": 19,
+            "en_lista": 42,
+            "corte": 67.24,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182803,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 61.23,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "turbo",
+      "no_rural": {
+        "estado": "no-ofrecio"
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183797,
+            "grupo": null,
+            "vacantes": 24,
+            "en_lista": 46,
+            "corte": 65.47,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "valle-del-cauca",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183972,
+            "grupo": null,
+            "vacantes": 20,
+            "en_lista": 41,
+            "corte": 65.52,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183969,
+            "grupo": null,
+            "vacantes": 24,
+            "en_lista": 47,
+            "corte": 61.92,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "valledupar",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 184701,
+            "grupo": null,
+            "vacantes": 25,
+            "en_lista": 49,
+            "corte": 63.65,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "vichada",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183295,
+            "grupo": null,
+            "vacantes": 6,
+            "en_lista": 12,
+            "corte": 64.12,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183291,
+            "grupo": null,
+            "vacantes": 9,
+            "en_lista": 13,
+            "corte": 59.21,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "villavicencio",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183009,
+            "grupo": null,
+            "vacantes": 65,
+            "en_lista": 123,
+            "corte": 64.69,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183007,
+            "grupo": null,
+            "vacantes": 2,
+            "en_lista": 4,
+            "corte": 59.7,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "yopal",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182571,
+            "grupo": null,
+            "vacantes": 18,
+            "en_lista": 37,
+            "corte": 65.18,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 182569,
+            "grupo": null,
+            "vacantes": 13,
+            "en_lista": 20,
+            "corte": 64.75,
+            "alcanzo_toda": false
+          }
+        ]
+      }
+    },
+    {
+      "slug": "yumbo",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183691,
+            "grupo": null,
+            "vacantes": 13,
+            "en_lista": 26,
+            "corte": 63.92,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    },
+    {
+      "slug": "zipaquira",
+      "no_rural": {
+        "estado": "con-lista",
+        "listas": [
+          {
+            "empleo": 183350,
+            "grupo": null,
+            "vacantes": 4,
+            "en_lista": 9,
+            "corte": 71.73,
+            "alcanzo_toda": false
+          }
+        ]
+      },
+      "rural": {
+        "estado": "no-ofrecio"
+      }
+    }
+  ]
+}
