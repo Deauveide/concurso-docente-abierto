@@ -358,6 +358,16 @@ td.numero { text-align: right; font-variant-numeric: tabular-nums; }
 .mi-ruta .botones-accion { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0; }
 .mi-ruta .archivo-copia { min-height: 44px; max-width: 100%; padding: 0.5rem 0; font: inherit; }
 
+/* «Tu empleo» en Mi ruta */
+.tu-empleo { overflow-wrap: anywhere; }
+.tu-empleo .botones-accion a, .practicar-tema { display: inline-block; min-height: 44px; padding: 0.5rem 0.75rem 0.5rem 0; }
+.tu-empleo .botones-accion button { border: 2px solid var(--acento); background: var(--fondo); color: var(--acento); }
+.tu-empleo .aviso-nivel { padding: 0.75rem 1rem; border-left: 6px solid var(--aviso-borde); background: var(--aviso-fondo); color: var(--aviso-texto); }
+.temas-empleo { margin: 0; padding: 0; list-style: none; }
+.temas-empleo li { margin: 0 0 1rem; padding: 0.75rem 1rem; border: 1px solid var(--borde); border-radius: 0.25rem; }
+.temas-empleo li > p { margin: 0; }
+.temas-empleo summary { min-height: 44px; padding: 0.5rem 0; cursor: pointer; }
+
 /* Qué sube más tu puntaje */
 .que-sube ul { margin: 0; padding: 0; list-style: none; }
 .que-sube li { margin: 0 0 1rem; padding: 0.75rem 1rem; border: 1px solid var(--borde); border-radius: 0.25rem; }

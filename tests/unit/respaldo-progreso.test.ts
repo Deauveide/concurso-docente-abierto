@@ -3,6 +3,7 @@ import { crearRespaldo, leerRespaldo, restaurarLocal } from '../../src/lib/respa
 import { abrirProgreso, respaldoMemoria, type Intento, type ResultadoDiagnostico } from '../../src/lib/progreso';
 import { calcularMemoria, memoriaDe } from '../../src/lib/memoria';
 import { crearPlanificador } from '../../src/lib/repaso';
+import { PAQUETE } from '@concurso/paquete';
 
 const intento = (n: number): Intento => ({
   preguntaId: `pedagogico/p-${n}`,
@@ -129,6 +130,21 @@ describe('respaldo del progreso en un archivo', () => {
     restaurarLocal(local, { 'calculo-rapido:v1': 'ajeno', 'otra:v1': 'x' });
     expect(local.getItem('cd:calculo-rapido:v1')).toBe('mío');
     expect(local.getItem('cd:otra:v1')).toBeNull();
+  });
+
+  it('lleva el empleo elegido: entra donde no hay uno y no reemplaza el que haya', async () => {
+    const clave = `${PAQUETE.almacen.prefijoClaves}:empleo-elegido:v1`;
+    const leido = leerRespaldo(crearRespaldo(await abrir(), almacenLocal({ [clave]: '251107' }), AHORA));
+    if (!leido.ok) throw new Error(leido.motivo);
+    const vacio = almacenLocal();
+    restaurarLocal(vacio, leido.datos.local);
+    expect(vacio.getItem(clave)).toBe('251107');
+    const conOtro = almacenLocal({ [clave]: '251159' });
+    restaurarLocal(conOtro, leido.datos.local);
+    expect(conOtro.getItem(clave)).toBe('251159');
+    const viejo = almacenLocal();
+    restaurarLocal(viejo, {});
+    expect(viejo.getItem(clave)).toBeNull();
   });
 
   it('rechaza lo que no es un respaldo, es de otro concurso o de una versión futura', () => {

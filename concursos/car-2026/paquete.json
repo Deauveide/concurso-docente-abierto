@@ -19,6 +19,7 @@
     { "patron": "/acerca/", "archivo": "paginas/acerca.astro" },
     { "patron": "/empleos/", "archivo": "paginas/empleos/index.astro" },
     { "patron": "/empleos/indice.json", "archivo": "paginas/empleos/indice.json.ts" },
+    { "patron": "/empleos/donde.json", "archivo": "paginas/empleos/donde.json.ts" },
     { "patron": "/empleos/detalle/[corporacion].json", "archivo": "paginas/empleos/detalle/[corporacion].json.ts" },
     { "patron": "/herramientas/antecedentes/", "archivo": "paginas/herramientas/antecedentes.astro" }
   ],

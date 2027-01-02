@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { PerfilCar } from '../lib/antecedentes-car';
 import {
+  borrarEmpleoElegido,
   cargarEmpleoElegido,
   cargarPerfilCar,
   CLAVE_EMPLEO_ELEGIDO,
@@ -16,6 +17,7 @@ function memoria(inicial: Record<string, string> = {}) {
     datos,
     getItem: (k: string) => datos.get(k) ?? null,
     setItem: (k: string, v: string) => void datos.set(k, v),
+    removeItem: (k: string) => void datos.delete(k),
   };
 }
 
@@ -24,6 +26,9 @@ const bloqueado = {
     throw new DOMException('bloqueado', 'SecurityError');
   },
   setItem: () => {
+    throw new DOMException('bloqueado', 'SecurityError');
+  },
+  removeItem: () => {
     throw new DOMException('bloqueado', 'SecurityError');
   },
 };
@@ -81,6 +86,7 @@ describe('perfil-car', () => {
     expect(() => guardarPerfilCar(bloqueado, LLENO)).not.toThrow();
     expect(cargarEmpleoElegido(bloqueado)).toBeNull();
     expect(() => guardarEmpleoElegido(bloqueado, 251107)).not.toThrow();
+    expect(() => borrarEmpleoElegido(bloqueado)).not.toThrow();
   });
 
   it('ida y vuelta del empleo elegido', () => {
@@ -88,6 +94,9 @@ describe('perfil-car', () => {
     expect(cargarEmpleoElegido(m)).toBeNull();
     guardarEmpleoElegido(m, 251107);
     expect(cargarEmpleoElegido(m)).toBe(251107);
+    borrarEmpleoElegido(m);
+    expect(cargarEmpleoElegido(m)).toBeNull();
+    expect(m.datos.has(CLAVE_EMPLEO_ELEGIDO)).toBe(false);
   });
 
   it.each(['abc', '-3', '0', '1.5', '{}'])('empleo elegido inválido (%s) → null', (crudo) => {

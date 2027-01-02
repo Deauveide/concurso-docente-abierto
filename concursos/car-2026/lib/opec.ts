@@ -63,6 +63,15 @@ export interface DetalleEmpleo {
   ejes?: string[];
 }
 
+/** Lo que identifica a un empleo cuando se pinta sin el índice del buscador. */
+export type IdentidadEmpleo = Pick<
+  EmpleoIndice,
+  'corporacion' | 'municipios' | 'denominacion' | 'codigo' | 'grado' | 'nivel' | 'vacantes' | 'modalidad'
+>;
+
+/** Un empleo en `/empleos/detalle/<slug>.json`. */
+export type DetallePublicado = DetalleEmpleo & IdentidadEmpleo;
+
 export interface DatosOpecCar {
   consultado_en: string;
   fuente: 'simo-opec-car-2026';
@@ -207,17 +216,48 @@ export function indiceEmpleos(datos: DatosOpecCar): IndiceEmpleos {
   };
 }
 
+/** Lo que sirve `/empleos/donde.json`: las OPEC de cada corporación, por su slug. */
+export interface DondeEstan {
+  consultado_en: string;
+  corporaciones: Record<string, number[]>;
+}
+
+export function dondeEstan(datos: DatosOpecCar): DondeEstan {
+  const corporaciones: Record<string, number[]> = {};
+  for (const e of datos.empleos) (corporaciones[slugCorporacion(e.corporacion)] ??= []).push(e.opec);
+  return { consultado_en: datos.consultado_en, corporaciones };
+}
+
+export const AVISO_NIVEL =
+  'La práctica de este sitio está hecha para el nivel profesional. Los temas comunes te sirven; las competencias de tu nivel no están.';
+
+/** El aviso para los empleos técnicos y asistenciales; `null` en los profesionales. */
+export const avisoDeNivel = (nivel: string): string | null => (nivel === 'Profesional' ? null : AVISO_NIVEL);
+
 /**
  * El detalle de cada empleo, partido por corporación: lo que sirve `/empleos/detalle/<slug>.json`, con la OPEC como
  * clave. Cada archivo queda pequeño y la ficha solo baja el de su corporación.
  */
-export function detallesPorCorporacion(datos: DatosOpecCar): Map<string, Record<number, DetalleEmpleo>> {
-  const porSlug = new Map<string, Record<number, DetalleEmpleo>>();
+export function detallesPorCorporacion(datos: DatosOpecCar): Map<string, Record<number, DetallePublicado>> {
+  const porSlug = new Map<string, Record<number, DetallePublicado>>();
   for (const e of datos.empleos) {
     const slug = slugCorporacion(e.corporacion);
     let detalles = porSlug.get(slug);
     if (!detalles) porSlug.set(slug, (detalles = {}));
-    detalles[e.opec] = e.ejes ? { proposito: e.proposito, funciones: e.funciones, ejes: e.ejes } : { proposito: e.proposito, funciones: e.funciones };
+    const { corporacion, municipios, denominacion, codigo, grado, nivel, vacantes, modalidad, proposito, funciones, ejes } = e;
+    detalles[e.opec] = {
+      corporacion,
+      municipios,
+      denominacion,
+      codigo,
+      grado,
+      nivel,
+      vacantes,
+      modalidad,
+      proposito,
+      funciones,
+      ...(ejes ? { ejes } : {}),
+    };
   }
   return porSlug;
 }

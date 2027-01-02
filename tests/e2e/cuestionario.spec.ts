@@ -242,6 +242,36 @@ test.describe('cuestionario a medida', () => {
     );
   });
 
+  test('abre con varios ejes de componentes distintos y la ronda trae solo sus preguntas', async ({ page }) => {
+    const ejeBlandas = EJES_REFERENCIA.porComponente['competencias-blandas'][0];
+    await page.goto(
+      `./entrenar/cuestionario/?ejes=pedagogico/pedagogia-y-didactica,nada/inventado,competencias-blandas/${ejeBlandas.id}`
+    );
+    await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+
+    const marcadas = page.getByRole('group', { name: 'Componentes y ejes' }).getByRole('checkbox', { checked: true });
+    await expect(marcadas).toHaveCount(4);
+    for (const nombre of ['Pedagogía y normativa', 'Competencias blandas']) {
+      await expect(grupoComponente(page, nombre).getByRole('checkbox', { name: `Incluir ${nombre}` })).toBeChecked();
+    }
+    await expect(grupoComponente(page, 'Pedagogía y normativa').getByRole('checkbox', { name: 'Pedagogía y didáctica' })).toBeChecked();
+    await expect(grupoComponente(page, 'Competencias blandas').getByRole('checkbox', { name: ejeBlandas.nombre })).toBeChecked();
+
+    // En el banco de prueba, la suelta de pedagógico y las dos del caso de blandas.
+    await expect(page.getByRole('status').filter({ hasText: 'disponible' })).toHaveText(
+      'Hay 3 preguntas disponibles con esta selección.'
+    );
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    for (let i = 0; i < 3; i++) {
+      const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+      expect(['pedagogico/suelta-1', 'competencias-blandas/rio-1', 'competencias-blandas/rio-2']).toContain(id);
+      await page.locator('article[data-pregunta]').getByRole('radio').first().check();
+      await page.getByRole('button', { name: 'Responder' }).click();
+      await page.getByRole('button', { name: i < 2 ? 'Siguiente pregunta' : 'Ver resultado' }).click();
+    }
+    await expect(page.getByRole('heading', { name: 'Resultado' })).toBeVisible();
+  });
+
   test('un eje inválido se ignora y queda el componente', async ({ page }) => {
     await page.goto('./entrenar/cuestionario/?componente=pedagogico&eje=inventado');
     await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');

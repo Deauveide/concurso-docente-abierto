@@ -4,7 +4,8 @@ import { enlace } from '@motor/lib/rutas';
 import { enlaceSimo } from '../lib/buscador';
 import { etiquetaOpcion, textoReserva } from '../lib/buscador-vista';
 import { HECHOS_CAR } from '../hechos';
-import { slugCorporacion, type DetalleEmpleo, type EmpleoIndice } from '../lib/opec';
+import { avisoDeNivel, slugCorporacion, type DetalleEmpleo, type EmpleoIndice } from '../lib/opec';
+import { pedirDetalles } from '../lib/pedir-detalle';
 
 interface Props {
   empleo: EmpleoIndice;
@@ -13,22 +14,6 @@ interface Props {
 
 type EstadoDetalle = { tipo: 'cargando' } | { tipo: 'listo'; detalle: DetalleEmpleo | null } | { tipo: 'error' };
 
-// Un archivo por corporación; se pide una vez por visita. Lo sirve el precaché, así que abre sin conexión.
-const detallesPedidos = new Map<string, Promise<Record<string, DetalleEmpleo>>>();
-
-function pedirDetalles(slug: string): Promise<Record<string, DetalleEmpleo>> {
-  let pedido = detallesPedidos.get(slug);
-  if (!pedido) {
-    pedido = fetch(enlace(`/empleos/detalle/${slug}.json`)).then((r) => {
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      return r.json() as Promise<Record<string, DetalleEmpleo>>;
-    });
-    pedido.catch(() => detallesPedidos.delete(slug));
-    detallesPedidos.set(slug, pedido);
-  }
-  return pedido;
-}
-
 const plural = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno : varios}`;
 
 /** La ficha de un empleo: se abre con el ancla `#opec-<n>`, sin cambiar la petición, así que abre sin conexión. */
@@ -36,6 +21,7 @@ export default function FichaEmpleo({ empleo, consultadoEn }: Props) {
   const [estado, setEstado] = useState<EstadoDetalle>({ tipo: 'cargando' });
   const titulo = useRef<HTMLHeadingElement>(null);
   const reserva = textoReserva(empleo);
+  const avisoNivel = avisoDeNivel(empleo.nivel);
 
   useEffect(() => {
     titulo.current?.focus();
@@ -130,7 +116,11 @@ export default function FichaEmpleo({ empleo, consultadoEn }: Props) {
           </div>
         );
       })}
-      <p>
+      {avisoNivel && <p class="aviso-nivel">{avisoNivel}</p>}
+      <p class="botones-ficha">
+        <a class="boton-aporte" href={`${enlace('/entrenar/')}#opec-${empleo.opec}`}>
+          Preparar este empleo
+        </a>
         <a class="boton-aporte" href={`${enlace('/herramientas/antecedentes/')}#opec-${empleo.opec}`}>
           Calcular mis antecedentes para este empleo
         </a>

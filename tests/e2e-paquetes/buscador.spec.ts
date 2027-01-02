@@ -229,6 +229,18 @@ test.describe('buscador de empleos CAR', () => {
       await expect(ficha).toContainText('Aprobación de Tres(3) Años de PROFESIONAL en NBC: INGENIERIA DE SISTEMAS');
     });
 
+    test('«Preparar este empleo» está junto a la calculadora, y el aviso de nivel sale solo fuera del profesional', async ({ page }) => {
+      for (const [opec, conAviso] of [[251091, false], [251090, true]] as const) {
+        await page.goto(`${EMPLEOS}#opec-${opec}`);
+        await listo(page);
+        const ficha = page.getByRole('region', { name: new RegExp(`OPEC ${opec}`) });
+        await expect(ficha.getByRole('link', { name: 'Preparar este empleo' })).toHaveAttribute('href', `${CAR}entrenar/#opec-${opec}`);
+        await expect(ficha.getByRole('link', { name: 'Calcular mis antecedentes para este empleo' })).toBeVisible();
+        await expect(ficha.getByText(/hecha para el nivel profesional/)).toHaveCount(conAviso ? 1 : 0);
+      }
+      await sinViolaciones(page);
+    });
+
     test('al recargar vuelven el NBC y los filtros, y toda clave de localStorage empieza por car-2026:', async ({ page }) => {
       await page.goto(EMPLEOS);
       await listo(page);

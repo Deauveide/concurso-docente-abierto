@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { detallesPorCorporacion, esquemaDatosOpecCar, indiceEmpleos, slugCorporacion } from '../lib/opec';
+import { AVISO_NIVEL, avisoDeNivel, detallesPorCorporacion, dondeEstan, esquemaDatosOpecCar, indiceEmpleos, slugCorporacion } from '../lib/opec';
 
 const datos = esquemaDatosOpecCar.parse(JSON.parse(readFileSync(join('concursos', 'car-2026', 'datos', 'opec-car.json'), 'utf8')));
 // Workbox deja fuera del precaché, en silencio, lo que pasa de 2 MiB: no abriría sin conexión.
@@ -26,11 +26,34 @@ describe('lo que sirve el buscador', () => {
     const total = [...detalles.values()].reduce((n, d) => n + Object.keys(d).length, 0);
     expect(total).toBe(datos.empleos.length);
     const e = datos.empleos[0]!;
-    expect(detalles.get(slugCorporacion(e.corporacion))![e.opec]).toEqual({ proposito: e.proposito, funciones: e.funciones });
+    const { corporacion, municipios, denominacion, codigo, grado, nivel, vacantes, modalidad, proposito, funciones } = e;
+    expect(detalles.get(slugCorporacion(e.corporacion))![e.opec]).toEqual({
+      corporacion, municipios, denominacion, codigo, grado, nivel, vacantes, modalidad, proposito, funciones,
+    });
   });
 
   it('cada archivo servido queda por debajo de 2 MiB', () => {
     expect(bytes(indiceEmpleos(datos))).toBeLessThan(LIMITE_PRECACHE);
     for (const [slug, d] of detallesPorCorporacion(datos)) expect(bytes(d), slug).toBeLessThan(LIMITE_PRECACHE);
+  });
+
+  it('donde.json dice una sola vez en qué corporación está cada OPEC, y pesa poco', () => {
+    const { consultado_en, corporaciones } = dondeEstan(datos);
+    expect(consultado_en).toBe(datos.consultado_en);
+    const opecs = Object.values(corporaciones).flat();
+    expect(opecs).toHaveLength(datos.empleos.length);
+    expect(new Set(opecs).size).toBe(opecs.length);
+    const detalles = detallesPorCorporacion(datos);
+    for (const [slug, lista] of Object.entries(corporaciones)) {
+      expect(lista.map(String).sort(), slug).toEqual(Object.keys(detalles.get(slug)!).sort());
+    }
+    expect(bytes(dondeEstan(datos))).toBeLessThan(20 * 1024);
+  });
+
+  it('avisa que la práctica es del nivel profesional solo en los otros niveles', () => {
+    expect(avisoDeNivel('Profesional')).toBeNull();
+    expect(avisoDeNivel('Técnico')).toBe(AVISO_NIVEL);
+    expect(avisoDeNivel('Asistencial')).toBe(AVISO_NIVEL);
+    expect(new Set(datos.empleos.map((e) => e.nivel))).toEqual(new Set(['Profesional', 'Técnico', 'Asistencial']));
   });
 });
