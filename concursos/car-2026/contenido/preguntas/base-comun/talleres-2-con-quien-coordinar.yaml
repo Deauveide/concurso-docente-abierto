@@ -1,0 +1,24 @@
+titulo: "Con quién coordinar"
+componente: base-comun
+fuentes: [ley-1549-2012, decreto-1076-2015, ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [urbano]
+caso: base-comun/los-talleres-del-humedal
+leccion: aprende/base-comun/educacion-ambiental
+dificultad: 1
+atajos: { amable: a, precisa: c }
+enunciado: "¿Qué instancia está pensada para articular a las entidades que trabajan en educación ambiental, como la alcaldía, la corporación y la universidad?"
+opciones:
+  - id: a
+    texto: "El consejo de cuenca."
+    justificacion: "El consejo de cuenca es la instancia consultiva de quienes viven y trabajan en una cuenca, dentro de su plan de ordenación y manejo (Decreto 1076 de 2015, art. 2.2.3.1.9.1). No está hecho para articular la educación ambiental."
+  - id: b
+    texto: "El Comité Técnico Interinstitucional de Educación Ambiental (Cidea)."
+    justificacion: "La ley describe a los Cidea como mecanismos de apoyo a la articulación e institucionalización de la educación ambiental (Ley 1549 de 2012, art. 9, lit. a)."
+  - id: c
+    texto: "El Consejo Directivo de la corporación, donde tienen asiento varios alcaldes de la jurisdicción."
+    justificacion: "Es el órgano de administración de la corporación (Ley 99 de 1993, art. 26). En él participan alcaldes, pero su tarea es gobernar la entidad, no articular la educación ambiental del territorio."
+clave: b

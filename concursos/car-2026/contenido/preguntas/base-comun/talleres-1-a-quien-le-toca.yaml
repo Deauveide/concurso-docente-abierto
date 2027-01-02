@@ -1,0 +1,24 @@
+titulo: "A quién le toca"
+componente: base-comun
+fuentes: [ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [urbano]
+caso: base-comun/los-talleres-del-humedal
+leccion: aprende/base-comun/educacion-ambiental
+dificultad: 2
+atajos: { amable: a, precisa: c }
+enunciado: "¿Puede la corporación hacer ella misma los talleres para los vecinos?"
+opciones:
+  - id: a
+    texto: "Sí: son educación no formal, y ejecutar esos programas es una de sus funciones."
+    justificacion: "La corporación debe «ejecutar programas de educación ambiental no formal», conforme a las directrices de la política nacional (Ley 99 de 1993, art. 31, num. 8). Un taller para los vecinos no hace parte de la educación de un colegio."
+  - id: b
+    texto: "No: en educación ambiental solo asesora, y los talleres los hace la alcaldía."
+    justificacion: "Confunde las dos partes de la función. Asesora a las entidades territoriales en los planes de educación ambiental formal, y ejecuta los programas de la no formal (Ley 99 de 1993, art. 31, num. 8)."
+  - id: c
+    texto: "Sí, siempre que la secretaría de educación apruebe antes el contenido, el horario y a los talleristas."
+    justificacion: "La ley no le exige ese permiso: ejecutar programas de educación ambiental no formal es función propia de la corporación (Ley 99 de 1993, art. 31, num. 8). Coordinarse con la secretaría es útil, pero no es una autorización previa."
+clave: a

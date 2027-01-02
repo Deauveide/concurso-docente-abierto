@@ -117,6 +117,57 @@ describe('temasDelEmpleo', () => {
     expect(temasDe(empleo(opec).funciones[n - 1])).toContain(tema);
   });
 
+  // Textos de SIMO que encontró la revisión independiente de la entrega 10; van escritos para no depender de su número.
+  it.each([
+    ['la calidad del aire', 'Elaborar estudios para los contratos que se requieran en la gestión de calidad del aire.'],
+    ['manuales del laboratorio', 'Supervisar los procedimientos establecidos en los manuales aprobados dentro del sistema de gestión de calidad para el laboratorio.'],
+    ['«elmarco», con errata', 'Implementar el sistema de reportes con base en los procedimientos definidos en elmarco del Modelo Integrado de Planeación y Gestión.'],
+    ['procesos del sistema', 'Optimizar los procedimientos establecidos por el sistema de gestión de la calidad para el bienestar social.'],
+    ['cumplirlo', '12. Cumplir los lineamientos establecidos en el Modelo Integrado de Planeación y Gestión.'],
+    ['aplicarlo', 'Aplicar los métodos y procedimientos del sistema de calidad y control interno.'],
+    ['conocerlo', 'Conocer y cumplir con las disposiciones del Modelo Integrado de Planeación y Gestión MIPG.'],
+    ['llenar sus formatos', 'Diligenciar los formatos establecidos en el Modelo Integrado de Planeación y Gestión MIPG.'],
+  ])('citar el sistema de calidad o cumplirlo, como cualquier empleo, no es el tema calidad (%s)', (_n, funcion) => {
+    expect(temasDe(funcion)).not.toContain('calidad');
+  });
+
+  it.each([
+    ['Participar en la implementación, documentación y mejoramiento continuo del Modelo Integrado de Planeación y Gestión.'],
+    ['Realizar el seguimiento a MIPG a través de indicadores.'],
+    ['Participar en el mantenimiento y mejora del sistema de gestión de la calidad de la dependencia.'],
+  ])('trabajar en el sistema de calidad sí lo es: %s', (funcion) => {
+    expect(temasDe(funcion)).toContain('calidad');
+  });
+
+  it.each([
+    ['conceptos-tecnicos', 'Conceptuar según su competencia sobre el otorgamiento y seguimiento de derechos ambientales, imposición de obligaciones y sanciones para dar cumplimiento a las disposiciones legales vigentes.'],
+    ['conceptos-tecnicos', 'Estudiar, evaluar y conceptuar técnicamente en lo relacionado con el uso y aprovechamiento de los recursos naturales.'],
+    ['conceptos-tecnicos', 'Conceptuar desde su perfil, sobre los determinantes o asuntos ambientales en los planes de ordenamiento territorial.'],
+    ['educacion-ambiental', 'Participar técnicamente en la implementación de las estrategias de la cultura ambiental con el fin propiciar la participación y organización de las comunidades en la gestión ambiental.'],
+    ['educacion-ambiental', 'Promover la organización y participación de la comunidad en torno a proyectos que disminuyan el deterioro del medio ambiente.'],
+    ['educacion-ambiental', 'Asesorar la formulación de proyectos ambientales escolares - PRAE en el departamento.'],
+    ['educacion-ambiental', 'Participar y hacer seguimiento a la organización y desarrollo de las audiencias públicas que lleve a cabo la corporación.'],
+    ['riesgo', 'Aportar criterios técnicos en planes relacionados con la atención y prevención de desastres producto los incendios forestales.'],
+    ['riesgo', 'Efectuar los reportes necesarios para generar programas y proyectos en zonas de riesgo y amenazas naturales.'],
+    ['riesgo', 'Identificar las zonas afectadas por fenómenos derivados de riesgos de origen natural.'],
+    ['permisos', 'Realizar el control y seguimiento ambiental a actividades de uso, aprovechamiento y conservación del recurso flora.'],
+  ])('faltaba el tema %s en «%s»', (tema, funcion) => {
+    expect(temasDe(funcion)).toContain(tema);
+  });
+
+  it.each([
+    ['conceptos-tecnicos', 'Conceptuar jurídicamente sobre los proyectos de actos administrativos relacionados con licencias ambientales.'],
+    ['conceptos-tecnicos', 'Conceptuar sobre los aspectos legales ambientales que le sean asignados.'],
+    ['conceptos-tecnicos', 'Estudiar, evaluar y conceptuar sobre las materias de competencia del área de gestión ambiental.'],
+    ['conceptos-tecnicos', 'Conceptuar sobre los temas concernientes a la Dirección Territorial Centro.'],
+    ['educacion-ambiental', 'Ejecutar las estrategias de comunicación trazadas desde la oficina de cultura ambiental.'],
+    ['educacion-ambiental', 'Transcribir las actas de la audiencia pública de rendición de cuentas.'],
+    ['educacion-ambiental', 'Participar en audiencias públicas para la adjudicación de procesos contractuales.'],
+    ['riesgo', 'Conservar las especies de fauna silvestre en alguna categoría de amenaza.'],
+  ])('no es %s: «%s»', (tema, funcion) => {
+    expect(temasDe(funcion)).not.toContain(tema);
+  });
+
   it('no importan las tildes, las mayúsculas ni los espacios', () => {
     const suave = 'Apoyar la gestión del riesgo de desastres y la educación ambiental.';
     const gritado = '3.APOYAR  LA GESTION\n DEL RIESGO   DE DESASTRES Y LA EDUCACION\r\nAMBIENTAL.';
@@ -129,10 +180,29 @@ describe('temasDelEmpleo', () => {
     expect(temasDelEmpleo({ proposito: 'Apoyar.', funciones })).toEqual({ temas: [], sinTema: 2, total: 2 });
   });
 
+  it.each([
+    ['10. DESEMPEÑAR LAS DEMÁS FUNCIONES ASIGNADAS POR LA AUTORIDAD COMPETENTE.', 0],
+    ['Ejercer las demás funciones que le sean asignadas.', 0],
+    ['Cumplir con las demás funciones asignadas por el jefe inmediato.', 0],
+    ['Desarrollar las demás señaladas en la ley y los estatutos.', 0],
+    ['Apoyar a las demás dependencias de la Corporación cuando estas lo requieran.', 1],
+    ['Coordinar con las demás áreas misionales la aplicación de normas.', 1],
+  ])('«las demás funciones» no cuenta aunque empiece con un verbo: %s', (funcion, total) => {
+    expect(temasDelEmpleo({ proposito: '', funciones: [funcion] }).total).toBe(total);
+  });
+
   it('un tema que solo está en el propósito también sale, sin funciones', () => {
     const r = temasDelEmpleo({ proposito: 'Ordenar las cuencas.', funciones: ['Archivar los documentos.'] });
     expect(r.temas).toEqual([{ tema: TEMAS_CAR.find((t) => t.id === 'cuencas'), enProposito: true, funciones: [] }]);
     expect(r.sinTema).toBe(1);
+  });
+
+  it.each([
+    ['educacion-ambiental', 'base-comun', 'educacion-ambiental'],
+    ['calidad', 'base-comun', 'calidad-y-mipg'],
+    ['obras', 'territorio-ambiente', 'obras'],
+  ])('el tema %s se practica en %s', (tema, componente, id) => {
+    expect(TEMAS_CAR.find((t) => t.id === tema)?.eje).toEqual({ componente, id });
   });
 
   it('cada tema tiene id y nombre propios, y su eje existe y tiene al menos 3 preguntas', () => {
@@ -140,7 +210,6 @@ describe('temasDelEmpleo', () => {
     expect(new Set(TEMAS_CAR.map((t) => t.nombre)).size).toBe(TEMAS_CAR.length);
     const porComponente: Readonly<Record<string, readonly { id: string }[]>> = EJES_REFERENCIA.porComponente;
     for (const { id, eje } of TEMAS_CAR) {
-      if (!eje) continue;
       expect(porComponente[eje.componente].map((e) => e.id), id).toContain(eje.id);
       const dir = join(CAR, 'contenido', 'preguntas', eje.componente);
       const preguntas = readdirSync(dir).filter((f) =>

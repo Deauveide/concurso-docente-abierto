@@ -1,0 +1,24 @@
+titulo: "Quién dirige el proyecto"
+componente: base-comun
+fuentes: [ley-99-1993, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [rural]
+caso: base-comun/el-arroyo-del-colegio
+leccion: aprende/base-comun/educacion-ambiental
+dificultad: 2
+atajos: { amable: a, precisa: a }
+enunciado: "¿Qué le debe responder la corporación a la rectora?"
+opciones:
+  - id: a
+    texto: "Que acepta: adoptará el proyecto por resolución y encargará a la funcionaria de dirigirlo."
+    justificacion: "La corporación no adopta ni dirige los proyectos de los colegios. El proyecto ambiental escolar hace parte del proyecto educativo institucional (Decreto 1075 de 2015, art. 2.3.3.4.1.1.1) y la responsabilidad de diseñarlo y desarrollarlo es de la comunidad educativa (art. 2.3.3.4.1.1.3)."
+  - id: b
+    texto: "Que puede asesorar a la secretaría de educación, pero que el proyecto es del colegio."
+    justificacion: "En la educación formal, la función de la corporación es asesorar a las entidades territoriales (Ley 99 de 1993, art. 31, num. 8). Presta esa asesoría a las secretarías de educación (Decreto 1075 de 2015, art. 2.3.3.4.1.3.7), y el diseño y el desarrollo del proyecto le corresponden a la comunidad educativa (art. 2.3.3.4.1.1.3)."
+  - id: c
+    texto: "Que no puede ayudar, porque lo que pasa en los colegios no es asunto de la autoridad ambiental."
+    justificacion: "Sí es asunto suyo, en lo que le toca: la ley le asigna asesorar a las entidades territoriales en los planes de educación ambiental formal (Ley 99 de 1993, art. 31, num. 8)."
+clave: b

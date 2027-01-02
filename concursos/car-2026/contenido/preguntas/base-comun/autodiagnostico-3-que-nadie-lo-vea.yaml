@@ -1,0 +1,23 @@
+titulo: "Que nadie lo vea"
+componente: base-comun
+fuentes: [decreto-1083-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [calidad-y-mipg]
+contextos: [urbano]
+caso: base-comun/el-autodiagnostico-en-rojo
+dificultad: 2
+atajos: { amable: a, precisa: c }
+enunciado: "¿Qué es correcto responderle a la compañera que propone dejar de llenar el autodiagnóstico?"
+opciones:
+  - id: a
+    texto: "Que tiene razón en cuidar al equipo, y que es mejor subir un poco los puntajes antes de guardarlo."
+    justificacion: "Un autodiagnóstico maquillado no sirve: su función es valorar el estado del modelo y emprender acciones de mejora (Decreto 1083 de 2015, art. 2.2.22.3.10)."
+  - id: b
+    texto: "Que es voluntario y no se le reporta a nadie: sirve para saber qué mejorar."
+    justificacion: "El uso de este instrumento «es voluntario y no implica reporte de información a ninguna instancia gubernamental, ni a los organismos de control» (Decreto 1083 de 2015, art. 2.2.22.3.10). Dejarlo por miedo a los resultados quita la ocasión de corregir."
+  - id: c
+    texto: "Que es obligatorio, y que los organismos de control revisan cada trimestre los puntos que quedaron en rojo."
+    justificacion: "Confunde dos cosas. El comité de gestión y desempeño hace seguimiento por lo menos cada tres meses a las acciones del modelo (Decreto 1083 de 2015, art. 2.2.22.3.8, num. 1), pero el autodiagnóstico es voluntario y no se reporta (art. 2.2.22.3.10)."
+clave: b

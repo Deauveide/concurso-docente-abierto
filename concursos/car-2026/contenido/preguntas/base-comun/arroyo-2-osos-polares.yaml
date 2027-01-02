@@ -1,0 +1,24 @@
+titulo: "Osos polares"
+componente: base-comun
+fuentes: [ley-1549-2012, decreto-1075-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [rural]
+caso: base-comun/el-arroyo-del-colegio
+leccion: aprende/base-comun/educacion-ambiental
+dificultad: 1
+atajos: { amable: b, precisa: a }
+enunciado: "¿Qué tema debería trabajar el proyecto ambiental escolar?"
+opciones:
+  - id: a
+    texto: "Los osos polares, porque la campaña ya trae guías, metas y materiales probados en otros países."
+    justificacion: "Que el material esté listo no lo acerca al contexto. Los proyectos ambientales escolares trabajan problemas relacionados con los diagnósticos «de sus contextos particulares» (Ley 1549 de 2012, art. 8)."
+  - id: b
+    texto: "El que elijan los estudiantes por votación, aunque no tenga relación con la zona."
+    justificacion: "La participación de los estudiantes es valiosa, pero no reemplaza el punto de partida: un diagnóstico ambiental y un problema específico por resolver (Decreto 1075 de 2015, art. 2.3.3.4.1.1.1)."
+  - id: c
+    texto: "El arroyo seco, porque es un problema ambiental del lugar donde está el colegio."
+    justificacion: "El proyecto parte de diagnósticos ambientales locales, regionales o nacionales y busca ayudar a resolver problemas ambientales específicos (Decreto 1075 de 2015, art. 2.3.3.4.1.1.1). El agua y el manejo del suelo están entre los temas que menciona la ley (Ley 1549 de 2012, art. 8)."
+clave: c

@@ -126,13 +126,16 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
 
   const [sesion, setSesion] = useState<SesionPrueba | null>(null);
   const [recienEmpezada, setRecienEmpezada] = useState(false);
+  // Una prueba guardada, cuando la dirección pide otros temas: la persona elige cuál sigue.
+  const [aMedias, setAMedias] = useState<SesionPrueba | null>(null);
   const [ronda, setRonda] = useState<Ronda | null>(null);
 
   const registrados = useRef(new Set<string>());
   const encabezadoRef = useRef<HTMLHeadingElement>(null);
   const retroRef = useRef<HTMLDivElement>(null);
   const resultadoRef = useRef<HTMLHeadingElement>(null);
-  const enfocar = useRef<'encabezado' | 'retro' | 'resultado' | null>(null);
+  const configuracionRef = useRef<HTMLDivElement>(null);
+  const enfocar = useRef<'encabezado' | 'retro' | 'resultado' | 'configuracion' | null>(null);
   // Desde que la pregunta se pinta hasta «Responder» (modo con retroalimentación).
   const [desde, setDesde] = useState(() => Date.now());
   const desdeRef = useRef(desde);
@@ -162,7 +165,8 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
         setPersistente(prog.persistente);
         const ls = almacenLocal();
         const guardada = ls ? cargarSesion(ls, 'cuestionario', idsDeBancos(lista)) : null;
-        if (guardada) setSesion(guardada);
+        if (guardada && deLaDireccion) setAMedias(guardada);
+        else if (guardada) setSesion(guardada);
         setCargando(false);
       })
       .catch(() => {
@@ -183,6 +187,7 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
     if (destino === 'encabezado') encabezadoRef.current?.focus();
     if (destino === 'retro') retroRef.current?.focus();
     if (destino === 'resultado') resultadoRef.current?.focus();
+    if (destino === 'configuracion') configuracionRef.current?.focus();
   });
 
   const filtrados = useMemo(
@@ -225,6 +230,19 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
     setEjes(todos);
   }
 
+  function abrirPrueba(s: SesionPrueba) {
+    // Sin los temas en la dirección, una recarga retoma esta prueba sin preguntar.
+    history.replaceState(null, '', location.pathname + location.hash);
+    setAMedias(null);
+    setRecienEmpezada(true);
+    setSesion(s);
+  }
+
+  function dejarAMedias() {
+    enfocar.current = 'configuracion';
+    setAMedias(null);
+  }
+
   function empezar() {
     if (seleccion.length === 0) return;
     if (modo === 'prueba-escrita') {
@@ -232,8 +250,7 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
       const nueva = nuevaSesion('cuestionario', semilla, seleccion, minutos);
       const ls = almacenLocal();
       if (ls) guardarSesion(ls, nueva);
-      setRecienEmpezada(true);
-      setSesion(nueva);
+      abrirPrueba(nueva);
       return;
     }
     registrados.current = new Set();
@@ -319,6 +336,26 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
         onOtra={otro}
       />
     );
+  } else if (aMedias) {
+    const vencida = aMedias.minutos !== null && Date.now() >= aMedias.inicio + aMedias.minutos * 60_000;
+    contenido = (
+      <div class="prueba-a-medias">
+        <h2>Tienes una prueba a medias</h2>
+        <p>
+          Respondiste {Object.keys(aMedias.respuestas).length} de {aMedias.preguntas.length} preguntas.{' '}
+          {vencida ? 'Ya se acabó su tiempo. ' : aMedias.minutos !== null ? 'Su tiempo sigue corriendo. ' : ''}
+          Si practicas otros temas, queda guardada hasta que empieces otra prueba escrita.
+        </p>
+        <div class="botones-accion">
+          <button type="button" onClick={() => abrirPrueba(aMedias)}>
+            {vencida ? 'Ver su resultado' : 'Seguir la prueba'}
+          </button>
+          <button type="button" onClick={dejarAMedias}>
+            Practicar estos temas
+          </button>
+        </div>
+      </div>
+    );
   } else if (ronda && ronda.estado.fase === 'terminada') {
     const resultado = calificarPrueba(ronda.preguntas, ronda.respuestas, null);
     contenido = (
@@ -395,7 +432,7 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
     );
   } else {
     contenido = (
-      <div class="configuracion-cuestionario">
+      <div class="configuracion-cuestionario" tabIndex={-1} ref={configuracionRef}>
         <fieldset role="radiogroup" aria-labelledby="modo-titulo" class="grupo-opciones">
           <legend id="modo-titulo">Modo</legend>
           {MODOS.map((m) => (

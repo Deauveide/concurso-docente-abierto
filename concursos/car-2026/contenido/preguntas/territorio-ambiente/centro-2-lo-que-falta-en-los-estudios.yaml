@@ -1,0 +1,23 @@
+titulo: "Lo que falta en los estudios previos"
+componente: territorio-ambiente
+fuentes: [ley-1474-2011]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [obras]
+contextos: [periurbano]
+caso: territorio-ambiente/el-centro-de-educacion-ambiental
+dificultad: 2
+atajos: { amable: c, precisa: a }
+enunciado: "Por el valor del contrato, ¿sobre qué deben pronunciarse los estudios previos?"
+opciones:
+  - id: a
+    texto: "Sobre si hace falta una interventoría, según la capacidad de la entidad para supervisar la obra."
+    justificacion: "En los contratos de obra que superan la menor cuantía, los estudios previos «se pronunciarán sobre la necesidad de contar con interventoría», teniendo en cuenta la capacidad de la entidad para asumir la supervisión (Ley 1474 de 2011, art. 83, par. 1)."
+  - id: b
+    texto: "Sobre el nombre de la firma que hará la interventoría."
+    justificacion: "Los estudios previos dicen si se necesita. A la firma se la escoge después, en su propio proceso: la interventoría es un contrato de consultoría (Ley 80 de 1993, art. 32, num. 2; Ley 1474 de 2011, art. 83, par. 1)."
+  - id: c
+    texto: "Sobre nada más: basta la confianza en el equipo que va a supervisar."
+    justificacion: "Nombrar un supervisor no evita el análisis: por encima de la menor cuantía, los estudios previos deben decir si hace falta interventoría (Ley 1474 de 2011, art. 83, par. 1)."
+clave: a

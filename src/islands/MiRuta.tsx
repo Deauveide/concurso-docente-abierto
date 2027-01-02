@@ -50,6 +50,8 @@ const ERRORES_RESPALDO = {
 interface Carga {
   almacen: AlmacenProgreso;
   bancos: readonly BancoComponente[];
+  /** Las preguntas no cargaron: no se sabe el avance de cada eje. */
+  sinBancos: boolean;
   ejesDePregunta: ReadonlyMap<string, readonly string[]>;
   idsTarjetas: readonly string[];
   hoy: string;
@@ -88,6 +90,7 @@ export function MiRuta(): JSX.Element {
         setCarga({
           almacen,
           bancos: bancos ?? [],
+          sinBancos: bancos === null,
           ejesDePregunta,
           idsTarjetas,
           hoy: fechaColombia(ahora),
@@ -269,7 +272,7 @@ export function MiRuta(): JSX.Element {
         )}
       </section>
 
-      <SeccionEmpleo key={copias} dominioPorEje={dominioPorEje} />
+      <SeccionEmpleo key={copias} dominioPorEje={carga.sinBancos ? null : dominioPorEje} />
 
       <section aria-labelledby="mr-dominio">
         <h2 id="mr-dominio">{tituloDominio}</h2>

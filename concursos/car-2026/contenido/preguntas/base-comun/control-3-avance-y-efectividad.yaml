@@ -1,0 +1,23 @@
+titulo: "Avance y efectividad"
+componente: base-comun
+fuentes: [decreto-1083-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [calidad-y-mipg]
+contextos: [alta-montana]
+caso: base-comun/el-control-que-nadie-hacia
+dificultad: 3
+atajos: { amable: a, precisa: b }
+enunciado: "La corporación va a medir su modelo de control interno (MECI). ¿Quién mide qué?"
+opciones:
+  - id: a
+    texto: "Entre todas las dependencias, para que la medición sea más participativa."
+    justificacion: "Las dependencias aportan información, pero la norma asigna las dos mediciones: el avance, a los representantes legales, y la efectividad, a los jefes de control interno (Decreto 1083 de 2015, art. 2.2.23.3)."
+  - id: b
+    texto: "El representante legal mide el avance, y el jefe de control interno, la efectividad."
+    justificacion: "Así lo reparte la norma: los representantes legales «medirán el estado de avance» del modelo, y los jefes de control interno, o quienes hagan sus veces, «realizarán la medición de la efectividad» (Decreto 1083 de 2015, art. 2.2.23.3)."
+  - id: c
+    texto: "El jefe de control interno mide el avance, y el representante legal, la efectividad."
+    justificacion: "Es al revés: el avance lo mide el representante legal y la efectividad, el jefe de control interno (Decreto 1083 de 2015, art. 2.2.23.3)."
+clave: b

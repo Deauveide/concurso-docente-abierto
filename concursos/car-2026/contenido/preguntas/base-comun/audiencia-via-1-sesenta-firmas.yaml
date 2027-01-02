@@ -1,0 +1,24 @@
+titulo: "Sesenta firmas"
+componente: base-comun
+fuentes: [decreto-1076-2015, ley-99-1993]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [periurbano]
+caso: base-comun/la-audiencia-de-la-via
+leccion: aprende/base-comun/educacion-ambiental
+dificultad: 3
+atajos: { amable: b, precisa: a }
+enunciado: "Un funcionario dice que no puede haber audiencia porque faltan cuarenta firmas. ¿Tiene razón?"
+opciones:
+  - id: a
+    texto: "Sí: se necesitan cien personas, y la solicitud de la alcaldesa no reemplaza las firmas que faltan."
+    justificacion: "Las cien personas son una de las vías para pedirla, no la única. La norma también faculta a los alcaldes, a los gobernadores y a tres entidades sin ánimo de lucro, entre otros (Decreto 1076 de 2015, art. 2.2.2.4.1.5)."
+  - id: b
+    texto: "Sí, pero puede ayudarles a los vecinos a conseguir las firmas y a presentar de nuevo la solicitud."
+    justificacion: "Es un gesto amable que no hace falta: ya hay una solicitud de alguien que puede pedir la audiencia, la alcaldesa (Decreto 1076 de 2015, art. 2.2.2.4.1.5)."
+  - id: c
+    texto: "No: basta la solicitud de la alcaldesa."
+    justificacion: "Los alcaldes pueden solicitar la audiencia por sí solos (Ley 99 de 1993, art. 72, y Decreto 1076 de 2015, art. 2.2.2.4.1.5). Como la empresa ya entregó los estudios y la información adicional, también es el momento oportuno (art. 2.2.2.4.1.5)."
+clave: c

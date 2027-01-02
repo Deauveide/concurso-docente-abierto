@@ -1,0 +1,23 @@
+titulo: "Voz o voto"
+componente: base-comun
+fuentes: [decreto-1083-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [calidad-y-mipg]
+contextos: [alta-montana]
+caso: base-comun/el-control-que-nadie-hacia
+dificultad: 3
+atajos: { amable: a, precisa: c }
+enunciado: "El caso llega al Comité Institucional de Gestión y Desempeño. La jefa de Control Interno quiere asistir y votar. ¿Puede?"
+opciones:
+  - id: a
+    texto: "Puede asistir y opinar, pero no votar."
+    justificacion: "La Oficina de Control Interno es invitada permanente del comité, «con voz, pero sin voto» (Decreto 1083 de 2015, art. 2.2.22.3.8, par. 3)."
+  - id: b
+    texto: "No puede asistir, porque después evalúa lo que decida el comité."
+    justificacion: "Evaluar no le impide asistir: es invitada permanente (Decreto 1083 de 2015, art. 2.2.22.3.8, par. 3). Lo que no tiene es voto."
+  - id: c
+    texto: "Puede asistir y votar, pero solo en los asuntos que tengan que ver con riesgos, controles o auditorías."
+    justificacion: "La norma no hace esa distinción: es invitada permanente con voz y sin voto, en todos los asuntos (Decreto 1083 de 2015, art. 2.2.22.3.8, par. 3)."
+clave: a

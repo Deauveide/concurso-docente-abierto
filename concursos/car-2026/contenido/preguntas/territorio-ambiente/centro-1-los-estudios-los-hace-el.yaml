@@ -1,0 +1,23 @@
+titulo: "Los estudios los hace él"
+componente: territorio-ambiente
+fuentes: [ley-80-1993, ley-1474-2011]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [obras]
+contextos: [periurbano]
+caso: territorio-ambiente/el-centro-de-educacion-ambiental
+dificultad: 3
+atajos: { amable: a, precisa: b }
+enunciado: "¿Tiene razón el compañero de Maritza?"
+opciones:
+  - id: a
+    texto: "Sí: para eso se contrata a un experto, y así la entidad no limita su creatividad."
+    justificacion: "Que el contratista diseñe no libera a la entidad. La exigencia de contar con estudios se aplica «incluso para los contratos que incluyan dentro del objeto el diseño» (Ley 80 de 1993, art. 25, num. 12, modificado por la Ley 1474 de 2011, art. 87)."
+  - id: b
+    texto: "En parte: antes de contratar bastan el presupuesto oficial, el cronograma y una descripción del edificio."
+    justificacion: "Se queda corto. Hacen falta los estudios que permitan establecer la viabilidad del proyecto y su impacto social, económico y ambiental (Ley 80 de 1993, art. 25, num. 12, modificado por la Ley 1474 de 2011, art. 87)."
+  - id: c
+    texto: "No: la entidad debe tener antes los que muestren la viabilidad y el impacto del proyecto."
+    justificacion: "Si el contrato incluye una obra, la entidad debe contar antes con los estudios y diseños que permitan establecer la viabilidad y el impacto social, económico y ambiental, incluso si el objeto comprende el diseño (Ley 80 de 1993, art. 25, num. 12, modificado por la Ley 1474 de 2011, art. 87)."
+clave: c

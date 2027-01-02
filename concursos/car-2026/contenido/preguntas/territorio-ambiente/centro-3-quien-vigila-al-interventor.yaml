@@ -1,0 +1,23 @@
+titulo: "Quién vigila al interventor"
+componente: territorio-ambiente
+fuentes: [ley-1474-2011]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [obras]
+contextos: [periurbano]
+caso: territorio-ambiente/el-centro-de-educacion-ambiental
+dificultad: 1
+atajos: { amable: a, precisa: c }
+enunciado: "La corporación contrata una interventoría para la obra. ¿Quién supervisa ese contrato de interventoría?"
+opciones:
+  - id: a
+    texto: "Nadie: el interventor es independiente y se confía en su criterio."
+    justificacion: "La independencia frente al contratista de la obra no significa falta de control: el contrato de interventoría lo supervisa directamente la entidad (Ley 1474 de 2011, art. 83)."
+  - id: b
+    texto: "La propia corporación, de manera directa."
+    justificacion: "«El contrato de Interventoría será supervisado directamente por la entidad estatal» (Ley 1474 de 2011, art. 83)."
+  - id: c
+    texto: "Una segunda interventoría, contratada con una firma distinta y con experiencia en edificios."
+    justificacion: "La ley no pide una cadena de interventorías: la entidad supervisa directamente ese contrato (Ley 1474 de 2011, art. 83)."
+clave: b

@@ -1,0 +1,23 @@
+titulo: "La orden por teléfono"
+componente: territorio-ambiente
+fuentes: [ley-80-1993]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [obras]
+contextos: [rural]
+caso: territorio-ambiente/la-bocatoma-de-la-vereda
+dificultad: 2
+atajos: { amable: b, precisa: a }
+enunciado: "Durante la construcción, el interventor le ordenó por teléfono al contratista correr un muro dos metros. ¿Qué debía hacer?"
+opciones:
+  - id: a
+    texto: "Dar la orden por escrito y dentro de los términos del contrato."
+    justificacion: "«Ninguna orden del interventor de una obra podrá darse verbalmente»: debe entregarla por escrito y enmarcarla en los términos del contrato (Ley 80 de 1993, art. 32, num. 2)."
+  - id: b
+    texto: "Llamar también al alcalde, para que los tres estuvieran de acuerdo."
+    justificacion: "Hablarlo no reemplaza lo que exige la ley: las órdenes y sugerencias del interventor van por escrito (Ley 80 de 1993, art. 32, num. 2)."
+  - id: c
+    texto: "Nada más: en la obra, las órdenes urgentes valen si el contratista las cumple."
+    justificacion: "La ley no trae esa excepción: ninguna orden del interventor puede darse verbalmente (Ley 80 de 1993, art. 32, num. 2)."
+clave: a

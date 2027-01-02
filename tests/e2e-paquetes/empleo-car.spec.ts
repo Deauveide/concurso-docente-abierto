@@ -74,16 +74,16 @@ test.describe('tu empleo', () => {
     await seccion(page).getByRole('link', { name: 'Practicar los temas de este empleo' }).click();
     await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
     const marcadas = page.getByRole('group', { name: 'Componentes y ejes' }).getByRole('checkbox', { checked: true });
-    // Los dos componentes y los seis ejes con práctica: ordenamiento, riesgo, conceptos, permisos, sancionatorio y contratación.
-    await expect(marcadas).toHaveCount(8);
+    // Los dos componentes y los siete ejes: ordenamiento, riesgo, conceptos, permisos, sancionatorio, contratación y educación ambiental.
+    await expect(marcadas).toHaveCount(9);
     await expect(page.getByRole('button', { name: 'Empezar' })).toBeEnabled();
   });
 
-  test('cada tema dice de qué función sale; el que no tiene práctica lo dice', async ({ page }) => {
+  test('cada tema dice de qué función sale y lleva a su práctica', async ({ page }) => {
     await abrirConEmpleo(page, 251091);
-    const educacion = tema(page, 'Educación ambiental y participación');
-    await expect(educacion).toContainText('aún sin práctica');
-    await expect(educacion.getByRole('link')).toHaveCount(0);
+    await expect(
+      tema(page, 'Educación ambiental y participación').getByRole('link', { name: 'Practicar Educación ambiental y participación' })
+    ).toHaveAttribute('href', `${CAR}entrenar/cuestionario/?ejes=base-comun/educacion-ambiental`);
 
     const riesgo = tema(page, 'Gestión del riesgo');
     await expect(riesgo).toContainText('sin empezar');
@@ -185,6 +185,76 @@ test.describe('tu empleo', () => {
     await page.goto(`${MI_RUTA}#opec-251091`);
     await expect(seccion(page)).toContainText('OPEC 251091');
     await expect(page).toHaveURL(/#opec-251091$/);
+  });
+
+  test('sin almacenamiento, «Saltar al contenido» no quita el empleo', async ({ page }) => {
+    await page.addInitScript(() => {
+      Object.defineProperty(window, 'localStorage', {
+        get: () => {
+          throw new DOMException('bloqueado', 'SecurityError');
+        },
+      });
+    });
+    await page.goto(`${MI_RUTA}#opec-251091`);
+    await expect(seccion(page)).toContainText('PROFESIONAL ESPECIALIZADO');
+    await page.evaluate(() => {
+      location.hash = '#contenido';
+    });
+    await page.waitForFunction(() => location.hash === '#contenido');
+    // Una vuelta de eventos, para que el cambio de ancla ya se haya atendido.
+    await page.evaluate(() => new Promise((listo) => setTimeout(listo, 100)));
+    await expect(seccion(page)).toContainText('OPEC 251091');
+  });
+
+  test('un ancla con un empleo que no existe no borra el elegido', async ({ page }) => {
+    await abrirConEmpleo(page, 251091);
+    await page.evaluate(() => {
+      location.hash = '#opec-999999999';
+    });
+    await expect(seccion(page)).toContainText('La OPEC 999999999 no está en los datos de este sitio');
+    expect(await page.evaluate((clave) => localStorage.getItem(clave), CLAVE)).toBe('251091');
+    await seccion(page).getByRole('button', { name: 'Quitar' }).click();
+    await expect(seccion(page)).toContainText('OPEC 251091');
+    await expect(page).toHaveURL(new RegExp(`${MI_RUTA}$`));
+  });
+
+  test('si el empleo cambia en otra pestaña, esta muestra el nuevo', async ({ page, context }) => {
+    await page.goto(`${MI_RUTA}#opec-251091`);
+    await expect(seccion(page)).toContainText('PROFESIONAL ESPECIALIZADO');
+    const otra = await context.newPage();
+    await otra.goto(`${MI_RUTA}#opec-251107`);
+    await expect(seccion(otra)).toContainText('OPEC 251107');
+    await expect(seccion(page)).toContainText('OPEC 251107');
+    await seccion(otra).getByRole('button', { name: 'Quitar' }).click();
+    await expect(seccion(page).getByRole('link', { name: 'Busca un empleo' })).toBeVisible();
+  });
+
+  test('si las preguntas no cargan, los temas no dicen «sin empezar»', async ({ page }) => {
+    await page.route('**/entrenar/banco/*.json', (r) => r.fulfill({ status: 500, body: '' }));
+    await abrirConEmpleo(page, 251091);
+    await expect(tema(page, 'Gestión del riesgo')).toBeVisible();
+    await expect(seccion(page)).not.toContainText('sin empezar');
+  });
+
+  test('con una prueba a medias, practicar los temas pregunta qué hacer y no la pierde', async ({ page }) => {
+    await page.goto(`${CAR}entrenar/cuestionario/?modo=prueba&componente=comportamentales`);
+    await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+    await page.getByRole('button', { name: 'Empezar' }).click();
+    await expect(page.getByRole('timer')).toBeVisible();
+
+    await abrirConEmpleo(page, 251091);
+    await seccion(page).getByRole('link', { name: 'Practicar los temas de este empleo' }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'Tienes una prueba a medias' })).toBeVisible();
+    await sinViolaciones(page);
+    await page.getByRole('button', { name: 'Practicar estos temas' }).click();
+    await expect(page.getByRole('group', { name: 'Componentes y ejes' }).getByRole('checkbox', { checked: true })).toHaveCount(9);
+
+    await page.reload();
+    await page.getByRole('button', { name: 'Seguir la prueba' }).click();
+    await expect(page.getByRole('timer')).toBeVisible();
+    // Ya elegida, recargar la retoma sin volver a preguntar.
+    await page.reload();
+    await expect(page.getByRole('timer')).toBeVisible();
   });
 
   test('a 375 px nada se sale de la pantalla', async ({ page }) => {

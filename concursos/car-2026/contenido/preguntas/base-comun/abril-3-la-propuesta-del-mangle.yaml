@@ -1,0 +1,24 @@
+titulo: "La propuesta del mangle"
+componente: base-comun
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [educacion-ambiental]
+contextos: [costero, etnico-afro]
+caso: base-comun/la-audiencia-de-abril
+leccion: aprende/base-comun/educacion-ambiental
+dificultad: 3
+atajos: { amable: b, precisa: c }
+enunciado: "El consejo comunitario presenta su propuesta sobre el mangle. ¿Qué debe pasar con ella después?"
+opciones:
+  - id: a
+    texto: "El Director General y el Consejo Directivo la analizan, por si hay que ajustar el Plan."
+    justificacion: "Las opiniones y propuestas de la comunidad son objeto de análisis y evaluación por parte del Director General y del Consejo Directivo, «para efectuar los ajustes a que haya lugar» (Decreto 1076 de 2015, art. 2.2.8.6.4.11, par. 3)."
+  - id: b
+    texto: "Se incorpora al Plan, porque la presentó una organización de la comunidad en la audiencia."
+    justificacion: "Presentarla obliga a analizarla, no a adoptarla. Después del análisis se hacen los ajustes «a que haya lugar» (Decreto 1076 de 2015, art. 2.2.8.6.4.11, par. 3)."
+  - id: c
+    texto: "Se archiva para el Plan siguiente, porque el actual ya fue aprobado y tiene metas y recursos definidos."
+    justificacion: "Que el Plan esté aprobado no cierra la puerta: la audiencia de seguimiento sirve, entre otras cosas, para ajustarlo (Decreto 1076 de 2015, art. 2.2.8.6.4.11, par. 3)."
+clave: a

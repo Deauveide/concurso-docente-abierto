@@ -12,6 +12,7 @@ const DIR = join('concursos', 'car-2026', 'contenido', 'preguntas');
 
 interface Pregunta {
   clave: string;
+  ejes: string[];
   opciones: { id: string; texto: string; justificacion: string }[];
 }
 /** La pregunta tal como está en su YAML; `id` es `<componente>/<slug>`. */
@@ -24,6 +25,45 @@ async function sinViolaciones(page: Page) {
     nodos: v.nodes.map((n) => `${n.target.join(' ')} :: ${(n.failureSummary ?? '').split('\n').slice(0, 3).join(' | ')}`),
   }));
   expect(resumen).toEqual([]);
+}
+
+const LECCION = 'aprende/base-comun/educacion-ambiental';
+const TITULO_LECCION = 'Educación ambiental y participación';
+
+const TODAS = COMPONENTES.flatMap((componente) =>
+  readdirSync(join(DIR, componente)).map((archivo) => ({ componente, id: `${componente}/${archivo.replace(/\.yaml$/, '')}` }))
+);
+
+async function abrirMiRuta(page: Page) {
+  await page.goto(`${CAR}entrenar/`);
+  await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
+}
+
+/** Guarda una respuesta de práctica por pregunta, como si se hubieran respondido ese día. */
+async function guardarRespuestas(page: Page, preguntas: typeof TODAS, correcta: boolean, instante: number) {
+  const intentos = preguntas.map(({ componente, id }) => ({
+    preguntaId: id,
+    componente,
+    opcion: correcta ? pregunta(id).clave : 'a',
+    correcta,
+    fecha: new Date(instante).toISOString().slice(0, 10),
+    instante,
+    modo: 'practica',
+  }));
+  await page.evaluate(
+    (lista) =>
+      new Promise<void>((resolve, reject) => {
+        const pedido = indexedDB.open('car-2026-progreso');
+        pedido.onerror = () => reject(pedido.error);
+        pedido.onsuccess = () => {
+          const tx = pedido.result.transaction('datos', 'readwrite');
+          tx.objectStore('datos').put(lista, 'intentos:v1');
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        };
+      }),
+    intentos
+  );
 }
 
 async function abrirPrueba(page: Page, ruta: string) {
@@ -100,42 +140,61 @@ test.describe('entrenamiento CAR', () => {
     await sinViolaciones(page);
   });
 
-  test('con las 66 preguntas falladas, Mi ruta señala ejes', async ({ page }) => {
-    const abrirRuta = async () => {
-      await page.goto(`${CAR}entrenar/`);
-      await expect(page.locator('.mi-ruta')).toHaveAttribute('data-listo', 'true');
-    };
-    const intentos = COMPONENTES.flatMap((componente) =>
-      readdirSync(join(DIR, componente)).map((archivo) => ({
-        preguntaId: `${componente}/${archivo.replace(/\.yaml$/, '')}`,
-        componente,
-        opcion: 'a',
-        correcta: false,
-        fecha: '2026-11-20',
-        instante: 1_795_000_000_000,
-        modo: 'practica',
-      }))
-    );
-    expect(intentos).toHaveLength(66);
-    await abrirRuta();
-    await page.evaluate(
-      (lista) =>
-        new Promise<void>((resolve, reject) => {
-          const pedido = indexedDB.open('car-2026-progreso');
-          pedido.onerror = () => reject(pedido.error);
-          pedido.onsuccess = () => {
-            const tx = pedido.result.transaction('datos', 'readwrite');
-            tx.objectStore('datos').put(lista, 'intentos:v1');
-            tx.oncomplete = () => resolve();
-            tx.onerror = () => reject(tx.error);
-          };
-        }),
-      intentos
-    );
-    await abrirRuta();
-    await expect(page.getByRole('link', { name: 'Tienes 66 preguntas por corregir' })).toBeVisible();
+  test('con todas las preguntas falladas, Mi ruta señala ejes', async ({ page }) => {
+    await abrirMiRuta(page);
+    await guardarRespuestas(page, TODAS, false, 1_795_000_000_000);
+    await abrirMiRuta(page);
+    await expect(page.getByRole('link', { name: `Tienes ${TODAS.length} preguntas por corregir` })).toBeVisible();
     const ejes = page.getByRole('list', { name: 'Ejes por repasar' }).getByRole('listitem');
     await expect(ejes.first()).toContainText(/: 0 de \d+ \(/);
+  });
+
+  test('quien ya respondió todo lo demás recibe primero las preguntas de un tema nuevo y conserva su avance', async ({ page }) => {
+    const esDelTema = (id: string) => pregunta(id).ejes.includes('educacion-ambiental');
+    const anteriores = TODAS.filter((p) => !esDelTema(p.id));
+    await abrirMiRuta(page);
+    await guardarRespuestas(page, anteriores, true, Date.now());
+    await abrirMiRuta(page);
+    await expect(page.locator('.lista-dominio').first()).not.toContainText('Sin datos todavía');
+    await page.goto(`${CAR}entrenar/practica/base-comun/`);
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+    expect(esDelTema(id), id).toBe(true);
+  });
+
+  test('la lección está en Aprende, después de «qué evalúa», y deja responder tres preguntas suyas', async ({ page }) => {
+    await page.goto(`${CAR}aprende/`);
+    const enlaces = await page.locator(`main a[href*="/aprende/base-comun/"]`).evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+    expect(enlaces).toEqual([`${CAR}aprende/base-comun/que-evalua/`, `${CAR}${LECCION}/`]);
+
+    await page.goto(`${CAR}${LECCION}/`);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(TITULO_LECCION);
+    await expect(page.locator('.practica-leccion')).toHaveAttribute('data-listo', 'true');
+    // A 375 px la tabla no parte palabras ni necesita desplazarse.
+    await page.setViewportSize({ width: 375, height: 800 });
+    const tabla = page.locator('.tabla-desplazable');
+    await expect(tabla.locator('table')).toHaveCSS('overflow-wrap', 'normal');
+    expect(await tabla.evaluate((t) => t.scrollWidth - t.clientWidth)).toBe(0);
+    for (const boton of ['Siguiente pregunta', 'Siguiente pregunta', 'Ver resultado']) {
+      const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+      expect((pregunta(id) as Pregunta & { leccion?: string }).leccion, id).toBe(LECCION);
+      await page.locator(`article[data-pregunta] input[type="radio"][value="${pregunta(id).clave}"]`).check();
+      await page.getByRole('button', { name: 'Responder' }).click();
+      await page.getByRole('button', { name: boton }).click();
+    }
+    await expect(page.getByRole('heading', { name: 'Resultado de la ronda' })).toBeVisible();
+  });
+
+  test('al fallar una pregunta del tema, la práctica lleva a su lección', async ({ page }) => {
+    await abrirMiRuta(page);
+    await guardarRespuestas(page, TODAS.filter((p) => !pregunta(p.id).ejes.includes('educacion-ambiental')), true, Date.now());
+    await page.goto(`${CAR}entrenar/practica/base-comun/`);
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+    const mala = pregunta(id).opciones.find((o) => o.id !== pregunta(id).clave)!.id;
+    await page.locator(`article[data-pregunta] input[type="radio"][value="${mala}"]`).check();
+    await page.getByRole('button', { name: 'Responder' }).click();
+    await expect(page.getByRole('link', { name: `Aprende este tema: ${TITULO_LECCION}` })).toHaveAttribute('href', `${CAR}${LECCION}/`);
   });
 
   test('el progreso se guarda en el almacén del CAR y no en el docente', async ({ page }) => {
@@ -159,7 +218,7 @@ test.describe('entrenamiento CAR', () => {
 
   test('las lecciones y las páginas de práctica no se salen a 375 px ni tienen fallas de accesibilidad', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
-    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/errores/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`)];
+    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/errores/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`), `${LECCION}/`];
     for (const ruta of rutas) {
       await page.goto(`${CAR}${ruta}`);
       expect(await page.evaluate(() => document.documentElement.scrollWidth), ruta).toBeLessThanOrEqual(375);
@@ -191,6 +250,12 @@ test.describe('entrenamiento CAR sin conexión', () => {
     await context.setOffline(true);
     await page.goto(`${CAR}entrenar/practica/base-comun/`);
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    await page.locator('input[type="radio"]').first().check();
+    await page.getByRole('button', { name: 'Responder' }).click();
+    await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+
+    await page.goto(`${CAR}${LECCION}/`);
+    await expect(page.locator('.practica-leccion')).toHaveAttribute('data-listo', 'true');
     await page.locator('input[type="radio"]').first().check();
     await page.getByRole('button', { name: 'Responder' }).click();
     await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
