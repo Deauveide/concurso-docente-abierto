@@ -212,6 +212,29 @@ describe.each(PAQUETES)('integridad del contenido de $id', ({ id: idPaquete, PAQ
     }
   });
 
+  it('la lección con preguntas enlazadas enseña, da un ejemplo resuelto y trae su práctica', () => {
+    const enlazadas = new Set(preguntas.map((p) => (p.datos as { leccion?: string }).leccion).filter(Boolean));
+    for (const id of enlazadas) {
+      const mdx = readFileSync(`${contenidoDe(idPaquete)}/lecciones/${id}.mdx`, 'utf8').replaceAll('\r\n', '\n');
+      const cuerpo = mdx.replace(/^---\n[\s\S]*?\n---\n/, '').replace(/^import .*$/gm, '');
+      expect([...cuerpo.matchAll(/^## (.+)$/gm)].map((m) => m[1]), id).toEqual([
+        'Para qué te sirve',
+        'La idea en corto',
+        'Ejemplo resuelto',
+        'Errores frecuentes',
+        'Ahora tú',
+        'Para recordar',
+      ]);
+      const palabras = cuerpo.replace(/<[^>]+>/g, ' ').match(/[\p{L}\p{N}]+(?:[.,][\p{N}]+)*/gu)?.length ?? 0;
+      expect(palabras, `${id}: palabras`).toBeGreaterThanOrEqual(900);
+      expect(palabras, `${id}: palabras`).toBeLessThanOrEqual(1400);
+      const recordar = cuerpo.split('## Para recordar')[1].match(/^- /gm)?.length ?? 0;
+      expect(recordar, `${id}: viñetas de «Para recordar»`).toBeGreaterThan(0);
+      expect(recordar, `${id}: viñetas de «Para recordar»`).toBeLessThanOrEqual(5);
+      expect(cuerpo, `${id}: le falta su práctica`).toMatch(new RegExp(`<AhoraTu[^>]* leccion="${id}"`));
+    }
+  });
+
   it('ningún componente se deja adivinar por la opción más amable ni por la más precisa', () => {
     type PreguntaConAtajos = Parameters<typeof medirAtajos>[0][number] & { componente: string };
     const fallas: string[] = [];

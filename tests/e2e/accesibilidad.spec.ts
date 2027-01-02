@@ -27,6 +27,7 @@ const paginas = [
   './aprende/razonamiento-cuantitativo/que-evalua/',
   './aprende/razonamiento-cuantitativo/atajos-de-calculo/',
   './aprende/competencias-blandas/que-evalua/',
+  './aprende/competencias-blandas/convivencia-escolar/',
   './aprende/pedagogico/que-evalua/',
   './aprende/disciplinar/que-evalua/',
   './revision/',
