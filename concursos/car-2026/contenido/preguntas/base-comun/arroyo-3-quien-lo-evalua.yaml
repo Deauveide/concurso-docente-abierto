@@ -7,6 +7,7 @@ elaborado_con: ia
 ejes: [educacion-ambiental]
 contextos: [rural]
 caso: base-comun/el-arroyo-del-colegio
+leccion: aprende/base-comun/educacion-ambiental
 dificultad: 3
 atajos: { amable: a, precisa: a }
 enunciado: "El proyecto ya lleva varios meses. ¿Quién debe evaluarlo y cada cuánto, por lo menos?"

@@ -7,6 +7,7 @@ elaborado_con: ia
 ejes: [educacion-ambiental]
 contextos: [costero, etnico-afro]
 caso: base-comun/la-audiencia-de-abril
+leccion: aprende/base-comun/educacion-ambiental
 dificultad: 3
 atajos: { amable: b, precisa: c }
 enunciado: "El consejo comunitario presenta su propuesta sobre el mangle. ¿Qué debe pasar con ella después?"

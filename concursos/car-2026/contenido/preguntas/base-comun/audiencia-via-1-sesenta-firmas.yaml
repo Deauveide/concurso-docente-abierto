@@ -7,6 +7,7 @@ elaborado_con: ia
 ejes: [educacion-ambiental]
 contextos: [periurbano]
 caso: base-comun/la-audiencia-de-la-via
+leccion: aprende/base-comun/educacion-ambiental
 dificultad: 3
 atajos: { amable: b, precisa: a }
 enunciado: "Un funcionario dice que no puede haber audiencia porque faltan cuarenta firmas. ¿Tiene razón?"

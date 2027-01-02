@@ -27,6 +27,9 @@ async function sinViolaciones(page: Page) {
   expect(resumen).toEqual([]);
 }
 
+const LECCION = 'aprende/base-comun/educacion-ambiental';
+const TITULO_LECCION = 'Educación ambiental y participación';
+
 const TODAS = COMPONENTES.flatMap((componente) =>
   readdirSync(join(DIR, componente)).map((archivo) => ({ componente, id: `${componente}/${archivo.replace(/\.yaml$/, '')}` }))
 );
@@ -159,6 +162,36 @@ test.describe('entrenamiento CAR', () => {
     expect(esDelTema(id), id).toBe(true);
   });
 
+  test('la lección está en Aprende, después de «qué evalúa», y deja responder tres preguntas suyas', async ({ page }) => {
+    await page.goto(`${CAR}aprende/`);
+    const enlaces = await page.locator(`main a[href*="/aprende/base-comun/"]`).evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+    expect(enlaces).toEqual([`${CAR}aprende/base-comun/que-evalua/`, `${CAR}${LECCION}/`]);
+
+    await page.goto(`${CAR}${LECCION}/`);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(TITULO_LECCION);
+    await expect(page.locator('.practica-leccion')).toHaveAttribute('data-listo', 'true');
+    for (const boton of ['Siguiente pregunta', 'Siguiente pregunta', 'Ver resultado']) {
+      const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+      expect((pregunta(id) as Pregunta & { leccion?: string }).leccion, id).toBe(LECCION);
+      await page.locator(`article[data-pregunta] input[type="radio"][value="${pregunta(id).clave}"]`).check();
+      await page.getByRole('button', { name: 'Responder' }).click();
+      await page.getByRole('button', { name: boton }).click();
+    }
+    await expect(page.getByRole('heading', { name: 'Resultado de la ronda' })).toBeVisible();
+  });
+
+  test('al fallar una pregunta del tema, la práctica lleva a su lección', async ({ page }) => {
+    await abrirMiRuta(page);
+    await guardarRespuestas(page, TODAS.filter((p) => !pregunta(p.id).ejes.includes('educacion-ambiental')), true, Date.now());
+    await page.goto(`${CAR}entrenar/practica/base-comun/`);
+    await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
+    const mala = pregunta(id).opciones.find((o) => o.id !== pregunta(id).clave)!.id;
+    await page.locator(`article[data-pregunta] input[type="radio"][value="${mala}"]`).check();
+    await page.getByRole('button', { name: 'Responder' }).click();
+    await expect(page.getByRole('link', { name: `Aprende este tema: ${TITULO_LECCION}` })).toHaveAttribute('href', `${CAR}${LECCION}/`);
+  });
+
   test('el progreso se guarda en el almacén del CAR y no en el docente', async ({ page }) => {
     await page.goto(`${CAR}entrenar/practica/base-comun/`);
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
@@ -180,7 +213,7 @@ test.describe('entrenamiento CAR', () => {
 
   test('las lecciones y las páginas de práctica no se salen a 375 px ni tienen fallas de accesibilidad', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
-    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/errores/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`)];
+    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/errores/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`), `${LECCION}/`];
     for (const ruta of rutas) {
       await page.goto(`${CAR}${ruta}`);
       expect(await page.evaluate(() => document.documentElement.scrollWidth), ruta).toBeLessThanOrEqual(375);
@@ -212,6 +245,12 @@ test.describe('entrenamiento CAR sin conexión', () => {
     await context.setOffline(true);
     await page.goto(`${CAR}entrenar/practica/base-comun/`);
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
+    await page.locator('input[type="radio"]').first().check();
+    await page.getByRole('button', { name: 'Responder' }).click();
+    await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+
+    await page.goto(`${CAR}${LECCION}/`);
+    await expect(page.locator('.practica-leccion')).toHaveAttribute('data-listo', 'true');
     await page.locator('input[type="radio"]').first().check();
     await page.getByRole('button', { name: 'Responder' }).click();
     await expect(page.locator('ul.justificaciones li')).toHaveCount(3);

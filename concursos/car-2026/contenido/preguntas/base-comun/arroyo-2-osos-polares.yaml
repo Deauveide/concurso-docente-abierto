@@ -7,6 +7,7 @@ elaborado_con: ia
 ejes: [educacion-ambiental]
 contextos: [rural]
 caso: base-comun/el-arroyo-del-colegio
+leccion: aprende/base-comun/educacion-ambiental
 dificultad: 1
 atajos: { amable: b, precisa: a }
 enunciado: "¿Qué tema debería trabajar el proyecto ambiental escolar?"

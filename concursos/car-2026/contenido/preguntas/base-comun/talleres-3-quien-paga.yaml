@@ -7,6 +7,7 @@ elaborado_con: ia
 ejes: [educacion-ambiental]
 contextos: [urbano]
 caso: base-comun/los-talleres-del-humedal
+leccion: aprende/base-comun/educacion-ambiental
 dificultad: 3
 atajos: { amable: a, precisa: c }
 enunciado: "El jefe de presupuesto opina: «Es un tema educativo: que lo pague la secretaría de educación». ¿Qué dice la ley?"

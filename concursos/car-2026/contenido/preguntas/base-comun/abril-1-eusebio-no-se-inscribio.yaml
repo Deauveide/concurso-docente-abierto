@@ -7,6 +7,7 @@ elaborado_con: ia
 ejes: [educacion-ambiental]
 contextos: [costero, etnico-afro]
 caso: base-comun/la-audiencia-de-abril
+leccion: aprende/base-comun/educacion-ambiental
 dificultad: 3
 atajos: { amable: c, precisa: b }
 enunciado: "Eusebio llega el día de la audiencia sin haberse inscrito. ¿Qué puede hacer?"

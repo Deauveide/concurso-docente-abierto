@@ -7,6 +7,7 @@ elaborado_con: ia
 ejes: [educacion-ambiental]
 contextos: [periurbano]
 caso: base-comun/la-audiencia-de-la-via
+leccion: aprende/base-comun/educacion-ambiental
 dificultad: 2
 atajos: { amable: b, precisa: c }
 enunciado: "La empresa sostiene que los vecinos que hablaron en la audiencia ya no pueden intervenir en el trámite. ¿Es cierto?"
