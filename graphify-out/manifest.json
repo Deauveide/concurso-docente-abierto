@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "tests/contenido/integridad.test.ts": {
-    "mtime": 1798870662.1467817,
-    "seen": 1798871701.3669477,
-    "ast_hash": "9f8f35df762059da59825a0b0b6226b5",
+    "mtime": 1798878432.1804805,
+    "seen": 1798879676.5290074,
+    "ast_hash": "a8f9951b5f04fc6934604349ad895e6f",
     "semantic_hash": ""
   },
   "tests/contenido/leer-contenido.ts": {
@@ -456,8 +456,8 @@
     "semantic_hash": ""
   },
   "src/islands/Cuestionario.tsx": {
-    "mtime": 1798871170.286636,
-    "seen": 1798871701.3507106,
+    "mtime": 1798874941.0047324,
+    "seen": 1798879676.488494,
     "ast_hash": "1473b5585ae66287e40e7ff3425662a8",
     "semantic_hash": ""
   },
@@ -468,8 +468,8 @@
     "semantic_hash": ""
   },
   "tests/e2e/cuestionario.spec.ts": {
-    "mtime": 1798871300.715624,
-    "seen": 1798871701.370199,
+    "mtime": 1798874941.0132756,
+    "seen": 1798879676.5389826,
     "ast_hash": "2c9db6e37a7f8adc91cfb3b4b7917036",
     "semantic_hash": ""
   },
@@ -480,8 +480,8 @@
     "semantic_hash": ""
   },
   "src/islands/MiRuta.tsx": {
-    "mtime": 1798871170.2846227,
-    "seen": 1798871701.3509414,
+    "mtime": 1798874941.0047324,
+    "seen": 1798879676.4889314,
     "ast_hash": "c6f0b352cd703c28e71d720ee396b801",
     "semantic_hash": ""
   },
@@ -2070,14 +2070,14 @@
     "semantic_hash": ""
   },
   "concursos/docente-2026/contrato.check.ts": {
-    "mtime": 1798871170.2775803,
-    "seen": 1798871701.3324182,
+    "mtime": 1798874940.9400947,
+    "seen": 1798879676.4531388,
     "ast_hash": "89bcec31f479ea0ef0182f5431c24062",
     "semantic_hash": ""
   },
   "concursos/prueba/contrato.check.ts": {
-    "mtime": 1798871170.281602,
-    "seen": 1798871701.343747,
+    "mtime": 1798874940.9441175,
+    "seen": 1798879676.4712327,
     "ast_hash": "89bcec31f479ea0ef0182f5431c24062",
     "semantic_hash": ""
   },
@@ -2508,14 +2508,14 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contrato.check.ts": {
-    "mtime": 1798871170.2836132,
-    "seen": 1798871701.2526312,
+    "mtime": 1798874940.928285,
+    "seen": 1798879676.2088625,
     "ast_hash": "89bcec31f479ea0ef0182f5431c24062",
     "semantic_hash": ""
   },
   "concursos/car-2026/entrenamiento.ts": {
-    "mtime": 1798870697.9295695,
-    "seen": 1798871701.2526345,
+    "mtime": 1798874940.9302938,
+    "seen": 1798879676.2088668,
     "ast_hash": "4183d9e885e70cc78c8728b3e6ffe29c",
     "semantic_hash": ""
   },
@@ -3462,21 +3462,21 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/decreto-1076-2015.yaml": {
-    "mtime": 1798870697.9536405,
-    "seen": 1798871701.224549,
-    "ast_hash": "41b91b7a3352cf21b1c9c48dc66cfdd7",
+    "mtime": 1798878311.300986,
+    "seen": 1798879676.1621923,
+    "ast_hash": "109cd953edd6ecb8a6688ab9b6f54ee3",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/decreto-1077-2015.yaml": {
-    "mtime": 1798838722.3412323,
-    "seen": 1798842723.1613505,
-    "ast_hash": "c8fc489d66f2ca7f593744e9955bdedc",
+    "mtime": 1798879458.5159676,
+    "seen": 1798879676.1621983,
+    "ast_hash": "aebe84f2ae7ba71bd47fbb5eccd4baf0",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/decreto-815-2018.yaml": {
-    "mtime": 1798838722.3412323,
-    "seen": 1798842723.1613555,
-    "ast_hash": "0b947b81fb73ff6ae87d22feb2b73597",
+    "mtime": 1798879459.323477,
+    "seen": 1798879676.1622126,
+    "ast_hash": "6b0395ef27b9c4ea3fdaec13e659fd64",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/guia-pruebas-car-2020.yaml": {
@@ -3492,27 +3492,27 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-1333-2009.yaml": {
-    "mtime": 1798838722.3463473,
-    "seen": 1798842723.1613717,
-    "ast_hash": "bea787427a80306ef82d0230f97307f2",
+    "mtime": 1798879458.9867942,
+    "seen": 1798879676.1630971,
+    "ast_hash": "9a4f68ceda7e12c2283c1af1ace5a7cb",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-1437-2011.yaml": {
-    "mtime": 1798838722.3463473,
-    "seen": 1798842723.1613767,
-    "ast_hash": "72e96e901db2204b5ae03370f4d46a3a",
+    "mtime": 1798879458.8315353,
+    "seen": 1798879676.1631024,
+    "ast_hash": "6861f914a7f24cd14d83477b56aa318b",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-1474-2011.yaml": {
-    "mtime": 1798870697.9356031,
-    "seen": 1798871701.2259665,
+    "mtime": 1798874940.7535145,
+    "seen": 1798879676.1631086,
     "ast_hash": "c32f461f0afe18a17dfbfb201aa7845e",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-1523-2012.yaml": {
-    "mtime": 1798838722.3463473,
-    "seen": 1798842723.161387,
-    "ast_hash": "f90d48fe0d53905788784c34065333cb",
+    "mtime": 1798879459.1485448,
+    "seen": 1798879676.1631167,
+    "ast_hash": "4fb78c0b29e6b1d31cab8511aa68ab73",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-1755-2015.yaml": {
@@ -3528,20 +3528,20 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-388-1997.yaml": {
-    "mtime": 1798838722.356905,
-    "seen": 1798842723.1614044,
-    "ast_hash": "304098740ee6d5d03f0b194abbc2c583",
+    "mtime": 1798879458.6719286,
+    "seen": 1798879676.1640024,
+    "ast_hash": "fa6babb1985a24dc71ead805b8cc2617",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-80-1993.yaml": {
-    "mtime": 1798870697.9295695,
-    "seen": 1798871701.2269957,
+    "mtime": 1798874940.7575378,
+    "seen": 1798879676.1640105,
     "ast_hash": "f3336da5fd231f4c8cca4ab428e07a9c",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-99-1993.yaml": {
-    "mtime": 1798870441.500166,
-    "seen": 1798871701.2270002,
+    "mtime": 1798874940.7615645,
+    "seen": 1798879676.1640186,
     "ast_hash": "451cfdb53da108602df31cfb44ca5158",
     "semantic_hash": ""
   },
@@ -3576,8 +3576,8 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/cantera-3-la-estudiante-de-otra-ciudad.yaml": {
-    "mtime": 1798870852.874768,
-    "seen": 1798871701.2297342,
+    "mtime": 1798874940.8483381,
+    "seen": 1798879676.1691773,
     "ast_hash": "e349d68b80225897e5520855530621f4",
     "semantic_hash": ""
   },
@@ -3642,8 +3642,8 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/plan-2-la-proxima-audiencia.yaml": {
-    "mtime": 1798870852.8767815,
-    "seen": 1798871701.2322447,
+    "mtime": 1798874940.8981636,
+    "seen": 1798879676.1742914,
     "ast_hash": "f0698a7bee5997346fbe4725d8593081",
     "semantic_hash": ""
   },
@@ -3834,9 +3834,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/casas-1-zonas-sin-delimitar.yaml": {
-    "mtime": 1798838722.430288,
-    "seen": 1798842723.1635964,
-    "ast_hash": "189a4b7f02656feb44b085490ccf616d",
+    "mtime": 1798878768.2122355,
+    "seen": 1798879676.1908565,
+    "ast_hash": "5368bcc5dae7715a03a93fb0c3320f5d",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/casas-2-el-maiz-y-la-clase-ii.yaml": {
@@ -3846,9 +3846,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/casas-3-cuantas-casas-por-hectarea.yaml": {
-    "mtime": 1798838722.4359283,
-    "seen": 1798842723.1636002,
-    "ast_hash": "92e690d94ff794f41df0130252ac6839",
+    "mtime": 1798878768.2142467,
+    "seen": 1798879676.1912997,
+    "ast_hash": "8a10da45d72e1e6501dd712981facaf9",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/cuenca-1-las-solicitudes-que-llegan.yaml": {
@@ -3888,15 +3888,15 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/parque-1-la-ceiba-de-los-fundadores.yaml": {
-    "mtime": 1798838722.4435718,
-    "seen": 1798842723.1636143,
-    "ast_hash": "052b9116d00103dd7644d23e5e43253e",
+    "mtime": 1798878768.1571355,
+    "seen": 1798879676.1941152,
+    "ast_hash": "8e91edd7266ffd07dc7f074f7d64e1a6",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/parque-2-los-apoyos-del-puente.yaml": {
-    "mtime": 1798838722.4435718,
-    "seen": 1798842723.1636164,
-    "ast_hash": "44cb8d41b301e7b9d2dff8a83f8ccafa",
+    "mtime": 1798878768.1591468,
+    "seen": 1798879676.1941218,
+    "ast_hash": "c00e0c669307f1af8dc213a90392c8f3",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/parque-3-una-cuenca-sin-plan.yaml": {
@@ -3906,39 +3906,39 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/pot-1-la-franja-del-rio.yaml": {
-    "mtime": 1798838722.451668,
-    "seen": 1798842723.1636207,
-    "ast_hash": "33caec47541103115daebbf1f818f819",
+    "mtime": 1798878768.2021842,
+    "seen": 1798879676.1945775,
+    "ast_hash": "8a10cb4c6c9a127ba0bb78c2c64b96af",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/pot-2-la-altura-de-los-edificios.yaml": {
-    "mtime": 1798838722.451668,
-    "seen": 1798842723.1636226,
-    "ast_hash": "e5d33fd24dae92a494fe92e8dd444444",
+    "mtime": 1798878768.2041965,
+    "seen": 1798879676.1945837,
+    "ast_hash": "e7efee9cf8b9f940128fadbdaaeee61f",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/pot-3-sin-acuerdo.yaml": {
-    "mtime": 1798838722.451668,
-    "seen": 1798842723.1636248,
-    "ast_hash": "cb9f9423bfec992d25d87f228d1c458f",
+    "mtime": 1798878768.206206,
+    "seen": 1798879676.1945891,
+    "ast_hash": "626963a920d01ea5d27d8d7ffa30f17e",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/via-1-una-via-de-tercer-orden.yaml": {
-    "mtime": 1798838722.451668,
-    "seen": 1798842723.1636264,
-    "ast_hash": "801f3098fb6c4a94d8c4786580995803",
+    "mtime": 1798878768.208216,
+    "seen": 1798879676.1946814,
+    "ast_hash": "bb00b053b604550e860b0a55e3dbc6f1",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/via-2-dos-kilometros-mas.yaml": {
-    "mtime": 1798838722.451668,
-    "seen": 1798842723.1636283,
-    "ast_hash": "ca0de9cfa1df18fe64fc8ac80cd9ae55",
+    "mtime": 1798878768.2102258,
+    "seen": 1798879676.1946902,
+    "ast_hash": "90fbc24ddf25748aa1be2a527a001864",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/via-3-como-escribir-el-concepto.yaml": {
-    "mtime": 1798838722.451668,
-    "seen": 1798842723.1636302,
-    "ast_hash": "d3894fc0e06e11222c67c341917851cd",
+    "mtime": 1798878768.160901,
+    "seen": 1798879676.1946957,
+    "ast_hash": "a28c4798b78a1cc3b1e4f4fdfe78710e",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/base-comun/autoridad-ambiental.yaml": {
@@ -3966,8 +3966,8 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/base-comun/intervenir-y-audiencia.yaml": {
-    "mtime": 1798870852.8868463,
-    "seen": 1798871701.245334,
+    "mtime": 1798874940.920502,
+    "seen": 1798879676.1966617,
     "ast_hash": "5c7359a4d9f1c8f7380c2427b1c93338",
     "semantic_hash": ""
   },
@@ -4098,9 +4098,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/concertacion-ambiental.yaml": {
-    "mtime": 1798838722.4943106,
-    "seen": 1798842723.1636832,
-    "ast_hash": "02d9cb4354066ca879234d792fc8f12b",
+    "mtime": 1798878768.2240481,
+    "seen": 1798879676.2077558,
+    "ast_hash": "e9bf7bb464bbd9f1374cdf03d9cc4535",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/consejo-de-cuenca.yaml": {
@@ -4110,15 +4110,15 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/corredor-vial-suburbano.yaml": {
-    "mtime": 1798838722.4943106,
-    "seen": 1798842723.163687,
-    "ast_hash": "7d72d20c8d13b1913b9073a3241fc533",
+    "mtime": 1798878768.2285688,
+    "seen": 1798879676.2083557,
+    "ast_hash": "c3a3c186c70a08d9214663d36d1abfcc",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/determinantes.yaml": {
-    "mtime": 1798838722.499124,
-    "seen": 1798842723.1636887,
-    "ast_hash": "c20c7dad68a27491e25b995546e768bd",
+    "mtime": 1798878768.2222953,
+    "seen": 1798879676.2083614,
+    "ast_hash": "97efe9dc09d855a7d3416648819dd99e",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/pomca.yaml": {
@@ -4128,38 +4128,38 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/ronda-hidrica.yaml": {
-    "mtime": 1798838722.5011327,
-    "seen": 1798842723.1636922,
-    "ast_hash": "9f35f7635399d4e4dddba22fa99ba64f",
+    "mtime": 1798878768.2260585,
+    "seen": 1798879676.2088337,
+    "ast_hash": "0758e46c73bdd846abe68e76fd0350ee",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/suelo-suburbano.yaml": {
-    "mtime": 1798838722.503142,
-    "seen": 1798842723.1636944,
-    "ast_hash": "4377647d56013c98b3f33e4593170424",
+    "mtime": 1798878768.2285688,
+    "seen": 1798879676.2088437,
+    "ast_hash": "69c0052b7ddffbff49dcd00350bf831f",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/tala-por-obra.yaml": {
-    "mtime": 1798838722.503142,
-    "seen": 1798842723.163696,
-    "ast_hash": "3f579a61b00c39b854fc2deb9e8d4e91",
+    "mtime": 1798878768.1659343,
+    "seen": 1798879676.2088478,
+    "ast_hash": "a344ae65a2a1e0b1747e94cacfcd9513",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/vivienda-campestre.yaml": {
-    "mtime": 1798838722.503142,
-    "seen": 1798842723.1636982,
-    "ast_hash": "3fe6d56e8a9379c16c0f644a7d7db00b",
+    "mtime": 1798878768.2305775,
+    "seen": 1798879676.2088556,
+    "ast_hash": "d9f3ad587a92f531105172d654d425a1",
     "semantic_hash": ""
   },
   "tests/e2e-paquetes/entrenar-car.spec.ts": {
-    "mtime": 1798872288.1358683,
-    "seen": 1798874937.905319,
-    "ast_hash": "cbc87d14868379ae23257d38f0377923",
+    "mtime": 1798878585.0664177,
+    "seen": 1798879676.533243,
+    "ast_hash": "99945c102dfda76bb73aa41f45193edb",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/aprende/base-comun/que-evalua.mdx": {
-    "mtime": 1798870852.8868463,
-    "seen": 1798871701.384829,
+    "mtime": 1798874940.7654037,
+    "seen": 1798879676.579006,
     "ast_hash": "f889b50552f40ffcfb262eaf7607cee3",
     "semantic_hash": ""
   },
@@ -4170,9 +4170,9 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/aprende/territorio-ambiente/que-evalua.mdx": {
-    "mtime": 1798870852.8886013,
-    "seen": 1798871701.3850856,
-    "ast_hash": "dcb98db38358238db6cbb6f6facb77af",
+    "mtime": 1798878805.6635144,
+    "seen": 1798879676.5794804,
+    "ast_hash": "9ddc78cb3e82bdc3b2a5848c6a15aa34",
     "semantic_hash": ""
   },
   "src/islands/Errores.tsx": {
@@ -4524,8 +4524,8 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/islas/SeccionEmpleo.tsx": {
-    "mtime": 1798871462.6045187,
-    "seen": 1798871701.2533584,
+    "mtime": 1798874940.9343162,
+    "seen": 1798879676.2103055,
     "ast_hash": "7cf01053dc68c4752a24ea37918ed6b4",
     "semantic_hash": ""
   },
@@ -4536,8 +4536,8 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/lib/temas-empleo.ts": {
-    "mtime": 1798871170.2667792,
-    "seen": 1798871701.2552445,
+    "mtime": 1798874940.9363272,
+    "seen": 1798879676.2160301,
     "ast_hash": "c34322cb1fef9f7d488f88c2457fb7b7",
     "semantic_hash": ""
   },
@@ -4548,309 +4548,567 @@
     "semantic_hash": ""
   },
   "concursos/car-2026/pruebas/temas-empleo.test.ts": {
-    "mtime": 1798871074.5136573,
-    "seen": 1798871701.2604556,
+    "mtime": 1798874940.938339,
+    "seen": 1798879676.2258427,
     "ast_hash": "2d828db3da4f6c40567034554c34e5cd",
     "semantic_hash": ""
   },
   "concursos/docente-2026/islas/SeccionEmpleo.tsx": {
-    "mtime": 1798871170.2705405,
-    "seen": 1798871701.334517,
+    "mtime": 1798874940.9421048,
+    "seen": 1798879676.457178,
     "ast_hash": "d50ce2eded089657ec95f2437bfdd033",
     "semantic_hash": ""
   },
   "concursos/prueba/islas/SeccionEmpleo.tsx": {
-    "mtime": 1798871170.2725523,
-    "seen": 1798871701.343983,
+    "mtime": 1798874940.9461293,
+    "seen": 1798879676.4716594,
     "ast_hash": "d50ce2eded089657ec95f2437bfdd033",
     "semantic_hash": ""
   },
   "tests/e2e-paquetes/empleo-car.spec.ts": {
-    "mtime": 1798871074.5136573,
-    "seen": 1798871701.3681495,
+    "mtime": 1798874941.0092592,
+    "seen": 1798879676.53323,
     "ast_hash": "ca9af4b7917b6b65122a461a1e9d1bf3",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/casos/base-comun/el-arroyo-del-colegio.yaml": {
-    "mtime": 1798870427.3242974,
-    "seen": 1798871701.2078977,
+    "mtime": 1798874940.7043052,
+    "seen": 1798879676.1354506,
     "ast_hash": "926ce78ccf416ad2d1f772668897d895",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/casos/base-comun/el-autodiagnostico-en-rojo.yaml": {
-    "mtime": 1798870624.2142322,
-    "seen": 1798871701.207905,
+    "mtime": 1798874940.7360263,
+    "seen": 1798879676.1354632,
     "ast_hash": "bdeefc27222459a7ff9f3b28408eb976",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/casos/base-comun/el-control-que-nadie-hacia.yaml": {
-    "mtime": 1798870624.2214892,
-    "seen": 1798871701.207909,
+    "mtime": 1798874940.7360263,
+    "seen": 1798879676.1354706,
     "ast_hash": "327d80ab947c45db9a08be58bd87a50e",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/casos/base-comun/la-audiencia-de-abril.yaml": {
-    "mtime": 1798870427.3476996,
-    "seen": 1798871701.2093353,
+    "mtime": 1798874940.7360263,
+    "seen": 1798879676.137692,
     "ast_hash": "87808e7f367bb5eb05b53c4b5e96e51a",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/casos/base-comun/la-audiencia-de-la-via.yaml": {
-    "mtime": 1798870427.3361044,
-    "seen": 1798871701.2093408,
+    "mtime": 1798874940.7415178,
+    "seen": 1798879676.1377037,
     "ast_hash": "fc2fc4a6f538061da46e7c04aee53239",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/casos/base-comun/los-talleres-del-humedal.yaml": {
-    "mtime": 1798870427.330328,
-    "seen": 1798871701.210887,
+    "mtime": 1798874940.7415178,
+    "seen": 1798879676.1393595,
     "ast_hash": "580523764a3189a67eec490997d9506e",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/casos/territorio-ambiente/el-centro-de-educacion-ambiental.yaml": {
-    "mtime": 1798870624.2355652,
-    "seen": 1798871701.213855,
+    "mtime": 1798874940.7415178,
+    "seen": 1798879676.1429973,
     "ast_hash": "7b6aff1de7b500e98dd58621108b4cde",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/casos/territorio-ambiente/la-bocatoma-de-la-vereda.yaml": {
-    "mtime": 1798870624.2295287,
-    "seen": 1798871701.214713,
+    "mtime": 1798874940.7415178,
+    "seen": 1798879676.143898,
     "ast_hash": "dfa33a001687dec040546b6fb3063c9a",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/decreto-1075-2015.yaml": {
-    "mtime": 1798870427.374072,
-    "seen": 1798871701.224545,
+    "mtime": 1798874940.7415178,
+    "seen": 1798879676.1621847,
     "ast_hash": "82b17ad930ce405703446bcf47d3dcfb",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/decreto-1083-2015.yaml": {
-    "mtime": 1798870624.2491646,
-    "seen": 1798871701.2247882,
+    "mtime": 1798874940.7514422,
+    "seen": 1798879676.1622071,
     "ast_hash": "a13bfa4ebc00364183050467cb2824f0",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-1549-2012.yaml": {
-    "mtime": 1798870427.3700533,
-    "seen": 1798871701.2262008,
+    "mtime": 1798874940.7535145,
+    "seen": 1798879676.1631227,
     "ast_hash": "ff944cec1472ed6deedf5edab06c602a",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-489-1998.yaml": {
-    "mtime": 1798870624.2531817,
-    "seen": 1798871701.2269924,
+    "mtime": 1798874940.7555254,
+    "seen": 1798879676.1640074,
     "ast_hash": "6028ec1314bf390d320182a8c29b91e1",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/fuentes/ley-87-1993.yaml": {
-    "mtime": 1798870624.2511742,
-    "seen": 1798871701.2269979,
+    "mtime": 1798874940.7595506,
+    "seen": 1798879676.1640146,
     "ast_hash": "e05fe3d22b2910c25ff219f8652c923a",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/abril-1-eusebio-no-se-inscribio.yaml": {
-    "mtime": 1798870852.8727553,
-    "seen": 1798871701.228456,
+    "mtime": 1798874940.830365,
+    "seen": 1798879676.1667624,
     "ast_hash": "6f0829cf6d75723db61f53fb0c4ea39a",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/abril-2-el-aviso.yaml": {
-    "mtime": 1798870852.8727553,
-    "seen": 1798871701.2284591,
+    "mtime": 1798874940.830365,
+    "seen": 1798879676.16677,
     "ast_hash": "96b82c5e1dd8536c59a163ffa1e047cd",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/abril-3-la-propuesta-del-mangle.yaml": {
-    "mtime": 1798870852.874768,
-    "seen": 1798871701.2284613,
+    "mtime": 1798874940.830365,
+    "seen": 1798879676.1667747,
     "ast_hash": "272a3f8a6cc3dd1a8d1136bb2a59172a",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/arroyo-1-quien-dirige-el-proyecto.yaml": {
-    "mtime": 1798870852.8606682,
-    "seen": 1798871701.2292066,
+    "mtime": 1798874940.830365,
+    "seen": 1798879676.168157,
     "ast_hash": "75aa471226d2c1df03fc448a9c31b03a",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/arroyo-2-osos-polares.yaml": {
-    "mtime": 1798870852.861682,
-    "seen": 1798871701.2292097,
+    "mtime": 1798874940.8352516,
+    "seen": 1798879676.1681619,
     "ast_hash": "f74f3ff08c61a4b9c0138bb5f5882d68",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/arroyo-3-quien-lo-evalua.yaml": {
-    "mtime": 1798870852.8657053,
-    "seen": 1798871701.2292118,
+    "mtime": 1798874940.837262,
+    "seen": 1798879676.1681657,
     "ast_hash": "5035096b41945b6cdb3904c048c1d22a",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/audiencia-via-1-sesenta-firmas.yaml": {
-    "mtime": 1798870852.869732,
-    "seen": 1798871701.229214,
+    "mtime": 1798874940.83928,
+    "seen": 1798879676.1681697,
     "ast_hash": "e72c5a549bf317e73e6a73b63776f3ff",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/audiencia-via-2-que-decidan-ya.yaml": {
-    "mtime": 1798870852.869732,
-    "seen": 1798871701.2292159,
+    "mtime": 1798874940.841296,
+    "seen": 1798879676.1681738,
     "ast_hash": "23157af87e94777806f2e4f3a843291c",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/audiencia-via-3-los-que-ya-hablaron.yaml": {
-    "mtime": 1798870852.8717434,
-    "seen": 1798871701.2292173,
+    "mtime": 1798874940.841296,
+    "seen": 1798879676.1681762,
     "ast_hash": "10b471c46788ccf7e3b550ca18f8c705",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/autodiagnostico-1-para-que-sirve.yaml": {
-    "mtime": 1798870624.21747,
-    "seen": 1798871701.229219,
+    "mtime": 1798874940.8433056,
+    "seen": 1798879676.1681788,
     "ast_hash": "39bd1e178a9d15865c1c8333da3cfe90",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/autodiagnostico-2-igual-que-un-ministerio.yaml": {
-    "mtime": 1798870624.2194793,
-    "seen": 1798871701.2292209,
+    "mtime": 1798874940.8453152,
+    "seen": 1798879676.1681821,
     "ast_hash": "1711237da0ffab44dcd4af5e9255b205",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/autodiagnostico-3-que-nadie-lo-vea.yaml": {
-    "mtime": 1798870624.2194793,
-    "seen": 1798871701.2292228,
+    "mtime": 1798874940.846325,
+    "seen": 1798879676.1681857,
     "ast_hash": "8c27d3aca99d4b6d0d385f4550017dbf",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/control-1-de-quien-es-la-tarea.yaml": {
-    "mtime": 1798870624.2255073,
-    "seen": 1798871701.2297368,
+    "mtime": 1798874940.8505704,
+    "seen": 1798879676.1691847,
     "ast_hash": "2222ff7c5c9e2bf045a86f86959682c9",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/control-2-voz-o-voto.yaml": {
-    "mtime": 1798870624.2255073,
-    "seen": 1798871701.2297387,
+    "mtime": 1798874940.8926783,
+    "seen": 1798879676.1691892,
     "ast_hash": "6480b0382189594cf844ea74c301c299",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/control-3-avance-y-efectividad.yaml": {
-    "mtime": 1798870624.2275174,
-    "seen": 1798871701.229741,
+    "mtime": 1798874940.8961556,
+    "seen": 1798879676.1691928,
     "ast_hash": "4845ab18daed9cc957619530428391e0",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/talleres-1-a-quien-le-toca.yaml": {
-    "mtime": 1798870852.8657053,
-    "seen": 1798871701.2332296,
+    "mtime": 1798874940.8981636,
+    "seen": 1798879676.17636,
     "ast_hash": "4b6fa211284f0fadfcfc7cdcf60c992d",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/talleres-2-con-quien-coordinar.yaml": {
-    "mtime": 1798870852.8677197,
-    "seen": 1798871701.2332327,
+    "mtime": 1798874940.9001741,
+    "seen": 1798879676.1763659,
     "ast_hash": "3cef6e6af01b216fcaa671920c7921df",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/base-comun/talleres-3-quien-paga.yaml": {
-    "mtime": 1798870852.8677197,
-    "seen": 1798871701.2332346,
+    "mtime": 1798874940.9026825,
+    "seen": 1798879676.1763723,
     "ast_hash": "c2aebf9c7936696884804bb081d7a17b",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/bocatoma-1-usarla-manana.yaml": {
-    "mtime": 1798870624.2315414,
-    "seen": 1798871701.2398038,
+    "mtime": 1798874940.9026825,
+    "seen": 1798879676.1908345,
     "ast_hash": "570d0043ca3fe649d5a2dc37f9c6b44f",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/bocatoma-2-la-orden-por-telefono.yaml": {
-    "mtime": 1798870624.2315414,
-    "seen": 1798871701.2398067,
+    "mtime": 1798874940.9046924,
+    "seen": 1798879676.1908417,
     "ast_hash": "402e68363e14fafc4a3fe76f949ed72a",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/bocatoma-3-la-barrera-de-rosa.yaml": {
-    "mtime": 1798870624.2335532,
-    "seen": 1798871701.239809,
+    "mtime": 1798874940.9067025,
+    "seen": 1798879676.1908498,
     "ast_hash": "b3b422bf21fae2668a53899329bf4707",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/centro-1-los-estudios-los-hace-el.yaml": {
-    "mtime": 1798870624.2375755,
-    "seen": 1798871701.240529,
+    "mtime": 1798874940.908452,
+    "seen": 1798879676.1913056,
     "ast_hash": "5ed86b66dcd1f1b187d876a4183f7421",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/centro-2-lo-que-falta-en-los-estudios.yaml": {
-    "mtime": 1798870624.2375755,
-    "seen": 1798871701.2405317,
+    "mtime": 1798874940.9104602,
+    "seen": 1798879676.1913092,
     "ast_hash": "0d9e1ceb00c2d4b8789ed287598f0b30",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/preguntas/territorio-ambiente/centro-3-quien-vigila-al-interventor.yaml": {
-    "mtime": 1798870624.2395859,
-    "seen": 1798871701.2405338,
+    "mtime": 1798874940.912469,
+    "seen": 1798879676.1913118,
     "ast_hash": "14facdf5758751d47eb0851c0e1a0d03",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/base-comun/audiencia-ambiental.yaml": {
-    "mtime": 1798870852.8828225,
-    "seen": 1798871701.2443368,
+    "mtime": 1798874940.9164846,
+    "seen": 1798879676.1947026,
     "ast_hash": "679f6b269c1a7cfcd2a176a954eeb806",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/base-comun/audiencia-del-plan-de-accion.yaml": {
-    "mtime": 1798870852.8848343,
-    "seen": 1798871701.2443402,
+    "mtime": 1798874940.9164846,
+    "seen": 1798879676.1947112,
     "ast_hash": "cba9d4001cd88a8cdf9c70e4ad7bc45e",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/base-comun/educacion-formal-o-no-formal.yaml": {
-    "mtime": 1798870852.8767815,
-    "seen": 1798871701.2450893,
+    "mtime": 1798874940.9184928,
+    "seen": 1798879676.1961749,
     "ast_hash": "12369543efa1c406644a0ee9083fd473",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/base-comun/mipg-en-una-corporacion.yaml": {
-    "mtime": 1798870624.2410986,
-    "seen": 1798871701.245825,
+    "mtime": 1798874940.920502,
+    "seen": 1798879676.1975765,
     "ast_hash": "d4a6f9fae34c8c520621fadd61684b24",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/base-comun/prae-proceda-y-cidea.yaml": {
-    "mtime": 1798870852.878796,
-    "seen": 1798871701.2465441,
+    "mtime": 1798874940.9225125,
+    "seen": 1798879676.1989539,
     "ast_hash": "499afd001d0d95e99122d0ec2d85c561",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/base-comun/quien-evalua-el-prae.yaml": {
-    "mtime": 1798870852.8828225,
-    "seen": 1798871701.2468002,
+    "mtime": 1798874940.9225125,
+    "seen": 1798879676.1993783,
     "ast_hash": "eea3bad6e4d03cb1f574fbbfe32e02eb",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/base-comun/quien-responde-por-el-control-interno.yaml": {
-    "mtime": 1798870624.2431304,
-    "seen": 1798871701.246803,
+    "mtime": 1798874940.924265,
+    "seen": 1798879676.1993823,
     "ast_hash": "57951de2ebe28a52a4b68dc4d0fbdc61",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/las-dos-aprobaciones-de-una-obra.yaml": {
-    "mtime": 1798870624.2431304,
-    "seen": 1798871701.2514029,
+    "mtime": 1798874940.926274,
+    "seen": 1798879676.208378,
     "ast_hash": "0f1b89f7772da622a259104db569ae3b",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/tarjetas/territorio-ambiente/obra-de-defensa-en-una-emergencia.yaml": {
-    "mtime": 1798870624.2451422,
-    "seen": 1798871701.2514055,
+    "mtime": 1798874940.926274,
+    "seen": 1798879676.208383,
     "ast_hash": "6716aa618178467353a49d0ee64bbd56",
     "semantic_hash": ""
   },
   "concursos/car-2026/contenido/lecciones/aprende/base-comun/educacion-ambiental.mdx": {
-    "mtime": 1798872288.1358683,
-    "seen": 1798874937.928937,
+    "mtime": 1798874940.7633953,
+    "seen": 1798879676.5789993,
     "ast_hash": "b0600a81375d20c3160522dff6e56aa1",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/casos/territorio-ambiente/el-agua-de-la-vereda-de-abajo.yaml": {
+    "mtime": 1798878181.0220773,
+    "seen": 1798879676.1429832,
+    "ast_hash": "0301af22b227f3ef7d79a895ab73c3b4",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/casos/territorio-ambiente/el-barrio-que-viene.yaml": {
+    "mtime": 1798878585.193559,
+    "seen": 1798879676.1429913,
+    "ast_hash": "5ef58909a330afd41f3d370398443ba1",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/casos/territorio-ambiente/el-concepto-que-servia-de-permiso.yaml": {
+    "mtime": 1798878181.0301087,
+    "seen": 1798879676.1430013,
+    "ast_hash": "64ef99f74d28fd03328e6757b27bfd2a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/casos/territorio-ambiente/la-escuela-junto-al-rio.yaml": {
+    "mtime": 1798878458.4737737,
+    "seen": 1798879676.1439044,
+    "ast_hash": "629012bd724d04f747ee2d27c868e636",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/casos/territorio-ambiente/las-casas-del-talud.yaml": {
+    "mtime": 1798878458.4263332,
+    "seen": 1798879676.145764,
+    "ast_hash": "dac596797ad9d3e5d62a0fa86a6d8c3a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/casos/territorio-ambiente/las-licencias-del-mes.yaml": {
+    "mtime": 1798878585.2036064,
+    "seen": 1798879676.1457744,
+    "ast_hash": "56c9deaa254143ce4006ac905d2a4cad",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/casos/territorio-ambiente/torres-junto-al-humedal.yaml": {
+    "mtime": 1798878585.1975799,
+    "seen": 1798879676.1457808,
+    "ast_hash": "73f70efcb71d6ad0763c778644dce79b",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/casos/territorio-ambiente/una-visita-dos-quejas.yaml": {
+    "mtime": 1798878181.0346353,
+    "seen": 1798879676.1457877,
+    "ast_hash": "d15cab599e420ef5ea429e2262309c3a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/consulta-1-el-documento-del-gerente.yaml": {
+    "mtime": 1798878768.1450658,
+    "seen": 1798879676.1913168,
+    "ast_hash": "3fbf909c6821dc0bba9608e36c757116",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/consulta-2-el-lugar-del-informe.yaml": {
+    "mtime": 1798878768.1470776,
+    "seen": 1798879676.1913252,
+    "ast_hash": "f5ded0d6b52b7e5fb61285430151d285",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/consulta-3-una-medicion-dudosa.yaml": {
+    "mtime": 1798878768.14909,
+    "seen": 1798879676.1913288,
+    "ast_hash": "964179e90115b27f04fbd2a93ae7b4ab",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/escuela-1-cuando-haya-contratista.yaml": {
+    "mtime": 1798878458.4757805,
+    "seen": 1798879676.192731,
+    "ast_hash": "52b3a87f97704c722a28f6cc8d9629a8",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/escuela-2-otro-lote.yaml": {
+    "mtime": 1798878458.4797962,
+    "seen": 1798879676.1927361,
+    "ast_hash": "b6f59b10760d71e2ce44b88823867082",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/escuela-3-lo-que-no-dice-el-informe.yaml": {
+    "mtime": 1798878458.481803,
+    "seen": 1798879676.1927438,
+    "ast_hash": "e4c49fc9423f82efbc7670e341ddb1bc",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/expansion-1-otra-vez-concertar.yaml": {
+    "mtime": 1798878768.1719663,
+    "seen": 1798879676.1927476,
+    "ast_hash": "4d1b40ec4a164a5588650c0cd1af34aa",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/expansion-2-un-estudio-mas.yaml": {
+    "mtime": 1798878768.1759918,
+    "seen": 1798879676.1927507,
+    "ast_hash": "41e48b39e424b8801249d33a5393eaea",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/expansion-3-una-condicion-que-no-gusta.yaml": {
+    "mtime": 1798878768.1770015,
+    "seen": 1798879676.1927536,
+    "ast_hash": "b9c83ca792e0518bfa492aaa3674be44",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/licencias-1-cinco-meses-sin-datos.yaml": {
+    "mtime": 1798878768.1906228,
+    "seen": 1798879676.1941044,
+    "ast_hash": "a1f4613c055886a822dd98f17e399133",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/licencias-2-una-hectarea.yaml": {
+    "mtime": 1798878768.1961532,
+    "seen": 1798879676.1941082,
+    "ast_hash": "2529fd468186086fe46460f153031b39",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/licencias-3-subir-el-umbral.yaml": {
+    "mtime": 1798878768.2001748,
+    "seen": 1798879676.1941106,
+    "ast_hash": "8cf54bb7ff2086e182e25ba152ace5be",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/quebrada-1-la-visita-de-pasado-manana.yaml": {
+    "mtime": 1798878768.1415453,
+    "seen": 1798879676.1945987,
+    "ast_hash": "60153e052b43b82cb2866cc748a9b1a7",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/quebrada-2-el-acueducto-que-nadie-menciono.yaml": {
+    "mtime": 1798878768.1415453,
+    "seen": 1798879676.1946054,
+    "ast_hash": "790292a6ec04c29731249b916c959cab",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/quebrada-3-la-tuberia-por-el-lote.yaml": {
+    "mtime": 1798878768.1435552,
+    "seen": 1798879676.1946108,
+    "ast_hash": "de59f0dee8f1845f249882b6681c02de",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/quejas-1-para-que-la-visita.yaml": {
+    "mtime": 1798878768.1511033,
+    "seen": 1798879676.194616,
+    "ast_hash": "469a5551f6aa5d319d5c07f0ae89b467",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/quejas-2-lo-que-vio-y-lo-que-le-dijeron.yaml": {
+    "mtime": 1798878768.1511033,
+    "seen": 1798879676.1946197,
+    "ast_hash": "73c532cfe612468f110ea34cf7985e6f",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/quejas-3-el-saman-del-vecino.yaml": {
+    "mtime": 1798878768.1551244,
+    "seen": 1798879676.1946244,
+    "ast_hash": "efcc97e000e706a66e898c431cb1509b",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/talud-1-mitigable-o-no.yaml": {
+    "mtime": 1798878458.4283445,
+    "seen": 1798879676.1946323,
+    "ast_hash": "c23d5cd4125930cbdaba040eaf7025be",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/talud-2-cuando-no-es-mitigable.yaml": {
+    "mtime": 1798878458.4298549,
+    "seen": 1798879676.1946378,
+    "ast_hash": "eec243ddbfe7dc2e5b62f6e589044a53",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/talud-3-sin-cemento.yaml": {
+    "mtime": 1798878458.4680076,
+    "seen": 1798879676.1946464,
+    "ast_hash": "87c05e54a28f046a2906cfe7873a5b4e",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/torres-1-proteccion-en-la-ciudad.yaml": {
+    "mtime": 1798878768.1790168,
+    "seen": 1798879676.1946518,
+    "ast_hash": "8b4b427d58543b43d78d1fe2e0a55fd1",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/torres-2-el-plan-mas-nuevo.yaml": {
+    "mtime": 1798878768.1830397,
+    "seen": 1798879676.1946712,
+    "ast_hash": "f04cba7aab2edadac4457489f882bf40",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/preguntas/territorio-ambiente/torres-3-nada-que-concertar.yaml": {
+    "mtime": 1798878768.186559,
+    "seen": 1798879676.194676,
+    "ast_hash": "5f73aba82900361803dd4557393044f8",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/tarjetas/territorio-ambiente/aviso-de-la-visita.yaml": {
+    "mtime": 1798878768.163924,
+    "seen": 1798879676.2077453,
+    "ast_hash": "8150ef4784037682edca2ad64cd2e54a",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/tarjetas/territorio-ambiente/consulta-no-es-permiso.yaml": {
+    "mtime": 1798878768.163924,
+    "seen": 1798879676.208341,
+    "ast_hash": "c87ecf00be4aeb49223479dd66932624",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/tarjetas/territorio-ambiente/correctiva-o-prospectiva.yaml": {
+    "mtime": 1798878458.485562,
+    "seen": 1798879676.2083478,
+    "ast_hash": "49c2b3f42316660a8289267fa3e6d4a4",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/tarjetas/territorio-ambiente/elementos-del-riesgo.yaml": {
+    "mtime": 1798878458.4838114,
+    "seen": 1798879676.2083673,
+    "ast_hash": "4190d0e9afa47eb952cf40b55194b8d5",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/tarjetas/territorio-ambiente/hecho-version-y-conclusion.yaml": {
+    "mtime": 1798878768.1659343,
+    "seen": 1798879676.208372,
+    "ast_hash": "b09bd2d59bf056e2830e691c7190ad4c",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/tarjetas/territorio-ambiente/plan-parcial-y-corporacion.yaml": {
+    "mtime": 1798878768.2182696,
+    "seen": 1798879676.20839,
+    "ast_hash": "28c0c89e456be06e2dfdd3e000ec80a6",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/tarjetas/territorio-ambiente/riesgo-mitigable-o-no.yaml": {
+    "mtime": 1798878458.4838114,
+    "seen": 1798879676.208829,
+    "ast_hash": "d81766837badf155db679ab1295f9dde",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/tarjetas/territorio-ambiente/suelo-suburbano-tres-reglas.yaml": {
+    "mtime": 1798878768.2222953,
+    "seen": 1798879676.2088373,
+    "ast_hash": "3346b65f98b737edb813dc31e29a0c0b",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/tarjetas/territorio-ambiente/visita-de-una-concesion.yaml": {
+    "mtime": 1798878768.1629126,
+    "seen": 1798879676.2088509,
+    "ast_hash": "648ce0ee8ca081a95768532d22b9c8e0",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/lecciones/aprende/territorio-ambiente/conceptos-tecnicos.mdx": {
+    "mtime": 1798878815.6154706,
+    "seen": 1798879676.5794642,
+    "ast_hash": "3d3ad06cf2254d2809c9e519121a1c62",
+    "semantic_hash": ""
+  },
+  "concursos/car-2026/contenido/lecciones/aprende/territorio-ambiente/ordenar-el-territorio.mdx": {
+    "mtime": 1798878768.0049236,
+    "seen": 1798879676.5794735,
+    "ast_hash": "ec0cba79836e2ee6420666ab8fb21fa7",
     "semantic_hash": ""
   },
   "package-lock.json": {
