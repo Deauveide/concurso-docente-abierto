@@ -8,6 +8,8 @@ import {
 } from '../lib/antecedentes';
 import { CONDICIONES_FORMACION, NOTA_INTENSIDAD_FORMACION } from '../lib/formacion';
 import { formatearNumero, leerNumero } from '@motor/lib/numeros';
+import { fechaColombia, type VentanaInscripcion } from '@motor/lib/fechas';
+import QueSube from './QueSube';
 import { cargarPerfil, guardarPerfil, PERFIL_VACIO } from '../lib/perfil-almacen';
 
 type CampoNumerico =
@@ -126,7 +128,7 @@ function Grupo({ legend, children }: { legend: string; children: ComponentChildr
   );
 }
 
-export default function CalculadoraAntecedentes() {
+export default function CalculadoraAntecedentes({ inscripcion }: { inscripcion: VentanaInscripcion }) {
   const [perfil, setPerfil] = useState<PerfilAntecedentes>({
     ...PERFIL_VACIO,
     titulosEducacion: [],
@@ -296,6 +298,8 @@ export default function CalculadoraAntecedentes() {
           mismo factor se suman hasta el tope (Anexo, 5.1).
         </p>
       </section>
+
+      <QueSube perfil={perfil} inscripcion={inscripcion} hoy={listo ? fechaColombia(new Date()) : null} />
     </div>
   );
 }

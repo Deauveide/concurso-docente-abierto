@@ -47,4 +47,42 @@ test.describe('calculadora de antecedentes', () => {
     await expect(page.getByText('Escribe un número mayor o igual a 0')).toHaveCount(0);
     await expect(campo).toHaveValue('2,5');
   });
+
+  test('dice qué suma más y quita lo que ya se marcó, también al recargar', async ({ page }) => {
+    const seccion = page.getByRole('region', { name: 'Qué sube más tu puntaje' });
+    const nombres = seccion.getByRole('heading', { level: 3 });
+    await expect(nombres).toHaveText([
+      'Un título más en educación: entre 3 y 7,5 puntos',
+      'Certificado B2 de una segunda lengua: 1,8 puntos',
+      'Un curso de formación continua: 0,3 puntos',
+      'Un año más de docencia escolar en el área: 1,2 puntos',
+    ]);
+    await expect(seccion.getByText('Te caben 5 más')).toBeVisible();
+
+    await page.getByLabel('Tengo certificado vigente de segunda lengua').check();
+    await page.getByLabel('Cursos de formación continua válidos').fill('4');
+    await expect(seccion.getByText('Te cabe 1 más')).toBeVisible();
+    await expect(seccion.getByText('Certificado B2')).toHaveCount(0);
+
+    await page.reload();
+    await expect(nombres).toHaveCount(3);
+    await expect(seccion.getByText('Certificado B2')).toHaveCount(0);
+  });
+
+  test('con la inscripción cerrada no lista acciones', async ({ page }) => {
+    // La ventana real aún no tiene días: se cambia la que recibe la isla por una ya cerrada.
+    await page.route('**/herramientas/antecedentes/', async (ruta) => {
+      const respuesta = await ruta.fetch();
+      const html = await respuesta.text();
+      const cerrado = html
+        .replace('&quot;inicio&quot;:[0,null]', '&quot;inicio&quot;:[0,&quot;2026-01-05&quot;]')
+        .replace('&quot;cierre&quot;:[0,null]', '&quot;cierre&quot;:[0,&quot;2026-01-30&quot;]');
+      expect(cerrado).not.toBe(html);
+      await ruta.fulfill({ response: respuesta, body: cerrado });
+    });
+    await page.reload();
+    const seccion = page.getByRole('region', { name: 'Qué sube más tu puntaje' });
+    await expect(seccion.getByText('Las inscripciones cerraron: esto ya no suma en este concurso')).toBeVisible();
+    await expect(seccion.getByRole('heading', { level: 3 })).toHaveCount(0);
+  });
 });
