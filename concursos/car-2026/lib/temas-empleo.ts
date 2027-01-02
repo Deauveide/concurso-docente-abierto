@@ -52,17 +52,17 @@ const REGLAS: readonly Regla[] = [
   {
     tema: { id: 'riesgo', nombre: 'Gestión del riesgo', eje: territorio('gestion-del-riesgo') },
     // «Gestión del riesgo» a secas puede ser la de la entidad: se pide además una palabra del ambiente o del territorio.
-    si: /^(?=.*\b(ambient|desastre|territor|climatic|municip|region|ecologic|amenaza)).*(\bgestion (integral )?del? riesgos?\b|\briesgos? de desastres?|\bescenarios? de riesgo)/,
+    si: /^(?=.*\b(ambient|desastre|territor|climatic|municip|region|ecologic|amenaza)).*(\bgestion (integral )?del? riesgos?\b|\briesgos? de desastres?|\bescenarios? de riesgo)|\b(prevencion|atencion|reduccion|manejo|control|vulnerabilidad)\b[^.;]{0,40}\bdesastres\b|\bincendios forestales\b|\briesgos? de origen natural|\bamenazas? (naturales|de origen natural|y (riesgos?|vulnerabilidad))\b/,
     salvo: /\bgestion (integral )?del? riesgos? (de corrupcion|de gestion|institucional|laboral|operativo|ocupacional|de seguridad|en salud|fiscal|contable|financiero|informatico|de los procesos)\w*/g,
   },
   {
     tema: { id: 'conceptos-tecnicos', nombre: 'Conceptos e informes técnicos', eje: territorio('conceptos-tecnicos') },
-    si: /\b(emitir|emision de|elaborar|elaboracion de|rendir|proyectar|preparar|realizar|presentar|generar)( y \w+)?( los| las| el)? (conceptos?|informes?)( \w+)?( e informes?| y conceptos?)? tecnic|\bemitir( los| el)? conceptos?\b(?![^.;]*juridic)(?=[^.;]*\b(ambient|riesgo|territor|suelo|recursos? natural|hidric))/,
-    salvo: /\bconceptos? ((de (caracter|viabilidad|orden) )?juridic\w+|(tecnicos? )?sobre (actos administrativos|documentos contables))/g,
+    si: /\b(emitir|emision de|elaborar|elaboracion de|rendir|proyectar|preparar|realizar|presentar|generar)( y \w+)?( los| las| el)? (conceptos?|informes?)( \w+)?( e informes?| y conceptos?)? tecnic|\bemitir( los| el)? conceptos?\b(?![^.;]*juridic)(?=[^.;]*\b(ambient|riesgo|territor|suelo|recursos? natural|hidric))|\bconceptuar\b(?=[^.;]{0,160}\b(ambiental|medio ambiente|ordenamiento|suelos?\b|recursos? natural|hidric|vertimiento|aguas?\b|forestal|gestion del riesgo))/,
+    salvo: /\bconceptuar (juridica|legal)mente[^.;]*|\bconceptuar sobre (las materias|(los )?(aspectos legales|asuntos juridicos|procesos juridicos)|la correcta interpretacion)[^.;]*|\bconceptos? ((de (caracter|viabilidad|orden) )?juridic\w+|(tecnicos? )?sobre (actos administrativos|documentos contables))/g,
   },
   {
     tema: { id: 'permisos', nombre: 'Permisos y seguimiento ambiental', eje: base('permisos-y-seguimiento') },
-    si: /\b(licencias?|permisos?|concesion(es)?|autorizacion(es)?|salvoconductos?)\b[^.;]{0,60}\bambiental|\blicenciamiento ambiental|\bderechos ambientales|\b(control y (el )?seguimiento|seguimiento y (el )?control|seguimiento)( ambiental)?( a| de)?( las| los)? (licencia|permiso|concesion|autorizacion|obligacion)/,
+    si: /\b(licencias?|permisos?|concesion(es)?|autorizacion(es)?|salvoconductos?)\b[^.;]{0,60}\bambiental|\blicenciamiento ambiental|\bderechos ambientales|\b(control y (el )?seguimiento|seguimiento y (el )?control|seguimiento)( ambiental)?( a| de)?( las| los)? (licencia|permiso|concesion|autorizacion|obligacion)|\b(control y seguimiento|seguimiento y control) ambiental (a|de) (las |los )?(actividades|proyectos)/,
     salvo: /\blicencias? (de (construccion|parcelacion|urbanismo)|urbanistic\w+)[^.;]*|\bcontratos[^.;]*|\barchivos?\b[^.;]*|\bautorizacion del laboratorio|\bpermisos? (laboral|de trabajo|remunerad)\w*/g,
   },
   {
@@ -85,7 +85,8 @@ const REGLAS: readonly Regla[] = [
   },
   {
     tema: { id: 'educacion-ambiental', nombre: 'Educación ambiental y participación', eje: base('educacion-ambiental') },
-    si: /\beducacion ambiental|\bparticipacion (ciudadana|comunitaria|social)/,
+    si: /\beducacion ambiental|\bcultura ambiental|\bparticipacion (ciudadana|comunitaria|social)|\bparticipacion[^.;]{0,40}\bcomunidad(es)?\b|\bambiental(es)? escolar(es)?|\bpraes?\b|\bprocedas\b|\baudiencias? publicas? (ambiental|que (lleve a cabo|realice) la corporacion)/,
+    salvo: /\b(oficina|(sub)?direccion(es)?|secretaria)\b[^.;]{0,70}\bcultura ambiental/g,
   },
   {
     tema: { id: 'obras', nombre: 'Obras e infraestructura', eje: territorio('obras') },
@@ -94,8 +95,9 @@ const REGLAS: readonly Regla[] = [
   },
   {
     tema: { id: 'calidad', nombre: 'Calidad y MIPG', eje: base('calidad-y-mipg') },
-    si: /\bmipg\b|\bmodelo integrado de (planeacion|gestion)|\bsistemas? (integrado )?de (gestion( integrado)? de (la )?)?calidad|\bgestion de (la )?calidad\b/,
-    salvo: /\b(establecid|definid|previst)\w+ (por la \w+ )?(en el|dentro del) sistema de gestion de (la )?calidad|\b(de acuerdo|acorde|conforme|segun|siguiendo|de conformidad|en el marco)\b[^.;]*/g,
+    si: /\bmipg\b|\bmodelo integrado de (planeacion|gestion)|\bsistemas? (integrado )?de (gestion( integrado)? de (la )?)?calidad|\bgestion de (la )?calidad\b(?! del? (aire|agua))/,
+    // Citarlo o cumplirlo le toca a cualquier empleo: no es trabajar en él.
+    salvo: /^[\s\d.)-]*(atender y )?(cumplir|aplicar|conocer|diligenciar)\b[^.;]*|\b(establecid|definid|previst|aprobad)\w+ (por la \w+ )?(en el|por el|dentro del) sistema de gestion de (la )?calidad|\ben elmarco\b[^.;]*|\b(de acuerdo|acorde|conforme|segun|siguiendo|de conformidad|en el marco)\b[^.;]*/g,
   },
 ];
 
@@ -110,8 +112,9 @@ const normalizar = (texto: string): string =>
 
 const menciona = ({ si, salvo }: Regla, texto: string): boolean => si.test(salvo ? texto.replace(salvo, ' ') : texto);
 
-/** «Las demás funciones que le sean asignadas»: está en casi todos los empleos y no dice nada. */
-const LAS_DEMAS = /^[\s\d.)-]*(y )?(las )?demas\b/;
+/** «Desempeñar las demás funciones que le sean asignadas»: está en casi todos los empleos y no dice nada. */
+const LAS_DEMAS =
+  /^[\s\d.)-]*(y )?((las )?demas\b|(des\w+|ejecutar|ejercer|cumplir|realizar|colaborar)( con)? las demas (funci|responsabilidades|actividades|senaladas))/;
 
 export function temasDelEmpleo({ proposito, funciones }: Pick<DetalleEmpleo, 'proposito' | 'funciones'>): TemasDelEmpleo {
   const propias = funciones.map((texto) => ({ texto, limpio: normalizar(texto) })).filter((f) => !LAS_DEMAS.test(f.limpio));
