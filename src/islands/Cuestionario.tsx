@@ -83,23 +83,30 @@ function ejesEfectivos(ejes: SeleccionEjes): SeleccionEjes {
 }
 
 /**
- * Lo que llega en la dirección (`?componente=…&eje=…&modo=…`): un componente válido, su eje si es válido
- * (si no, se ignora) y el modo. `modo=prueba` abre «Prueba escrita». Sin componente válido, `null`.
+ * Lo que llega en la dirección, sin lo que no exista: `?ejes=<componente>/<eje>,…` o, para un solo eje,
+ * `?componente=…&eje=…`. Si la lista trae algún eje válido, manda ella. `modo=prueba` abre «Prueba escrita».
+ * Sin nada válido, `null`.
  */
 export function seleccionDeDireccion(
   consulta: string
-): { componente: ComponentePractica; eje: string | null; modo: 'retroalimentacion' | 'prueba' | null } | null {
+): { componentes: ComponentePractica[]; ejes: SeleccionEjes; modo: 'retroalimentacion' | 'prueba' | null } | null {
   const params = new URLSearchParams(consulta);
-  const componente = COMPONENTES_PRACTICA.find((c) => c === params.get('componente'));
-  if (!componente) return null;
-  const eje = params.get('eje');
-  const ejeValido = eje !== null && EJES_REFERENCIA.porComponente[componente].some((e) => e.id === eje);
+  const pares = (params.get('ejes') ?? '').split(',');
+  const ejes: SeleccionEjes = {};
+  for (const c of COMPONENTES_PRACTICA) {
+    const validos = EJES_REFERENCIA.porComponente[c].map((e) => e.id).filter((id) => pares.includes(`${c}/${id}`));
+    if (validos.length > 0) ejes[c] = validos;
+  }
+  let componentes = COMPONENTES_PRACTICA.filter((c) => ejes[c]);
+  if (componentes.length === 0) {
+    componentes = COMPONENTES_PRACTICA.filter((c) => c === params.get('componente'));
+    if (componentes.length === 0) return null;
+    const eje = params.get('eje');
+    const c = componentes[0];
+    if (eje !== null && EJES_REFERENCIA.porComponente[c].some((e) => e.id === eje)) ejes[c] = [eje];
+  }
   const modo = params.get('modo');
-  return {
-    componente,
-    eje: ejeValido ? eje : null,
-    modo: modo === 'prueba' || modo === 'retroalimentacion' ? modo : null,
-  };
+  return { componentes, ejes, modo: modo === 'prueba' || modo === 'retroalimentacion' ? modo : null };
 }
 
 /** Isla del cuestionario a medida (Decisión 16). */
@@ -140,11 +147,11 @@ export function Cuestionario({ urlPagina, componentesConLeccion }: Props): JSX.E
 
   useEffect(() => {
     let cancelado = false;
-    // Mi ruta enlaza con un eje por repasar: se abre con solo ese componente y ese eje marcados.
+    // Mi ruta enlaza con uno o varios ejes: se abre con solo esos componentes y esos ejes marcados.
     const deLaDireccion = seleccionDeDireccion(window.location.search);
     if (deLaDireccion) {
-      setComponentes([deLaDireccion.componente]);
-      if (deLaDireccion.eje) setEjes({ [deLaDireccion.componente]: [deLaDireccion.eje] });
+      setComponentes(deLaDireccion.componentes);
+      setEjes(deLaDireccion.ejes);
       if (deLaDireccion.modo === 'prueba') setModo('prueba-escrita');
     }
     Promise.all([cargarBancos(), obtenerProgreso()])

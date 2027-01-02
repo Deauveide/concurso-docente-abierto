@@ -12,6 +12,11 @@ export interface ConfigCuestionario {
   cuantas: number;
 }
 
+/** La consulta que abre el cuestionario con esos ejes marcados; la lee `seleccionDeDireccion`. */
+export function consultaDeEjes(ejes: readonly { componente: string; id: string }[]): string {
+  return `?ejes=${[...new Set(ejes.map((e) => `${e.componente}/${e.id}`))].join(',')}`;
+}
+
 /**
  * Deja los componentes elegidos y, dentro de cada uno con ejes elegidos, las preguntas que comparten
  * al menos un eje con la selección. Un caso se conserva si le queda al menos una pregunta.

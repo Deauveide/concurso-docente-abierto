@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { crearAzar } from '../../src/lib/azar';
 import type { BancoComponente, PreguntaPublica } from '../../src/lib/banco';
-import type { ComponentePractica } from '../../src/lib/esquemas';
+import { COMPONENTES_PRACTICA, type ComponentePractica } from '../../src/lib/esquemas';
 import { seleccionDeDireccion } from '../../src/islands/Cuestionario';
 import {
+  consultaDeEjes,
   disponibles,
   filtrarBancos,
   seleccionarCuestionario,
@@ -165,16 +166,16 @@ describe('disponibles', () => {
 describe('seleccionDeDireccion', () => {
   it('componente y modo de prueba, sin eje', () => {
     expect(seleccionDeDireccion('?componente=pedagogico&modo=prueba')).toEqual({
-      componente: 'pedagogico',
-      eje: null,
+      componentes: ['pedagogico'],
+      ejes: {},
       modo: 'prueba',
     });
   });
 
   it('un eje inválido se ignora', () => {
     expect(seleccionDeDireccion('?componente=pedagogico&eje=inventado')).toEqual({
-      componente: 'pedagogico',
-      eje: null,
+      componentes: ['pedagogico'],
+      ejes: {},
       modo: null,
     });
   });
@@ -186,9 +187,55 @@ describe('seleccionDeDireccion', () => {
 
   it('con componente y eje válidos devuelve los dos', () => {
     expect(seleccionDeDireccion('?componente=pedagogico&eje=pedagogia-y-didactica')).toEqual({
-      componente: 'pedagogico',
-      eje: 'pedagogia-y-didactica',
+      componentes: ['pedagogico'],
+      ejes: { pedagogico: ['pedagogia-y-didactica'] },
       modo: null,
+    });
+  });
+
+  it('varios ejes de varios componentes, en el orden de los componentes', () => {
+    expect(
+      seleccionDeDireccion('?ejes=pedagogico/pedagogia-y-didactica,competencias-blandas/etica')
+    ).toEqual({
+      componentes: COMPONENTES_PRACTICA.filter((c) => c === 'pedagogico' || c === 'competencias-blandas'),
+      ejes: { pedagogico: ['pedagogia-y-didactica'], 'competencias-blandas': ['etica'] },
+      modo: null,
+    });
+  });
+
+  it('de una lista con ejes inventados y repetidos quedan los válidos, una vez', () => {
+    expect(
+      seleccionDeDireccion(
+        '?ejes=pedagogico/inventado,nada/etica,,pedagogico,competencias-blandas/etica,competencias-blandas/etica'
+      )
+    ).toEqual({ componentes: ['competencias-blandas'], ejes: { 'competencias-blandas': ['etica'] }, modo: null });
+  });
+
+  it('una lista sin ningún eje válido se ignora: manda el componente, y sin él da null', () => {
+    expect(seleccionDeDireccion('?ejes=x/y&componente=pedagogico&modo=prueba')).toEqual({
+      componentes: ['pedagogico'],
+      ejes: {},
+      modo: 'prueba',
+    });
+    expect(seleccionDeDireccion('?ejes=x/y')).toBeNull();
+  });
+});
+
+describe('consultaDeEjes', () => {
+  const ejes = [
+    { componente: 'competencias-blandas', id: 'etica' },
+    { componente: 'pedagogico', id: 'pedagogia-y-didactica' },
+    { componente: 'competencias-blandas', id: 'etica' },
+  ];
+
+  it('pone cada eje una vez', () => {
+    expect(consultaDeEjes(ejes)).toBe('?ejes=competencias-blandas/etica,pedagogico/pedagogia-y-didactica');
+  });
+
+  it('lo que produce lo lee seleccionDeDireccion', () => {
+    expect(seleccionDeDireccion(consultaDeEjes(ejes))?.ejes).toEqual({
+      'competencias-blandas': ['etica'],
+      pedagogico: ['pedagogia-y-didactica'],
     });
   });
 });
