@@ -13,6 +13,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "test": "vitest run",
+    "avisos": "node scripts/avisos-cnsc.mjs",
     "test:e2e": "playwright test",
     "test:e2e:paquetes": "playwright test --config playwright.paquetes.config.ts",
     "construir:publicacion": "node scripts/construir-publicacion.mjs",
