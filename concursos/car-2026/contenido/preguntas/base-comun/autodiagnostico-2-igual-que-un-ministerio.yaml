@@ -1,0 +1,23 @@
+titulo: "Igual que un ministerio"
+componente: base-comun
+fuentes: [decreto-1083-2015, ley-489-1998, ley-87-1993]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [calidad-y-mipg]
+contextos: [urbano]
+caso: base-comun/el-autodiagnostico-en-rojo
+dificultad: 3
+atajos: { amable: b, precisa: a }
+enunciado: "¿Tiene razón Tulio cuando dice que el modelo obliga a la corporación igual que a un ministerio?"
+opciones:
+  - id: a
+    texto: "Sí: todas las entidades públicas, sin excepción, deben adoptar el modelo completo y reportar cada una de sus políticas."
+    justificacion: "El modelo se adopta en los organismos y entidades de la Rama Ejecutiva. Las entidades con régimen especial tienen una regla propia (Decreto 1083 de 2015, art. 2.2.22.3.4), y las corporaciones autónomas regionales están entre ellas (Ley 489 de 1998, art. 40)."
+  - id: b
+    texto: "No: por su autonomía, la corporación no tiene que aplicar ninguna de esas políticas."
+    justificacion: "La autonomía no la deja por fuera. Las entidades con régimen especial aplican la política de control interno de la Ley 87 de 1993 y las demás políticas de gestión en la medida en que les sean aplicables (Decreto 1083 de 2015, art. 2.2.22.3.4)."
+  - id: c
+    texto: "No: le aplican el control interno y las demás políticas que le correspondan, y decide si adopta el modelo."
+    justificacion: "Las corporaciones autónomas regionales tienen régimen especial (Ley 489 de 1998, art. 40). Aplican la política de control interno y las demás en lo que les corresponda (Decreto 1083 de 2015, art. 2.2.22.3.4), y son las que «decidan adoptar el Modelo» las que definen cómo implementarlo (art. 2.2.22.3.9)."
+clave: c

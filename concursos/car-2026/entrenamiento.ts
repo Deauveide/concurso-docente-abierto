@@ -61,6 +61,7 @@ export const EJES_REFERENCIA: Entrenamiento['EJES_REFERENCIA'] = {
       { id: 'peticiones-y-acto-administrativo', nombre: 'Peticiones y acto administrativo' },
       { id: 'planeacion-y-proyectos', nombre: 'Planeación y proyectos' },
       { id: 'educacion-ambiental', nombre: 'Educación ambiental y participación' },
+      { id: 'calidad-y-mipg', nombre: 'Calidad y MIPG' },
     ],
     'territorio-ambiente': [
       { id: 'determinantes-y-pot', nombre: 'Determinantes ambientales y POT' },
@@ -68,6 +69,7 @@ export const EJES_REFERENCIA: Entrenamiento['EJES_REFERENCIA'] = {
       { id: 'cuencas', nombre: 'Ordenación de cuencas' },
       { id: 'gestion-del-riesgo', nombre: 'Gestión del riesgo' },
       { id: 'conceptos-tecnicos', nombre: 'Conceptos técnicos' },
+      { id: 'obras', nombre: 'Obras e infraestructura' },
     ],
   },
 };

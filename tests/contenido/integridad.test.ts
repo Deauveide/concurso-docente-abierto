@@ -363,8 +363,8 @@ describe('docente-2026: OPEC y contenido semilla', () => {
 
 describe('car-2026: contenido semilla', () => {
   metaSemilla('car-2026', 'comportamentales', { preguntas: 24, tarjetas: 10, contextos: 3 });
-  metaSemilla('car-2026', 'base-comun', { preguntas: 36, tarjetas: 20, contextos: 5 });
-  metaSemilla('car-2026', 'territorio-ambiente', { preguntas: 18, tarjetas: 10, contextos: 3 });
+  metaSemilla('car-2026', 'base-comun', { preguntas: 42, tarjetas: 22, contextos: 5 });
+  metaSemilla('car-2026', 'territorio-ambiente', { preguntas: 24, tarjetas: 12, contextos: 3 });
 
   // Las diez competencias del Decreto 815 de 2018 (comunes y del nivel profesional) se practican todas.
   it('cada competencia comportamental tiene al menos dos preguntas', () => {

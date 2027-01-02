@@ -39,18 +39,16 @@ function textoDeDonde({ funciones, enProposito }: TemaDelEmpleo): string {
   return `${funciones.length === 1 && !enProposito ? 'Lo menciona' : 'Lo mencionan'} ${cuantas}${enProposito ? ' y el propósito' : ''}`;
 }
 
-function Tema({ tema, proposito, avance }: { tema: TemaDelEmpleo; proposito: string; avance: string | null }): JSX.Element {
+function Tema({ tema, proposito, avance }: { tema: TemaDelEmpleo; proposito: string; avance: string }): JSX.Element {
   const { nombre, eje } = tema.tema;
   return (
     <li>
       <p>
-        <strong>{nombre}</strong>: <span>{avance ?? 'aún sin práctica'}</span>
+        <strong>{nombre}</strong>: <span>{avance}</span>
       </p>
-      {eje && (
-        <a class="practicar-tema" href={`${enlace('/entrenar/cuestionario/')}${consultaDeEjes([eje])}`}>
-          Practicar<span class="solo-lectores"> {nombre}</span>
-        </a>
-      )}
+      <a class="practicar-tema" href={`${enlace('/entrenar/cuestionario/')}${consultaDeEjes([eje])}`}>
+        Practicar<span class="solo-lectores"> {nombre}</span>
+      </a>
       <details>
         <summary>{textoDeDonde(tema)}</summary>
         {tema.enProposito && <p>Propósito: {proposito}</p>}
@@ -64,7 +62,6 @@ function Tema({ tema, proposito, avance }: { tema: TemaDelEmpleo; proposito: str
 
 function TemasDelEmpleo({ empleo, dominioPorEje }: { empleo: DetallePublicado } & Props): JSX.Element {
   const { temas, sinTema, total } = temasDelEmpleo(empleo);
-  const ejes = temas.flatMap((t) => (t.tema.eje ? [t.tema.eje] : []));
   return (
     <>
       <h3 id="te-temas">Temas que mencionan sus funciones</h3>
@@ -75,17 +72,15 @@ function TemasDelEmpleo({ empleo, dominioPorEje }: { empleo: DetallePublicado } 
           <ul class="temas-empleo" aria-labelledby="te-temas">
             {temas.map((t) => {
               const { id, eje } = t.tema;
-              const avance = eje && textoAvance(dominioPorEje[`${eje.componente}/${eje.id}`]);
+              const avance = textoAvance(dominioPorEje[`${eje.componente}/${eje.id}`]);
               return <Tema key={id} tema={t} proposito={empleo.proposito} avance={avance} />;
             })}
           </ul>
-          {ejes.length > 0 && (
-            <p>
-              <a class="boton-aporte" href={`${enlace('/entrenar/cuestionario/')}${consultaDeEjes(ejes)}`}>
-                Practicar los temas de este empleo
-              </a>
-            </p>
-          )}
+          <p>
+            <a class="boton-aporte" href={`${enlace('/entrenar/cuestionario/')}${consultaDeEjes(temas.map((t) => t.tema.eje))}`}>
+              Practicar los temas de este empleo
+            </a>
+          </p>
           {sinTema > 0 && (
             <p>
               {sinTema} de sus {total} funciones no {sinTema === 1 ? 'coincide' : 'coinciden'} con ningún tema de este sitio. Léelas en la

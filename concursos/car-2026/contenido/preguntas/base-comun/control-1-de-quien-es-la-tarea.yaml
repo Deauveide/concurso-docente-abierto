@@ -1,0 +1,23 @@
+titulo: "De quién es la tarea"
+componente: base-comun
+fuentes: [ley-87-1993]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [calidad-y-mipg]
+contextos: [alta-montana]
+caso: base-comun/el-control-que-nadie-hacia
+dificultad: 2
+atajos: { amable: b, precisa: a }
+enunciado: "¿Quién responde por aplicar el control que faltó en la sede?"
+opciones:
+  - id: a
+    texto: "La Oficina de Control Interno, que debe llevar el registro de los bienes de cada sede."
+    justificacion: "Esa oficina mide y evalúa los controles de las demás dependencias (Ley 87 de 1993, art. 9); no los ejecuta por ellas. Aplicarlos les corresponde también a los jefes de las dependencias (art. 6)."
+  - id: b
+    texto: "Todo el equipo por igual, para no señalar a nadie."
+    justificacion: "Cuidar los bienes es tarea de todos, pero la ley sí señala responsables: el representante legal y los jefes de las dependencias (Ley 87 de 1993, art. 6)."
+  - id: c
+    texto: "Hernando, como jefe de la dependencia, además del representante legal."
+    justificacion: "Establecer y desarrollar el sistema es responsabilidad del representante legal, pero la aplicación de los métodos y la calidad del control interno «también será de responsabilidad de los jefes de cada una de las distintas dependencias» (Ley 87 de 1993, art. 6)."
+clave: c

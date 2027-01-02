@@ -7,8 +7,8 @@ import type { DetalleEmpleo } from './opec';
 export interface TemaCar {
   id: string;
   nombre: string;
-  /** El eje del banco que lo practica, o null si todavía no hay preguntas. */
-  eje: { componente: 'base-comun' | 'territorio-ambiente'; id: string } | null;
+  /** El eje del banco que lo practica. */
+  eje: { componente: 'base-comun' | 'territorio-ambiente'; id: string };
 }
 
 export interface TemaDelEmpleo {
@@ -88,12 +88,12 @@ const REGLAS: readonly Regla[] = [
     si: /\beducacion ambiental|\bparticipacion (ciudadana|comunitaria|social)/,
   },
   {
-    tema: { id: 'obras', nombre: 'Obras e infraestructura', eje: null },
+    tema: { id: 'obras', nombre: 'Obras e infraestructura', eje: territorio('obras') },
     si: /\bobras? (civil|de infraestructura|publica)|\bdisenos? de (las )?obras?\b/,
     salvo: /\bvalorizacion[^.;]*|\bbienes,? (y )?servicios,? y obra publica/g,
   },
   {
-    tema: { id: 'calidad', nombre: 'Calidad y MIPG', eje: null },
+    tema: { id: 'calidad', nombre: 'Calidad y MIPG', eje: base('calidad-y-mipg') },
     si: /\bmipg\b|\bmodelo integrado de (planeacion|gestion)|\bsistemas? (integrado )?de (gestion( integrado)? de (la )?)?calidad|\bgestion de (la )?calidad\b/,
     salvo: /\b(establecid|definid|previst)\w+ (por la \w+ )?(en el|dentro del) sistema de gestion de (la )?calidad|\b(de acuerdo|acorde|conforme|segun|siguiendo|de conformidad|en el marco)\b[^.;]*/g,
   },

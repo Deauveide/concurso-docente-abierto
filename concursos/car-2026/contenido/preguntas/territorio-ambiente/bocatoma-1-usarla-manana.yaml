@@ -1,0 +1,23 @@
+titulo: "Usarla mañana"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [obras]
+contextos: [rural]
+caso: territorio-ambiente/la-bocatoma-de-la-vereda
+dificultad: 3
+atajos: { amable: a, precisa: c }
+enunciado: "La bocatoma quedó terminada y la alcaldía quiere ponerla en servicio mañana. ¿Puede?"
+opciones:
+  - id: a
+    texto: "Sí, porque la vereda la necesita y los planos ya estaban aprobados."
+    justificacion: "La aprobación de los planos es la primera de dos. Falta la de la obra construida, sin la cual no puede iniciarse su uso (Decreto 1076 de 2015, art. 2.2.3.2.19.5)."
+  - id: b
+    texto: "No: la corporación debe aprobar también la obra terminada, antes de que se use."
+    justificacion: "Estas obras requieren dos aprobaciones: la de los planos, antes de construir, y la de las obras «una vez terminada su construcción y antes de comenzar su uso» (Decreto 1076 de 2015, art. 2.2.3.2.19.5, lits. a y b)."
+  - id: c
+    texto: "Sí, si el interventor firma el acta de recibo y certifica que la obra cumple los planos aprobados."
+    justificacion: "El acta de recibo cierra un asunto del contrato entre la alcaldía y el constructor. No reemplaza la aprobación de la autoridad ambiental (Decreto 1076 de 2015, art. 2.2.3.2.19.5, lit. b)."
+clave: b

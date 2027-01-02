@@ -135,8 +135,12 @@ describe('temasDelEmpleo', () => {
     expect(r.sinTema).toBe(1);
   });
 
-  it('la educación ambiental se practica en la base común', () => {
-    expect(TEMAS_CAR.find((t) => t.id === 'educacion-ambiental')?.eje).toEqual({ componente: 'base-comun', id: 'educacion-ambiental' });
+  it.each([
+    ['educacion-ambiental', 'base-comun', 'educacion-ambiental'],
+    ['calidad', 'base-comun', 'calidad-y-mipg'],
+    ['obras', 'territorio-ambiente', 'obras'],
+  ])('el tema %s se practica en %s', (tema, componente, id) => {
+    expect(TEMAS_CAR.find((t) => t.id === tema)?.eje).toEqual({ componente, id });
   });
 
   it('cada tema tiene id y nombre propios, y su eje existe y tiene al menos 3 preguntas', () => {
@@ -144,7 +148,6 @@ describe('temasDelEmpleo', () => {
     expect(new Set(TEMAS_CAR.map((t) => t.nombre)).size).toBe(TEMAS_CAR.length);
     const porComponente: Readonly<Record<string, readonly { id: string }[]>> = EJES_REFERENCIA.porComponente;
     for (const { id, eje } of TEMAS_CAR) {
-      if (!eje) continue;
       expect(porComponente[eje.componente].map((e) => e.id), id).toContain(eje.id);
       const dir = join(CAR, 'contenido', 'preguntas', eje.componente);
       const preguntas = readdirSync(dir).filter((f) =>

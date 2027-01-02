@@ -1,0 +1,23 @@
+titulo: "La barrera de Rosa Elvira"
+componente: territorio-ambiente
+fuentes: [decreto-1076-2015]
+estado: verificado-contra-fuente
+verificado_en: 2027-01-02
+elaborado_con: ia
+ejes: [obras]
+contextos: [rural]
+caso: territorio-ambiente/la-bocatoma-de-la-vereda
+dificultad: 3
+atajos: { amable: b, precisa: c }
+enunciado: "¿Qué dice la norma sobre la barrera que levantó Rosa Elvira?"
+opciones:
+  - id: a
+    texto: "Que es una infracción, porque toda obra en la orilla necesita permiso antes de empezar."
+    justificacion: "Esa es la regla general, pero hay una excepción para las crecientes extraordinarias y otras emergencias (Decreto 1076 de 2015, art. 2.2.3.2.19.10)."
+  - id: b
+    texto: "Que puede dejarla para siempre, porque estaba protegiendo su casa."
+    justificacion: "La emergencia explica que empezara sin permiso, pero la obra es provisional y queda sujeta a la revisión o aprobación de la corporación (Decreto 1076 de 2015, art. 2.2.3.2.19.10)."
+  - id: c
+    texto: "Que es válida como obra provisional, si avisa por escrito en los seis días siguientes a su inicio y la corporación la revisa."
+    justificacion: "En una creciente extraordinaria se puede construir la defensa sin permiso, con aviso escrito «dentro de los seis (6) días siguientes a su iniciación», con carácter provisional, sin causar daños a terceros y sujeta a revisión o aprobación (Decreto 1076 de 2015, art. 2.2.3.2.19.10)."
+clave: c
