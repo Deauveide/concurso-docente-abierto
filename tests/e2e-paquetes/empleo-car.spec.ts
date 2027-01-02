@@ -205,7 +205,7 @@ test.describe('tu empleo', () => {
 test.describe('tu empleo sin conexión', () => {
   test.skip(({ browserName }) => browserName !== 'chromium', 'el service worker se prueba en chromium');
 
-  test('tras una visita, la sección abre sin conexión', async ({ page, context }) => {
+  test('tras una visita, la sección y la práctica de sus temas abren sin conexión', async ({ page, context }) => {
     await page.goto(CAR);
     await page.evaluate(async () => {
       await navigator.serviceWorker.ready;
@@ -214,5 +214,8 @@ test.describe('tu empleo sin conexión', () => {
     await context.setOffline(true);
     await page.goto(`${MI_RUTA}#opec-251091`);
     await expect(tema(page, 'Gestión del riesgo')).toBeVisible();
+    await seccion(page).getByRole('link', { name: 'Practicar los temas de este empleo' }).click();
+    await expect(page.locator('.cuestionario-contenedor')).toHaveAttribute('data-listo', 'true');
+    await expect(page.getByRole('button', { name: 'Empezar' })).toBeEnabled();
   });
 });
