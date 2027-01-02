@@ -81,3 +81,12 @@ export function guardarEmpleoElegido(almacen: Pick<Storage, 'setItem'>, opec: nu
     // Sin almacenamiento la calculadora sigue funcionando; solo no recuerda el empleo.
   }
 }
+
+/** Olvida el empleo elegido. Si el almacén está bloqueado, no hace nada. */
+export function borrarEmpleoElegido(almacen: Pick<Storage, 'removeItem'>): void {
+  try {
+    almacen.removeItem(CLAVE_EMPLEO_ELEGIDO);
+  } catch {
+    // Sin almacenamiento no hay nada que olvidar.
+  }
+}

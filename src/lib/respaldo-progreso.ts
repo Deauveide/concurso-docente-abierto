@@ -12,7 +12,7 @@ import {
 const TIPO = 'respaldo-progreso';
 const VERSION = 1;
 /** Lo que se guarda en localStorage y vale la pena llevar: sin prefijo, porque es el mismo en todos los paquetes. */
-const CLAVES_LOCALES = ['calculo-rapido:v1', 'perfil-antecedentes:v1'];
+const CLAVES_LOCALES = ['calculo-rapido:v1', 'perfil-antecedentes:v1', 'empleo-elegido:v1'];
 const prefijo = () => PAQUETE.almacen.prefijoClaves;
 
 export interface DatosRespaldo extends DatosProgreso {
