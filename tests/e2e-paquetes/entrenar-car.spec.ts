@@ -12,6 +12,7 @@ const DIR = join('concursos', 'car-2026', 'contenido', 'preguntas');
 
 interface Pregunta {
   clave: string;
+  leccion?: string;
   ejes: string[];
   opciones: { id: string; texto: string; justificacion: string }[];
 }
@@ -27,8 +28,12 @@ async function sinViolaciones(page: Page) {
   expect(resumen).toEqual([]);
 }
 
-const LECCION = 'aprende/base-comun/educacion-ambiental';
-const TITULO_LECCION = 'Educación ambiental y participación';
+/** Las lecciones que enseñan un tema, en el orden en que salen en Aprende dentro de su componente. */
+const LECCIONES = [
+  { componente: 'base-comun', id: 'aprende/base-comun/educacion-ambiental', titulo: 'Educación ambiental y participación' },
+  { componente: 'territorio-ambiente', id: 'aprende/territorio-ambiente/conceptos-tecnicos', titulo: 'Conceptos técnicos: de la visita a la conclusión' },
+  { componente: 'territorio-ambiente', id: 'aprende/territorio-ambiente/ordenar-el-territorio', titulo: 'Ordenar el territorio: POT, planes parciales y suelo rural' },
+];
 
 const TODAS = COMPONENTES.flatMap((componente) =>
   readdirSync(join(DIR, componente)).map((archivo) => ({ componente, id: `${componente}/${archivo.replace(/\.yaml$/, '')}` }))
@@ -164,22 +169,25 @@ test.describe('entrenamiento CAR', () => {
   });
   }
 
-  test('la lección está en Aprende, después de «qué evalúa», y deja responder tres preguntas suyas', async ({ page }) => {
+  for (const { componente, id: LECCION, titulo } of LECCIONES) {
+  test(`«${titulo}» está en Aprende, después de «qué evalúa», y deja responder tres preguntas suyas`, async ({ page }) => {
     await page.goto(`${CAR}aprende/`);
-    const enlaces = await page.locator(`main a[href*="/aprende/base-comun/"]`).evaluateAll((as) => as.map((a) => a.getAttribute('href')));
-    expect(enlaces).toEqual([`${CAR}aprende/base-comun/que-evalua/`, `${CAR}${LECCION}/`]);
+    const enlaces = await page.locator(`main a[href*="/aprende/${componente}/"]`).evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+    const suyas = LECCIONES.filter((l) => l.componente === componente).map((l) => `${CAR}${l.id}/`);
+    expect(enlaces).toEqual([`${CAR}aprende/${componente}/que-evalua/`, ...suyas]);
 
     await page.goto(`${CAR}${LECCION}/`);
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText(TITULO_LECCION);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(titulo);
     await expect(page.locator('.practica-leccion')).toHaveAttribute('data-listo', 'true');
     // A 375 px la tabla no parte palabras ni necesita desplazarse.
     await page.setViewportSize({ width: 375, height: 800 });
-    const tabla = page.locator('.tabla-desplazable');
-    await expect(tabla.locator('table')).toHaveCSS('overflow-wrap', 'normal');
-    expect(await tabla.evaluate((t) => t.scrollWidth - t.clientWidth)).toBe(0);
+    for (const tabla of await page.locator('main table').all()) {
+      await expect(tabla).toHaveCSS('overflow-wrap', 'normal');
+      expect(await tabla.evaluate((t) => t.parentElement!.scrollWidth - t.parentElement!.clientWidth)).toBe(0);
+    }
     for (const boton of ['Siguiente pregunta', 'Siguiente pregunta', 'Ver resultado']) {
       const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
-      expect((pregunta(id) as Pregunta & { leccion?: string }).leccion, id).toBe(LECCION);
+      expect(pregunta(id).leccion, id).toBe(LECCION);
       await page.locator(`article[data-pregunta] input[type="radio"][value="${pregunta(id).clave}"]`).check();
       await page.getByRole('button', { name: 'Responder' }).click();
       await page.getByRole('button', { name: boton }).click();
@@ -187,17 +195,19 @@ test.describe('entrenamiento CAR', () => {
     await expect(page.getByRole('heading', { name: 'Resultado de la ronda' })).toBeVisible();
   });
 
-  test('al fallar una pregunta del tema, la práctica lleva a su lección', async ({ page }) => {
+  test(`al fallar una pregunta suya, la práctica lleva a «${titulo}» y no a otra lección`, async ({ page }) => {
     await abrirMiRuta(page);
-    await guardarRespuestas(page, TODAS.filter((p) => !pregunta(p.id).ejes.includes('educacion-ambiental')), true, Date.now());
-    await page.goto(`${CAR}entrenar/practica/base-comun/`);
+    await guardarRespuestas(page, TODAS.filter((p) => pregunta(p.id).leccion !== LECCION), true, Date.now());
+    await page.goto(`${CAR}entrenar/practica/${componente}/`);
     await expect(page.locator('.practica-contenedor')).toHaveAttribute('data-listo', 'true');
     const id = (await page.locator('article[data-pregunta]').getAttribute('data-pregunta'))!;
     const mala = pregunta(id).opciones.find((o) => o.id !== pregunta(id).clave)!.id;
     await page.locator(`article[data-pregunta] input[type="radio"][value="${mala}"]`).check();
     await page.getByRole('button', { name: 'Responder' }).click();
-    await expect(page.getByRole('link', { name: `Aprende este tema: ${TITULO_LECCION}` })).toHaveAttribute('href', `${CAR}${LECCION}/`);
+    await expect(page.getByRole('link', { name: /^Aprende este tema: / })).toHaveCount(1);
+    await expect(page.getByRole('link', { name: `Aprende este tema: ${titulo}` })).toHaveAttribute('href', `${CAR}${LECCION}/`);
   });
+  }
 
   test('el progreso se guarda en el almacén del CAR y no en el docente', async ({ page }) => {
     await page.goto(`${CAR}entrenar/practica/base-comun/`);
@@ -220,7 +230,7 @@ test.describe('entrenamiento CAR', () => {
 
   test('las lecciones y las páginas de práctica no se salen a 375 px ni tienen fallas de accesibilidad', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
-    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/errores/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`), `${LECCION}/`];
+    const rutas = ['aprende/', 'entrenar/', 'entrenar/repaso/', 'entrenar/errores/', 'entrenar/cuestionario/', 'acerca/', ...COMPONENTES.map((c) => `aprende/${c}/que-evalua/`), ...LECCIONES.map((l) => `${l.id}/`)];
     for (const ruta of rutas) {
       await page.goto(`${CAR}${ruta}`);
       expect(await page.evaluate(() => document.documentElement.scrollWidth), ruta).toBeLessThanOrEqual(375);
@@ -256,11 +266,13 @@ test.describe('entrenamiento CAR sin conexión', () => {
     await page.getByRole('button', { name: 'Responder' }).click();
     await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
 
-    await page.goto(`${CAR}${LECCION}/`);
-    await expect(page.locator('.practica-leccion')).toHaveAttribute('data-listo', 'true');
-    await page.locator('input[type="radio"]').first().check();
-    await page.getByRole('button', { name: 'Responder' }).click();
-    await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+    for (const { id } of LECCIONES) {
+      await page.goto(`${CAR}${id}/`);
+      await expect(page.locator('.practica-leccion')).toHaveAttribute('data-listo', 'true');
+      await page.locator('input[type="radio"]').first().check();
+      await page.getByRole('button', { name: 'Responder' }).click();
+      await expect(page.locator('ul.justificaciones li')).toHaveCount(3);
+    }
     await context.setOffline(false);
   });
 });

@@ -5,6 +5,7 @@ estado: verificado-contra-fuente
 verificado_en: 2027-01-02
 elaborado_con: ia
 ejes: [conceptos-tecnicos]
+leccion: aprende/territorio-ambiente/conceptos-tecnicos
 contextos: [urbano]
 caso: territorio-ambiente/el-concepto-que-servia-de-permiso
 dificultad: 2

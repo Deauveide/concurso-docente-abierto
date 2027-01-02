@@ -5,6 +5,7 @@ estado: verificado-contra-fuente
 verificado_en: 2026-12-27
 elaborado_con: ia
 ejes: [determinantes-y-pot]
+leccion: aprende/territorio-ambiente/ordenar-el-territorio
 contextos: [urbano]
 caso: territorio-ambiente/la-mesa-del-pot
 dificultad: 2

@@ -5,6 +5,7 @@ estado: verificado-contra-fuente
 verificado_en: 2026-12-27
 elaborado_con: ia
 ejes: [suelo-rural-y-suburbano]
+leccion: aprende/territorio-ambiente/ordenar-el-territorio
 contextos: [rural]
 caso: territorio-ambiente/las-casas-de-fin-de-semana
 dificultad: 3

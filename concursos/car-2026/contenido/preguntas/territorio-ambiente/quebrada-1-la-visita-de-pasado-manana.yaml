@@ -5,6 +5,7 @@ estado: verificado-contra-fuente
 verificado_en: 2027-01-02
 elaborado_con: ia
 ejes: [conceptos-tecnicos]
+leccion: aprende/territorio-ambiente/conceptos-tecnicos
 contextos: [rural]
 caso: territorio-ambiente/el-agua-de-la-vereda-de-abajo
 dificultad: 2

@@ -5,6 +5,7 @@ estado: verificado-contra-fuente
 verificado_en: 2026-12-27
 elaborado_con: ia
 ejes: [conceptos-tecnicos]
+leccion: aprende/territorio-ambiente/conceptos-tecnicos
 contextos: [costero, urbano]
 caso: territorio-ambiente/el-parque-junto-al-cano
 dificultad: 3
